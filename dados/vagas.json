@@ -353,17 +353,6 @@
   },
   {
     "portal": "Gupy",
-    "titulo": "Pessoa Analista de Infraestrutura de Obras",
-    "empresa": "Cury Construtora",
-    "url": "https://cury.gupy.io/job/eyJqb2JJZCI6MTI4OTA3ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-16T13:39:43.839Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-11-17T02:00:12.649557+00:00",
-    "id": "db07ba4ded39a43fe4fb51e9"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ENGENHEIRO DE DADOS PL",
     "empresa": "Stefanini Group",
     "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI4OTk5NzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -6829,5 +6818,16 @@
     "localizacao": "Itajaí / Santa Catarina",
     "identificada_em": "2026-11-30T13:30:36.457361+00:00",
     "id": "b56df240920b1fb1e5d9a9f1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio de Nível Superior - Ag. Pantano Grande",
+    "empresa": "Sicredi",
+    "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI5MzkyMTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-11-30T13:45:14.650Z",
+    "modalidade": "Presencial",
+    "localizacao": "Pantano Grande / Rio Grande do Sul",
+    "identificada_em": "2026-11-30T13:45:44.307424+00:00",
+    "id": "a01110fc8e8bb258ba740b8f"
   }
 ]
