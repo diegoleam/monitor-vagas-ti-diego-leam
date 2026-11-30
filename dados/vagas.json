@@ -6785,5 +6785,49 @@
     "localizacao": "Porto Alegre / Rio Grande do Sul",
     "identificada_em": "2026-11-30T13:00:35.318346+00:00",
     "id": "3ad03a682d1723c9c1d178dd"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor de Sistemas | Fullstack | Java e React | Sistemas 4 | Financeiro | Cresol Confederação (Remoto)",
+    "empresa": "Cresol Oficial",
+    "url": "https://cresolcarreiras.gupy.io/job/eyJqb2JJZCI6MTI5NTYxNDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-11-30T13:28:35.730Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-11-30T13:30:36.454141+00:00",
+    "id": "e02a3dfc014e4f7a9c51975a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Segurança da Informação Sr (Brasília/DF)",
+    "empresa": "Conecte seu talento a projetos que impulsionam a pesquisa, a educação e a inovação no Brasil e no mundo. Vem para a RNP!",
+    "url": "https://rnp.gupy.io/job/eyJqb2JJZCI6MTI5NjAwNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-11-30T13:25:20.242Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-11-30T13:30:29.729746+00:00",
+    "id": "481a623dee5b03a22f9b9a61"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE IMPLANTACAO SR- MOGI DAS CRUZES SP",
+    "empresa": "Movida Aluguel de Carros",
+    "url": "https://movida.gupy.io/job/eyJqb2JJZCI6MTI4OTMyNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-11-30T13:24:42.969Z",
+    "modalidade": "Presencial",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-11-30T13:30:29.840931+00:00",
+    "id": "5c341b418001ea3023649f14"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "396384 - ITAJAI - DESENVOLVEDOR SOFTWARE",
+    "empresa": "WEG",
+    "url": "https://weg.gupy.io/job/eyJqb2JJZCI6MTI5NTI5OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-11-30T13:18:20.977Z",
+    "modalidade": "Presencial",
+    "localizacao": "Itajaí / Santa Catarina",
+    "identificada_em": "2026-11-30T13:30:36.457361+00:00",
+    "id": "b56df240920b1fb1e5d9a9f1"
   }
 ]
