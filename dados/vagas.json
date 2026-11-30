@@ -133,28 +133,6 @@
   },
   {
     "portal": "Gupy",
-    "titulo": "Especialista de Dados (Full Stack)",
-    "empresa": "Rumo Logística",
-    "url": "https://rumolog.gupy.io/job/eyJqb2JJZCI6MTI4ODk0MzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-16T18:00:22.214Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Indaiatuba / São Paulo",
-    "identificada_em": "2026-11-17T02:00:14.443495+00:00",
-    "id": "57665f4cd27eeda096d54e9d"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura e Tecnologia Sênior - Trabalho Híbrido | Vaga afirmativa também para Pessoas Pretas e Pardas, LGBTIA+, PCD e Gerações",
-    "empresa": "CCEE",
-    "url": "https://ccee.gupy.io/job/eyJqb2JJZCI6MTI4Njg2OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-16T17:50:03.927Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-17T02:00:12.618160+00:00",
-    "id": "514c61ca65e5f8acadbade91"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "TÉCNICO DE SUPORTE (TI) P/103- TIC - (BRASILIA - DF)",
     "empresa": "Wyntech",
     "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTI4NDkxMTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7115,5 +7093,82 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-11-30T17:45:34.078880+00:00",
     "id": "a6901ade112efa88fb409227"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Observabilidade e SRE Jr/Pleno (CÓPIA)",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5NjE5MzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-11-30T17:53:06.294Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-11-30T18:00:36.109871+00:00",
+    "id": "b38a5d3fe8a24788461a9738"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio em Inovação | São Paulo/SP",
+    "empresa": "Geração Cyrela",
+    "url": "https://geracaocyrela.gupy.io/job/eyJqb2JJZCI6MTI5NjIwMzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-11-30T17:48:30.318Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-11-30T18:00:46.667057+00:00",
+    "id": "4e4ef595246878137da40469"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO DE SUPORTE JR ( PRESENCIAL JUNDIAI /SP ) - RHA4764",
+    "empresa": "Spread Tecnologia",
+    "url": "https://spread.gupy.io/job/eyJqb2JJZCI6MTI5NjIyMjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-11-30T17:57:06.713Z",
+    "modalidade": "Presencial",
+    "localizacao": "Jundiaí / São Paulo",
+    "identificada_em": "2026-11-30T18:00:40.469522+00:00",
+    "id": "1dbe180e4848b130136f3c14"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Manutenção de Geradores – Ribeirão Preto/SP",
+    "empresa": "Skill Consultoria Empresarial",
+    "url": "https://skillconsultoria.gupy.io/job/eyJqb2JJZCI6MTI5NjIxMjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-11-30T17:53:16.011Z",
+    "modalidade": "Presencial",
+    "localizacao": "Ribeirão Preto / São Paulo",
+    "identificada_em": "2026-11-30T18:00:42.216743+00:00",
+    "id": "7248b7fa5952b7b62077166f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente Operacional - Assistente Operacional I",
+    "empresa": "SESI - GO",
+    "url": "https://sesigo.gupy.io/job/eyJqb2JJZCI6MTI5MjA4MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-11-30T17:51:58.975Z",
+    "modalidade": "Presencial",
+    "localizacao": "Minaçu / Goiás",
+    "identificada_em": "2026-11-30T18:00:37.354271+00:00",
+    "id": "00cd15359ec8609340b997bb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) de Operação do Sistema I",
+    "empresa": "AXIA Energia",
+    "url": "https://axiaenergia.gupy.io/job/eyJqb2JJZCI6MTI5MzE5NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-11-30T17:51:09.596Z",
+    "modalidade": "Presencial",
+    "localizacao": "São José da Barra / Minas Gerais",
+    "identificada_em": "2026-11-30T18:00:37.606252+00:00",
+    "id": "563db8d01f7a66b8b61fd8bc"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico Telecom I - Barueri (São Paulo)",
+    "empresa": "Atento Brasil",
+    "url": "https://atento.gupy.io/job/eyJqb2JJZCI6MTI5NjIyMDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-11-30T17:50:20.479Z",
+    "modalidade": "Presencial",
+    "localizacao": "Barueri / São Paulo",
+    "identificada_em": "2026-11-30T18:00:37.729617+00:00",
+    "id": "e2f7ce9290f37d8d5502e19c"
   }
 ]
