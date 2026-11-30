@@ -45,17 +45,6 @@
   },
   {
     "portal": "Gupy",
-    "titulo": "Analista de Dados Sr. (Custo e Receita)",
-    "empresa": "Unimed CNU",
-    "url": "https://unimedcnu.gupy.io/job/eyJqb2JJZCI6MTI5MDAyMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-16T20:07:58.748Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-17T02:00:14.411556+00:00",
-    "id": "db5701ac5c47b8b115de1d92"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "TÉCNICO DE SUPORTE (TI) P/103- TIC - (BRASILIA - DF)",
     "empresa": "Wyntech",
     "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTI4NDkxMTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -75,17 +64,6 @@
     "localizacao": "Brasília / Distrito Federal",
     "identificada_em": "2026-11-17T02:00:06.886939+00:00",
     "id": "b2c2658cdf7154a5345801e0"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico Suporte TI",
-    "empresa": "Aurora Coop",
-    "url": "https://auroracoop.gupy.io/job/eyJqb2JJZCI6MTI5MDAyNDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-16T20:11:34.293Z",
-    "modalidade": "Presencial",
-    "localizacao": "Itajaí / Santa Catarina",
-    "identificada_em": "2026-11-17T02:00:06.907882+00:00",
-    "id": "afe775ed3fa772cd84cd020e"
   },
   {
     "portal": "Gupy",
@@ -7159,5 +7137,60 @@
     "localizacao": "Ribeirão Preto / São Paulo",
     "identificada_em": "2026-11-30T20:00:40.014955+00:00",
     "id": "29f276623caf47a14b96f1ef"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio em NOC | Operações de Rede",
+    "empresa": "ELETRONET S.A",
+    "url": "https://eletronet.gupy.io/job/eyJqb2JJZCI6MTI5NjM2NDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-11-30T20:11:09.385Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-11-30T20:15:40.215546+00:00",
+    "id": "fa31fbb95a72182785d7ae54"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assessor de Controles Internos – Supervisão Auxiliar - Central Sicredi Sul Sudeste",
+    "empresa": "Sicredi",
+    "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI5NjM1OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-11-30T20:08:29.783Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-11-30T20:15:29.398852+00:00",
+    "id": "ea34b3a3dee7d441993771b1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Projetos de Tecnologia Pleno",
+    "empresa": "Fundação Itaú",
+    "url": "https://fundacaoitau.gupy.io/job/eyJqb2JJZCI6MTI5NjMzNjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-11-30T20:11:16.392Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-11-30T20:15:27.725360+00:00",
+    "id": "f41acd3cde632d3bec0ed1dd"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário de Cibersegurança",
+    "empresa": "Go Ahead",
+    "url": "https://goahead.gupy.io/job/eyJqb2JJZCI6MTI5MzI1OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-11-30T20:09:19.395Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-11-30T20:15:29.279250+00:00",
+    "id": "241b1dbc3327348d7c2e3fdc"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Infraestrutura- São Bernardo do Campo",
+    "empresa": "Winner RH",
+    "url": "https://winnerrh.gupy.io/job/eyJqb2JJZCI6MTI5NjM2MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-11-30T20:03:23.958Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Bernardo do Campo / São Paulo",
+    "identificada_em": "2026-11-30T20:15:38.826741+00:00",
+    "id": "986d529ba9dc7bcbe8bfbdca"
   }
 ]
