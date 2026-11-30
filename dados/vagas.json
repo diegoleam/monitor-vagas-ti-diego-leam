@@ -155,17 +155,6 @@
   },
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor(a) TI Pleno – Component Assembly IT",
-    "empresa": "Scania Latin America",
-    "url": "https://scania.gupy.io/job/eyJqb2JJZCI6MTI4OTg1NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-16T17:40:28.675Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Bernardo do Campo / São Paulo",
-    "identificada_em": "2026-11-17T02:00:08.854008+00:00",
-    "id": "31ffebcb08bfa3447f3aeb51"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "TÉCNICO DE SUPORTE (TI) P/103- TIC - (BRASILIA - DF)",
     "empresa": "Wyntech",
     "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTI4NDkxMTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7115,5 +7104,16 @@
     "localizacao": "Nova Lima / Minas Gerais",
     "identificada_em": "2026-11-30T17:30:31.168880+00:00",
     "id": "86d7eda114a9feb425bc93b6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "AZZAS 2154 | Estágio em Infraestrutura e Suporte de TI | Labs",
+    "empresa": "AZZAS 2154 FASHION & LIFESTYLE",
+    "url": "https://azzasfashion.gupy.io/job/eyJqb2JJZCI6MTI4MjUwODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-11-30T17:33:14.881Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-11-30T17:45:34.078880+00:00",
+    "id": "a6901ade112efa88fb409227"
   }
 ]
