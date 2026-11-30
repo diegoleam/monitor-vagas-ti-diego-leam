@@ -331,17 +331,6 @@
   },
   {
     "portal": "Gupy",
-    "titulo": "Jovem Aprendiz - TI (Infraestrutura)",
-    "empresa": "Mitre Realty",
-    "url": "https://mitrerealty.gupy.io/job/eyJqb2JJZCI6MTI4MjcyNTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-16T14:17:19.109Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-17T02:00:12.648559+00:00",
-    "id": "6954018cb6c8cc996ead4287"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ENGENHEIRO DE DADOS PL",
     "empresa": "Stefanini Group",
     "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI4OTk5NzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -6884,5 +6873,38 @@
     "localizacao": "Campinas / São Paulo",
     "identificada_em": "2026-11-30T14:15:39.592934+00:00",
     "id": "e32991341d7a0054e19b7b5a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor de Software Full Cycle - Pleno",
+    "empresa": "Montreal | Tecnologia e Inovação",
+    "url": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTI5NTQ2ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-11-30T14:29:58.819Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-11-30T14:30:39.903987+00:00",
+    "id": "8c1c762665e58af72db1f668"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista em Infraestrutura de TI Pleno",
+    "empresa": "Celeo",
+    "url": "https://celeo.gupy.io/job/eyJqb2JJZCI6MTI4ODE4NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-11-30T14:27:09.979Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-11-30T14:30:42.653333+00:00",
+    "id": "8746f25d6afa53d867133031"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de PCM",
+    "empresa": "Orguel",
+    "url": "https://trabalheconoscoorguel.gupy.io/job/eyJqb2JJZCI6MTI5NTMxNjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-11-30T14:25:33.447Z",
+    "modalidade": "Presencial",
+    "localizacao": "Cachoeirinha / Rio Grande do Sul",
+    "identificada_em": "2026-11-30T14:30:31.694008+00:00",
+    "id": "71bc866c53cefa65debfc0a7"
   }
 ]
