@@ -6730,5 +6730,60 @@
     "localizacao": "Brasília / Distrito Federal",
     "identificada_em": "2026-11-30T12:45:36.977221+00:00",
     "id": "8df6ba3b62ef15ce32b8ed0c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor de Sistemas Fullstack Java e React | Crédito 2 | CSC (remoto)",
+    "empresa": "Cresol Oficial",
+    "url": "https://cresolcarreiras.gupy.io/job/eyJqb2JJZCI6MTI5MjcwNzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-11-30T12:59:05.813Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-11-30T13:00:39.824137+00:00",
+    "id": "fce28cdc314427006391a5af"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) de Informática II",
+    "empresa": "Santa Casa BH",
+    "url": "https://santacasabh.gupy.io/job/eyJqb2JJZCI6MTI5MzAwODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-11-30T12:57:51.035Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-11-30T13:00:38.609680+00:00",
+    "id": "54256a8043a5c911e9cda227"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio em TI - Infraestrutura (CÓPIA)",
+    "empresa": "Programa de Estágio | Tecon Suape",
+    "url": "https://estagioteconsuape.gupy.io/job/eyJqb2JJZCI6MTI5NTk3NjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-11-30T12:52:04.579Z",
+    "modalidade": "Presencial",
+    "localizacao": "Ipojuca / Pernambuco",
+    "identificada_em": "2026-11-30T13:00:42.489145+00:00",
+    "id": "d54890731c9d5b9fc7a229bb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE DADOS PL- MOGI DAS CRUZES SP",
+    "empresa": "Movida Aluguel de Carros",
+    "url": "https://movida.gupy.io/job/eyJqb2JJZCI6MTI5MzQyNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-11-30T12:51:48.179Z",
+    "modalidade": "Presencial",
+    "localizacao": "Mogi das Cruzes / São Paulo",
+    "identificada_em": "2026-11-30T13:00:45.484849+00:00",
+    "id": "f91d79ff63e7bb9e1899732b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte Técnico (TEF)",
+    "empresa": "Green Card",
+    "url": "https://grupogreencard.gupy.io/job/eyJqb2JJZCI6MTI5NTk2OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-11-30T12:45:29.601Z",
+    "modalidade": "Presencial",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-11-30T13:00:35.318346+00:00",
+    "id": "3ad03a682d1723c9c1d178dd"
   }
 ]
