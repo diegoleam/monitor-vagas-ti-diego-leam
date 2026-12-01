@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ANALISTA DE INFRAESTRUTURA PLENO",
-    "empresa": "Gera Sales Ecosystem",
-    "url": "https://gera.gupy.io/job/eyJqb2JJZCI6MTI5MDU4NTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T17:57:15.861Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-17T18:00:39.176738+00:00",
-    "id": "47150c8a280f5104fab6f24e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Help Desk Analyst N1",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5MDYxMjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T17:59:54.997Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Bogotá",
-    "identificada_em": "2026-11-17T18:00:31.322180+00:00",
-    "id": "8522bb17e57216ed3b9080ea"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Help Desk Analyst N1",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5MDYxMTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T17:58:53.750Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Bogotá",
-    "identificada_em": "2026-11-17T18:00:31.338294+00:00",
-    "id": "1a4ec24ac19d16f2d8439869"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Help Desk Analyst N1",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI4NTE4MzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T17:57:23.687Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Bogotá",
-    "identificada_em": "2026-11-17T18:00:32.674787+00:00",
-    "id": "94d41ddb160f774c2187beba"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor(a) de RPA & IA – Pleno - Híbrido 3 vezes - SP",
     "empresa": "CXP Brasil",
     "url": "https://cxpbrasil.gupy.io/job/eyJqb2JJZCI6MTI5MDUzNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7709,5 +7665,27 @@
     "localizacao": "Campo Bom / Rio Grande do Sul",
     "identificada_em": "2026-12-01T17:45:28.387045+00:00",
     "id": "3f09b6f1e9b55d949f6a539f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Tecnologia Educacional | Coordenadoria de Inovação Digital",
+    "empresa": "Unisinos",
+    "url": "https://unisinos.gupy.io/job/eyJqb2JJZCI6MTI5NjgyMjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T17:51:10.875Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Leopoldo / Rio Grande do Sul",
+    "identificada_em": "2026-12-01T18:00:38.973734+00:00",
+    "id": "1b9a6cda80c413d494588f2a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Coordenador(a) de Suporte Técnico",
+    "empresa": "Ponta>",
+    "url": "https://vempraponta.gupy.io/job/eyJqb2JJZCI6MTI5MzAxOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T17:46:16.674Z",
+    "modalidade": "Presencial",
+    "localizacao": "Maringá / Paraná",
+    "identificada_em": "2026-12-01T18:00:41.318802+00:00",
+    "id": "2419fda0ab62818b41186ceb"
   }
 ]
