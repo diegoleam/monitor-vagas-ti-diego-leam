@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "22582-Analista Seguranca da Informação PL",
-    "empresa": "Hitss Brasil",
-    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI4NjM3MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T16:43:54.974Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belém / Pará",
-    "identificada_em": "2026-11-17T16:45:22.834233+00:00",
-    "id": "bc307b1af57c05c4fffffe4a"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Informática N1 Pleno - Field",
-    "empresa": "Penso Carreiras Tech's",
-    "url": "https://pensotecnicas.gupy.io/job/eyJqb2JJZCI6MTI5MDUyMDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T16:43:12.476Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-17T16:45:22.860707+00:00",
-    "id": "2ed2080460467cf4726ba8c4"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estagiário",
     "empresa": "Vagas Grupo Sabin",
     "url": "https://gruposabin.gupy.io/job/eyJqb2JJZCI6MTI4OTEyMjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7665,5 +7643,38 @@
     "localizacao": "Antioquia",
     "identificada_em": "2026-12-01T16:30:33.914451+00:00",
     "id": "f762112b4be7920adacc5c4b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Docente de Ciência da Computação",
+    "empresa": "Centro Universitário Católica do Leste de Minas Gerais",
+    "url": "https://unileste.gupy.io/job/eyJqb2JJZCI6MTI4ODE2NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T16:40:41.601Z",
+    "modalidade": "Presencial",
+    "localizacao": "Coronel Fabriciano / Minas Gerais",
+    "identificada_em": "2026-12-01T16:45:26.133544+00:00",
+    "id": "473a5f0b2e5871e93cb9b4e5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Encarregado de InfraEstrutura | São Luís (MA)",
+    "empresa": "Mobit Tecnologia",
+    "url": "https://mobit.gupy.io/job/eyJqb2JJZCI6MTI5NTk2MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T16:35:52.411Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Luís / Maranhão",
+    "identificada_em": "2026-12-01T16:45:37.623444+00:00",
+    "id": "4a5d999dd75bb451c8361d7e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO SUPORTE I",
+    "empresa": "ADMINISTRADOR DE REDES",
+    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5Njc1OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T16:30:41.443Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-01T16:45:30.460241+00:00",
+    "id": "150648e5d8a4554a5fcdd919"
   }
 ]
