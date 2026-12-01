@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Dados",
-    "empresa": "ABT Atividades",
-    "url": "https://abtatividades.gupy.io/job/eyJqb2JJZCI6MTI5MDQ4MDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T15:23:06.799Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-17T16:00:28.771084+00:00",
-    "id": "c84005ecfd799ea2074473df"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "22582-Analista Seguranca da Informação PL",
     "empresa": "Hitss Brasil",
     "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI4NjM3MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7588,5 +7577,16 @@
     "localizacao": "Vitória / Espírito Santo",
     "identificada_em": "2026-12-01T15:15:39.688986+00:00",
     "id": "3b756b674548c426e2283460"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Design Gráfico",
+    "empresa": "Fundação Osesp",
+    "url": "https://fundacaoosesp.gupy.io/job/eyJqb2JJZCI6MTI5NDUzMjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T15:24:23.891Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-01T15:30:28.696798+00:00",
+    "id": "3e1a86cee5f2232b9f623a1e"
   }
 ]
