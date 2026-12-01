@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estágio em Front End com foco em CRM",
-    "empresa": "Confidencial",
-    "url": "https://cf.gupy.io/job/eyJqb2JJZCI6MTI4ODg2MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T18:27:23.832Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-17T18:30:31.719151+00:00",
-    "id": "7ea1f33e68d00b45a8885ec6"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Engenheiro de Dados",
     "empresa": "Paciente 360",
     "url": "https://paciente360.gupy.io/job/eyJqb2JJZCI6MTI5MDU4MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7687,5 +7676,27 @@
     "localizacao": "Cascavel / Paraná",
     "identificada_em": "2026-12-01T18:15:28.545877+00:00",
     "id": "6b3ad89bd1e8b415bf7179ce"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Produção TI Sênior",
+    "empresa": "Vivo Digital",
+    "url": "https://vivodigital.gupy.io/job/eyJqb2JJZCI6MTI5Njg3MzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T18:28:23.690Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-01T18:30:28.778352+00:00",
+    "id": "8f2b575e19f8603690c0e961"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Programa de Estágio - TI / Soluções Digitais - Lorena/SP",
+    "empresa": "Vagas Valgroup",
+    "url": "https://valgroup.gupy.io/job/eyJqb2JJZCI6MTI5Njg3MTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T18:27:35.708Z",
+    "modalidade": "Presencial",
+    "localizacao": "Lorena / São Paulo",
+    "identificada_em": "2026-12-01T18:30:46.630720+00:00",
+    "id": "7b635e0ab72bd6f30608e336"
   }
 ]
