@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Dados PL",
-    "empresa": "Grupo SysMap",
-    "url": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI4OTg0ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T18:56:37.071Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-17T19:00:40.159071+00:00",
-    "id": "a6ae0a156223905f368966ad"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Segurança da Informação Pleno",
     "empresa": "Copa Energia",
     "url": "https://carreirascopaenergia.gupy.io/job/eyJqb2JJZCI6MTI5MDcyMzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7720,5 +7709,38 @@
     "localizacao": "Jundiaí / São Paulo",
     "identificada_em": "2026-12-01T18:45:29.052972+00:00",
     "id": "aefda11e2360ec88e63e60a9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio | Vaga Afirmativa para mulheres | Químico de Pesquisa e Desenvolvimento LATAM - SOLENIS",
+    "empresa": "Michael Page | Enterprise Solutions 2",
+    "url": "https://pageoutsourcingbr.gupy.io/job/eyJqb2JJZCI6MTI5Njg5MjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T18:49:24.511Z",
+    "modalidade": "Presencial",
+    "localizacao": "Paulínia / São Paulo",
+    "identificada_em": "2026-12-01T19:00:50.134936+00:00",
+    "id": "14c59c675471b6147a1a5bcf"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Programa de Estágio - Dados & Inteligência Artificial - Lorena/SP",
+    "empresa": "Vagas Valgroup",
+    "url": "https://valgroup.gupy.io/job/eyJqb2JJZCI6MTI5Njg5MTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T18:46:43.071Z",
+    "modalidade": "Presencial",
+    "localizacao": "Lorena / São Paulo",
+    "identificada_em": "2026-12-01T19:00:56.238885+00:00",
+    "id": "b24c7a6a393c89b67d5e661e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de TI – Infraestrutura e Suporte",
+    "empresa": "HORIBA",
+    "url": "https://vaga-ja.com/vagas/horiba/analista-de-ti-infraestrutura-e-suporte?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T00:00:00.000Z",
+    "modalidade": "Presencial",
+    "localizacao": "Diadema / São Paulo",
+    "identificada_em": "2026-12-01T19:00:52.340277+00:00",
+    "id": "fead4bafa56ae56ffd266505"
   }
 ]
