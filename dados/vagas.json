@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor(a) de RPA & IA – Pleno - Híbrido 3 vezes - SP",
-    "empresa": "CXP Brasil",
-    "url": "https://cxpbrasil.gupy.io/job/eyJqb2JJZCI6MTI5MDUzNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T18:03:05.321Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-17T18:15:25.666855+00:00",
-    "id": "c269558269c5a18c01b01acb"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Desenvolvedor(a) de Automação e Integrações com IA | Júnior a Pleno",
-    "empresa": "Skill Consultoria Empresarial",
-    "url": "https://skillconsultoria.gupy.io/job/eyJqb2JJZCI6MTI5MDU4OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T18:04:00.791Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-11-17T18:15:25.666203+00:00",
-    "id": "44575ff40315b3eed53daea7"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio em Front End com foco em CRM",
     "empresa": "Confidencial",
     "url": "https://cf.gupy.io/job/eyJqb2JJZCI6MTI4ODg2MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7687,5 +7665,27 @@
     "localizacao": "Maringá / Paraná",
     "identificada_em": "2026-12-01T18:00:41.318802+00:00",
     "id": "2419fda0ab62818b41186ceb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "12968369 - Analista DevOps Sênior",
+    "empresa": "MTP Métodos e Tecnologia – Brasil",
+    "url": "https://mtpbrasil.gupy.io/job/eyJqb2JJZCI6MTI5NjgzNjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T18:14:02.339Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-01T18:15:23.044406+00:00",
+    "id": "a96afbf4751cac71c9345b0c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Jovem Aprendiz - Suporte Técnico",
+    "empresa": "Aprova",
+    "url": "https://aprovadigital.gupy.io/job/eyJqb2JJZCI6MTI5Njg0MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T18:06:16.653Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Cascavel / Paraná",
+    "identificada_em": "2026-12-01T18:15:28.545877+00:00",
+    "id": "6b3ad89bd1e8b415bf7179ce"
   }
 ]
