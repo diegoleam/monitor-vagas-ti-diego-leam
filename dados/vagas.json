@@ -67,17 +67,6 @@
   },
   {
     "portal": "Gupy",
-    "titulo": "Estágio em Recursos Humanos",
-    "empresa": "GDSUL - Construção Inteligente",
-    "url": "https://gdsul.gupy.io/job/eyJqb2JJZCI6MTI5MDM0MzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T13:07:59.673Z",
-    "modalidade": "Presencial",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-11-17T16:00:26.252441+00:00",
-    "id": "205ffdbfe8deb5e405617a15"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "22582-Analista Seguranca da Informação PL",
     "empresa": "Hitss Brasil",
     "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI4NjM3MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7368,5 +7357,38 @@
     "localizacao": "Araruama / Rio de Janeiro",
     "identificada_em": "2026-12-01T13:00:49.282588+00:00",
     "id": "08d278408222a6da82906c98"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de SRE Pleno",
+    "empresa": "ClickBus",
+    "url": "https://clickbus.gupy.io/job/eyJqb2JJZCI6MTI5NjYwMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T13:13:18.205Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-01T13:15:22.295627+00:00",
+    "id": "257210415bc26e7cbaf13ca8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte PL",
+    "empresa": "Grupo SysMap",
+    "url": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI5NjQyNzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T13:12:49.202Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-01T13:15:27.502799+00:00",
+    "id": "1df9cc13993868125d197c3d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte JR",
+    "empresa": "Grupo SysMap",
+    "url": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI5NjQyNzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T13:05:50.104Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-01T13:15:27.505315+00:00",
+    "id": "9b37ce3cc52950133a167fce"
   }
 ]
