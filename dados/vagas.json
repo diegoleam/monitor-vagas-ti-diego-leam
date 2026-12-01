@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estágio em Administração - Antifraude",
-    "empresa": "Maismobi",
-    "url": "https://maismobi.gupy.io/job/eyJqb2JJZCI6MTI4NTAwMjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T17:43:57.145Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-11-17T17:45:29.744123+00:00",
-    "id": "fd19f228188caead572906b5"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Desenvolvedor(a) de RPA & IA – Nível Júnior - Híbrido 3 vezes - SP",
-    "empresa": "CXP Brasil",
-    "url": "https://cxpbrasil.gupy.io/job/eyJqb2JJZCI6MTI4ODk2NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T17:38:53.772Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-17T17:45:28.581983+00:00",
-    "id": "a64dd9cfc99caf7fd4896606"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ANALISTA DE INFRAESTRUTURA PLENO",
     "empresa": "Gera Sales Ecosystem",
     "url": "https://gera.gupy.io/job/eyJqb2JJZCI6MTI5MDU4NTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7709,5 +7687,27 @@
     "localizacao": "Recife / Pernambuco",
     "identificada_em": "2026-12-01T17:30:33.654318+00:00",
     "id": "a77a282d922a2d7f05ccdd68"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário LEM - Atendimento",
+    "empresa": "Vagas Grupo Sabin",
+    "url": "https://gruposabin.gupy.io/job/eyJqb2JJZCI6MTI5MzAwNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T17:43:46.221Z",
+    "modalidade": "Presencial",
+    "localizacao": "Luís Eduardo Magalhães / Bahia",
+    "identificada_em": "2026-12-01T17:45:22.914089+00:00",
+    "id": "951c6d01b19a4770d7a90ee1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Operações I (Suporte Remoto)",
+    "empresa": "Saque e Pague",
+    "url": "https://saqueepague.gupy.io/job/eyJqb2JJZCI6MTI5NDk5ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T17:40:42.961Z",
+    "modalidade": "Presencial",
+    "localizacao": "Campo Bom / Rio Grande do Sul",
+    "identificada_em": "2026-12-01T17:45:28.387045+00:00",
+    "id": "3f09b6f1e9b55d949f6a539f"
   }
 ]
