@@ -12,17 +12,6 @@
   },
   {
     "portal": "Gupy",
-    "titulo": "ANALISTA DE SUPORTE PLENO",
-    "empresa": "Engemon IT",
-    "url": "https://engemonit.gupy.io/job/eyJqb2JJZCI6MTI5MDQ4MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T15:12:59.719Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-17T16:00:23.625007+00:00",
-    "id": "4ff4131899be477db42baaae"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "22582-Analista Seguranca da Informação PL",
     "empresa": "Hitss Brasil",
     "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI4NjM3MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7566,5 +7555,38 @@
     "localizacao": "Pedra Branca do Amapari / Amapá",
     "identificada_em": "2026-12-01T15:00:42.187312+00:00",
     "id": "8c4ee5ca51eaa1e8308691bf"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Administrador de Banco de Dados Pleno",
+    "empresa": "Montreal | Tecnologia e Inovação",
+    "url": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTI5NjY4MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T15:03:02.363Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-01T15:15:48.107254+00:00",
+    "id": "a8dfe9465bdf93d5ce0f0ad1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ASSISTENTE DE TI",
+    "empresa": "Palato Supermercado",
+    "url": "https://palato.gupy.io/job/eyJqb2JJZCI6MTI5NjYyMTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T15:08:49.006Z",
+    "modalidade": "Presencial",
+    "localizacao": "Maceió / Alagoas",
+    "identificada_em": "2026-12-01T15:15:35.844359+00:00",
+    "id": "3caa0fddde385c382e456bf2"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "BANCO DE TALENTOS | PESSOA TÉCNICA DE SUPORTE II (PA 24/7)",
+    "empresa": "Nexa Vagas",
+    "url": "https://nexatecnologia.gupy.io/job/eyJqb2JJZCI6MTI5NjcxMDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T15:03:41.492Z",
+    "modalidade": "Presencial",
+    "localizacao": "Vitória / Espírito Santo",
+    "identificada_em": "2026-12-01T15:15:39.688986+00:00",
+    "id": "3b756b674548c426e2283460"
   }
 ]
