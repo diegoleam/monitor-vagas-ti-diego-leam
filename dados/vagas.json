@@ -177,28 +177,6 @@
   },
   {
     "portal": "Gupy",
-    "titulo": "OPERADOR SUPORTE TECNICO I",
-    "empresa": "TELEMONT",
-    "url": "https://telemont.gupy.io/job/eyJqb2JJZCI6MTI2Mjc5ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T11:12:49.701Z",
-    "modalidade": "Presencial",
-    "localizacao": "Campo Grande / Mato Grosso do Sul",
-    "identificada_em": "2026-11-17T16:00:23.635161+00:00",
-    "id": "6b34d0ad4b417859b2a16016"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "OPERADOR SUPORTE TECNICO I",
-    "empresa": "TELEMONT",
-    "url": "https://telemont.gupy.io/job/eyJqb2JJZCI6MTI2OTAxMjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T11:01:29.472Z",
-    "modalidade": "Presencial",
-    "localizacao": "Campo Grande / Mato Grosso do Sul",
-    "identificada_em": "2026-11-17T16:00:23.635328+00:00",
-    "id": "cebba906af2f8aa8673565b5"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "22582-Analista Seguranca da Informação PL",
     "empresa": "Hitss Brasil",
     "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI4NjM3MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7280,5 +7258,16 @@
     "localizacao": "Rio Preto da Eva / Amazonas",
     "identificada_em": "2026-11-30T23:15:22.830813+00:00",
     "id": "79ea75cfb95777b1cd4d3daa"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio em TI",
+    "empresa": "Sun Pharma",
+    "url": "https://sunpharma.gupy.io/job/eyJqb2JJZCI6MTI5NjUwNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T11:14:16.562Z",
+    "modalidade": "Presencial",
+    "localizacao": "Barueri / São Paulo",
+    "identificada_em": "2026-12-01T11:15:33.436842+00:00",
+    "id": "6fb251ac723efdf2f10bfd10"
   }
 ]
