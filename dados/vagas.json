@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ANALISTA DE SUPORTE TÉCNICO TRAINEE (Presencial - São Paulo)",
-    "empresa": "Autbank",
-    "url": "https://autbank.gupy.io/job/eyJqb2JJZCI6MTI5MDczNDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T19:35:14.824Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-17T19:45:27.833081+00:00",
-    "id": "f534abf54588c70ab96dc048"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor(a) Backend Sênior | Adobe Commerce (Magento)",
     "empresa": "Dentsu World Services Brazil",
     "url": "https://dwsbrazil.gupy.io/job/eyJqb2JJZCI6MTI5MDgyNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7731,5 +7720,16 @@
     "localizacao": "Santo André / São Paulo",
     "identificada_em": "2026-12-01T19:15:30.768838+00:00",
     "id": "7bf58e5ee64ec41ee33cc168"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte de TI Pleno I",
+    "empresa": "Elgin",
+    "url": "https://sejaelgin.gupy.io/job/eyJqb2JJZCI6MTI5MTY5NTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T19:35:25.273Z",
+    "modalidade": "Presencial",
+    "localizacao": "Hortolândia / São Paulo",
+    "identificada_em": "2026-12-01T19:45:29.941475+00:00",
+    "id": "0543de78c7d35a2f3a19f696"
   }
 ]
