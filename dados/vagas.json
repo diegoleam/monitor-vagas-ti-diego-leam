@@ -23,17 +23,6 @@
   },
   {
     "portal": "Gupy",
-    "titulo": "PESSOA ESPECIALISTA DESENVOLVEDOR FULLSTACK",
-    "empresa": "YDUQS - Vagas Tech",
-    "url": "https://yduqstech.gupy.io/job/eyJqb2JJZCI6MTI4ODczODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T12:49:03.784Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-17T16:00:25.050014+00:00",
-    "id": "904c02f92730b8714a702417"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Dados",
     "empresa": "ABT Atividades",
     "url": "https://abtatividades.gupy.io/job/eyJqb2JJZCI6MTI5MDQ4MDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -42,17 +31,6 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-11-17T16:00:28.771084+00:00",
     "id": "c84005ecfd799ea2074473df"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE REDES WINDOWS PLENO",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI4OTkyNzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T12:45:44.406Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-17T16:00:30.338563+00:00",
-    "id": "41ff8f24da91d25e4eb34df8"
   },
   {
     "portal": "Gupy",
@@ -97,28 +75,6 @@
     "localizacao": "Curitiba / Paraná",
     "identificada_em": "2026-11-17T16:00:26.252441+00:00",
     "id": "205ffdbfe8deb5e405617a15"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Dados Trade Insights III - Loja Perfeita",
-    "empresa": "M. Dias Branco",
-    "url": "https://mdiasbranco.gupy.io/job/eyJqb2JJZCI6MTI4NzQ4NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T13:00:35.376Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-17T16:00:28.788406+00:00",
-    "id": "511352105166ad77c7cf5203"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Dados Trade Insights III",
-    "empresa": "M. Dias Branco",
-    "url": "https://mdiasbranco.gupy.io/job/eyJqb2JJZCI6MTI4OTk1NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T12:54:44.099Z",
-    "modalidade": "Presencial",
-    "localizacao": "Eusébio / Ceará",
-    "identificada_em": "2026-11-17T16:00:28.789534+00:00",
-    "id": "4a9b40a09b44663954ef0ed8"
   },
   {
     "portal": "Gupy",
@@ -7368,5 +7324,49 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-01T12:45:24.676715+00:00",
     "id": "93101badd22e77a9fa8841ee"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico Telecom I - Volante SP",
+    "empresa": "Atento Brasil",
+    "url": "https://atento.gupy.io/job/eyJqb2JJZCI6MTI5NjU4MzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T12:59:12.510Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Caetano do Sul / São Paulo",
+    "identificada_em": "2026-12-01T13:00:36.477820+00:00",
+    "id": "aa943da6af13e3ef65d71efd"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Enfermagem C.T.I Adulto",
+    "empresa": "Hospital Adventista de Manaus",
+    "url": "https://hospitaladventistademanaus.gupy.io/job/eyJqb2JJZCI6MTI4NjM2MTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T12:58:24.717Z",
+    "modalidade": "Presencial",
+    "localizacao": "Manaus / Amazonas",
+    "identificada_em": "2026-12-01T13:00:36.546589+00:00",
+    "id": "2a6fe3069cd9887a5e3f20ad"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Enfermagem C.T.I Adulto",
+    "empresa": "Hospital Adventista de Manaus",
+    "url": "https://hospitaladventistademanaus.gupy.io/job/eyJqb2JJZCI6MTI4NjM0MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T12:53:08.272Z",
+    "modalidade": "Presencial",
+    "localizacao": "Manaus / Amazonas",
+    "identificada_em": "2026-12-01T13:00:39.319369+00:00",
+    "id": "0c8436a40dffb0d636e083aa"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Infraestrutura e Suporte Telecom (FIELD) | Araruama RJ 🚀💙",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTI4NDk0ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T12:49:23.393Z",
+    "modalidade": "Presencial",
+    "localizacao": "Araruama / Rio de Janeiro",
+    "identificada_em": "2026-12-01T13:00:49.282588+00:00",
+    "id": "08d278408222a6da82906c98"
   }
 ]
