@@ -56,17 +56,6 @@
   },
   {
     "portal": "Gupy",
-    "titulo": "[Programa de Estágio Regular] Estagiário de Trading",
-    "empresa": "Quem somos",
-    "url": "https://abcbrasil.gupy.io/job/eyJqb2JJZCI6MTI0MTk4MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T13:30:46.933Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-17T16:00:26.246796+00:00",
-    "id": "806a6746665be73705cf8ab3"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "22582-Analista Seguranca da Informação PL",
     "empresa": "Hitss Brasil",
     "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI4NjM3MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7390,5 +7379,38 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-01T13:15:27.505315+00:00",
     "id": "9b37ce3cc52950133a167fce"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar Administrativo - Governança Financeira de TI JR",
+    "empresa": "Grupo SysMap",
+    "url": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI5NjQxMjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T13:29:20.029Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-01T13:30:29.688194+00:00",
+    "id": "ed496ecffeaad9525da9916f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Infraestrutura e Suporte Telecom (FIELD) | Saquarema RJ 🚀💙",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTI4NDkyNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T13:28:53.462Z",
+    "modalidade": "Presencial",
+    "localizacao": "Saquarema / Rio de Janeiro",
+    "identificada_em": "2026-12-01T13:30:42.547754+00:00",
+    "id": "b5b9cda1311fefd5911483b3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio em Desenvolvimento de Software",
+    "empresa": "Gertec Brasil",
+    "url": "https://gertec.gupy.io/job/eyJqb2JJZCI6MTI4OTYzMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T13:20:23.849Z",
+    "modalidade": "Presencial",
+    "localizacao": "Diadema / São Paulo",
+    "identificada_em": "2026-12-01T13:30:40.940660+00:00",
+    "id": "6fb31f69ec529660286a372d"
   }
 ]
