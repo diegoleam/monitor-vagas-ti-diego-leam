@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Especialista de Suporte Técnico (Atendimento Eletro Eletrônicos - Chat) - Unidade Feira de Santana (Possibilidade de Home Office)",
-    "empresa": "Atento Acredita do Primeiro Passo",
-    "url": "https://atentoacredita.gupy.io/job/eyJqb2JJZCI6MTI5MDg3OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T22:05:28.509Z",
-    "modalidade": "Presencial",
-    "localizacao": "Feira de Santana / Bahia",
-    "identificada_em": "2026-11-17T22:15:27.057951+00:00",
-    "id": "238a41c1987b5ecd2a2b4a51"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ANALISTA DE REDES I (CÓPIA)",
     "empresa": "Energisa TECH",
     "url": "https://energisatech.gupy.io/job/eyJqb2JJZCI6MTI5MTIwNjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7819,5 +7808,16 @@
     "localizacao": "Maringá / Paraná",
     "identificada_em": "2026-12-01T22:00:31.328989+00:00",
     "id": "cadd60dd27c686165950dc18"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "CONSULTOR EXPERIENCIA TECNOLOGIA EDUCACIONAL",
+    "empresa": "Bernoulli Educação",
+    "url": "https://bernoullieducacao.gupy.io/job/eyJqb2JJZCI6MTI5NzA2NjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T22:12:28.953Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-01T22:15:23.760913+00:00",
+    "id": "a961286f47e1c1c7cd958c31"
   }
 ]
