@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ENGENHEIRO DE DADOS PL",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI4OTk5NzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T14:51:45.062Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-17T16:00:28.774843+00:00",
-    "id": "a524cfe3506991405eb9b085"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Dados",
     "empresa": "ABT Atividades",
     "url": "https://abtatividades.gupy.io/job/eyJqb2JJZCI6MTI5MDQ4MDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7544,5 +7533,38 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-01T14:45:29.539999+00:00",
     "id": "5bc6a07e745e285810ee3ad0"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor de Sistemas Pleno",
+    "empresa": "Um Telecom",
+    "url": "https://umtelecom.gupy.io/job/eyJqb2JJZCI6MTI5Mzc1NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T14:58:42.495Z",
+    "modalidade": "Presencial",
+    "localizacao": "Recife / Pernambuco",
+    "identificada_em": "2026-12-01T15:00:45.324013+00:00",
+    "id": "36d116bc698261b77634222e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Dados e Inteligência Artificial | Campinas/SP",
+    "empresa": "Arcor do Brasil - Conectando Pessoas a Oportunidades",
+    "url": "https://arcor.gupy.io/job/eyJqb2JJZCI6MTI5NjY5NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T14:55:54.610Z",
+    "modalidade": "Presencial",
+    "localizacao": "Campinas / São Paulo",
+    "identificada_em": "2026-12-01T15:00:51.254451+00:00",
+    "id": "7b33e2883be47ad30c814d49"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Manutenção de Geradores III | Pedra Branca do Amapari | AP",
+    "empresa": "Tecnogera Geradores",
+    "url": "https://tecnogera.gupy.io/job/eyJqb2JJZCI6MTI5MTc2MzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T14:45:20.592Z",
+    "modalidade": "Presencial",
+    "localizacao": "Pedra Branca do Amapari / Amapá",
+    "identificada_em": "2026-12-01T15:00:42.187312+00:00",
+    "id": "8c4ee5ca51eaa1e8308691bf"
   }
 ]
