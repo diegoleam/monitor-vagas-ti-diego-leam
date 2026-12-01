@@ -122,28 +122,6 @@
   },
   {
     "portal": "Gupy",
-    "titulo": "Analista de Redes Sênior - 100% Presencial",
-    "empresa": "J&F Investimentos",
-    "url": "https://j-f.gupy.io/job/eyJqb2JJZCI6MTI5MDI1NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T12:23:48.725Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-17T16:00:30.338995+00:00",
-    "id": "1584b898a51ff2cfa0b29b51"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Suporte JR - 100% Presencial",
-    "empresa": "J&F Investimentos",
-    "url": "https://j-f.gupy.io/job/eyJqb2JJZCI6MTI5MDI0NzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T12:17:59.257Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-17T16:00:23.625944+00:00",
-    "id": "8fc46e87023ab587a984a510"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "22582-Analista Seguranca da Informação PL",
     "empresa": "Hitss Brasil",
     "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI4NjM3MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7302,5 +7280,27 @@
     "localizacao": "Curitiba / Paraná",
     "identificada_em": "2026-12-01T12:15:36.477347+00:00",
     "id": "b2aeed11df7b0dc1df5248bc"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "DESENVOLVEDOR FULLSTACK SR - .NET/REACT",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5NTQyODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T12:16:22.987Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-01T12:30:37.113011+00:00",
+    "id": "2c0986751838ae1b82aebe9a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Suporte - Sênior (Campinas/SP)",
+    "empresa": "Lanlink Informática",
+    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTI5NDUwNDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T12:28:49.135Z",
+    "modalidade": "Presencial",
+    "localizacao": "Campinas / São Paulo",
+    "identificada_em": "2026-12-01T12:30:32.757750+00:00",
+    "id": "c881ec25dc6f868e00f52326"
   }
 ]
