@@ -34,17 +34,6 @@
   },
   {
     "portal": "Gupy",
-    "titulo": "MIDC - Estágio em Redes Móveis (Não remunerado)",
-    "empresa": "Inatel",
-    "url": "https://inatel.gupy.io/job/eyJqb2JJZCI6MTI4NDAzNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T14:42:28.790Z",
-    "modalidade": "Presencial",
-    "localizacao": "Santa Rita do Sapucaí / Minas Gerais",
-    "identificada_em": "2026-11-17T16:00:30.338122+00:00",
-    "id": "6d7f65442e9624c725b9d9ea"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "22582-Analista Seguranca da Informação PL",
     "empresa": "Hitss Brasil",
     "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI4NjM3MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7533,5 +7522,27 @@
     "localizacao": "Porto Alegre / Rio Grande do Sul",
     "identificada_em": "2026-12-01T14:30:29.642408+00:00",
     "id": "c9749ced500fb2f6a6f54c76"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente De Manutenção E Instalação De Redes De Telecom (FIELD) - | Sinop MT 🚀💙",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTI5MDc0NzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T14:38:04.861Z",
+    "modalidade": "Presencial",
+    "localizacao": "Sinop / Mato Grosso",
+    "identificada_em": "2026-12-01T14:45:38.958215+00:00",
+    "id": "c3431d2595519dc897eb290a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Suporte JR | TI | Copa",
+    "empresa": "Rede D'Or | Tecnologia",
+    "url": "https://tecnologiarededor.gupy.io/job/eyJqb2JJZCI6MTI5NjY2NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T14:36:17.413Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-01T14:45:29.539999+00:00",
+    "id": "5bc6a07e745e285810ee3ad0"
   }
 ]
