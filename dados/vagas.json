@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estágio em P&D Integration & Cooling CA",
-    "empresa": "Nidec Global Appliance (Brasil)",
-    "url": "https://nidecga-br.gupy.io/job/eyJqb2JJZCI6MTI5MDU0OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T17:14:47.811Z",
-    "modalidade": "Presencial",
-    "localizacao": "Joinville / Santa Catarina",
-    "identificada_em": "2026-11-17T17:15:31.881612+00:00",
-    "id": "d1c33973955ff0461bbea6a6"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "22585-Especialista Seguranca da Informação",
-    "empresa": "Hitss Brasil",
-    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI4NjM1MzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T17:05:18.158Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belém / Pará",
-    "identificada_em": "2026-11-17T17:15:28.528779+00:00",
-    "id": "54ca8b550bf7c25467f9774a"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ESTAGIARIO",
     "empresa": "Grupo Yamaha Brasil",
     "url": "https://yamaha.gupy.io/job/eyJqb2JJZCI6MTI3MDgzMzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7687,5 +7665,27 @@
     "localizacao": "Belo Horizonte / Minas Gerais",
     "identificada_em": "2026-12-01T17:00:41.112771+00:00",
     "id": "d0ff478e9a340a179c2be59c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Operações Sênior - Randon Consórcios | Rands",
+    "empresa": "Randoncorp",
+    "url": "https://randoncorp.gupy.io/job/eyJqb2JJZCI6MTI5NDczNDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T17:10:27.375Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Caxias do Sul / Rio Grande do Sul",
+    "identificada_em": "2026-12-01T17:15:26.535449+00:00",
+    "id": "fb21f401b62d44eed9070997"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Mediador Pedagógico - CIÊNCIAS DA COMPUTAÇÃO/SISTEMA DA INFORMAÇÃO",
+    "empresa": "FMU",
+    "url": "https://fmu.gupy.io/job/eyJqb2JJZCI6MTI5Njc5NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T17:10:43.008Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-01T17:15:26.385961+00:00",
+    "id": "d746f7fbf5deaae5276935ba"
   }
 ]
