@@ -12,17 +12,6 @@
   },
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor Salesforce Sênior (Tech Lead)",
-    "empresa": "Compass UOL",
-    "url": "https://compass.gupy.io/job/eyJqb2JJZCI6MTI4NzcyNzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T13:52:16.349Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-17T16:00:25.049649+00:00",
-    "id": "9ed03583d73bf18ff60a404c"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Dados",
     "empresa": "ABT Atividades",
     "url": "https://abtatividades.gupy.io/job/eyJqb2JJZCI6MTI5MDQ4MDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7456,5 +7445,49 @@
     "localizacao": "Brasília / Distrito Federal",
     "identificada_em": "2026-12-01T13:45:35.516848+00:00",
     "id": "7d22203c84f85f35c239ac93"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "FullStack Developer",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5NDk1NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T13:59:08.411Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Panama",
+    "identificada_em": "2026-12-01T14:00:38.434944+00:00",
+    "id": "27a684198b05efa20565f8e3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Infraestrutura de TI - Cloud",
+    "empresa": "Cebrace",
+    "url": "https://cebrace.gupy.io/job/eyJqb2JJZCI6MTI4MjQ5NzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T13:56:57.893Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Jacareí / São Paulo",
+    "identificada_em": "2026-12-01T14:00:50.090761+00:00",
+    "id": "7f77479609ee421c23418c17"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente Transporte- Ferista",
+    "empresa": "Grupo TIX",
+    "url": "https://grupotix.gupy.io/job/eyJqb2JJZCI6MTI5NjY0NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T13:57:57.388Z",
+    "modalidade": "Presencial",
+    "localizacao": "Amparo / São Paulo",
+    "identificada_em": "2026-12-01T14:00:38.507230+00:00",
+    "id": "3ff49e3869021fd0ec4ade33"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA SUPORTE JR",
+    "empresa": "ADMINISTRADOR DE REDES",
+    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5NTE2OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T13:54:34.044Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-01T14:00:43.705065+00:00",
+    "id": "c3fd9c265818d5eb6a188aa3"
   }
 ]
