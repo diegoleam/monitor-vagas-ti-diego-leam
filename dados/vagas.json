@@ -144,39 +144,6 @@
   },
   {
     "portal": "Gupy",
-    "titulo": "TÉCNICO DE SUPORTE JÚNIOR",
-    "empresa": "Quality Digital",
-    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI4NTAyNTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T12:15:38.155Z",
-    "modalidade": "Presencial",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-11-17T16:00:23.631526+00:00",
-    "id": "7465b18cf93e4da3fa553031"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura - Tecnologia da Informação e Comunicação",
-    "empresa": "Unimed Pelotas/RS",
-    "url": "https://vagasunimedpelotas.gupy.io/job/eyJqb2JJZCI6MTI5MDIwNjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T12:04:55.997Z",
-    "modalidade": "Presencial",
-    "localizacao": "Pelotas / Rio Grande do Sul",
-    "identificada_em": "2026-11-17T16:00:27.388307+00:00",
-    "id": "8b35135f5703b7b4cb7a8d30"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente de Suporte de TI - Rio Verde",
-    "empresa": "Vem Ser Credi-Rural!",
-    "url": "https://recrutamentocredirural.gupy.io/job/eyJqb2JJZCI6MTI3NDYxMDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T12:02:40.422Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio Verde / Goiás",
-    "identificada_em": "2026-11-17T16:00:23.634991+00:00",
-    "id": "2ee22114d53f767e5ea610ec"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "22582-Analista Seguranca da Informação PL",
     "empresa": "Hitss Brasil",
     "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI4NjM3MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7313,5 +7280,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-01T12:00:35.226586+00:00",
     "id": "b2e86126bdd9ce6ad6a37346"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista de Tecnologia da Informação | Foco Arquitetura de Soluções",
+    "empresa": "Grupo Marista",
+    "url": "https://pucpr.gupy.io/job/eyJqb2JJZCI6MTI5NjUyNjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T12:13:31.678Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Curitiba / Paraná",
+    "identificada_em": "2026-12-01T12:15:31.862154+00:00",
+    "id": "38301bde0a0b8e9de2c9f9c8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE SUPORTE",
+    "empresa": "Grupo Positivo",
+    "url": "https://positivo.gupy.io/job/eyJqb2JJZCI6MTI5MTU1ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T12:13:29.566Z",
+    "modalidade": "Presencial",
+    "localizacao": "Curitiba / Paraná",
+    "identificada_em": "2026-12-01T12:15:36.477347+00:00",
+    "id": "b2aeed11df7b0dc1df5248bc"
   }
 ]
