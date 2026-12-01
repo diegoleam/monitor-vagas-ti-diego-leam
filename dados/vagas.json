@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Engenheiro de Dados",
-    "empresa": "Paciente 360",
-    "url": "https://paciente360.gupy.io/job/eyJqb2JJZCI6MTI5MDU4MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T18:32:26.615Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-17T18:45:34.871875+00:00",
-    "id": "e12549f6e8225d7685603a5e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estagiário em Banco de Dados",
-    "empresa": "Hyperativa",
-    "url": "https://hyperativa.gupy.io/job/eyJqb2JJZCI6MTI5MDY4OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T18:32:01.751Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-17T18:45:34.877681+00:00",
-    "id": "9e48a32069bbb969ef49aa73"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Dados PL",
     "empresa": "Grupo SysMap",
     "url": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI4OTg0ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7698,5 +7676,49 @@
     "localizacao": "Lorena / São Paulo",
     "identificada_em": "2026-12-01T18:30:46.630720+00:00",
     "id": "7b635e0ab72bd6f30608e336"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "SRE/Observabilidade",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5Njg3MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T18:41:27.211Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-01T18:45:25.029041+00:00",
+    "id": "7b846f9bd5fabc1075e97930"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista Técnico em Operações de Telecomunicação",
+    "empresa": "V.tal | o futuro passa por aqui",
+    "url": "https://vtal.gupy.io/job/eyJqb2JJZCI6MTI4NDIzNTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T18:41:20.401Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-01T18:45:25.134353+00:00",
+    "id": "199bc5b1e5560d9df70eddb4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Programa de Estágio - Inteligência Artificial / Desenvolvimento - Lorena/SP",
+    "empresa": "Vagas Valgroup",
+    "url": "https://valgroup.gupy.io/job/eyJqb2JJZCI6MTI5Njg3ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T18:37:56.438Z",
+    "modalidade": "Presencial",
+    "localizacao": "Lorena / São Paulo",
+    "identificada_em": "2026-12-01T18:45:38.985493+00:00",
+    "id": "1e6e32a0bb9c5a268babdaec"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Manutenção Mecânica II - Cabreúva/SP",
+    "empresa": "Lojas Renner S.A.",
+    "url": "https://renner.gupy.io/job/eyJqb2JJZCI6MTI5Njg3MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T18:31:25.878Z",
+    "modalidade": "Presencial",
+    "localizacao": "Jundiaí / São Paulo",
+    "identificada_em": "2026-12-01T18:45:29.052972+00:00",
+    "id": "aefda11e2360ec88e63e60a9"
   }
 ]
