@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estagiária (o) Superior - Tecnologia da Informação",
-    "empresa": "Geração D - Dexco",
-    "url": "https://dexcogeracaod.gupy.io/job/eyJqb2JJZCI6MTI4OTQ0ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-17T21:22:41.059Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-17T21:30:34.136776+00:00",
-    "id": "6abe0845797624887d5c745e"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Especialista de Suporte Técnico (Atendimento Eletro Eletrônicos - Chat) - Unidade Feira de Santana (Possibilidade de Home Office)",
     "empresa": "Atento Acredita do Primeiro Passo",
     "url": "https://atentoacredita.gupy.io/job/eyJqb2JJZCI6MTI5MDg3NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7797,5 +7786,27 @@
     "localizacao": "Arapuá / Minas Gerais",
     "identificada_em": "2026-12-01T21:00:33.270298+00:00",
     "id": "a8819214f0feb0116000efda"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Platform Engineer Senior (DevOps)",
+    "empresa": "Asaas",
+    "url": "https://asaas.gupy.io/job/eyJqb2JJZCI6MTE1NTA2MjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T21:25:10.002Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-01T21:30:26.195924+00:00",
+    "id": "70f5eb86a7b59fb512ea4b99"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Infraestrutura e Suporte Telecom (FIELD) | Claudia MT 🚀💙",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTI5NTY0MjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T21:28:48.204Z",
+    "modalidade": "Presencial",
+    "localizacao": "Cláudia / Mato Grosso",
+    "identificada_em": "2026-12-01T21:30:38.592972+00:00",
+    "id": "c6e0d5bd22a6c5ef1746f1a2"
   }
 ]
