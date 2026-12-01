@@ -7500,5 +7500,38 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-01T14:15:29.150824+00:00",
     "id": "456bbec21bdc2e431ac89208"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Software Engineer iOS",
+    "empresa": "SoftDesign",
+    "url": "https://softdesign.gupy.io/job/eyJqb2JJZCI6MTI5NjU2NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T14:22:03.756Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-01T14:30:31.200787+00:00",
+    "id": "70c80c451713c66e5cb3b9c9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Operações",
+    "empresa": "Construtora Tenda",
+    "url": "https://tenda.gupy.io/job/eyJqb2JJZCI6MTI5MzQ0MDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T14:26:13.345Z",
+    "modalidade": "Presencial",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-12-01T14:30:29.361662+00:00",
+    "id": "0b1d705abc1b5ea1f4d22217"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Operações",
+    "empresa": "Construtora Tenda",
+    "url": "https://tenda.gupy.io/job/eyJqb2JJZCI6MTI5MzQzMjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-01T14:24:32.965Z",
+    "modalidade": "Presencial",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-12-01T14:30:29.642408+00:00",
+    "id": "c9749ced500fb2f6a6f54c76"
   }
 ]
