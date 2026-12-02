@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Data Engineer",
-    "empresa": "SoftDesign",
-    "url": "https://softdesign.gupy.io/job/eyJqb2JJZCI6MTI5MDgyMjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T12:58:13.622Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-18T13:00:32.859521+00:00",
-    "id": "715d1fc3a934dd9b06d75452"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Desenvolvedor Java",
-    "empresa": "Join | Creative Tech",
-    "url": "https://jointecnologia.gupy.io/job/eyJqb2JJZCI6MTI5MTI0NTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T12:49:17.307Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-18T13:00:36.953163+00:00",
-    "id": "d8b9f34441e2e224363ea9ac"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Operações em TI Jr. - Barra Funda/SP",
     "empresa": "Ecolab",
     "url": "https://ecolab.gupy.io/job/eyJqb2JJZCI6MTI4OTg5ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -31,17 +9,6 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-11-18T13:15:20.638658+00:00",
     "id": "00a9f10b9ef0f6c672346341"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Atendente de Suporte Técnico - Vaga Afirmativa PCD  | Timbó",
-    "empresa": "Unifique Telecomunicações",
-    "url": "https://vemserunifique.gupy.io/job/eyJqb2JJZCI6MTI4OTY2OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T13:00:50.289Z",
-    "modalidade": "Presencial",
-    "localizacao": "Timbó / Santa Catarina",
-    "identificada_em": "2026-11-18T13:15:24.241087+00:00",
-    "id": "1ab4ea76bf112b45b0fc3478"
   },
   {
     "portal": "Gupy",
@@ -7951,5 +7918,38 @@
     "localizacao": "Simões Filho / Bahia",
     "identificada_em": "2026-12-02T12:45:24.123590+00:00",
     "id": "a4d1c73244004f96a619edf2"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Sistemas - PL (Desenvolvedor, Integração e DevOps)",
+    "empresa": "Ibyte | Get",
+    "url": "https://ibyte.gupy.io/job/eyJqb2JJZCI6MTI5NjY5ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T12:53:22.340Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-02T13:00:46.349981+00:00",
+    "id": "ba939cbcc7148d0428565a5a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Águas do Sertão / Analista de Dados",
+    "empresa": "Águas do Sertão: nosso compromisso é transformar o futuro!",
+    "url": "https://aguasdosertao.gupy.io/job/eyJqb2JJZCI6MTI2MTM0ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T13:00:13.196Z",
+    "modalidade": "Presencial",
+    "localizacao": "Maceió / Alagoas",
+    "identificada_em": "2026-12-02T13:00:51.682623+00:00",
+    "id": "a8b23fadddefff7bef36e824"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Produção",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5NzA4NjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T12:50:13.147Z",
+    "modalidade": "Presencial",
+    "localizacao": "Simões Filho / Bahia",
+    "identificada_em": "2026-12-02T13:00:39.870596+00:00",
+    "id": "d904cd9575db10f4f3ec72c4"
   }
 ]
