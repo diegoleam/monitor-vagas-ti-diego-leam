@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Líder Técnico SuperAPP - Híbrido",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5MTY3ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T20:44:08.667Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Lima",
-    "identificada_em": "2026-11-18T20:45:24.678731+00:00",
-    "id": "8fa8818a7a4d1818e377bff2"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Desenvolvedor de negócios - SP (Presencial Av. Paulista)",
-    "empresa": "Grupo Artico",
-    "url": "https://grupoartico.gupy.io/job/eyJqb2JJZCI6MTI4ODkyODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T20:44:16.276Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-18T20:45:29.848885+00:00",
-    "id": "4b1187bd6c0a1c4ff6f06a8f"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "[Tecnologia] Analista DevOps",
-    "empresa": "Valenet Carreiras",
-    "url": "https://valenetcarreiras.gupy.io/job/eyJqb2JJZCI6MTI4MTY2NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T20:42:23.213Z",
-    "modalidade": "Presencial",
-    "localizacao": "Itabira / Minas Gerais",
-    "identificada_em": "2026-11-18T20:45:25.957928+00:00",
-    "id": "a89ad992deeb642fc176c224"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "JOVEM APRENDIZ ÁREA DE TI - BELO HORIZONTE/MG - RHA4622",
     "empresa": "Spread Tecnologia",
     "url": "https://spread.gupy.io/job/eyJqb2JJZCI6MTI5MTIzNjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8083,5 +8050,71 @@
     "localizacao": "Itajubá / Minas Gerais",
     "identificada_em": "2026-12-02T20:30:33.276435+00:00",
     "id": "970e838cb84b1646a6633426"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor .Net Bilíngue Pleno",
+    "empresa": "ADMINISTRADOR DE REDES",
+    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5NzA1NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T20:45:09.209Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-02T20:45:35.335167+00:00",
+    "id": "07d3e7ada30d738a5b8d02d7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor(a) de Software N3 – Sustentação e Desenvolvimento",
+    "empresa": "Casa do Celular",
+    "url": "https://casadocelular.gupy.io/job/eyJqb2JJZCI6MTI5NzY5ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T20:31:30.941Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Fortaleza / Ceará",
+    "identificada_em": "2026-12-02T20:45:35.339388+00:00",
+    "id": "ade01aa395116d88d15387dd"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico | Técnica de Manutenção Elétrica Jr",
+    "empresa": "Alupar",
+    "url": "https://alupar.gupy.io/job/eyJqb2JJZCI6MTI5NzY1NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T20:44:39.040Z",
+    "modalidade": "Presencial",
+    "localizacao": "Aracati / Ceará",
+    "identificada_em": "2026-12-02T20:45:32.560429+00:00",
+    "id": "e15320ab14ec0ec6c84a2838"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PROFESSOR AUXILIAR I - CIÊNCIAS DA COMPUTAÇÃO -  ESTÁCIO ESTAÇÃO",
+    "empresa": "Estácio",
+    "url": "https://vempraestacio.gupy.io/job/eyJqb2JJZCI6MTI5NzU3ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T20:37:13.605Z",
+    "modalidade": "Presencial",
+    "localizacao": "Goiânia / Goiás",
+    "identificada_em": "2026-12-02T20:45:26.849010+00:00",
+    "id": "1bd7a4c24191f016d87819b9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário de TI",
+    "empresa": "Colégio Objetivo Vila das Mercês",
+    "url": "https://colegioobjetivoviladasmerces.gupy.io/job/eyJqb2JJZCI6MTI5NzY5OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T20:37:01.302Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-02T20:45:28.310100+00:00",
+    "id": "135d7bc47bd37c3eb83f70d5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Expedição- Nova Ponte/MG",
+    "empresa": "Dexco",
+    "url": "https://dexco.gupy.io/job/eyJqb2JJZCI6MTI5NjMzMTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T20:36:55.001Z",
+    "modalidade": "Presencial",
+    "localizacao": "Nova Ponte / Minas Gerais",
+    "identificada_em": "2026-12-02T20:45:28.402773+00:00",
+    "id": "14ea4ed12f58a70b1ff529ac"
   }
 ]
