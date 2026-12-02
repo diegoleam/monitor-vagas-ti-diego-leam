@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista Programador Júnior (.NET e Python)",
-    "empresa": "Leega Consultoria",
-    "url": "https://leega.gupy.io/job/eyJqb2JJZCI6MTI5MDUxMjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T12:10:13.369Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-18T12:15:21.279409+00:00",
-    "id": "752d0b89517005f91dc72f85"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Data Engineer",
     "empresa": "SoftDesign",
     "url": "https://softdesign.gupy.io/job/eyJqb2JJZCI6MTI5MDgyMjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7896,5 +7885,16 @@
     "localizacao": "Belo Horizonte / Minas Gerais",
     "identificada_em": "2026-12-02T11:45:29.404193+00:00",
     "id": "74bd88c542b36de95cb6fc31"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Engenheiro de Dados",
+    "empresa": "Hitss Brasil",
+    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NzE4ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T12:00:49.809Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-02T12:15:36.175707+00:00",
+    "id": "4f7fb0a8e04f50269499ecb2"
   }
 ]
