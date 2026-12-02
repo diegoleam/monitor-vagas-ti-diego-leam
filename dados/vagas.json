@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Líder Técnico - PostVenta // Micro-Frontends (React) y BFF (Java en EKS)",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5MTcwOTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T21:23:29.105Z",
-    "modalidade": "Híbrido",
-    "localizacao": "San Borja",
-    "identificada_em": "2026-11-18T21:30:26.011471+00:00",
-    "id": "2f22ff32b5bad32b40478308"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estagiário(a) em Trading",
     "empresa": "Echoenergia",
     "url": "https://echo.gupy.io/job/eyJqb2JJZCI6MTI5MTc0MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8116,5 +8105,16 @@
     "localizacao": "São Bernardo do Campo / São Paulo",
     "identificada_em": "2026-12-02T21:15:28.712425+00:00",
     "id": "14cde7a2c397138230d3f871"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Manobra",
+    "empresa": "Rumo Logística",
+    "url": "https://rumolog.gupy.io/job/eyJqb2JJZCI6MTI5NTcwNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T21:20:51.431Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio Claro / São Paulo",
+    "identificada_em": "2026-12-02T21:30:30.597576+00:00",
+    "id": "0aeee5ddf0aab84049a73330"
   }
 ]
