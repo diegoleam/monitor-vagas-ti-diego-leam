@@ -7940,5 +7940,38 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-02T16:15:35.961972+00:00",
     "id": "21c2fbeaaaba3794483394d7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Developer analyst",
+    "empresa": "topazlatam",
+    "url": "https://topaz.gupy.io/job/eyJqb2JJZCI6MTI2Njk0MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T16:25:50.410Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Ciudad de Mexico",
+    "identificada_em": "2026-12-02T16:30:30.118108+00:00",
+    "id": "64bae57d25919b05377cf9ad"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "396390 - BLUMENAU - ANALISTA TÉCNICO",
+    "empresa": "WEG",
+    "url": "https://weg.gupy.io/job/eyJqb2JJZCI6MTI5NzQyNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T16:20:46.551Z",
+    "modalidade": "Presencial",
+    "localizacao": "Blumenau / Santa Catarina",
+    "identificada_em": "2026-12-02T16:30:30.433864+00:00",
+    "id": "ef45f78234bc3c800c27a3b9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ENGENHEIRO DE DESENVOLVIMENTO PL",
+    "empresa": "Zaraplast",
+    "url": "https://zaraplast.gupy.io/job/eyJqb2JJZCI6MTI5NzQyMTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T16:16:14.978Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-02T16:30:31.943229+00:00",
+    "id": "7d4c2d86780988d2863896cf"
   }
 ]
