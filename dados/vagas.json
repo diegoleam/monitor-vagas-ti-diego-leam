@@ -1,16 +1,5 @@
 [
   {
-    "portal": "2via",
-    "titulo": "Vaga Home Office na FAST2 Mine: Analista de Suporte Técnico N2 (Escala 12×36)",
-    "empresa": "Não informada",
-    "url": "https://2viabr.com.br/2026/11/18/vaga-home-office-na-fast2-mine",
-    "publicada_em": "2026-11-18T11:18:15+00:00",
-    "modalidade": "Não informada",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-18T11:30:38.852852+00:00",
-    "id": "9da8df5fc36e03dd5663336c"
-  },
-  {
     "portal": "Gupy",
     "titulo": "ESTAGIÁRIO(A) DE CONTAS A PAGAR",
     "empresa": "Cialne",
@@ -7863,5 +7852,49 @@
     "localizacao": "Florianópolis / Santa Catarina",
     "identificada_em": "2026-12-02T00:30:31.122996+00:00",
     "id": "ea73efbf738b8e1d59eea6e2"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Infraestrutura | Cloud (HomeOffice)",
+    "empresa": "Somos BHS 💚",
+    "url": "https://bhs.gupy.io/job/eyJqb2JJZCI6MTI5NzA0MzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T11:20:05.289Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-02T11:30:38.214620+00:00",
+    "id": "0515283932e45b7e6cbe1000"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "GERENTE DE DESENVOLVIMENTO DE SOFTWARE",
+    "empresa": "Opotunidade_Confidencial",
+    "url": "https://oportunidade_confidencial.gupy.io/job/eyJqb2JJZCI6MTI5NzE2MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T11:27:08.081Z",
+    "modalidade": "Presencial",
+    "localizacao": "Mogi das Cruzes / São Paulo",
+    "identificada_em": "2026-12-02T11:30:26.514218+00:00",
+    "id": "941aa2ed531efd5504f2398b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Infraestrutura de TI",
+    "empresa": "Um Telecom",
+    "url": "https://umtelecom.gupy.io/job/eyJqb2JJZCI6MTI5NDQ5OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T11:17:24.057Z",
+    "modalidade": "Presencial",
+    "localizacao": "Paulista / Pernambuco",
+    "identificada_em": "2026-12-02T11:30:38.214938+00:00",
+    "id": "a628932e8a153aa12b094ed2"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário (a) em  Tecnologia da Informação  - Fazenda Palmares - BA",
+    "empresa": "SLC Agrícola",
+    "url": "https://slcagricola.gupy.io/job/eyJqb2JJZCI6MTI5NzE0OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T11:16:18.492Z",
+    "modalidade": "Presencial",
+    "localizacao": "Barreiras / Bahia",
+    "identificada_em": "2026-12-02T11:30:29.251503+00:00",
+    "id": "7decebb667f53b8766340210"
   }
 ]
