@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ANALISTA DE SUPORTE N1",
-    "empresa": "Giga+",
-    "url": "https://allohafibra.gupy.io/job/eyJqb2JJZCI6MTI3MzA3OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T20:16:58.483Z",
-    "modalidade": "Presencial",
-    "localizacao": "Eusébio / Ceará",
-    "identificada_em": "2026-11-18T20:30:29.832350+00:00",
-    "id": "f24dde2abd750bf47933503f"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Líder Técnico SuperAPP - Híbrido",
     "empresa": "Stefanini Latam",
     "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5MTY3ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8072,5 +8061,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-02T20:15:29.787128+00:00",
     "id": "a16b35a1fc67e11d9d01a82b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista em Segurança da Informação (GRC) | TRACK&FIELD | São Paulo",
+    "empresa": "🚀 A seleção já está rolando na Track&Field! Vem com a gente?",
+    "url": "https://tfcarreira.gupy.io/job/eyJqb2JJZCI6MTI5NzY4NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T20:27:48.098Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-02T20:30:30.430722+00:00",
+    "id": "4529e5a7a66e7f77cf394547"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Instrutor(a) - Tecnologia da Informação | Itajubá",
+    "empresa": "Senac Minas",
+    "url": "https://trabalheconoscosenacmg.gupy.io/job/eyJqb2JJZCI6MTI5NzY3NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T20:22:43.063Z",
+    "modalidade": "Presencial",
+    "localizacao": "Itajubá / Minas Gerais",
+    "identificada_em": "2026-12-02T20:30:33.276435+00:00",
+    "id": "970e838cb84b1646a6633426"
   }
 ]
