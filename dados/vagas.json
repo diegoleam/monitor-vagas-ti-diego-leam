@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Operações e Sustentação de Sistemas Pleno - TI",
-    "empresa": "FGC - Fundo Garantidor de Créditos",
-    "url": "https://vagasfgc.gupy.io/job/eyJqb2JJZCI6MTI5MTUyNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T17:42:47.050Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-18T17:45:22.583243+00:00",
-    "id": "3e4ca495687d5f8406fcd1eb"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente de Suporte Técnico",
-    "empresa": "Teltec Solutions",
-    "url": "https://teltecsolutions.gupy.io/job/eyJqb2JJZCI6MTI4ODc5ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T17:43:39.108Z",
-    "modalidade": "Presencial",
-    "localizacao": "Florianópolis / Santa Catarina",
-    "identificada_em": "2026-11-18T17:45:26.043033+00:00",
-    "id": "c4675b51d8dc8a01e504fdbb"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Vaga - Técnico de Suporte e Multimeios | Claretiano - Centro Universitário",
-    "empresa": "Claretiano – Rede de Educação",
-    "url": "https://claretiano.gupy.io/job/eyJqb2JJZCI6MTI5MTUzNDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T17:41:51.436Z",
-    "modalidade": "Presencial",
-    "localizacao": "Batatais / São Paulo",
-    "identificada_em": "2026-11-18T17:45:26.048822+00:00",
-    "id": "319430529d8fc65d5f599d3b"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Ativação e Suporte em Campo (FIELD) | Itaquaquecetuba/SP 🚀💙",
-    "empresa": "evo",
-    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTI3MTk4OTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T17:38:09.813Z",
-    "modalidade": "Presencial",
-    "localizacao": "Itaquaquecetuba / São Paulo",
-    "identificada_em": "2026-11-18T17:45:26.055822+00:00",
-    "id": "a8d66485ccbb5ac3a7ea27bc"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Suporte ao Usuário Pleno - TI",
     "empresa": "FGC - Fundo Garantidor de Créditos",
     "url": "https://vagasfgc.gupy.io/job/eyJqb2JJZCI6MTI5MTU0MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7973,5 +7929,27 @@
     "localizacao": "Cachoeirinha / Rio Grande do Sul",
     "identificada_em": "2026-12-02T17:30:30.373269+00:00",
     "id": "1fd3d83792d8eb4fa39c0cb9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Help Desk Lead",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5NzQ3NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T17:43:16.690Z",
+    "modalidade": "Presencial",
+    "localizacao": "Colombia",
+    "identificada_em": "2026-12-02T17:45:24.013259+00:00",
+    "id": "1e46b498a235a00582ded26a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) de Manutenção Pl - Base Goiânia(GO)",
+    "empresa": "Vibra Energia",
+    "url": "https://vibraenergia.gupy.io/job/eyJqb2JJZCI6MTI5NzQ3OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T17:33:33.685Z",
+    "modalidade": "Presencial",
+    "localizacao": "Goiânia / Goiás",
+    "identificada_em": "2026-12-02T17:45:31.772742+00:00",
+    "id": "fbc49e462410a7b3adc894f5"
   }
 ]
