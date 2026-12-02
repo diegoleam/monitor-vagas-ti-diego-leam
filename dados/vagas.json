@@ -1,61 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "JOVEM APRENDIZ ÁREA DE TI - BELO HORIZONTE/MG - RHA4622",
-    "empresa": "Spread Tecnologia",
-    "url": "https://spread.gupy.io/job/eyJqb2JJZCI6MTI5MTIzNjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T20:52:12.406Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-18T21:00:34.969398+00:00",
-    "id": "bd78d4771f9e6a3381db341f"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Cloud Engineer",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5MDUzMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T21:00:04.290Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Lima",
-    "identificada_em": "2026-11-18T21:00:32.275599+00:00",
-    "id": "d823e1294391bc9aeb36e6f7"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estagiário(a) em BackOffice de Energia",
-    "empresa": "Echoenergia",
-    "url": "https://echo.gupy.io/job/eyJqb2JJZCI6MTI5MTcxNDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T20:55:28.992Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-18T21:00:32.392962+00:00",
-    "id": "0377326a4fedfe59b1d485e4"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Pessoa Estagiaria de Desenvolvimento de Software",
-    "empresa": "Programa de Estágio da PUCPR",
-    "url": "https://estagiopucpr.gupy.io/job/eyJqb2JJZCI6MTI5MTY5NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T20:50:17.275Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-11-18T21:00:38.376140+00:00",
-    "id": "afd4f2700a41095cd44195e4"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estagiário(a) - Administrativo Unidade",
-    "empresa": "CIEE - Centro de Integração Empresa-Escola",
-    "url": "https://ciee.gupy.io/job/eyJqb2JJZCI6MTI5MDUyMTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T20:58:01.152Z",
-    "modalidade": "Presencial",
-    "localizacao": "Barueri / São Paulo",
-    "identificada_em": "2026-11-18T21:00:32.298150+00:00",
-    "id": "99052f5620d13c8a3a9485e0"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Programador(a) Python Web",
     "empresa": "Santri Sistemas",
     "url": "https://santrisistemas.gupy.io/job/eyJqb2JJZCI6MTI5MTcxMjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8116,5 +8061,49 @@
     "localizacao": "Nova Ponte / Minas Gerais",
     "identificada_em": "2026-12-02T20:45:28.402773+00:00",
     "id": "14ea4ed12f58a70b1ff529ac"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Operações - Desenvolvedor Fullstack Senior",
+    "empresa": "Grupo SysMap",
+    "url": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI5NjkxOTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T20:56:07.127Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-02T21:00:43.454648+00:00",
+    "id": "470c65aa39e674b991b34778"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Developer",
+    "empresa": "topazlatam",
+    "url": "https://topaz.gupy.io/job/eyJqb2JJZCI6MTI5NzA0NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T20:59:39.947Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Bogotá, D.c.",
+    "identificada_em": "2026-12-02T21:00:34.299319+00:00",
+    "id": "6b9cffaa0e737a3f37a1057b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Promotor Técnico - Componentes Média Tensão (MVP) - Vaga Afirmativa para Pessoa com Deficiência",
+    "empresa": "Michael Page | Enterprise Solutions",
+    "url": "https://es-michaelpagebr.gupy.io/job/eyJqb2JJZCI6MTI5NzY5NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T20:53:36.070Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Jundiaí / São Paulo",
+    "identificada_em": "2026-12-02T21:00:36.963226+00:00",
+    "id": "0d8f7cbc5f58c3fbe9bbb458"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "12973498 - ANALISTA DE SUPORTE TÉCNICO PLENO",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5NzM0OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T20:52:06.239Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-02T21:00:39.470166+00:00",
+    "id": "ad642a531e13066e66dfcfad"
   }
 ]
