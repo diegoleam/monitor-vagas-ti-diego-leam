@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Engenheiro de Dados Sr.",
-    "empresa": "PagBank",
-    "url": "https://pagseguro.gupy.io/job/eyJqb2JJZCI6MTI5MDQ0MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T19:21:03.729Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-18T19:30:36.202853+00:00",
-    "id": "01e2c260a660ba4f22dddfd3"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Kotlin Back-End Developer | Senior (Remote)",
     "empresa": "Invillia",
     "url": "https://invillia.gupy.io/job/eyJqb2JJZCI6MTI5MTMyMzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7918,5 +7907,60 @@
     "localizacao": "Paracatu / Minas Gerais",
     "identificada_em": "2026-12-02T19:15:34.884377+00:00",
     "id": "b59e138fe5492f9488a06870"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desarrollador FullStack",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5NzUwODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T19:29:35.111Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-02T19:30:29.539476+00:00",
+    "id": "afdc21c9e90701d26b5a0273"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desarrollador FullStack",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5NzUwNjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T19:27:37.449Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-02T19:30:31.014921+00:00",
+    "id": "d2d7bc48dea3dfd6d3eaef9c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio em Desenvolvimento Android",
+    "empresa": "SiDi",
+    "url": "https://sidi.gupy.io/job/eyJqb2JJZCI6MTI5NzYwMTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T19:25:20.423Z",
+    "modalidade": "Presencial",
+    "localizacao": "Campinas / São Paulo",
+    "identificada_em": "2026-12-02T19:30:40.292872+00:00",
+    "id": "e240ea488c63c52ab453b0e0"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Programa de Estágio - TI - Lorena/SP",
+    "empresa": "Vagas Valgroup",
+    "url": "https://valgroup.gupy.io/job/eyJqb2JJZCI6MTI5NzU5NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T19:22:01.586Z",
+    "modalidade": "Presencial",
+    "localizacao": "Lorena / São Paulo",
+    "identificada_em": "2026-12-02T19:30:45.838236+00:00",
+    "id": "eef3ed184c5fadabf3982ba5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Programa de Estágio - Manutenção - Lorena/SP",
+    "empresa": "Vagas Valgroup",
+    "url": "https://valgroup.gupy.io/job/eyJqb2JJZCI6MTI5NzYwNTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T19:21:23.650Z",
+    "modalidade": "Presencial",
+    "localizacao": "Lorena / São Paulo",
+    "identificada_em": "2026-12-02T19:30:45.928669+00:00",
+    "id": "25cab528d3cfd44297dfdc91"
   }
 ]
