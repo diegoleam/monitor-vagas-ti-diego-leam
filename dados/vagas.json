@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de BI PL - Call Center (São Paulo/SP) (",
-    "empresa": "Alares Internet",
-    "url": "https://alaresinternet.gupy.io/job/eyJqb2JJZCI6MTI5MTU5MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T18:44:01.547Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-18T18:45:22.171453+00:00",
-    "id": "77fef53ec520db00599f8ea2"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Implantação PL",
     "empresa": "Nordware",
     "url": "https://nordware.gupy.io/job/eyJqb2JJZCI6MTI5MTYyMDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7929,5 +7918,27 @@
     "localizacao": "Jundiaí / São Paulo",
     "identificada_em": "2026-12-02T18:30:43.015102+00:00",
     "id": "7f226bf036e7cd45af682006"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Produção",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5MTI0NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T18:44:34.325Z",
+    "modalidade": "Presencial",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-02T18:45:22.489183+00:00",
+    "id": "a17da162f1848ad912a350af"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário de Branding e Redes Sociais",
+    "empresa": "Gurpo Afeet",
+    "url": "https://afeet.gupy.io/job/eyJqb2JJZCI6MTI5NjQ3MjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T18:33:18.743Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-02T18:45:36.198830+00:00",
+    "id": "b9b6f1fb107a095d9543e580"
   }
 ]
