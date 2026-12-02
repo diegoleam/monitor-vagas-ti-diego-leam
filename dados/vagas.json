@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estágio em Infraestrutura de TI",
-    "empresa": "Grupo Ignição Digital",
-    "url": "https://ignicaodigital.gupy.io/job/eyJqb2JJZCI6MTI5MTQ0MTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T16:04:54.929Z",
-    "modalidade": "Presencial",
-    "localizacao": "Brasília / Distrito Federal",
-    "identificada_em": "2026-11-18T16:15:30.219537+00:00",
-    "id": "eb61ea1df54d69b79408f6e8"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente Administrativo e Suporte TI",
     "empresa": "Grupo Vila Nova",
     "url": "https://vilanova.gupy.io/job/eyJqb2JJZCI6MTI4OTI0NDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7940,5 +7929,16 @@
     "localizacao": "Manaus / Amazonas",
     "identificada_em": "2026-12-02T16:00:35.490608+00:00",
     "id": "392919386c5cda63625bc174"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário de Suporte e Infraestrutura de TI",
+    "empresa": "betunel-oficial",
+    "url": "https://betunel.gupy.io/job/eyJqb2JJZCI6MTI5NzQyMDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T16:07:16.031Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-02T16:15:35.961972+00:00",
+    "id": "21c2fbeaaaba3794483394d7"
   }
 ]
