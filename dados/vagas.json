@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Cibersegurança - Blue Team",
-    "empresa": "Ayko, juntos para transformar!",
-    "url": "https://aykotech.gupy.io/job/eyJqb2JJZCI6MTI5MTY5MjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T20:10:34.321Z",
-    "modalidade": "Presencial",
-    "localizacao": "Vila Velha / Espírito Santo",
-    "identificada_em": "2026-11-18T20:15:27.383145+00:00",
-    "id": "a558c3718195dce9cfbecfc8"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Programador de Produção",
-    "empresa": "Vagas CASP",
-    "url": "https://casp.gupy.io/job/eyJqb2JJZCI6MTI4NDA4MjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T20:08:39.208Z",
-    "modalidade": "Presencial",
-    "localizacao": "Amparo / São Paulo",
-    "identificada_em": "2026-11-18T20:15:28.727187+00:00",
-    "id": "f1509fc16899be2cb2a07319"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ANALISTA DE SUPORTE N1",
     "empresa": "Giga+",
     "url": "https://allohafibra.gupy.io/job/eyJqb2JJZCI6MTI3MzA3OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8050,5 +8028,49 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-02T20:00:40.540771+00:00",
     "id": "eef825ce01918a26d345b184"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor(a) Backend .NET - Pleno",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5NzQwOTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T20:00:59.573Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-02T20:15:37.980708+00:00",
+    "id": "96e087fcb07e9f58ed09f3d5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor Power Plataform - Sênior/Especialista (CÓPIA)",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5NzU2OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T20:03:35.561Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-02T20:15:37.974457+00:00",
+    "id": "b7fb5de86d6e731426b515a2"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor(a) Backend .NET - Sênior",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5NzQxNzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T20:01:57.693Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-02T20:15:37.977559+00:00",
+    "id": "fc162e226ebee0add0637cab"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Serviços de TI Sênior",
+    "empresa": "Hypera Pharma",
+    "url": "https://hyperapharma.gupy.io/job/eyJqb2JJZCI6MTI4OTc1MDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T20:12:34.919Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-02T20:15:29.787128+00:00",
+    "id": "a16b35a1fc67e11d9d01a82b"
   }
 ]
