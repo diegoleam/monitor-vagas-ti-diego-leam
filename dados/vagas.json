@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor(a) de Hiperautomação, RPA & IA – Sênior - Híbrido 3 vezes - SP",
-    "empresa": "CXP Brasil",
-    "url": "https://cxpbrasil.gupy.io/job/eyJqb2JJZCI6MTI4ODk2OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T17:00:00.678Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-18T17:00:38.898383+00:00",
-    "id": "d1cb0d503b838dc655794c5b"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Suporte",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5MTIzMDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T16:56:52.629Z",
-    "modalidade": "Presencial",
-    "localizacao": "Ipatinga / Minas Gerais",
-    "identificada_em": "2026-11-18T17:00:37.354025+00:00",
-    "id": "477c4e9d62875ea7b9e51b81"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Operações e Sustentação de Sistemas Pleno - TI",
     "empresa": "FGC - Fundo Garantidor de Créditos",
     "url": "https://vagasfgc.gupy.io/job/eyJqb2JJZCI6MTI5MTUyNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7973,5 +7951,16 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-02T16:45:42.415863+00:00",
     "id": "b77e8a5514a8d6355ca9297c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio Engenharia de Processos e Inteligência de Dados | Catalão/GO",
+    "empresa": "HPE Automotores do Brasil",
+    "url": "https://hpe.gupy.io/job/eyJqb2JJZCI6MTI5NzM1ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T16:54:20.119Z",
+    "modalidade": "Presencial",
+    "localizacao": "Catalão / Goiás",
+    "identificada_em": "2026-12-02T17:00:50.552428+00:00",
+    "id": "0796623238b1363690dc07cd"
   }
 ]
