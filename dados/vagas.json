@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Kotlin Back-End Developer | Senior (Remote)",
-    "empresa": "Invillia",
-    "url": "https://invillia.gupy.io/job/eyJqb2JJZCI6MTI5MTMyMzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T19:40:16.903Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-18T19:45:26.208431+00:00",
-    "id": "5741df6c14740f09337bd5c4"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA SUPORTE WP SR",
-    "empresa": "Simpress",
-    "url": "https://simpress.gupy.io/job/eyJqb2JJZCI6MTI4OTczNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T19:38:22.676Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-18T19:45:28.714894+00:00",
-    "id": "3828606aa265d4c1fb585dc2"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa Estagiária de Indicadores (Inteligência de Dados e Operações)",
     "empresa": "ALLOS",
     "url": "https://carreirasallos.gupy.io/job/eyJqb2JJZCI6MTI5MTY2NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7962,5 +7940,38 @@
     "localizacao": "Lorena / São Paulo",
     "identificada_em": "2026-12-02T19:30:45.928669+00:00",
     "id": "25cab528d3cfd44297dfdc91"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SUPORTE TECNICO JUNIOR VOLANTE C4 - Passos - TJMG",
+    "empresa": "Wyntech",
+    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTI5NDI5OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T19:43:27.240Z",
+    "modalidade": "Presencial",
+    "localizacao": "Passos / Minas Gerais",
+    "identificada_em": "2026-12-02T19:45:31.144736+00:00",
+    "id": "16c81930ffce88233252eea2"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO INFORMATICA JR - LONDRINA/PR",
+    "empresa": "Cogna Educação",
+    "url": "https://cogna.gupy.io/job/eyJqb2JJZCI6MTI5Njk0OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T19:42:16.838Z",
+    "modalidade": "Presencial",
+    "localizacao": "Londrina / Paraná",
+    "identificada_em": "2026-12-02T19:45:34.323460+00:00",
+    "id": "35efc4aea270296127eb9b88"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SUPORTE TECNICO JUNIOR VOLANTE C4 - UBERABA TJMG",
+    "empresa": "Wyntech",
+    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTI5MDM5NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T19:33:33.561Z",
+    "modalidade": "Presencial",
+    "localizacao": "Uberaba / Minas Gerais",
+    "identificada_em": "2026-12-02T19:45:31.214188+00:00",
+    "id": "cdee34a219cbe4092bae981c"
   }
 ]
