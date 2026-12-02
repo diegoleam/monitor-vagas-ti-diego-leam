@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Assistente Administrativo e Suporte TI",
-    "empresa": "Grupo Vila Nova",
-    "url": "https://vilanova.gupy.io/job/eyJqb2JJZCI6MTI4OTI0NDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T16:36:55.370Z",
-    "modalidade": "Presencial",
-    "localizacao": "Poços de Caldas / Minas Gerais",
-    "identificada_em": "2026-11-18T16:45:27.245166+00:00",
-    "id": "2ecf4872eeeb08d133b74961"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Gerente de TI",
-    "empresa": "Confidencial",
-    "url": "https://processosseletivoscondenciais.gupy.io/job/eyJqb2JJZCI6MTI5MTQ3NjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T16:36:29.535Z",
-    "modalidade": "Presencial",
-    "localizacao": "Joinville / Santa Catarina",
-    "identificada_em": "2026-11-18T16:45:24.459529+00:00",
-    "id": "bf87eb122228361fb88bd7f7"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor(a) de Hiperautomação, RPA & IA – Sênior - Híbrido 3 vezes - SP",
     "empresa": "CXP Brasil",
     "url": "https://cxpbrasil.gupy.io/job/eyJqb2JJZCI6MTI4ODk2OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7973,5 +7951,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-02T16:30:31.943229+00:00",
     "id": "7d4c2d86780988d2863896cf"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Desenvolvedora Back-End Sênior",
+    "empresa": "Caju",
+    "url": "https://caju.gupy.io/job/eyJqb2JJZCI6MTI5NzM4MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T16:44:06.478Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-02T16:45:35.029593+00:00",
+    "id": "95458b7194dfc55fd73ac054"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Programa Aprendiz - 1º semestre 2027",
+    "empresa": "Sabará Hospital Infantil",
+    "url": "https://sabarahospitalinfantil.gupy.io/job/eyJqb2JJZCI6MTI5NzQzMjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T16:43:59.225Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-02T16:45:42.415863+00:00",
+    "id": "b77e8a5514a8d6355ca9297c"
   }
 ]
