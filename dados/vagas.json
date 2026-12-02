@@ -7896,5 +7896,49 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-02T12:15:36.175707+00:00",
     "id": "4f7fb0a8e04f50269499ecb2"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "22865-Operador NOC",
+    "empresa": "Hitss Brasil",
+    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NDkxNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T12:29:29.799Z",
+    "modalidade": "Presencial",
+    "localizacao": "Indaiatuba / São Paulo",
+    "identificada_em": "2026-12-02T12:30:29.536109+00:00",
+    "id": "43d706e0d37f9705e99fcc8d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Infraestrutura",
+    "empresa": "BANCO INDUSTRIAL DO BRASIL",
+    "url": "https://bib.gupy.io/job/eyJqb2JJZCI6MTI5NDc2MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T12:29:24.548Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-02T12:30:41.493601+00:00",
+    "id": "5982107cd25791c0f2939638"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) Segurança do Trabalho",
+    "empresa": "Porto",
+    "url": "https://porto.gupy.io/job/eyJqb2JJZCI6MTI5NTY4OTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T12:29:10.930Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-02T12:30:30.890628+00:00",
+    "id": "965c7724cac1b052e0c207bf"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Sistemas - PL (desenvolvedor)",
+    "empresa": "Ibyte | Get",
+    "url": "https://ibyte.gupy.io/job/eyJqb2JJZCI6MTI5NjY2MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T12:18:52.259Z",
+    "modalidade": "Presencial",
+    "localizacao": "Fortaleza / Ceará",
+    "identificada_em": "2026-12-02T12:30:38.897955+00:00",
+    "id": "5f31c70c8edd1b4dbfc5b1bf"
   }
 ]
