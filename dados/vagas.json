@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Pessoa Estagiária de Indicadores (Inteligência de Dados e Operações)",
-    "empresa": "ALLOS",
-    "url": "https://carreirasallos.gupy.io/job/eyJqb2JJZCI6MTI5MTY2NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T19:47:13.210Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-18T20:00:39.862780+00:00",
-    "id": "d1dd28b7e2bed236136f2e36"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Cibersegurança - Blue Team",
     "empresa": "Ayko, juntos para transformar!",
     "url": "https://aykotech.gupy.io/job/eyJqb2JJZCI6MTI5MTY5MjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7973,5 +7962,93 @@
     "localizacao": "Uberaba / Minas Gerais",
     "identificada_em": "2026-12-02T19:45:31.214188+00:00",
     "id": "cdee34a219cbe4092bae981c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor(a) Backend .NET - Sênior",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5NzQyMTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T19:59:20.345Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-02T20:00:44.920541+00:00",
+    "id": "a8dd40471ce5742b533ca67d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Laboratorista - Técnico(a) II",
+    "empresa": "SENAI - GO",
+    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTI5NDUxODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T19:56:32.723Z",
+    "modalidade": "Presencial",
+    "localizacao": "Anápolis / Goiás",
+    "identificada_em": "2026-12-02T20:00:35.942656+00:00",
+    "id": "415c9bb626f508850a020517"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Monitoramento",
+    "empresa": "Techub",
+    "url": "https://grupotecnoset.gupy.io/job/eyJqb2JJZCI6MTI5NDQ0MTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T19:56:23.814Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-02T20:00:35.995336+00:00",
+    "id": "d54f35a2ca4e60e4f58fb381"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SUPORTE TECNICO JUNIOR VOLANTE C4 - IPATINGA - TJMG",
+    "empresa": "Wyntech",
+    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTI5MDM4NjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T19:56:12.045Z",
+    "modalidade": "Presencial",
+    "localizacao": "Juiz de Fora / Minas Gerais",
+    "identificada_em": "2026-12-02T20:00:40.448701+00:00",
+    "id": "2533dd60d6cc1c77b9139d8c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico Eletroeletrônico Industrial Especial (Automação)",
+    "empresa": "ERO",
+    "url": "https://vempraerobrasil.gupy.io/job/eyJqb2JJZCI6MTI4OTEzNzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T19:54:55.507Z",
+    "modalidade": "Presencial",
+    "localizacao": "Jaguarari / Bahia",
+    "identificada_em": "2026-12-02T20:00:37.971094+00:00",
+    "id": "d1df9d496cd946d4b1a09ec1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Suporte",
+    "empresa": "Montreal | Tecnologia e Inovação",
+    "url": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTI5NzI0NzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T19:50:09.031Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-02T20:00:40.460928+00:00",
+    "id": "b479ebd35e319b24da8e48df"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SUPORTE TECNICO JUNIOR VOLANTE C4 - Monte Belo- TJMG",
+    "empresa": "Wyntech",
+    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTI5NDMxNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T19:49:11.565Z",
+    "modalidade": "Presencial",
+    "localizacao": "Monte Belo / Minas Gerais",
+    "identificada_em": "2026-12-02T20:00:40.528176+00:00",
+    "id": "560d98f84b0151273e884e94"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "BANCO DE TALENTOS | TÉCNICO DE SUPORTE II",
+    "empresa": "Nexa Vagas",
+    "url": "https://nexatecnologia.gupy.io/job/eyJqb2JJZCI6MTI5NzYzODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T19:49:07.383Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-02T20:00:40.540771+00:00",
+    "id": "eef825ce01918a26d345b184"
   }
 ]
