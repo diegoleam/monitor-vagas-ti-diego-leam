@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ESTAGIÁRIO(A) DE CONTAS A PAGAR",
-    "empresa": "Cialne",
-    "url": "https://cialne.gupy.io/job/eyJqb2JJZCI6MTI3OTA1OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T11:36:49.115Z",
-    "modalidade": "Presencial",
-    "localizacao": "Fortaleza / Ceará",
-    "identificada_em": "2026-11-18T11:45:26.509466+00:00",
-    "id": "5346f27a4298e064e812b8c4"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "PESSOA DESENVOLVEDORA SÊNIOR (BACK-END)",
     "empresa": "Quality Digital",
     "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI4OTkxMDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7896,5 +7885,27 @@
     "localizacao": "Barreiras / Bahia",
     "identificada_em": "2026-12-02T11:30:29.251503+00:00",
     "id": "7decebb667f53b8766340210"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor Front-end React Native Sr",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5NjcyNTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T11:44:40.436Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-02T11:45:41.259161+00:00",
+    "id": "07c55545b1d3b5abbc2bd7b9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO INSTALADOR EM JARU RO",
+    "empresa": "Teltex Tecnologia",
+    "url": "https://teltex.gupy.io/job/eyJqb2JJZCI6MTI5NzE3MTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T11:42:42.113Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-02T11:45:29.404193+00:00",
+    "id": "74bd88c542b36de95cb6fc31"
   }
 ]
