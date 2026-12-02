@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Programador(a) Python Web",
-    "empresa": "Santri Sistemas",
-    "url": "https://santrisistemas.gupy.io/job/eyJqb2JJZCI6MTI5MTcxMjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T21:01:43.846Z",
-    "modalidade": "Presencial",
-    "localizacao": "Goiânia / Goiás",
-    "identificada_em": "2026-11-18T21:15:25.701877+00:00",
-    "id": "73692608844a3920d609946f"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Líder Técnico - PostVenta // Micro-Frontends (React) y BFF (Java en EKS)",
     "empresa": "Stefanini Latam",
     "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5MTcwOTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8105,5 +8094,27 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-02T21:00:39.470166+00:00",
     "id": "ad642a531e13066e66dfcfad"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA SEGURANCA TI SENIOR I GOIÂNIA/GO",
+    "empresa": "Grupo Piracanjuba",
+    "url": "https://piracanjuba.gupy.io/job/eyJqb2JJZCI6MTI5NDczMjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T21:07:42.660Z",
+    "modalidade": "Presencial",
+    "localizacao": "Goiânia / Goiás",
+    "identificada_em": "2026-12-02T21:15:27.111205+00:00",
+    "id": "c0e4ecda643d2c857da9fdc2"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente Transporte",
+    "empresa": "Tegma Gestão Logística",
+    "url": "https://tegma.gupy.io/job/eyJqb2JJZCI6MTI4NDIzOTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T21:03:40.874Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Bernardo do Campo / São Paulo",
+    "identificada_em": "2026-12-02T21:15:28.712425+00:00",
+    "id": "14cde7a2c397138230d3f871"
   }
 ]
