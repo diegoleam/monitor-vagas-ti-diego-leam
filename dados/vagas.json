@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Implantação PL",
-    "empresa": "Nordware",
-    "url": "https://nordware.gupy.io/job/eyJqb2JJZCI6MTI5MTYyMDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T18:57:17.684Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-11-18T19:00:32.832012+00:00",
-    "id": "051744cce5fb7a74fde98685"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Pessoa Estagiária de Geologia",
-    "empresa": "Atlantic Nickel",
-    "url": "https://atlanticnickel.gupy.io/job/eyJqb2JJZCI6MTI4NTU1OTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T18:51:30.205Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-11-18T19:00:37.823795+00:00",
-    "id": "c0eea5306741173fba58ba32"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DESENVOLVEDOR SR",
-    "empresa": "Globalweb",
-    "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI4NDY3MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T18:48:21.055Z",
-    "modalidade": "Presencial",
-    "localizacao": "Goiânia / Goiás",
-    "identificada_em": "2026-11-18T19:00:36.706653+00:00",
-    "id": "b910e73abd70a813051645ef"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Suporte ao Negócio Júnior - Santos/SP",
     "empresa": "RL Higiene",
     "url": "https://rl.gupy.io/job/eyJqb2JJZCI6MTI5MTU3NjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7940,5 +7907,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-02T18:45:36.198830+00:00",
     "id": "b9b6f1fb107a095d9543e580"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "DESENVOLVEDOR FULL STACK SR",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5NTU5MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T18:49:04.988Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-02T19:00:43.662617+00:00",
+    "id": "070ce3beda15a4f84da3191b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Programador de Serviços - Maceió",
+    "empresa": "Grupo JRCA",
+    "url": "https://jrca.gupy.io/job/eyJqb2JJZCI6MTI5NDQxNjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T18:56:41.806Z",
+    "modalidade": "Presencial",
+    "localizacao": "Maceió / Alagoas",
+    "identificada_em": "2026-12-02T19:00:50.537935+00:00",
+    "id": "ce5f050a954012216cc3c7e1"
   }
 ]
