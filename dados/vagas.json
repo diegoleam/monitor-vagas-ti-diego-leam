@@ -45,28 +45,6 @@
   },
   {
     "portal": "Gupy",
-    "titulo": "Coordenador Suporte TI",
-    "empresa": "Eurofarma",
-    "url": "https://eurofarma.gupy.io/job/eyJqb2JJZCI6MTI5MDc1OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T17:17:14.036Z",
-    "modalidade": "Presencial",
-    "localizacao": "Itapevi / São Paulo",
-    "identificada_em": "2026-11-18T17:45:26.063061+00:00",
-    "id": "f4fdbb8d6b25f861f558aec7"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TECNICO SUPORTE I",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5MTUwMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T17:16:58.192Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-11-18T17:45:26.066855+00:00",
-    "id": "52b23b2ff3150311b7b964af"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Suporte ao Usuário Pleno - TI",
     "empresa": "FGC - Fundo Garantidor de Créditos",
     "url": "https://vagasfgc.gupy.io/job/eyJqb2JJZCI6MTI5MTU0MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -4225,17 +4203,6 @@
   },
   {
     "portal": "Gupy",
-    "titulo": "Grupo Rezende | Técnico de Informática Júnior",
-    "empresa": "Grupo Rezende",
-    "url": "https://gruporezende.gupy.io/job/eyJqb2JJZCI6MTI5MTQ2OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-18T17:30:36.575Z",
-    "modalidade": "Presencial",
-    "localizacao": "Manaus / Amazonas",
-    "identificada_em": "2026-11-26T20:15:29.464510+00:00",
-    "id": "17d66ac4f85a5ce32efdae9b"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente de Operações e Faturamento",
     "empresa": "Cimento Apodi",
     "url": "https://cimentoapodi.gupy.io/job/eyJqb2JJZCI6MTI5NDQ1MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -7995,5 +7962,16 @@
     "localizacao": "Catalão / Goiás",
     "identificada_em": "2026-12-02T17:15:31.728934+00:00",
     "id": "08abe94dbee131d729ffa552"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE LABORATÓRIO",
+    "empresa": "Centro Universitário Cesuca",
+    "url": "https://cesuca.gupy.io/job/eyJqb2JJZCI6MTI5NzQzMzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-02T17:26:51.265Z",
+    "modalidade": "Presencial",
+    "localizacao": "Cachoeirinha / Rio Grande do Sul",
+    "identificada_em": "2026-12-02T17:30:30.373269+00:00",
+    "id": "1fd3d83792d8eb4fa39c0cb9"
   }
 ]
