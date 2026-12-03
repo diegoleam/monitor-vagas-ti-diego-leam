@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ANALISTA DE DADOS SÊNIOR",
-    "empresa": "Lojas Torra",
-    "url": "https://lojastorra.gupy.io/job/eyJqb2JJZCI6MTI5MjQyMjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T20:44:17.783Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-19T20:45:34.468793+00:00",
-    "id": "dce018aeb8d14bacbbfd39ae"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estagiário(a) (Digital) – RPC Curitiba",
     "empresa": "GRPCOM",
     "url": "https://grpcom.gupy.io/job/eyJqb2JJZCI6MTI5MjQxMzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8336,5 +8325,16 @@
     "localizacao": "Brasília / Distrito Federal",
     "identificada_em": "2026-12-03T20:30:32.089816+00:00",
     "id": "2e860cb9fb2a6fcad0e90be5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA BANCO DE DADOS SR (003990)",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5ODIzMjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T20:33:28.786Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-03T20:45:44.155972+00:00",
+    "id": "6cef1dc3e36026937097c882"
   }
 ]
