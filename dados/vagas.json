@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Dados (Pós-vendas)",
-    "empresa": "Midea Carrier",
-    "url": "https://mideacarrier.gupy.io/job/eyJqb2JJZCI6MTI5MjMyMjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T18:56:15.721Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-19T19:00:39.200715+00:00",
-    "id": "175346d4f7e1edb5e492cd8d"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista Segurança da Informação Pl.",
-    "empresa": "Hospital Nipo-Brasileiro",
-    "url": "https://queroserhnipo.gupy.io/job/eyJqb2JJZCI6MTI5MTUxNjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T18:55:50.862Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-19T19:00:31.986387+00:00",
-    "id": "6cc308b7d6f8e583079f44f2"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista Desenvolvedor Júnior - Sustentação",
-    "empresa": "Pague Menos | Vagas em Tecnologia e Transformação Digital",
-    "url": "https://pmenoslab.gupy.io/job/eyJqb2JJZCI6MTI5MjI5ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T18:48:04.513Z",
-    "modalidade": "Presencial",
-    "localizacao": "Fortaleza / Ceará",
-    "identificada_em": "2026-11-19T19:00:35.591060+00:00",
-    "id": "9898a4f7698c77657a5f2ec1"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estagiário Administrativo",
     "empresa": "Oncovit Distribuidora De Medicamentos",
     "url": "https://oncovit.gupy.io/job/eyJqb2JJZCI6MTI5MjM0NTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8292,5 +8259,60 @@
     "localizacao": "Fortaleza / Ceará",
     "identificada_em": "2026-12-03T18:45:36.156566+00:00",
     "id": "697349e72175be67d8679813"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Patrimônio e Fundiário II",
+    "empresa": "Auren Energia",
+    "url": "https://aurenenergia.gupy.io/job/eyJqb2JJZCI6MTI5NjM4NjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T18:57:00.486Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-03T19:00:38.193547+00:00",
+    "id": "da0134d03ee13e5d351304c7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Infraestrutura de TI Pl",
+    "empresa": "Tegma Gestão Logística",
+    "url": "https://tegma.gupy.io/job/eyJqb2JJZCI6MTI4ODAzMTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T18:48:18.987Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Bernardo do Campo / São Paulo",
+    "identificada_em": "2026-12-03T19:00:50.430272+00:00",
+    "id": "1d44463e7f34a52d8705df8c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário",
+    "empresa": "Vagas Grupo Sabin",
+    "url": "https://gruposabin.gupy.io/job/eyJqb2JJZCI6MTI5NzI4MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T18:59:54.485Z",
+    "modalidade": "Presencial",
+    "localizacao": "Palmas / Tocantins",
+    "identificada_em": "2026-12-03T19:00:36.257340+00:00",
+    "id": "79d1d62fdd23775740b527a8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Gerente Regional de TI / Segurança da Informação (IT/IS Manager LATAM)",
+    "empresa": "MAMINFO SOLUCOES E SERVICOS EM TECNOLOGIA S.A.",
+    "url": "https://maminfo.gupy.io/job/eyJqb2JJZCI6MTI5ODMwMDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T18:56:14.777Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Caetano do Sul / São Paulo",
+    "identificada_em": "2026-12-03T19:00:39.649168+00:00",
+    "id": "84c2b7c71a73d69dc42d21ba"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA SUPORTE PL",
+    "empresa": "ADMINISTRADOR DE REDES",
+    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5ODEwNzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T18:49:18.473Z",
+    "modalidade": "Presencial",
+    "localizacao": "Cotia / São Paulo",
+    "identificada_em": "2026-12-03T19:00:42.341501+00:00",
+    "id": "a4bec359e8e4198c5e22ed7d"
   }
 ]
