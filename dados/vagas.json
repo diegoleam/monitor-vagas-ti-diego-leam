@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "[Mutirão] Técnico de Suporte N1",
-    "empresa": "Valenet Carreiras",
-    "url": "https://valenetcarreiras.gupy.io/job/eyJqb2JJZCI6MTI5MTk2NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T11:48:08.662Z",
-    "modalidade": "Presencial",
-    "localizacao": "Itabira / Minas Gerais",
-    "identificada_em": "2026-11-19T12:00:35.785513+00:00",
-    "id": "9d6b62c094f2d827e4d17cb9"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "PESSOA DESENVOLVEDORA SÊNIOR (BACK-END)",
     "empresa": "Quality Digital",
     "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5MDE3MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8105,5 +8094,27 @@
     "localizacao": "Diadema / São Paulo",
     "identificada_em": "2026-12-03T11:45:23.643521+00:00",
     "id": "d95743a973464bfabd1f94db"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PROFESSOR ADJUNTO I - PROJETO EM CIÊNCIA DE DADOS VI - IBMEC BRASILIA",
+    "empresa": "Ibmec",
+    "url": "https://ibmec.gupy.io/job/eyJqb2JJZCI6MTI5NzYwNDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T11:50:37.698Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-03T12:00:48.710403+00:00",
+    "id": "bb385c2ff567c634c71a65a1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SUPORTE TÉCNICO JÚNIOR",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5MTM0NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T11:50:24.068Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-03T12:00:38.821000+00:00",
+    "id": "28700fbd75a3d918eec212b5"
   }
 ]
