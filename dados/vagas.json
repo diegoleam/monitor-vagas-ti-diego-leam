@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "CIENTISTA DE DADOS SR",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5MjMxMTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T18:36:12.256Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-19T18:45:31.315962+00:00",
-    "id": "8d067ea3b90333becbd8fd66"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estágio em Sistemas de Informação",
-    "empresa": "Detran/SE",
-    "url": "https://detranse.gupy.io/job/eyJqb2JJZCI6MTI5MjMyMDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T18:43:15.711Z",
-    "modalidade": "Presencial",
-    "localizacao": "Nossa Senhora da Glória / Sergipe",
-    "identificada_em": "2026-11-19T18:45:28.685355+00:00",
-    "id": "3b85850fc7529de33e32cdf7"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Dados (Pós-vendas)",
     "empresa": "Midea Carrier",
     "url": "https://mideacarrier.gupy.io/job/eyJqb2JJZCI6MTI5MjMyMjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8281,5 +8259,38 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-03T18:30:39.347054+00:00",
     "id": "7b9d2b2252a2310e5da86e45"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ATENDENTE DE SUPORTE | CSC",
+    "empresa": "Oportunidades Confidenciais",
+    "url": "https://oportunidadesconfidenciais.gupy.io/job/eyJqb2JJZCI6MTI5NTk3MjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T18:31:35.100Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Curitiba / Paraná",
+    "identificada_em": "2026-12-03T18:45:26.819875+00:00",
+    "id": "06ed89e9f8e1a788beb77948"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Instrutor(a) de Informática - Instrutor(a) de Educação Profissional III - Desenvolvimento de Sistemas (CADASTRO RESERVA)",
+    "empresa": "SENAI - GO",
+    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTI5NzYyODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T18:38:38.063Z",
+    "modalidade": "Presencial",
+    "localizacao": "Catalão / Goiás",
+    "identificada_em": "2026-12-03T18:45:25.582341+00:00",
+    "id": "068899c8423701259b6812ee"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE DADOS SR",
+    "empresa": "Página de Carreira",
+    "url": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTI5ODI4MjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T18:37:58.780Z",
+    "modalidade": "Presencial",
+    "localizacao": "Fortaleza / Ceará",
+    "identificada_em": "2026-12-03T18:45:36.156566+00:00",
+    "id": "697349e72175be67d8679813"
   }
 ]
