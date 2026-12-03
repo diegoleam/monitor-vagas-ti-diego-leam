@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estagiário(a) - Administrativo Unidade",
-    "empresa": "CIEE - Centro de Integração Empresa-Escola",
-    "url": "https://ciee.gupy.io/job/eyJqb2JJZCI6MTI5MDE4NDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T15:46:23.049Z",
-    "modalidade": "Presencial",
-    "localizacao": "Santos / São Paulo",
-    "identificada_em": "2026-11-19T16:00:33.008555+00:00",
-    "id": "dc8be85d1a3b3337d954454a"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Suporte I - Unidade Vila Mariana/SP",
     "empresa": "Rede Batista de Educação",
     "url": "https://redebatistadeeducacao.gupy.io/job/eyJqb2JJZCI6MTI5MjE5ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8127,5 +8116,60 @@
     "localizacao": "São Carlos / São Paulo",
     "identificada_em": "2026-12-03T15:45:31.236541+00:00",
     "id": "b75c36b61f0a9cfe47ff74a7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário de Projetos",
+    "empresa": "Eletrobidu Energia Solar",
+    "url": "https://eletrobidu.gupy.io/job/eyJqb2JJZCI6MTI5ODAzNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T16:00:04.682Z",
+    "modalidade": "Presencial",
+    "localizacao": "Mogi das Cruzes / São Paulo",
+    "identificada_em": "2026-12-03T16:00:44.974797+00:00",
+    "id": "7a5719e5193e3cde16ffbd81"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "On-Site Technical Support L2",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5Nzc0MTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T15:54:06.068Z",
+    "modalidade": "Presencial",
+    "localizacao": "Lima",
+    "identificada_em": "2026-12-03T16:00:46.490210+00:00",
+    "id": "7403ddd272812a0618f54d7b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SUPORTE E ATENDIMENTO JR",
+    "empresa": "Veolia Brasil",
+    "url": "https://carreirasveo.gupy.io/job/eyJqb2JJZCI6MTI5ODEyNDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T15:52:43.928Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brusque / Santa Catarina",
+    "identificada_em": "2026-12-03T16:00:50.412322+00:00",
+    "id": "e1aaccc50a29599fed947711"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "1036/2026 - Técnico de Informática SR (SENAI - VÁRZEA GRANDE/MT)",
+    "empresa": "Sistema Fiemt | Fiemt, Sesi MT, Senai MT e IEL MT",
+    "url": "https://sistemafiemt.gupy.io/job/eyJqb2JJZCI6MTI4MDY5MTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T15:51:25.961Z",
+    "modalidade": "Presencial",
+    "localizacao": "Várzea Grande / Mato Grosso",
+    "identificada_em": "2026-12-03T16:00:53.239776+00:00",
+    "id": "435d96b1dd1adef89539046c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Coordenação  Processo Seletivo SDS Viamão/RS",
+    "empresa": "IPHAC - Instituto Promover",
+    "url": "https://iphac.gupy.io/job/eyJqb2JJZCI6MTI5ODA4NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T15:49:10.080Z",
+    "modalidade": "Presencial",
+    "localizacao": "Viamão / Rio Grande do Sul",
+    "identificada_em": "2026-12-03T16:00:47.974535+00:00",
+    "id": "930c4d13a94b431ed813c58f"
   }
 ]
