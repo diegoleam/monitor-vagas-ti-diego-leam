@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Pessoa Estagiária | Projeto Huawei",
-    "empresa": "Programa de Estágio da PUCPR",
-    "url": "https://estagiopucpr.gupy.io/job/eyJqb2JJZCI6MTI5MTk1MDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T10:57:28.382Z",
-    "modalidade": "Presencial",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-11-19T11:00:42.373286+00:00",
-    "id": "17110970eff4cd50ef99f822"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Programador de Manutenção - Seara",
     "empresa": "JBS",
     "url": "https://grupojbs.gupy.io/job/eyJqb2JJZCI6MTI5MTk1MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8083,5 +8072,16 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-02T23:30:27.633006+00:00",
     "id": "e61a2548782be7d6970ab526"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Dados e Automação Sênior (Foco em Prevenção a Fraudes)",
+    "empresa": "Caju",
+    "url": "https://caju.gupy.io/job/eyJqb2JJZCI6MTI5NTUwNTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T10:51:24.767Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-03T11:00:55.952068+00:00",
+    "id": "fd4d9554d022c06353deb4a7"
   }
 ]
