@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "CIENTISTA DE DADOS SR",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI4ODIzMjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T13:44:09.834Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-11-19T13:45:29.759556+00:00",
-    "id": "e4bd424e9e6cdc4cb15c68f9"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Suporte Técnico de Peças",
-    "empresa": "SANY do Brasil",
-    "url": "https://sanydobrasil.gupy.io/job/eyJqb2JJZCI6MTI5MDEzMzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T13:40:31.358Z",
-    "modalidade": "Presencial",
-    "localizacao": "Campinas / São Paulo",
-    "identificada_em": "2026-11-19T13:45:25.235630+00:00",
-    "id": "d1ad2dcd2707832f02d90495"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ANALISTA DE INFRAESTRUTURA DE APLICAÇÕES I",
     "empresa": "Energisa TECH",
     "url": "https://energisatech.gupy.io/job/eyJqb2JJZCI6MTI5MjA0MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8149,5 +8127,16 @@
     "localizacao": "Fortaleza / Ceará",
     "identificada_em": "2026-12-03T13:30:29.159093+00:00",
     "id": "feba4cc4f8baf48aae07fd8a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de obras | São José do Rio Preto",
+    "empresa": "BRN Construtora",
+    "url": "https://brnpar.gupy.io/job/eyJqb2JJZCI6MTI5Nzk5ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T13:40:56.251Z",
+    "modalidade": "Presencial",
+    "localizacao": "São José do Rio Preto / São Paulo",
+    "identificada_em": "2026-12-03T13:45:22.782217+00:00",
+    "id": "b1afe2a72e96b8dbef0d0c5e"
   }
 ]
