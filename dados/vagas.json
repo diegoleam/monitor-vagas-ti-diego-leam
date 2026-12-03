@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estágio Adminstrativo Financeiro",
-    "empresa": "Estágio na Trombini",
-    "url": "https://trombini-estagio.gupy.io/job/eyJqb2JJZCI6MTI5MTk1NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T11:23:11.103Z",
-    "modalidade": "Presencial",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-11-19T11:30:34.641698+00:00",
-    "id": "56018d9bbd1d5c06b8b54d25"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "[Mutirão] Técnico de Suporte N1",
     "empresa": "Valenet Carreiras",
     "url": "https://valenetcarreiras.gupy.io/job/eyJqb2JJZCI6MTI5MTk2NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8083,5 +8072,16 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-03T11:15:32.968963+00:00",
     "id": "4f4e9f40a7b57f18992b1fe9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Aprendiz - Atendimento",
+    "empresa": "BP - A Beneficência Portuguesa de São Paulo",
+    "url": "https://vemserbp.gupy.io/job/eyJqb2JJZCI6MTI4NTQyMzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T11:26:00.170Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-03T11:30:26.296352+00:00",
+    "id": "daf5417a71247caeb5a281e1"
   }
 ]
