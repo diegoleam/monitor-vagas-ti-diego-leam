@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "AI Developer Sênior - REMOTO",
-    "empresa": "#sejaveriter",
-    "url": "https://verity.gupy.io/job/eyJqb2JJZCI6MTI5MjM2MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T19:40:10.398Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-19T19:45:26.194167+00:00",
-    "id": "f6b8a0e481891335d7ae0683"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente de Help Desk",
-    "empresa": "GrupoVillela | Gestão de Carreiras",
-    "url": "https://villelabrasilbank.gupy.io/job/eyJqb2JJZCI6MTI5MjM2NTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T19:39:34.708Z",
-    "modalidade": "Presencial",
-    "localizacao": "Porto Alegre / Rio Grande do Sul",
-    "identificada_em": "2026-11-19T19:45:27.384709+00:00",
-    "id": "434c8b8910b2b7175b64e8d4"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Senior Back end Developer | Integrations",
     "empresa": "Dentsu World Services Brazil",
     "url": "https://dwsbrazil.gupy.io/job/eyJqb2JJZCI6MTI5MjM2NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8292,5 +8270,38 @@
     "localizacao": "Serra / Espírito Santo",
     "identificada_em": "2026-12-03T19:30:33.535131+00:00",
     "id": "8eb64c51c807405bf4ea6b54"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "22535-Analista de Infraestrutura",
+    "empresa": "Hitss Brasil",
+    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NDgyNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T19:43:30.759Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-03T19:45:43.461055+00:00",
+    "id": "e45cafb92dc3491e53260b37"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "OPERADOR TÉCNICO JR",
+    "empresa": "Globalweb",
+    "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI4OTA1MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T19:41:34.109Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-03T19:45:33.602784+00:00",
+    "id": "fa53fc3623b7ed2df0748229"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor(a) de Mercado- Teresina/PI",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5NzM3NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T19:33:50.437Z",
+    "modalidade": "Presencial",
+    "localizacao": "Teresina / Piauí",
+    "identificada_em": "2026-12-03T19:45:41.024385+00:00",
+    "id": "790fcebdf1ea09adf63f5797"
   }
 ]
