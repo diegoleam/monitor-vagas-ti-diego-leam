@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estágio Financeiro",
-    "empresa": "MCassab Institucional",
-    "url": "https://mcassab.gupy.io/job/eyJqb2JJZCI6MTI5MjEwNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T17:47:05.657Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-19T18:00:39.619663+00:00",
-    "id": "c11d04986f9d72105d2b25c5"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio em Redes Sociais - Itajaí",
     "empresa": "GRUPO ND",
     "url": "https://talentosnd.gupy.io/job/eyJqb2JJZCI6MTI5MjI2OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8182,5 +8171,38 @@
     "localizacao": "Brasília / Distrito Federal",
     "identificada_em": "2026-12-03T17:45:21.905530+00:00",
     "id": "9abb6abe14614e7727fe5dae"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Data Engineer",
+    "empresa": "ioasys",
+    "url": "https://ioasys.gupy.io/job/eyJqb2JJZCI6MTI5ODIzNDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T18:00:00.507Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Santa Rita / Paraíba",
+    "identificada_em": "2026-12-03T18:00:32.756315+00:00",
+    "id": "867d6f1ac0c2010d4501aa98"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Expedição",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5ODEyMTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T17:57:03.472Z",
+    "modalidade": "Presencial",
+    "localizacao": "Manaus / Amazonas",
+    "identificada_em": "2026-12-03T18:00:32.956835+00:00",
+    "id": "fcb8361163be73aec73b6ded"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Produção",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5NzQwNjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T17:53:47.129Z",
+    "modalidade": "Presencial",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-03T18:00:36.019107+00:00",
+    "id": "87729b218a521dcb0bc1a1f7"
   }
 ]
