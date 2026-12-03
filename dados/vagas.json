@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estagiário Administrativo",
-    "empresa": "Oncovit Distribuidora De Medicamentos",
-    "url": "https://oncovit.gupy.io/job/eyJqb2JJZCI6MTI5MjM0NTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T19:09:38.417Z",
-    "modalidade": "Presencial",
-    "localizacao": "Vitória / Espírito Santo",
-    "identificada_em": "2026-11-19T19:15:27.633524+00:00",
-    "id": "3a795f3cd96dc2a0316ad4fd"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE NOC I - F2",
-    "empresa": "We Service",
-    "url": "https://vagasweservice.gupy.io/job/eyJqb2JJZCI6MTI5MDExODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T19:09:27.297Z",
-    "modalidade": "Presencial",
-    "localizacao": "Barueri / São Paulo",
-    "identificada_em": "2026-11-19T19:15:27.634203+00:00",
-    "id": "00843de8e3ff1437891f4014"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "TÉCNICO DE SUPORTE JÚNIOR",
     "empresa": "Quality Digital",
     "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI4ODkyODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8314,5 +8292,27 @@
     "localizacao": "Cotia / São Paulo",
     "identificada_em": "2026-12-03T19:00:42.341501+00:00",
     "id": "a4bec359e8e4198c5e22ed7d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Infraestrutura Jr",
+    "empresa": "Trust Group",
+    "url": "https://grupotrust.gupy.io/job/eyJqb2JJZCI6MTI5ODI3MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T19:14:56.026Z",
+    "modalidade": "Presencial",
+    "localizacao": "Itajaí / Santa Catarina",
+    "identificada_em": "2026-12-03T19:15:38.467472+00:00",
+    "id": "a5ccf850529324580ae197ad"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Informática N1 - São Jose do Rio Preto",
+    "empresa": "Vagas Estratégicas",
+    "url": "https://hunting.gupy.io/job/eyJqb2JJZCI6MTI5ODMwNDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T19:02:23.855Z",
+    "modalidade": "Presencial",
+    "localizacao": "São José do Rio Preto / São Paulo",
+    "identificada_em": "2026-12-03T19:15:34.278193+00:00",
+    "id": "a5b27d42aaa7950237fc4cb9"
   }
 ]
