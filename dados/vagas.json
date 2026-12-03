@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Especialista em Suporte Técnico (Libras) - Unidade Nova São Paulo II (Zona Sul de São Paulo)",
-    "empresa": "Atento Acredita do Primeiro Passo",
-    "url": "https://atentoacredita.gupy.io/job/eyJqb2JJZCI6MTI5MjQ4NDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T22:39:18.711Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-19T22:45:25.916627+00:00",
-    "id": "4d6698b56d54185124d284f2"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Especialista Relacionamento Cliente I (SAC e Suporte Técnico - Máquina de Cartão) - Unidade Cabula",
     "empresa": "Atento Acredita do Primeiro Passo",
     "url": "https://atentoacredita.gupy.io/job/eyJqb2JJZCI6MTI5MjQ4NzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8303,5 +8292,16 @@
     "localizacao": "Belo Horizonte / Minas Gerais",
     "identificada_em": "2026-12-03T22:00:49.490798+00:00",
     "id": "9be8254fa9fee0b5c67efd19"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor Fullstack SR (PHP e React)",
+    "empresa": "Join | Creative Tech",
+    "url": "https://jointecnologia.gupy.io/job/eyJqb2JJZCI6MTI5ODQ4MjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T22:40:01.428Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-03T22:45:30.578895+00:00",
+    "id": "6a4b2e22a8dec99f11572149"
   }
 ]
