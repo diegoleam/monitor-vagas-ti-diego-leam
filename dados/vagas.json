@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "PROGRAMADOR DE CARGAS - ARAQUARI",
-    "empresa": "Transportes Della Volpe",
-    "url": "https://dellavolpe.gupy.io/job/eyJqb2JJZCI6MTI5MTUwNzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T12:59:12.767Z",
-    "modalidade": "Presencial",
-    "localizacao": "Araquari / Santa Catarina",
-    "identificada_em": "2026-11-19T13:00:34.481433+00:00",
-    "id": "c630d43a64fb1f0249232b66"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Especialista II - Site Reliability Engineering (SRE) | Command Center",
     "empresa": "Itaú Unibanco",
     "url": "https://vemproitau.gupy.io/job/eyJqb2JJZCI6MTE1MjIyMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8149,5 +8138,38 @@
     "localizacao": "Brasília / Distrito Federal",
     "identificada_em": "2026-12-03T12:45:37.769071+00:00",
     "id": "4e798baaa82306006e64b6c2"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio em Desenvolvimento Android",
+    "empresa": "SiDi",
+    "url": "https://sidi.gupy.io/job/eyJqb2JJZCI6MTI5NzkyNjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T12:57:42.031Z",
+    "modalidade": "Presencial",
+    "localizacao": "Campinas / São Paulo",
+    "identificada_em": "2026-12-03T13:00:54.300214+00:00",
+    "id": "d98cbf4b11eedaa6056332aa"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Processos e Soluções Educacionais",
+    "empresa": "Universidade Católica de Brasília",
+    "url": "https://ucb.gupy.io/job/eyJqb2JJZCI6MTI4NzQ5MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T12:54:34.538Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-03T13:00:46.630139+00:00",
+    "id": "1d6efee67dedcb8bb063acf1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Gerente de TI",
+    "empresa": "Confidencial",
+    "url": "https://cf.gupy.io/job/eyJqb2JJZCI6MTI5Nzk0OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T12:53:17.333Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-03T13:00:46.706089+00:00",
+    "id": "b94ecdc1e0db087e47ec824c"
   }
 ]
