@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Técnico de Suporte de Informática (Belém)",
-    "empresa": "Ibyte | Get",
-    "url": "https://ibyte.gupy.io/job/eyJqb2JJZCI6MTI5MDA1NDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T14:43:44.080Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belém / Pará",
-    "identificada_em": "2026-11-19T14:45:36.369301+00:00",
-    "id": "86e4af72ef97f83a451bf6dd"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TÉCNICO DE SUPORTE PL",
-    "empresa": "Engemon IT",
-    "url": "https://engemonit.gupy.io/job/eyJqb2JJZCI6MTI5MjExNzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T14:32:40.084Z",
-    "modalidade": "Presencial",
-    "localizacao": "Barueri / São Paulo",
-    "identificada_em": "2026-11-19T14:45:36.369743+00:00",
-    "id": "4e671a94e82b6e3d58657e99"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Engenharia de Software Backend Sr (GO) - PJ Vender meus Produtos e Serviços (REDE)",
     "empresa": "Itaú Unibanco",
     "url": "https://vemproitau.gupy.io/job/eyJqb2JJZCI6MTI4OTE3OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8083,5 +8061,49 @@
     "localizacao": "Barueri / São Paulo",
     "identificada_em": "2026-12-03T14:30:36.380938+00:00",
     "id": "c9e65021aa868c0b8921c4b7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Dados Sênior - RevOps | Remoto",
+    "empresa": "Aurum",
+    "url": "https://aurum.gupy.io/job/eyJqb2JJZCI6MTI5ODA0NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T14:42:28.170Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-03T14:45:41.973361+00:00",
+    "id": "f5220a8fbc9e9421d811c501"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Programador de Manutenção Pl",
+    "empresa": "Complexos Industriais - Fábricas",
+    "url": "https://cacaushow-industria.gupy.io/job/eyJqb2JJZCI6MTI5ODA2NjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T14:43:00.719Z",
+    "modalidade": "Presencial",
+    "localizacao": "Itapevi / São Paulo",
+    "identificada_em": "2026-12-03T14:45:43.124635+00:00",
+    "id": "07efbc536c45089ce404edd3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Sênior - AI Software Developer",
+    "empresa": "Rede Américas Corporativo",
+    "url": "https://saudeamericascorp.gupy.io/job/eyJqb2JJZCI6MTI0OTg3OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T14:40:17.979Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-03T14:45:28.207488+00:00",
+    "id": "7f5a6f40a2c4e4248a377efe"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de TI",
+    "empresa": "Empresa Confidencial",
+    "url": "https://vagas-reservadas.gupy.io/job/eyJqb2JJZCI6MTI5ODA1MjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T14:39:04.762Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-03T14:45:28.308884+00:00",
+    "id": "39ac72d08ff8d5e8799bde20"
   }
 ]
