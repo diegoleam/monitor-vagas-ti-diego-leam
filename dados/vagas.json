@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura Júnior",
-    "empresa": "Grupo Friopeças",
-    "url": "https://fpcarreiras.gupy.io/job/eyJqb2JJZCI6MTI5MjM5MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T20:03:17.248Z",
-    "modalidade": "Presencial",
-    "localizacao": "Extrema / Minas Gerais",
-    "identificada_em": "2026-11-19T20:15:30.728561+00:00",
-    "id": "1c37503febd9c27ec7f5dd63"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de BI",
     "empresa": "DRUID CREATIVE",
     "url": "https://druid.gupy.io/job/eyJqb2JJZCI6MTI5MjI4NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8325,5 +8314,27 @@
     "localizacao": "Porto Alegre / Rio Grande do Sul",
     "identificada_em": "2026-12-03T20:00:35.873953+00:00",
     "id": "17777ee00413ed0ed2f5c1ac"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Engenheiro de Software Sr. (Android)",
+    "empresa": "PagBank",
+    "url": "https://pagseguro.gupy.io/job/eyJqb2JJZCI6MTI4NDQ1OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T20:14:09.288Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-03T20:15:33.128231+00:00",
+    "id": "b7319da1e2cf9cbe4c161929"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Programador de CAM (PowerMill)",
+    "empresa": "Thomriss Soluções em Embalagens",
+    "url": "https://thomriss.gupy.io/job/eyJqb2JJZCI6MTI5ODM1OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T20:04:05.442Z",
+    "modalidade": "Presencial",
+    "localizacao": "Lençóis Paulista / São Paulo",
+    "identificada_em": "2026-12-03T20:15:49.455400+00:00",
+    "id": "10cc448723de5aee94cb9015"
   }
 ]
