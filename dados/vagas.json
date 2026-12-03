@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Programador de Manutenção - Seara",
-    "empresa": "JBS",
-    "url": "https://grupojbs.gupy.io/job/eyJqb2JJZCI6MTI5MTk1MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T11:01:43.019Z",
-    "modalidade": "Presencial",
-    "localizacao": "Osasco / São Paulo",
-    "identificada_em": "2026-11-19T11:15:31.001891+00:00",
-    "id": "3017b72838134d15634981c4"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio Adminstrativo Financeiro",
     "empresa": "Estágio na Trombini",
     "url": "https://trombini-estagio.gupy.io/job/eyJqb2JJZCI6MTI5MTk1NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8083,5 +8072,16 @@
     "localizacao": "Não informada",
     "identificada_em": "2026-12-03T11:00:55.952068+00:00",
     "id": "fd4d9554d022c06353deb4a7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "|LOJAS RENNER| Auxiliar de Expedição - SH PENHA",
+    "empresa": "Lojas Renner S.A.",
+    "url": "https://renner.gupy.io/job/eyJqb2JJZCI6MTEwODk0ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T11:03:02.510Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-03T11:15:32.968963+00:00",
+    "id": "4f4e9f40a7b57f18992b1fe9"
   }
 ]
