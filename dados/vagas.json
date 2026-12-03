@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Assistente Suporte TI - Power BI",
-    "empresa": "Vivo Vita",
-    "url": "https://vivovita.gupy.io/job/eyJqb2JJZCI6MTI5MjI1NjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T17:41:27.280Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-19T17:45:30.206142+00:00",
-    "id": "c79d9de09e59a0875b3091c4"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Programador Produção Pleno - Ferramentaria",
-    "empresa": "CISER",
-    "url": "https://ciser.gupy.io/job/eyJqb2JJZCI6MTI5MjIzNTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T17:40:11.376Z",
-    "modalidade": "Presencial",
-    "localizacao": "Araquari / Santa Catarina",
-    "identificada_em": "2026-11-19T17:45:28.946164+00:00",
-    "id": "7f5eeb7bc8a81c628a4e1543"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio Financeiro",
     "empresa": "MCassab Institucional",
     "url": "https://mcassab.gupy.io/job/eyJqb2JJZCI6MTI5MjEwNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8193,5 +8171,16 @@
     "localizacao": "Alagoinhas / Bahia",
     "identificada_em": "2026-12-03T17:30:29.824997+00:00",
     "id": "283ce7e5489f179dd9004cb5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "OPERADOR TÉCNICO SR",
+    "empresa": "Globalweb",
+    "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI5MTY3MDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T17:43:54.119Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-03T17:45:21.905530+00:00",
+    "id": "9abb6abe14614e7727fe5dae"
   }
 ]
