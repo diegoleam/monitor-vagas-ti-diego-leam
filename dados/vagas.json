@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "TÉCNICO DE SUPORTE JÚNIOR",
-    "empresa": "Quality Digital",
-    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI4ODkyODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T19:23:36.835Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-11-19T19:30:32.380507+00:00",
-    "id": "6fdc306b736ed83b00c32fdc"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Suporte - Guarulhos",
-    "empresa": "GRUPO MOAS",
-    "url": "https://grupomoas.gupy.io/job/eyJqb2JJZCI6MTI5MjM2MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T19:29:17.906Z",
-    "modalidade": "Presencial",
-    "localizacao": "Guarulhos / São Paulo",
-    "identificada_em": "2026-11-19T19:30:32.363296+00:00",
-    "id": "e0e07242f54e7b2cb264047d"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Suporte Pleno - Telecom",
-    "empresa": "Mamtech Tecnologia",
-    "url": "https://mamtech.gupy.io/job/eyJqb2JJZCI6MTI5MjM1MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T19:17:56.535Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-11-19T19:30:32.388609+00:00",
-    "id": "3f23dbb662f3d902e03301bf"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "AI Developer Sênior - REMOTO",
     "empresa": "#sejaveriter",
     "url": "https://verity.gupy.io/job/eyJqb2JJZCI6MTI5MjM2MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8314,5 +8281,16 @@
     "localizacao": "São José do Rio Preto / São Paulo",
     "identificada_em": "2026-12-03T19:15:34.278193+00:00",
     "id": "a5b27d42aaa7950237fc4cb9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "FINDES - Técnico Suporte de TI - Grande Vitória",
+    "empresa": "FINDES",
+    "url": "https://findes.gupy.io/job/eyJqb2JJZCI6MTI5NDcwNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T19:29:20.475Z",
+    "modalidade": "Presencial",
+    "localizacao": "Serra / Espírito Santo",
+    "identificada_em": "2026-12-03T19:30:33.535131+00:00",
+    "id": "8eb64c51c807405bf4ea6b54"
   }
 ]
