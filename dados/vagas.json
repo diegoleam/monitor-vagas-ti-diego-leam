@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Engenharia de Software Backend Sr (GO) - PJ Vender meus Produtos e Serviços (REDE)",
-    "empresa": "Itaú Unibanco",
-    "url": "https://vemproitau.gupy.io/job/eyJqb2JJZCI6MTI4OTE3OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T14:55:59.052Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-19T15:00:40.262815+00:00",
-    "id": "9caca4b621e94bf227cb6f89"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ANALISTA DE SISTEMAS - CAMPOS DOS GOYTACAZES",
     "empresa": "Barcelos",
     "url": "https://barcelos.gupy.io/job/eyJqb2JJZCI6MTI5MDc2MTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8105,5 +8094,38 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-03T14:45:28.308884+00:00",
     "id": "39ac72d08ff8d5e8799bde20"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Engenheiro de Dados Sênior",
+    "empresa": "Mycon",
+    "url": "https://mycon.gupy.io/job/eyJqb2JJZCI6MTI5Nzk2NDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T14:46:32.415Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-03T15:00:50.135347+00:00",
+    "id": "febed2f03a528b1892497285"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "FRONTEND TECH LEAD",
+    "empresa": "SourceHub",
+    "url": "https://sourcehub.gupy.io/job/eyJqb2JJZCI6MTI5ODA4MTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T14:57:21.188Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Curitiba / Paraná",
+    "identificada_em": "2026-12-03T15:00:35.202363+00:00",
+    "id": "f36feda3ae7f1adba43a2dbb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário(a) de TI – Projetos e Inovação",
+    "empresa": "Votorantim Cimentos - Jovens Talentos",
+    "url": "https://votorantimcimentostalentos.gupy.io/job/eyJqb2JJZCI6MTI5Nzk5MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T14:54:22.077Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-03T15:00:35.447267+00:00",
+    "id": "90eceddd960954bc1005350b"
   }
 ]
