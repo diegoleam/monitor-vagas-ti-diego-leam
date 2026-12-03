@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estagiário(a) (Digital) – RPC Curitiba",
-    "empresa": "GRPCOM",
-    "url": "https://grpcom.gupy.io/job/eyJqb2JJZCI6MTI5MjQxMzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T20:47:04.678Z",
-    "modalidade": "Presencial",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-11-19T21:00:31.956363+00:00",
-    "id": "ba38de934d93020a9a4193be"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Líder Técnico con orientación a Arquitecto de Infraestructura + Cloud",
     "empresa": "Stefanini Latam",
     "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5MTc0NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8336,5 +8325,27 @@
     "localizacao": "Não informada",
     "identificada_em": "2026-12-03T20:45:44.155972+00:00",
     "id": "6cef1dc3e36026937097c882"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Tecnologia - Analista de Qualidade - QA",
+    "empresa": "Finx",
+    "url": "https://finx.gupy.io/job/eyJqb2JJZCI6MTI5ODQyOTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T20:59:21.083Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-03T21:00:33.098177+00:00",
+    "id": "cf3baf459a47eeadcb56db24"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Infraestrutura- Barra Funda/SP",
+    "empresa": "Winner RH",
+    "url": "https://winnerrh.gupy.io/job/eyJqb2JJZCI6MTI5ODQyMjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T20:47:46.927Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-03T21:00:45.915329+00:00",
+    "id": "1112b39025e94cd4a00ae635"
   }
 ]
