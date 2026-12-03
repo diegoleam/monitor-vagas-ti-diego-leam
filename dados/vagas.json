@@ -23,17 +23,6 @@
   },
   {
     "portal": "Gupy",
-    "titulo": "Pessoa Desenvolvedora Mobile React Native Especialista I (App do Consumidor) - Diretoria de E-comm & Marketplace",
-    "empresa": "Grupo Boticário",
-    "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTI4ODI4OTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T18:26:05.048Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-19T19:00:35.592303+00:00",
-    "id": "612409eb3ba0246eae7721f0"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Dados (Pós-vendas)",
     "empresa": "Midea Carrier",
     "url": "https://mideacarrier.gupy.io/job/eyJqb2JJZCI6MTI5MjMyMjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8237,5 +8226,60 @@
     "localizacao": "Catalão / Goiás",
     "identificada_em": "2026-12-03T18:15:28.047965+00:00",
     "id": "29743084d2f015865b9f3f5e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Infraestrutura PL | IDOR",
+    "empresa": "Instituto D'Or de Pesquisa e Ensino",
+    "url": "https://idor.gupy.io/job/eyJqb2JJZCI6MTI5ODI2OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T18:28:15.097Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-03T18:30:42.087372+00:00",
+    "id": "8b80e4f8e4191ce8187d4426"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) de Produção II",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5NzQwMzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T18:27:39.522Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Luís / Maranhão",
+    "identificada_em": "2026-12-03T18:30:28.806788+00:00",
+    "id": "cb104e0dcc06cb11c0b8b56c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio produção LA",
+    "empresa": "Ajinomoto do Brasil",
+    "url": "https://ajinomotoabr.gupy.io/job/eyJqb2JJZCI6MTI4NzU0OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T18:26:56.421Z",
+    "modalidade": "Presencial",
+    "localizacao": "Limeira / São Paulo",
+    "identificada_em": "2026-12-03T18:30:40.576495+00:00",
+    "id": "f056c52c7555e4bd1547f047"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) de Asseguração da Qualidade I",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5NzM5NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T18:25:20.829Z",
+    "modalidade": "Presencial",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-03T18:30:32.197615+00:00",
+    "id": "8d4c1fd77485fb28a0c50060"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor SR | IDOR",
+    "empresa": "Instituto D'Or de Pesquisa e Ensino",
+    "url": "https://idor.gupy.io/job/eyJqb2JJZCI6MTI5ODIyNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T18:22:01.937Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-03T18:30:39.347054+00:00",
+    "id": "7b9d2b2252a2310e5da86e45"
   }
 ]
