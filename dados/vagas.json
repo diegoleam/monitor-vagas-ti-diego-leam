@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estágio em Redes Sociais - Itajaí",
-    "empresa": "GRUPO ND",
-    "url": "https://talentosnd.gupy.io/job/eyJqb2JJZCI6MTI5MjI2OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T18:06:27.712Z",
-    "modalidade": "Presencial",
-    "localizacao": "Itajaí / Santa Catarina",
-    "identificada_em": "2026-11-19T18:15:35.604919+00:00",
-    "id": "a4a79b956ced36b9df6048be"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Suporte Técnico Sr - Field e Service Desk",
-    "empresa": "MedSênior",
-    "url": "https://medsenior.gupy.io/job/eyJqb2JJZCI6MTI5MjI3OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T18:05:53.520Z",
-    "modalidade": "Presencial",
-    "localizacao": "Brasília / Distrito Federal",
-    "identificada_em": "2026-11-19T18:15:29.415642+00:00",
-    "id": "80074aef229417dd5581aa50"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "CIENTISTA DE DADOS SR",
     "empresa": "Stefanini Group",
     "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5MjMxMTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8204,5 +8182,60 @@
     "localizacao": "Não informada",
     "identificada_em": "2026-12-03T18:00:36.019107+00:00",
     "id": "87729b218a521dcb0bc1a1f7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Líder Técnico - Java",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5ODI1NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T18:14:27.510Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Barueri / São Paulo",
+    "identificada_em": "2026-12-03T18:15:23.790639+00:00",
+    "id": "9766fa56eff7cb4d4a852f2b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor Python / Analista de dados",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5ODIyMzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T18:12:27.972Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-03T18:15:38.728132+00:00",
+    "id": "c2f2b3162da76c84fbe88825"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente De Infraestrutura De Redes (Field) Santa Maria e Região RS 💙🚀",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTI5ODIxOTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T18:10:13.794Z",
+    "modalidade": "Presencial",
+    "localizacao": "Santa Maria / Rio Grande do Sul",
+    "identificada_em": "2026-12-03T18:15:37.345723+00:00",
+    "id": "b017338d5df889dc9139309c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Tecnico De Infraestrutura De Redes (Field) Santa Maria e Região RS   💙🚀",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTI5ODIxNTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T18:05:50.681Z",
+    "modalidade": "Presencial",
+    "localizacao": "Santa Maria / Rio Grande do Sul",
+    "identificada_em": "2026-12-03T18:15:37.346136+00:00",
+    "id": "d5252755a25b3700c010f763"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Instrutor(a) de Informática - Instrutor(a) de Educação Profissional III - Desenvolvimento de Sistemas (SEDUC)",
+    "empresa": "SENAI - GO",
+    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTI5NzQ3OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T18:02:52.057Z",
+    "modalidade": "Presencial",
+    "localizacao": "Catalão / Goiás",
+    "identificada_em": "2026-12-03T18:15:28.047965+00:00",
+    "id": "29743084d2f015865b9f3f5e"
   }
 ]
