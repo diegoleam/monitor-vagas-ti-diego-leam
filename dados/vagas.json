@@ -1,61 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Assistente Suporte TI - Pessoa com Deficiência",
-    "empresa": "Vivo Vita",
-    "url": "https://vivovita.gupy.io/job/eyJqb2JJZCI6MTI5MjIyMTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T16:56:20.901Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-19T17:00:36.484321+00:00",
-    "id": "4f5008dd358fd27f9cd6ea2b"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estágio Nível Superior - Atração e Seleção",
-    "empresa": "Santa Casa BH",
-    "url": "https://santacasabh.gupy.io/job/eyJqb2JJZCI6MTI5MTMwNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T16:55:39.089Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-11-19T17:00:39.526273+00:00",
-    "id": "14e6c88cf47619b13c8c8aac"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Pasantía en Administración de Recursos Humanos (HR INTERN) en Ciudad de Panamá",
-    "empresa": "Constellation Oil Services",
-    "url": "https://theconstellation.gupy.io/job/eyJqb2JJZCI6MTI5MjIxNDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T16:52:02.020Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Ciudad de Panamá",
-    "identificada_em": "2026-11-19T17:00:35.269019+00:00",
-    "id": "3505593f3d15a6eabf1c194f"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ASSISTENTE TECNICO DE TI",
-    "empresa": "M. Dias Branco",
-    "url": "https://mdiasbranco.gupy.io/job/eyJqb2JJZCI6MTI3OTQxNzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T16:54:01.598Z",
-    "modalidade": "Presencial",
-    "localizacao": "Bento Gonçalves / Rio Grande do Sul",
-    "identificada_em": "2026-11-19T17:00:35.245349+00:00",
-    "id": "c3e48f39ded32ee9101240ff"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Desenvolvedor de IA",
-    "empresa": "Página de carreira confidencial",
-    "url": "https://paginaconfidencialoficial.gupy.io/job/eyJqb2JJZCI6MTI5MjIyMDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T16:51:54.225Z",
-    "modalidade": "Presencial",
-    "localizacao": "Cabreúva / São Paulo",
-    "identificada_em": "2026-11-19T17:00:37.904673+00:00",
-    "id": "617e0edf39d7e503caae1413"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor(a) Full-Stack com IA",
     "empresa": "Sucalog",
     "url": "https://sucalog.gupy.io/job/eyJqb2JJZCI6MTI5MjIxNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8138,5 +8083,49 @@
     "localizacao": "Campinas / São Paulo",
     "identificada_em": "2026-12-03T16:45:34.557533+00:00",
     "id": "6ea8b88da1727576e10705d1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Desenvolvedora Fullstack Java/React Especialista I - Tech Demanda, Operações e Finanças",
+    "empresa": "Grupo Boticário",
+    "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTI5NjA2MTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T16:57:15.900Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-03T17:00:46.485719+00:00",
+    "id": "117565c3506a7227d58d2b5a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente Operacional II - Foco em Transportes",
+    "empresa": "Cargolift",
+    "url": "https://cargolift.gupy.io/job/eyJqb2JJZCI6MTI5ODE2NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T17:00:32.017Z",
+    "modalidade": "Presencial",
+    "localizacao": "Vinhedo / São Paulo",
+    "identificada_em": "2026-12-03T17:00:35.425511+00:00",
+    "id": "0b2b4903496bc5bf54010b62"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Nossa Origem - Estágio Nível Superior 2027",
+    "empresa": "origem.programaestágio",
+    "url": "https://programaestagioorigem.gupy.io/job/eyJqb2JJZCI6MTI5Nzg2OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T16:57:30.178Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-03T17:00:47.741635+00:00",
+    "id": "35822a6af3afe6ccd8fe3673"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE SUPORTE - CEMED - DIADEMA",
+    "empresa": "SPDM/PAIS DIADEMA",
+    "url": "https://spdmpaisdiadema.gupy.io/job/eyJqb2JJZCI6MTI5ODE1OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T16:48:37.085Z",
+    "modalidade": "Presencial",
+    "localizacao": "Diadema / São Paulo",
+    "identificada_em": "2026-12-03T17:00:41.651274+00:00",
+    "id": "1924c4ae860577003e6e7e94"
   }
 ]
