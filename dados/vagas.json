@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Senior Back end Developer | Integrations",
-    "empresa": "Dentsu World Services Brazil",
-    "url": "https://dwsbrazil.gupy.io/job/eyJqb2JJZCI6MTI5MjM2NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T19:56:16.263Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-19T20:00:35.640212+00:00",
-    "id": "22352ab8599fcc9f55b0a5cb"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE SISTEMAS JR - MATRIZ - SÃO PAULO/SP",
-    "empresa": "Roldão Atacadista",
-    "url": "https://roldao.gupy.io/job/eyJqb2JJZCI6MTI5MjM3ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T19:59:09.689Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-19T20:00:34.076796+00:00",
-    "id": "ec0aeffebb031ec6c7aff13a"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA SUPORTE TÉCNICO TI SR",
-    "empresa": "Orizon Valorização de Resíduos",
-    "url": "https://orizon.gupy.io/job/eyJqb2JJZCI6MTI4NTM5MjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T19:59:05.984Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-19T20:00:38.130040+00:00",
-    "id": "03213daae25f7952bb2d997e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TECNICO SUPORTE I (Patos de Minas MG)",
-    "empresa": "ADMINISTRADOR DE REDES",
-    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5MjM3NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T19:50:19.677Z",
-    "modalidade": "Presencial",
-    "localizacao": "Patos de Minas / Minas Gerais",
-    "identificada_em": "2026-11-19T20:00:38.136927+00:00",
-    "id": "7865ec66fc716b66ba1388e5"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Infraestrutura Júnior",
     "empresa": "Grupo Friopeças",
     "url": "https://fpcarreiras.gupy.io/job/eyJqb2JJZCI6MTI5MjM5MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8303,5 +8259,71 @@
     "localizacao": "Teresina / Piauí",
     "identificada_em": "2026-12-03T19:45:41.024385+00:00",
     "id": "790fcebdf1ea09adf63f5797"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Engenheiro de Dados, Analytics e Automação (100% HOME OFFICE)",
+    "empresa": "NÚCLEO ENGENHARIA CONSULTIVA S.A.",
+    "url": "https://nucleoengenharia.gupy.io/job/eyJqb2JJZCI6MTI5ODM2NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T19:55:10.697Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-03T20:00:45.205328+00:00",
+    "id": "ceb133d88a76ff9a7e50dbfe"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Dados Sr - Collection",
+    "empresa": "Omni&co",
+    "url": "https://vemseromni.gupy.io/job/eyJqb2JJZCI6MTI5ODM1MTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T19:53:54.267Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-03T20:00:45.210135+00:00",
+    "id": "d00ad28c36eb001fd0e1090c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Banco de Dados (DBA) Sr.",
+    "empresa": "Suhai Seguradora",
+    "url": "https://suhaiseguradora.gupy.io/job/eyJqb2JJZCI6MTI4MDQ0MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T19:50:32.945Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-03T20:00:45.210812+00:00",
+    "id": "964bb92dbc755d841b7a20a8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de TI Sr (Redes/Segurança)",
+    "empresa": "JBS",
+    "url": "https://grupojbs.gupy.io/job/eyJqb2JJZCI6MTI4NDE1NzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T19:55:16.112Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-03T20:00:43.961363+00:00",
+    "id": "3d2268164de9abf5bfb5f79c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Suporte interno (Solução Varejo e Food)",
+    "empresa": "Alterdata Software",
+    "url": "https://alterdata.gupy.io/job/eyJqb2JJZCI6MTI5Nzg5MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T19:55:05.373Z",
+    "modalidade": "Presencial",
+    "localizacao": "Teresópolis / Rio de Janeiro",
+    "identificada_em": "2026-12-03T20:00:35.827448+00:00",
+    "id": "6b294b55238aeb4aab3eca71"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte ao Negócio PL",
+    "empresa": "Agrofel",
+    "url": "https://agrofel.gupy.io/job/eyJqb2JJZCI6MTI5NzQ2NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T19:49:59.191Z",
+    "modalidade": "Presencial",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-12-03T20:00:35.873953+00:00",
+    "id": "17777ee00413ed0ed2f5c1ac"
   }
 ]
