@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Especialista II - Site Reliability Engineering (SRE) | Command Center",
-    "empresa": "Itaú Unibanco",
-    "url": "https://vemproitau.gupy.io/job/eyJqb2JJZCI6MTE1MjIyMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T13:08:35.149Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-19T13:15:25.650101+00:00",
-    "id": "d186831316339819700dc1b6"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Tech Lead de Engenharia de Dados e Plataforma de Agentes (AWS)",
     "empresa": "Leega Consultoria",
     "url": "https://leega.gupy.io/job/eyJqb2JJZCI6MTI5MTU4OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8171,5 +8160,16 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-03T13:00:46.706089+00:00",
     "id": "b94ecdc1e0db087e47ec824c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Infraestrutura PL",
+    "empresa": "Grupo SysMap",
+    "url": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI5NzUxMzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T13:04:58.692Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-03T13:15:33.973098+00:00",
+    "id": "2938f5be8748f1b3b0ea798b"
   }
 ]
