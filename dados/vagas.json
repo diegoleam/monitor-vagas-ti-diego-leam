@@ -1,61 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Suporte I - Unidade Vila Mariana/SP",
-    "empresa": "Rede Batista de Educação",
-    "url": "https://redebatistadeeducacao.gupy.io/job/eyJqb2JJZCI6MTI5MjE5ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T16:12:26.198Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-19T16:15:27.380143+00:00",
-    "id": "ecb60c3eaecd0c5d37e94656"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "On-Site Technical Support L1",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5MjE5NzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T16:06:43.115Z",
-    "modalidade": "Presencial",
-    "localizacao": "Bogotá, D.c.",
-    "identificada_em": "2026-11-19T16:15:26.161877+00:00",
-    "id": "dd21e8ffa1a8487fa5afbe3b"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "On-Site Technical Support L1",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5MjE5NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T16:05:46.416Z",
-    "modalidade": "Presencial",
-    "localizacao": "Bogotá, D.c.",
-    "identificada_em": "2026-11-19T16:15:26.169970+00:00",
-    "id": "f4947fbc7f9c455b99b38b2a"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "On-Site Technical Support L1",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5MjE5NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T16:04:28.626Z",
-    "modalidade": "Presencial",
-    "localizacao": "Bogotá, D.c.",
-    "identificada_em": "2026-11-19T16:15:26.196736+00:00",
-    "id": "0520df47feea22103963bb47"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "JARAGUÁ DO SUL E GUARAMIRIM - BANCO DE TALENTOS PROGRAMA DE ESTÁGIO 2027.1  [ENGENHARIA E TECNOLOGIA DA INFORMAÇÃO]",
-    "empresa": "WEG - Estágio",
-    "url": "https://wegestagio.gupy.io/job/eyJqb2JJZCI6MTI5MjIwMzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T16:28:37.532Z",
-    "modalidade": "Presencial",
-    "localizacao": "Jaraguá do Sul / Santa Catarina",
-    "identificada_em": "2026-11-19T16:30:33.867703+00:00",
-    "id": "e3af8eab2ae09ac607d2c437"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pasante de Tesorería | Treasury Intern en Ciudad de Panamá",
     "empresa": "Constellation Oil Services",
     "url": "https://theconstellation.gupy.io/job/eyJqb2JJZCI6MTI5MjIwODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8171,5 +8116,38 @@
     "localizacao": "Viamão / Rio Grande do Sul",
     "identificada_em": "2026-12-03T16:00:47.974535+00:00",
     "id": "930c4d13a94b431ed813c58f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "DESENVOLVEDOR PLSQL SR - RHA4775",
+    "empresa": "Spread Tecnologia",
+    "url": "https://spread.gupy.io/job/eyJqb2JJZCI6MTI5ODA4ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T16:18:33.661Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-03T16:30:38.827930+00:00",
+    "id": "156d844470921d5d78536c8d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Ciência e Tecnologia II (Mobilidade) - Instituto Hercílio Randon",
+    "empresa": "Instituto Hercílio Randon",
+    "url": "https://ihr.gupy.io/job/eyJqb2JJZCI6MTI5ODE0MTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T16:23:48.460Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Farroupilha / Rio Grande do Sul",
+    "identificada_em": "2026-12-03T16:30:30.252398+00:00",
+    "id": "93dc8016068c8d6484bb6356"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Tecnico Suporte I",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5NDAxMTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T16:17:48.706Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-03T16:30:34.681732+00:00",
+    "id": "2697fc2f791dbe8847db1be4"
   }
 ]
