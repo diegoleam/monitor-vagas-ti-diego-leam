@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "22544-Arquiteto Devops",
-    "empresa": "Hitss Brasil",
-    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI4OTI1ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T17:27:18.501Z",
-    "modalidade": "Presencial",
-    "localizacao": "Campinas / São Paulo",
-    "identificada_em": "2026-11-19T17:30:28.274922+00:00",
-    "id": "9cb802cdbedcb960d95110a1"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Desenvolvedor(a) de Mercado",
-    "empresa": "Solar Coca-Cola",
-    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5MjE1OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T17:20:25.906Z",
-    "modalidade": "Presencial",
-    "localizacao": "Porto Seguro / Bahia",
-    "identificada_em": "2026-11-19T17:30:33.585577+00:00",
-    "id": "52aeb5e436c94dd5daa06bf7"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente Suporte TI - Power BI",
     "empresa": "Vivo Vita",
     "url": "https://vivovita.gupy.io/job/eyJqb2JJZCI6MTI5MjI1NjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8171,5 +8149,49 @@
     "localizacao": "Cajamar / São Paulo",
     "identificada_em": "2026-12-03T17:15:27.619248+00:00",
     "id": "82186d9b18d650304ae03e4c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA  DESENVOLVEDOR JAVA PL",
+    "empresa": "Globalweb",
+    "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI4MjUyNDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T17:26:50.274Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-03T17:30:40.705595+00:00",
+    "id": "fa55c39de3b712f9913bb117"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "22768-Cientista de Dados",
+    "empresa": "Hitss Brasil",
+    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI3OTM5NjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T17:23:47.103Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-03T17:30:46.703496+00:00",
+    "id": "cd4548079c4776e26e9cca92"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor de Sistemas, Oracle Forms",
+    "empresa": "Certsys",
+    "url": "https://certsys.gupy.io/job/eyJqb2JJZCI6MTI5NzAyNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T17:20:12.951Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-03T17:30:40.709655+00:00",
+    "id": "637f5d204940d498555980df"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Produção | Alagoinhas/BA | Vaga Exclusiva para PCD",
+    "empresa": "Industria São Miguel",
+    "url": "https://ism.gupy.io/job/eyJqb2JJZCI6MTI5ODIwMTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T17:29:46.242Z",
+    "modalidade": "Presencial",
+    "localizacao": "Alagoinhas / Bahia",
+    "identificada_em": "2026-12-03T17:30:29.824997+00:00",
+    "id": "283ce7e5489f179dd9004cb5"
   }
 ]
