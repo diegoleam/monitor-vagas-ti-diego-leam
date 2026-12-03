@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estágio em Produtos",
-    "empresa": "QCA",
-    "url": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI5MjQ2MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T21:32:05.061Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Recife / Pernambuco",
-    "identificada_em": "2026-11-19T21:45:27.139643+00:00",
-    "id": "3ede8a37f89882f6330dfd55"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estagiário(a) de Suprimentos - Rio de Janeiro",
     "empresa": "Rio Energy",
     "url": "https://rioenergy.gupy.io/job/eyJqb2JJZCI6MTI5MjQ3NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8336,5 +8325,27 @@
     "localizacao": "Brasília / Distrito Federal",
     "identificada_em": "2026-12-03T21:30:40.801464+00:00",
     "id": "6755452091cedee099b6a074"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ASSISTENTE PATRIMONIO - HOSPITAL MUNICIPAL PEDRO II",
+    "empresa": "SPDM/PAIS RIO DE JANEIRO",
+    "url": "https://spdmpaisrj.gupy.io/job/eyJqb2JJZCI6MTI5ODQ2MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T21:42:59.612Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-03T21:45:21.716176+00:00",
+    "id": "0bcdcd5796b871a73434343b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Chile - Técnico Soporte Terreno Nivel 1",
+    "empresa": "Logicalis Chile",
+    "url": "https://vacanteslogicalischile.gupy.io/job/eyJqb2JJZCI6MTI5MjMyMTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T21:40:40.577Z",
+    "modalidade": "Presencial",
+    "localizacao": "Salamanca",
+    "identificada_em": "2026-12-03T21:45:21.834387+00:00",
+    "id": "0bc3cea1a0898e36417e834b"
   }
 ]
