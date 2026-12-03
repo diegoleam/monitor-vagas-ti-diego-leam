@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Pasante de Tesorería | Treasury Intern en Ciudad de Panamá",
-    "empresa": "Constellation Oil Services",
-    "url": "https://theconstellation.gupy.io/job/eyJqb2JJZCI6MTI5MjIwODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T16:39:43.202Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Ciudad de Panamá",
-    "identificada_em": "2026-11-19T16:45:23.370985+00:00",
-    "id": "ae5bcfaa1608f4d7403a13f7"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente Suporte TI - Pessoa com Deficiência",
     "empresa": "Vivo Vita",
     "url": "https://vivovita.gupy.io/job/eyJqb2JJZCI6MTI5MjIyMTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -64,17 +53,6 @@
     "localizacao": "Cabreúva / São Paulo",
     "identificada_em": "2026-11-19T17:00:37.904673+00:00",
     "id": "617e0edf39d7e503caae1413"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA SUPORTE JR",
-    "empresa": "ADMINISTRADOR DE REDES",
-    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5MjE1MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T16:45:05.332Z",
-    "modalidade": "Presencial",
-    "localizacao": "Betim / Minas Gerais",
-    "identificada_em": "2026-11-19T17:00:36.484680+00:00",
-    "id": "023078ceb010050a19af61f8"
   },
   {
     "portal": "Gupy",
@@ -8149,5 +8127,16 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-03T16:30:34.681732+00:00",
     "id": "2697fc2f791dbe8847db1be4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio em Desenvolvimento de Software (Data Operations)",
+    "empresa": "SiDi",
+    "url": "https://sidi.gupy.io/job/eyJqb2JJZCI6MTI5ODAxMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T16:41:37.206Z",
+    "modalidade": "Presencial",
+    "localizacao": "Campinas / São Paulo",
+    "identificada_em": "2026-12-03T16:45:34.557533+00:00",
+    "id": "6ea8b88da1727576e10705d1"
   }
 ]
