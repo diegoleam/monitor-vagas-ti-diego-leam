@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Técnico de Service Desk Pleno (Aracaju/SE)",
-    "empresa": "Lanlink Informática",
-    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTI4NzEwMTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T12:26:04.884Z",
-    "modalidade": "Presencial",
-    "localizacao": "Aracaju / Sergipe",
-    "identificada_em": "2026-11-19T12:30:35.512155+00:00",
-    "id": "727b393d4d82b9dba1ae71d8"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor Fullstack Java Especialista",
     "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
     "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5MTY3MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8116,5 +8105,27 @@
     "localizacao": "Teresina / Piauí",
     "identificada_em": "2026-12-03T12:15:36.364911+00:00",
     "id": "6e69275f456bd8a46c43d987"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor Full Stack IA Sr",
+    "empresa": "GrupoSC Distribuidora de Medicamentos",
+    "url": "https://gruposc.gupy.io/job/eyJqb2JJZCI6MTI5NzkxMzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T12:21:19.194Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-03T12:30:38.585066+00:00",
+    "id": "621a3d8055a0d4b22f441a88"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Planejamento de Manutenção e Suprimentos (PCD) – São Bernardo do Campo/SP",
+    "empresa": "Confidencial",
+    "url": "https://confidencialindustriaquimica.gupy.io/job/eyJqb2JJZCI6MTI5NDgwNjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T12:23:41.268Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Bernardo do Campo / São Paulo",
+    "identificada_em": "2026-12-03T12:30:35.937033+00:00",
+    "id": "4cf67787a5d9998a405f238a"
   }
 ]
