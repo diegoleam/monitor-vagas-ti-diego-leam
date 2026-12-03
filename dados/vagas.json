@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de BI",
-    "empresa": "DRUID CREATIVE",
-    "url": "https://druid.gupy.io/job/eyJqb2JJZCI6MTI5MjI4NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T20:22:44.118Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-19T20:30:27.044324+00:00",
-    "id": "916a6e9374fba33ef50b7433"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "BP - Técnico em Informática",
-    "empresa": "Brasal",
-    "url": "https://brasal.gupy.io/job/eyJqb2JJZCI6MTI4Nzk2MzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T20:26:17.173Z",
-    "modalidade": "Presencial",
-    "localizacao": "Guará / Distrito Federal",
-    "identificada_em": "2026-11-19T20:30:25.855653+00:00",
-    "id": "c8c4de9112a2fee410dce872"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ANALISTA DE DADOS SÊNIOR",
     "empresa": "Lojas Torra",
     "url": "https://lojastorra.gupy.io/job/eyJqb2JJZCI6MTI5MjQyMjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8336,5 +8314,27 @@
     "localizacao": "Lençóis Paulista / São Paulo",
     "identificada_em": "2026-12-03T20:15:49.455400+00:00",
     "id": "10cc448723de5aee94cb9015"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Jovem Aprendiz em Segurança da Informação",
+    "empresa": "Maismobi",
+    "url": "https://maismobi.gupy.io/job/eyJqb2JJZCI6MTI4MTQzNzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T20:26:36.366Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-03T20:30:32.139594+00:00",
+    "id": "cac086252736cb7072936967"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "SUPERVISOR TÉCNICO PL",
+    "empresa": "Globalweb",
+    "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI5MzI5NDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T20:27:05.402Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-03T20:30:32.089816+00:00",
+    "id": "2e860cb9fb2a6fcad0e90be5"
   }
 ]
