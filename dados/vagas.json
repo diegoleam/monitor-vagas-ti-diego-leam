@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "PESSOA DESENVOLVEDORA SÊNIOR (BACK-END)",
-    "empresa": "Quality Digital",
-    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5MDE3MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T12:10:18.393Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-19T12:15:36.056625+00:00",
-    "id": "eb321af50e5d3b52abf83e51"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Segurança da Informação Jr - Híbrido/SP",
-    "empresa": "CXP Brasil",
-    "url": "https://cxpbrasil.gupy.io/job/eyJqb2JJZCI6MTI5MDUzMTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T12:15:11.483Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-19T12:15:31.662355+00:00",
-    "id": "54e77cc241525cc625836e7d"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico Serviço Suporte 2N - (Parauapebas/PA)",
-    "empresa": "Lanlink Informática",
-    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTI4NzIzNjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T12:10:19.533Z",
-    "modalidade": "Presencial",
-    "localizacao": "Parauapebas / Pará",
-    "identificada_em": "2026-11-19T12:15:34.978768+00:00",
-    "id": "0ddf7f1b67b2867759f5a1cf"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Técnico de Service Desk Pleno (Aracaju/SE)",
     "empresa": "Lanlink Informática",
     "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTI4NzEwMTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8116,5 +8083,38 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-03T12:00:38.821000+00:00",
     "id": "28700fbd75a3d918eec212b5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte Pleno (Presencial/BH)",
+    "empresa": "Somos BHS 💚",
+    "url": "https://bhs.gupy.io/job/eyJqb2JJZCI6MTI5NzkwNDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T12:06:41.449Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-03T12:15:30.503371+00:00",
+    "id": "b86898acc11d3cb736e36037"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Jovem Aprendiz TI (Recife/PE)",
+    "empresa": "https://www.linkedin.com/company/avantiatecnologiaeseguranca/mycompany/",
+    "url": "https://avantia.gupy.io/job/eyJqb2JJZCI6MTI5NjUzMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T12:06:10.023Z",
+    "modalidade": "Presencial",
+    "localizacao": "Recife / Pernambuco",
+    "identificada_em": "2026-12-03T12:15:27.756031+00:00",
+    "id": "c873e37f770c515ef436efcc"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ESTÁGIO TI SUPORTE - CEV KENNEDY",
+    "empresa": "Grupo CEV",
+    "url": "https://grupocev.gupy.io/job/eyJqb2JJZCI6MTI5NzM2OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T12:01:10.774Z",
+    "modalidade": "Presencial",
+    "localizacao": "Teresina / Piauí",
+    "identificada_em": "2026-12-03T12:15:36.364911+00:00",
+    "id": "6e69275f456bd8a46c43d987"
   }
 ]
