@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ANALISTA DE SISTEMAS - CAMPOS DOS GOYTACAZES",
-    "empresa": "Barcelos",
-    "url": "https://barcelos.gupy.io/job/eyJqb2JJZCI6MTI5MDc2MTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T15:08:56.234Z",
-    "modalidade": "Presencial",
-    "localizacao": "Campos dos Goytacazes / Rio de Janeiro",
-    "identificada_em": "2026-11-19T15:15:25.272833+00:00",
-    "id": "b3ff348f6fa9aa9d6d9f7647"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE SISTEMAS - CAMPOS DOS GOYTACAZES",
-    "empresa": "Barcelos",
-    "url": "https://barcelos.gupy.io/job/eyJqb2JJZCI6MTI5MDc1OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T15:07:49.175Z",
-    "modalidade": "Presencial",
-    "localizacao": "Campos dos Goytacazes / Rio de Janeiro",
-    "identificada_em": "2026-11-19T15:15:25.286082+00:00",
-    "id": "422fd005359d212ed9256de4"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Suporte Aplicações Pl.",
-    "empresa": "Hidrovias do Brasil",
-    "url": "https://hidrovias.gupy.io/job/eyJqb2JJZCI6MTI4ODg5ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-19T15:02:45.465Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-19T15:15:27.758146+00:00",
-    "id": "afbeccc0a5bb4dae8d6f9c3c"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor Fullstack Java Sênior",
     "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
     "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5MTY5MTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8127,5 +8094,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-03T15:00:35.447267+00:00",
     "id": "90eceddd960954bc1005350b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Cientista de Dados Sênior – Semântica e IA",
+    "empresa": "Auren Energia",
+    "url": "https://aurenenergia.gupy.io/job/eyJqb2JJZCI6MTI5NDE5ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T15:02:21.920Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-03T15:15:43.692127+00:00",
+    "id": "5c8c400e8f5ca54be334c812"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Atendente de Suporte",
+    "empresa": "Cardapio Web",
+    "url": "https://cardapioweb.gupy.io/job/eyJqb2JJZCI6MTI5ODA4OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-03T15:11:26.061Z",
+    "modalidade": "Presencial",
+    "localizacao": "Fortaleza / Ceará",
+    "identificada_em": "2026-12-03T15:15:34.374640+00:00",
+    "id": "b7ea39dc748217118875024b"
   }
 ]
