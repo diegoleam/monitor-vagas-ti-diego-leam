@@ -8303,5 +8303,49 @@
     "localizacao": "Manaus / Amazonas",
     "identificada_em": "2026-12-04T11:30:31.901855+00:00",
     "id": "8f839a332eca08fb72259a3a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista em Desenvolvimento de Sistemas  .NET",
+    "empresa": "CAIXA Vida e Previdência",
+    "url": "https://caixavidaeprevidencia.gupy.io/job/eyJqb2JJZCI6MTI4MjUxNDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T11:44:49.066Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Barueri / São Paulo",
+    "identificada_em": "2026-12-04T11:45:22.253807+00:00",
+    "id": "fa14b4f3aeed358b466914d9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ASSISTENTE FATURAMENTO - HDGMM",
+    "empresa": "SPDM/PAIS",
+    "url": "https://spdmpaisfor.gupy.io/job/eyJqb2JJZCI6MTI5ODYxNTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T11:42:52.103Z",
+    "modalidade": "Presencial",
+    "localizacao": "Fortaleza / Ceará",
+    "identificada_em": "2026-12-04T11:45:22.370886+00:00",
+    "id": "11a6e5183be7805601e4eb45"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio em Testes de Software.",
+    "empresa": "Instituto de Pesquisas ELDORADO",
+    "url": "https://institutoeldorado.gupy.io/job/eyJqb2JJZCI6MTI4OTgxNDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T11:39:19.618Z",
+    "modalidade": "Presencial",
+    "localizacao": "Campinas / São Paulo",
+    "identificada_em": "2026-12-04T11:45:32.816142+00:00",
+    "id": "1af7b018796b7a35fcf893fb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "SENAI | Programa Trainee – Instrutor(a) de Educação Profissional Técnica – Tecnologia da Informação | Linhares/ES",
+    "empresa": "FINDES",
+    "url": "https://findes.gupy.io/job/eyJqb2JJZCI6MTI5NzIyMjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T11:32:39.321Z",
+    "modalidade": "Presencial",
+    "localizacao": "Linhares / Espírito Santo",
+    "identificada_em": "2026-12-04T11:45:37.958579+00:00",
+    "id": "7595fa4db9d392a0a5bee5e8"
   }
 ]
