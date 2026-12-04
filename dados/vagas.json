@@ -8413,5 +8413,38 @@
     "localizacao": "Fortaleza / Ceará",
     "identificada_em": "2026-12-04T12:30:34.509468+00:00",
     "id": "42999004a7b289fa6d25b743"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Treinamento - Especialista em Sistemas I (Educação Continuada)",
+    "empresa": "Inatel",
+    "url": "https://inatel.gupy.io/job/eyJqb2JJZCI6MTI5ODY1NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T12:43:42.846Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Santa Rita do Sapucaí / Minas Gerais",
+    "identificada_em": "2026-12-04T12:45:22.223472+00:00",
+    "id": "765852dc234b599190698acb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "12974987 - Analista de Operações",
+    "empresa": "MTP Métodos e Tecnologia – Brasil",
+    "url": "https://mtpbrasil.gupy.io/job/eyJqb2JJZCI6MTI5NzQ5ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T12:38:21.828Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-04T12:45:24.979139+00:00",
+    "id": "31deeb1a9cb1057d0965e3f5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE MANUTENÇÃO (TI) P/C9- TJMG - Governador Valadares",
+    "empresa": "Wyntech",
+    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTI5NzMwMDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T12:39:57.509Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-04T12:45:28.921294+00:00",
+    "id": "fdf7066001046133d14460a2"
   }
 ]
