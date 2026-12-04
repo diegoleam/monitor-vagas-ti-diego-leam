@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Backend Developer (Node.js / TypeScript)",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5MjU2NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-20T18:53:49.870Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-20T19:00:33.894391+00:00",
-    "id": "cb880854b29f7babd0e7fcb1"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Backend Developer (Node.js / TypeScript)",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5MjU3NzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-20T18:52:21.235Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-20T19:00:33.894949+00:00",
-    "id": "03ef7a00ac2d102a58d32dd0"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio em Análise de Sistemas",
     "empresa": "ICI – Instituto das Cidades Inteligentes",
     "url": "https://ici.gupy.io/job/eyJqb2JJZCI6MTI5MjM5MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8985,5 +8963,49 @@
     "localizacao": "Curitiba / Paraná",
     "identificada_em": "2026-12-04T18:45:27.295386+00:00",
     "id": "46c64b7d8a0dae6d9b07973b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Agente Educacional - Assistente Operacional I",
+    "empresa": "SESI - GO",
+    "url": "https://sesigo.gupy.io/job/eyJqb2JJZCI6MTI5NjA2NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T19:00:09.080Z",
+    "modalidade": "Presencial",
+    "localizacao": "Goiânia / Goiás",
+    "identificada_em": "2026-12-04T19:00:36.912363+00:00",
+    "id": "f0b151bc70e8da4ade1c5e73"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Desenvolvimento",
+    "empresa": "Serilon",
+    "url": "https://serilon.gupy.io/job/eyJqb2JJZCI6MTI5OTA0ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T18:59:03.710Z",
+    "modalidade": "Presencial",
+    "localizacao": "Londrina / Paraná",
+    "identificada_em": "2026-12-04T19:00:37.331324+00:00",
+    "id": "feac90f6846c17884aa3121f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "AUXILIAR DE MANUTENCÃO - UPA VALÉRIA",
+    "empresa": "S3 Gestão em Saúde",
+    "url": "https://s3saude.gupy.io/job/eyJqb2JJZCI6MTI5NjM1NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T18:57:48.189Z",
+    "modalidade": "Presencial",
+    "localizacao": "Salvador / Bahia",
+    "identificada_em": "2026-12-04T19:00:44.611381+00:00",
+    "id": "37731246caee49bb420246a1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "BLUMENAU - PROGRAMA DE ESTÁGIO 2027.1 [ENGENHARIA e TI]",
+    "empresa": "WEG - Estágio",
+    "url": "https://wegestagio.gupy.io/job/eyJqb2JJZCI6MTI5OTAzNjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T18:53:12.090Z",
+    "modalidade": "Presencial",
+    "localizacao": "Blumenau / Santa Catarina",
+    "identificada_em": "2026-12-04T19:00:57.835206+00:00",
+    "id": "a854a34cf240ecf861d8fbd0"
   }
 ]
