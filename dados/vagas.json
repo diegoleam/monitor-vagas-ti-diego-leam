@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "DESENVOLVEDOR JAVA PL",
-    "empresa": "Globalweb",
-    "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI4MzgxNDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-20T17:57:08.207Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-20T18:00:36.826623+00:00",
-    "id": "1b8de833def03a79120f7d1d"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "DESENVOLVEDOR JAVA SR",
     "empresa": "Globalweb",
     "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI4MzgwNzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8875,5 +8864,38 @@
     "localizacao": "Nova Lima / Minas Gerais",
     "identificada_em": "2026-12-04T17:45:20.461123+00:00",
     "id": "f48e58897d5d795f79df2473"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Help Desk Analyst N1",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5ODM1OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T17:58:54.098Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Bogotá",
+    "identificada_em": "2026-12-04T18:00:33.677523+00:00",
+    "id": "276db6044c1781b7275ce022"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Segurança da Informação Sr",
+    "empresa": "Grupo Ultra",
+    "url": "https://grupoultra.gupy.io/job/eyJqb2JJZCI6MTI5ODk0ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T17:57:12.318Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-04T18:00:34.950169+00:00",
+    "id": "babfa447daa647d5bcd52b6e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "SERTAOZINHO - PROGRAMA DE ESTAGIO 2027.1 [ENGENHARIA ]",
+    "empresa": "WEG - Estágio",
+    "url": "https://wegestagio.gupy.io/job/eyJqb2JJZCI6MTI5ODk3NjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T17:51:58.350Z",
+    "modalidade": "Presencial",
+    "localizacao": "Sertãozinho / São Paulo",
+    "identificada_em": "2026-12-04T18:00:49.971742+00:00",
+    "id": "55bff5a1a1c5e1222fb1c865"
   }
 ]
