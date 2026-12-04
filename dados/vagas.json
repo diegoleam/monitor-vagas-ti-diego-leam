@@ -8666,5 +8666,38 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-04T15:15:34.263749+00:00",
     "id": "7720ed3fa53327617f7dedf1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE SUPORTE JÚNIOR",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5Njk0MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T15:21:37.256Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Curitiba / Paraná",
+    "identificada_em": "2026-12-04T15:30:35.151889+00:00",
+    "id": "05043c33ee846bec4dd088d7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "DevOps Analyst II - Plataforma Cloud",
+    "empresa": "Grupo Boticário",
+    "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTI5NjkxOTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T15:18:47.634Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Curitiba / Paraná",
+    "identificada_em": "2026-12-04T15:30:32.680291+00:00",
+    "id": "cb73d83c8f912f504bc9d485"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO DE INFORMATICA [PARA PESSOA COM E SEM DEFICIENCIA]",
+    "empresa": "Fundação José Silveira",
+    "url": "https://fundacaojosesilveira.gupy.io/job/eyJqb2JJZCI6MTI5NTM0NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T15:26:49.783Z",
+    "modalidade": "Presencial",
+    "localizacao": "Salvador / Bahia",
+    "identificada_em": "2026-12-04T15:30:38.178717+00:00",
+    "id": "d486988f5cbc5e016270bfe0"
   }
 ]
