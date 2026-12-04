@@ -8930,5 +8930,27 @@
     "localizacao": "Guarulhos / São Paulo",
     "identificada_em": "2026-12-04T18:15:40.675295+00:00",
     "id": "83960350f43cd834586a7677"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Ciência e Tecnologia - Instituto Hercílio Randon",
+    "empresa": "Instituto Hercílio Randon",
+    "url": "https://ihr.gupy.io/job/eyJqb2JJZCI6MTI5ODY1NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T18:26:03.088Z",
+    "modalidade": "Presencial",
+    "localizacao": "Farroupilha / Rio Grande do Sul",
+    "identificada_em": "2026-12-04T18:30:28.332742+00:00",
+    "id": "a810c70a68ff924a41b874e4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PROFESSOR AUXILIAR I -  ENGENHARIA ELÉTRICA- WYDEN IMBIRIBEIRA - RECIFE",
+    "empresa": "Wyden",
+    "url": "https://wyden.gupy.io/job/eyJqb2JJZCI6MTI5ODIyNzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T18:24:54.118Z",
+    "modalidade": "Presencial",
+    "localizacao": "Recife / Pernambuco",
+    "identificada_em": "2026-12-04T18:30:29.807162+00:00",
+    "id": "fc7e452eab3026db1677f53c"
   }
 ]
