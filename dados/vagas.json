@@ -8787,5 +8787,38 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-04T16:30:53.784107+00:00",
     "id": "e25819a8bffcd9feb4225c5b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Dados",
+    "empresa": "Gradus",
+    "url": "https://gradus.gupy.io/job/eyJqb2JJZCI6MTI5ODkwNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T16:43:16.463Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-04T16:45:35.934792+00:00",
+    "id": "03e4d532e2e9802ff193a308"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Aprendiz SSMA",
+    "empresa": "Hidrovias do Brasil",
+    "url": "https://hidrovias.gupy.io/job/eyJqb2JJZCI6MTI5NTM4OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T16:38:54.247Z",
+    "modalidade": "Presencial",
+    "localizacao": "Santos / São Paulo",
+    "identificada_em": "2026-12-04T16:45:23.016085+00:00",
+    "id": "673050478ec7209c35b083c3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio Engenharia de Manufatura | Catalão/GO",
+    "empresa": "HPE Automotores do Brasil",
+    "url": "https://hpe.gupy.io/job/eyJqb2JJZCI6MTI5ODAwMzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T16:34:39.818Z",
+    "modalidade": "Presencial",
+    "localizacao": "Catalão / Goiás",
+    "identificada_em": "2026-12-04T16:45:32.112775+00:00",
+    "id": "c196b91761791be5dc17e47b"
   }
 ]
