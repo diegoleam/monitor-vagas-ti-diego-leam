@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "DESENVOLVEDOR JAVA SR",
-    "empresa": "Globalweb",
-    "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI4MzgwNzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-20T18:02:17.240Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-20T18:15:27.362995+00:00",
-    "id": "994707cb8499ef2da61684c9"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Backend Developer (Node.js / TypeScript)",
     "empresa": "Stefanini Latam",
     "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5MjU2NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8897,5 +8886,49 @@
     "localizacao": "Sertãozinho / São Paulo",
     "identificada_em": "2026-12-04T18:00:49.971742+00:00",
     "id": "55bff5a1a1c5e1222fb1c865"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Engenheiro de Dados Especialista (FinOps | AWS/GCP)",
+    "empresa": "Leega Consultoria",
+    "url": "https://leega.gupy.io/job/eyJqb2JJZCI6MTI5ODg1NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T18:13:07.503Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-04T18:15:49.603021+00:00",
+    "id": "f3c7cd36e43102bbdd77ece6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SUPORTE TÉCNICO PLENO",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5NjgxNzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T18:14:19.966Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-04T18:15:40.625246+00:00",
+    "id": "553a23584eeee4cf80700db9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PROFESSOR AUXILIAR I -  CIÊNCIAS DA COMPUTAÇÃO - WYDEN IMBIRIBEIRA - RECIFE",
+    "empresa": "Wyden",
+    "url": "https://wyden.gupy.io/job/eyJqb2JJZCI6MTI5ODIyNjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T18:13:02.454Z",
+    "modalidade": "Presencial",
+    "localizacao": "Recife / Pernambuco",
+    "identificada_em": "2026-12-04T18:15:36.682258+00:00",
+    "id": "6fa4649273e54a3cede489bb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SUPORTE TÉCNICO JÚNIOR",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5ODA3MTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T18:03:42.789Z",
+    "modalidade": "Presencial",
+    "localizacao": "Guarulhos / São Paulo",
+    "identificada_em": "2026-12-04T18:15:40.675295+00:00",
+    "id": "83960350f43cd834586a7677"
   }
 ]
