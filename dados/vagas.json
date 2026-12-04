@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desarrollador Backend",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5MjMwODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-20T12:54:52.915Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Santiago",
-    "identificada_em": "2026-11-20T13:00:32.778811+00:00",
-    "id": "e065c3112e706bd5a211c107"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Líder Técnico",
-    "empresa": "Stefanini Cyber",
-    "url": "https://stefaninicyber.gupy.io/job/eyJqb2JJZCI6MTI5MjIzNzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-20T12:46:18.663Z",
-    "modalidade": "Presencial",
-    "localizacao": "Betim / Minas Gerais",
-    "identificada_em": "2026-11-20T13:00:32.791280+00:00",
-    "id": "9a614cdc2ed0388d2d1496a1"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente de Suporte ERP– Belo Horizonte/MG",
     "empresa": "Skill Consultoria Empresarial",
     "url": "https://skillconsultoria.gupy.io/job/eyJqb2JJZCI6MTI5MjU4NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8446,5 +8424,16 @@
     "localizacao": "Belo Horizonte / Minas Gerais",
     "identificada_em": "2026-12-04T12:45:28.921294+00:00",
     "id": "fdf7066001046133d14460a2"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE SUPORTE (TI) P/103- TIC",
+    "empresa": "Wyntech",
+    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTI5ODM0MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-04T12:48:15.394Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-04T13:00:42.332527+00:00",
+    "id": "2ff8bcf786b3738db9b9b756"
   }
 ]
