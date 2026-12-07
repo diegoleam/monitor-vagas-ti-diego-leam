@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista De Infraestrutura Cloud Pleno",
-    "empresa": "Darede",
-    "url": "https://darede.gupy.io/job/eyJqb2JJZCI6MTI5MzEyNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T19:20:37.007Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-23T19:30:35.141187+00:00",
-    "id": "b54f0b62c9e8e92eeaf2db0f"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TÉCNICO(A) DE SUPORTE - POSIGRAF",
-    "empresa": "Grupo Positivo",
-    "url": "https://positivo.gupy.io/job/eyJqb2JJZCI6MTI4NTk1OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T19:23:38.255Z",
-    "modalidade": "Presencial",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-11-23T19:30:31.743969+00:00",
-    "id": "051350e3d6c67e3e51d13420"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Motiva | Tecnico(a) de Suporte a Sistemas I",
-    "empresa": "Motiva",
-    "url": "https://motiva.gupy.io/job/eyJqb2JJZCI6MTI5MzEzMTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T19:30:44.764Z",
-    "modalidade": "Presencial",
-    "localizacao": "Osasco / São Paulo",
-    "identificada_em": "2026-11-23T19:45:28.471876+00:00",
-    "id": "8a4070982a548e3564421c5b"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Data Engineer Pleno - SP ou RJ",
     "empresa": "Cadastra",
     "url": "https://cadastra.gupy.io/job/eyJqb2JJZCI6MTI5MTczODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9876,5 +9843,38 @@
     "localizacao": "Guarulhos / São Paulo",
     "identificada_em": "2026-12-07T19:00:35.149712+00:00",
     "id": "1113a46add29e92946a73791"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Engenheiro de Dados Sênior",
+    "empresa": "Gauge",
+    "url": "https://gaugecarreiras.gupy.io/job/eyJqb2JJZCI6MTI5OTgyMzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T19:22:19.414Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-07T19:34:02.962315+00:00",
+    "id": "4da0c521503b3f027b0cd6b4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Desenvolvedora Pleno",
+    "empresa": "Let's Ampfy?",
+    "url": "https://ampfy.gupy.io/job/eyJqb2JJZCI6MTI5OTg3MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T19:32:50.813Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-07T19:33:57.052160+00:00",
+    "id": "f8974e2a0a7fc78d5b58e4c4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "AUXILIAR OPERACIONAL",
+    "empresa": "Orizon Valorização de Resíduos",
+    "url": "https://orizon.gupy.io/job/eyJqb2JJZCI6MTI5NzIxNjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T19:29:53.110Z",
+    "modalidade": "Presencial",
+    "localizacao": "Nova Iguaçu / Rio de Janeiro",
+    "identificada_em": "2026-12-07T19:33:50.654432+00:00",
+    "id": "6cfaea4a9a22540dc2a082f8"
   }
 ]
