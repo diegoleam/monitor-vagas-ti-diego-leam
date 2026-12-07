@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ANALISTA DE DADOS III– Operações Omnichannel",
-    "empresa": "Encantech - Lojas Renner S.A.",
-    "url": "https://encantech.gupy.io/job/eyJqb2JJZCI6MTI5Mjk0NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T16:38:08.596Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Porto Alegre / Rio Grande do Sul",
-    "identificada_em": "2026-11-23T16:45:30.245871+00:00",
-    "id": "9733c83d6d7646a9666e87d3"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Suporte PL",
-    "empresa": "Grupo SysMap",
-    "url": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI4MzA2NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T16:44:08.687Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-23T16:45:25.545394+00:00",
-    "id": "66ecad0cd8075289ea104251"
-  },
-  {
-    "portal": "2via",
-    "titulo": "Vaga Home Office na Maxtrack: Analista de Suporte JR (Validação)",
-    "empresa": "Não informada",
-    "url": "https://2viabr.com.br/2026/11/23/vaga-home-office-na-maxtrack-validacao",
-    "publicada_em": "2026-11-23T16:38:36+00:00",
-    "modalidade": "Não informada",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-23T16:45:32.661048+00:00",
-    "id": "c61d4eb9d3261b5b14bfa299"
-  },
-  {
-    "portal": "2via",
-    "titulo": "Vaga Home Office na Maxtrack: Analista de Suporte JR (Atendimento)",
-    "empresa": "Não informada",
-    "url": "https://2viabr.com.br/2026/11/23/vaga-home-office-na-maxtrack",
-    "publicada_em": "2026-11-23T16:32:40+00:00",
-    "modalidade": "Não informada",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-23T16:45:32.661281+00:00",
-    "id": "21c0472859a4b27b94c3fcc6"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa desenvolvedora Mobile - KMP",
     "empresa": "Instituto de Pesquisas ELDORADO",
     "url": "https://institutoeldorado.gupy.io/job/eyJqb2JJZCI6MTI4NjM5MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9832,5 +9788,49 @@
     "localizacao": "Pereiro / Ceará",
     "identificada_em": "2026-12-07T16:30:27.373140+00:00",
     "id": "440e9f8df434de12ead2ed3b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Desenvolvedora Fullstack Java/Kotlin e React - Especialista I",
+    "empresa": "Grupo Boticário",
+    "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTI5Njk5OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T16:33:51.717Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-07T16:45:32.419270+00:00",
+    "id": "7b13e080fcd3e38b422e2461"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "JOVEM APRENDIZ",
+    "empresa": "Rodobens",
+    "url": "https://rodobenscarreiras.gupy.io/job/eyJqb2JJZCI6MTI5OTQ4MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T16:44:53.177Z",
+    "modalidade": "Presencial",
+    "localizacao": "Cuiabá / Mato Grosso",
+    "identificada_em": "2026-12-07T16:45:22.711146+00:00",
+    "id": "964d6b8385aad390b0a935ed"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Suporte Junior",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5OTY3NDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T16:43:21.667Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-07T16:45:28.100651+00:00",
+    "id": "8c6341bf4c24899d7a3dc40c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Suporte Junior",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5OTQwMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T16:39:03.778Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-07T16:45:28.114829+00:00",
+    "id": "e818c2fa5bd602a9fbe3dfd2"
   }
 ]
