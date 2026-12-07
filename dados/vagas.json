@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Coordenador(a) de Suporte Técnico e Atendimento ao Cliente",
-    "empresa": "vagasconfidenciaise",
-    "url": "https://vagasconfidenciaise.gupy.io/job/eyJqb2JJZCI6MTI4Nzc5OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T21:06:23.663Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-23T21:15:28.605021+00:00",
-    "id": "d80072640ec5a9f849529c2b"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "RODOVIA I TECNICO (A) SUPORTE E SISTEMAS III",
-    "empresa": "Motiva",
-    "url": "https://motiva.gupy.io/job/eyJqb2JJZCI6MTI5Mjg5NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T21:02:03.474Z",
-    "modalidade": "Presencial",
-    "localizacao": "Campo Grande / Mato Grosso do Sul",
-    "identificada_em": "2026-11-23T21:15:28.615636+00:00",
-    "id": "c0566706f986cca022bacaea"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "TECNICO INFORMATICA JR - NITERÓI/RJ",
     "empresa": "Cogna Educação",
     "url": "https://cogna.gupy.io/job/eyJqb2JJZCI6MTI5MDQ5MzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9964,5 +9942,16 @@
     "localizacao": "Brasília / Distrito Federal",
     "identificada_em": "2026-12-07T21:00:39.394143+00:00",
     "id": "80d720d48f50990f750c12b8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) de Segurança do Trabalho I - Ji Paraná/Ro",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwMDAxMDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T21:08:32.217Z",
+    "modalidade": "Presencial",
+    "localizacao": "Ji-paraná / Rondônia",
+    "identificada_em": "2026-12-07T21:15:28.427045+00:00",
+    "id": "207535b205a4bf0a020f938a"
   }
 ]
