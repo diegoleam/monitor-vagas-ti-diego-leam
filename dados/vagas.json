@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "CAIO BOTUCATU - Estágio em Infraestrutura",
-    "empresa": "Grupo Caio",
-    "url": "https://grupocaio.gupy.io/job/eyJqb2JJZCI6MTI5MjY4ODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T10:53:07.686Z",
-    "modalidade": "Presencial",
-    "localizacao": "Botucatu / São Paulo",
-    "identificada_em": "2026-11-23T11:00:43.092485+00:00",
-    "id": "848823cf7951e552e16eff11"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio em Análise de Dados e IA",
     "empresa": "Instituto de Pesquisas ELDORADO",
     "url": "https://institutoeldorado.gupy.io/job/eyJqb2JJZCI6MTI4NTk3NTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9293,5 +9282,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-06T15:30:34.139921+00:00",
     "id": "635f039aaf057693700886ed"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Dados Pleno | Caieiras/SP",
+    "empresa": "Softys Falcon",
+    "url": "https://softysfalcon.gupy.io/job/eyJqb2JJZCI6MTI5OTM4ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T10:55:13.451Z",
+    "modalidade": "Presencial",
+    "localizacao": "Caieiras / São Paulo",
+    "identificada_em": "2026-12-07T11:00:48.054719+00:00",
+    "id": "f5e5e9ba09f060d99c10f9a7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Desenvolvedor Pleno | SO",
+    "empresa": "INOVA SAÚDE",
+    "url": "https://talentosinovasaude.gupy.io/job/eyJqb2JJZCI6MTI5OTM4ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T10:48:48.721Z",
+    "modalidade": "Presencial",
+    "localizacao": "Sorocaba / São Paulo",
+    "identificada_em": "2026-12-07T11:00:42.822521+00:00",
+    "id": "f1dd52a22e1b20b07d81f0b2"
   }
 ]
