@@ -9667,5 +9667,38 @@
     "localizacao": "Brasília / Distrito Federal",
     "identificada_em": "2026-12-07T14:15:28.918277+00:00",
     "id": "075227e9209c204b75d7cb97"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário de TI (Infraestrutura)",
+    "empresa": "FuelTech",
+    "url": "https://fueltech.gupy.io/job/eyJqb2JJZCI6MTI5Nzk2MTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T14:29:45.642Z",
+    "modalidade": "Presencial",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-12-07T14:30:44.225843+00:00",
+    "id": "c5541eaf1313cc43ce0b3ceb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Coordenação de Engenharia de Software",
+    "empresa": "V.tal | o futuro passa por aqui",
+    "url": "https://vtal.gupy.io/job/eyJqb2JJZCI6MTI5NDg1OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T14:27:38.781Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-07T14:30:32.700645+00:00",
+    "id": "a3705edbf85a9814b50b2f7f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA SUPORTE WP JR",
+    "empresa": "Simpress",
+    "url": "https://simpress.gupy.io/job/eyJqb2JJZCI6MTI5NTIyMTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T14:19:05.096Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-07T14:30:36.534936+00:00",
+    "id": "c4c41457cfddb294608ba0dd"
   }
 ]
