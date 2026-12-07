@@ -67,17 +67,6 @@
   },
   {
     "portal": "Gupy",
-    "titulo": "Analista de Suporte Técnico Sênior (Field Service) - Unidade Teresina -PI",
-    "empresa": "Atento TI",
-    "url": "https://atentoti.gupy.io/job/eyJqb2JJZCI6MTI5MzA0NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T18:12:53.610Z",
-    "modalidade": "Presencial",
-    "localizacao": "Teresina / Piauí",
-    "identificada_em": "2026-11-23T19:00:35.903208+00:00",
-    "id": "4e8ce38b918fdc1597a3db3e"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista De Infraestrutura Cloud Pleno",
     "empresa": "Darede",
     "url": "https://darede.gupy.io/job/eyJqb2JJZCI6MTI5MzEyNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9876,5 +9865,27 @@
     "localizacao": "Londrina / Paraná",
     "identificada_em": "2026-12-07T18:00:45.821954+00:00",
     "id": "c9490e149d053cb4f2254673"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio em TI - Rio de Janeiro (Híbrido)",
+    "empresa": "Saúde PASA",
+    "url": "https://saudepasa.gupy.io/job/eyJqb2JJZCI6MTI5OTY0NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T18:10:29.798Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-07T18:15:36.956282+00:00",
+    "id": "ce7fdb3522f827d10a6d6679"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Entrega",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI2MDAxNTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T18:14:54.448Z",
+    "modalidade": "Presencial",
+    "localizacao": "Santana / Amapá",
+    "identificada_em": "2026-12-07T18:15:25.685293+00:00",
+    "id": "cbb98c6d86341a91ef478084"
   }
 ]
