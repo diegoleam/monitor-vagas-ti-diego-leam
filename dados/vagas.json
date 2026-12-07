@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Data Engineer Pleno - SP ou RJ",
-    "empresa": "Cadastra",
-    "url": "https://cadastra.gupy.io/job/eyJqb2JJZCI6MTI5MTczODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T20:13:45.143Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-23T20:15:25.801191+00:00",
-    "id": "9d33bca4376a971d3857f4a0"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estagiário de Redes",
-    "empresa": "Programa de Estágio Anbima",
-    "url": "https://estagioanbima.gupy.io/job/eyJqb2JJZCI6MTI4NDQ4ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T20:11:04.201Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-11-23T20:15:33.789166+00:00",
-    "id": "d5fdd02becfd2d6af6d92caa"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Frontend Software Engineer Sênior",
     "empresa": "Memed ativo",
     "url": "https://memed.gupy.io/job/eyJqb2JJZCI6MTI5MzEyNDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9953,5 +9931,38 @@
     "localizacao": "Duque de Caxias / Rio de Janeiro",
     "identificada_em": "2026-12-07T20:00:38.584353+00:00",
     "id": "67e4e9787f78b804f972bae7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor(a) Protheus Pleno · ADVPL/TLPP",
+    "empresa": "CNA Idiomas",
+    "url": "https://cnaidiomas.gupy.io/job/eyJqb2JJZCI6MTI5OTg0NzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T20:05:17.313Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-07T20:15:34.476168+00:00",
+    "id": "e4e766ef372a558ebbb2ae7f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO SUPORTE I",
+    "empresa": "ADMINISTRADOR DE REDES",
+    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5NTgyNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T20:09:15.484Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-07T20:15:29.975460+00:00",
+    "id": "bd589ae0c87098513bab1f0b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio de Engenharia de Dados - Business Solutions",
+    "empresa": "Franq",
+    "url": "https://franq.gupy.io/job/eyJqb2JJZCI6MTI5OTkzNzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T20:06:37.522Z",
+    "modalidade": "Presencial",
+    "localizacao": "Florianópolis / Santa Catarina",
+    "identificada_em": "2026-12-07T20:15:40.089450+00:00",
+    "id": "49552c84b7b8362265266b37"
   }
 ]
