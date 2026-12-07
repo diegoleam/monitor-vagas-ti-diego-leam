@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Cientista de Dados",
-    "empresa": "Ipiranga",
-    "url": "https://ipiranga.gupy.io/job/eyJqb2JJZCI6MTI5MzA5MTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T18:50:00.448Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-23T19:00:40.486783+00:00",
-    "id": "3ed68210afb243abd7985dc8"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estágio em Gestão de Securitizadora",
-    "empresa": "VERT Capital",
-    "url": "https://vert-capital.gupy.io/job/eyJqb2JJZCI6MTI5MzA3NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T18:50:23.252Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-23T19:00:38.149688+00:00",
-    "id": "8ec5ba3c7479ce20b6f01316"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Cibersegurança Pleno",
-    "empresa": "Econet Editora Empresarial",
-    "url": "https://econet.gupy.io/job/eyJqb2JJZCI6MTI5MzEwODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T18:57:16.936Z",
-    "modalidade": "Presencial",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-11-23T19:00:32.207035+00:00",
-    "id": "ab1bdee6daca614139b0f993"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista De Infraestrutura Cloud Pleno",
     "empresa": "Darede",
     "url": "https://darede.gupy.io/job/eyJqb2JJZCI6MTI5MzEyNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9876,5 +9843,38 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-07T18:45:30.297735+00:00",
     "id": "58e64e825a0ca93e69379426"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de segurança da informação Pleno",
+    "empresa": "Itaú Unibanco",
+    "url": "https://vemproitau.gupy.io/job/eyJqb2JJZCI6MTI5OTc5NTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T18:57:29.979Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-07T19:00:33.348604+00:00",
+    "id": "b4db08cb7c4224fa0a99458d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PESSOA TÉCNICA DE SUPORTE I",
+    "empresa": "Nexa Vagas",
+    "url": "https://nexatecnologia.gupy.io/job/eyJqb2JJZCI6MTI5OTQxMzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T18:55:04.462Z",
+    "modalidade": "Presencial",
+    "localizacao": "Vitória / Espírito Santo",
+    "identificada_em": "2026-12-07T19:00:37.540303+00:00",
+    "id": "ea7c17107f8596ac0cf8738b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Segurança do Trabalho",
+    "empresa": "JWM Soluções Logísticas",
+    "url": "https://jwmlogistica.gupy.io/job/eyJqb2JJZCI6MTI5OTgzMTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T18:54:02.421Z",
+    "modalidade": "Presencial",
+    "localizacao": "Guarulhos / São Paulo",
+    "identificada_em": "2026-12-07T19:00:35.149712+00:00",
+    "id": "1113a46add29e92946a73791"
   }
 ]
