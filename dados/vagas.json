@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ANALISTA DESENVOLVEDOR SENIOR",
-    "empresa": "Funcional Health Tech",
-    "url": "https://funcionalhealthtech.gupy.io/job/eyJqb2JJZCI6MTI5Mjg5ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T15:24:51.767Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-23T15:30:43.446601+00:00",
-    "id": "0b8ce1e923382df454beae98"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Suporte de TI",
-    "empresa": "SELPE GENTE & GESTÃO",
-    "url": "https://selpe.gupy.io/job/eyJqb2JJZCI6MTI5MjgyMzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T15:29:14.974Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-11-23T15:30:42.219897+00:00",
-    "id": "b96f6f19aeaf102a9525a532"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor(a) de Computação Gráfica",
     "empresa": "Technomar Engenharia",
     "url": "https://technomar.gupy.io/job/eyJqb2JJZCI6MTI5MjkwMDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9722,5 +9700,16 @@
     "localizacao": "Goianésia / Goiás",
     "identificada_em": "2026-12-07T15:15:37.100139+00:00",
     "id": "da5284f3ec47009b6734b854"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SUPORTE TÉCNICO JÚNIOR",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5NjQ5NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T15:20:18.822Z",
+    "modalidade": "Presencial",
+    "localizacao": "Sumaré / São Paulo",
+    "identificada_em": "2026-12-07T15:30:36.005825+00:00",
+    "id": "12f5ddd6676922cd4d94249f"
   }
 ]
