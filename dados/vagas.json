@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "On-Site Technical Support L1",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5MjIwODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T14:11:32.284Z",
-    "modalidade": "Presencial",
-    "localizacao": "Bogotá, D.c.",
-    "identificada_em": "2026-11-23T14:15:26.343644+00:00",
-    "id": "5d9e994726a2d7e6c0539ffd"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista NOC Júnior (Redes) - São Paulo",
-    "empresa": "Telium Networks",
-    "url": "https://telium.gupy.io/job/eyJqb2JJZCI6MTI4NzMwODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T14:09:31.444Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-23T14:15:34.562399+00:00",
-    "id": "15a76e029ac226f76f4ee2cf"
-  },
-  {
-    "portal": "2via",
-    "titulo": "Vaga Home Office na Superlógica: Analista de Suporte Jr (Conta Digital)",
-    "empresa": "Não informada",
-    "url": "https://2viabr.com.br/2026/11/23/vaga-home-office-na-superlogica",
-    "publicada_em": "2026-11-23T14:09:50+00:00",
-    "modalidade": "Não informada",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-23T14:15:35.596002+00:00",
-    "id": "18e15f25cdbb95363a753f23"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Tech Lead Sr. - Segmento Tecnologia",
     "empresa": "DB",
     "url": "https://db.gupy.io/job/eyJqb2JJZCI6MTI5Mjg1ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9634,5 +9601,71 @@
     "localizacao": "Varginha / Minas Gerais",
     "identificada_em": "2026-12-07T14:00:42.639959+00:00",
     "id": "d0d0afc9388bc0e14783c759"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Dados de TI Pleno",
+    "empresa": "MedSênior",
+    "url": "https://medsenior.gupy.io/job/eyJqb2JJZCI6MTI5OTUyNjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T14:06:56.624Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Vitória / Espírito Santo",
+    "identificada_em": "2026-12-07T14:15:38.651043+00:00",
+    "id": "a5f3dbaf13e73b0b3b1e8987"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico De Ativação E Suporte em Campo (FIELD) | Primavera do Leste MT 🚀💙",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTI5ODYxMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T14:15:03.390Z",
+    "modalidade": "Presencial",
+    "localizacao": "Primavera do Leste / Mato Grosso",
+    "identificada_em": "2026-12-07T14:15:28.915806+00:00",
+    "id": "8054ba29de6f80e2ff0b56a2"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Agente Educacional - Assistente Operacional I (SEDUC)",
+    "empresa": "SENAI - GO",
+    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTI5NzMxNjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T14:14:52.805Z",
+    "modalidade": "Presencial",
+    "localizacao": "Goiânia / Goiás",
+    "identificada_em": "2026-12-07T14:15:23.411995+00:00",
+    "id": "f1cd6a74cd82c3d30f29c036"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PROFESSOR AUXILIAR I - COMPUTAÇÃO EM NUVEM - ESTÁCIO TERESÓPOLIS",
+    "empresa": "Estácio",
+    "url": "https://vempraestacio.gupy.io/job/eyJqb2JJZCI6MTI5ODcwMzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T14:14:46.304Z",
+    "modalidade": "Presencial",
+    "localizacao": "Teresópolis / Rio de Janeiro",
+    "identificada_em": "2026-12-07T14:15:23.469393+00:00",
+    "id": "d052e474cd4a4a5672b28c69"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Laboratorista (Eletrotécnica/Automação Industrial) - Técnico(a) I (SEDUC)",
+    "empresa": "SENAI - GO",
+    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTI5NzQ0MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T14:12:50.983Z",
+    "modalidade": "Presencial",
+    "localizacao": "Aparecida de Goiânia / Goiás",
+    "identificada_em": "2026-12-07T14:15:24.992259+00:00",
+    "id": "cb0064fee1b86aeea47cf05c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA SUPORTE JR N2",
+    "empresa": "ADMINISTRADOR DE REDES",
+    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5OTM4MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T14:08:11.772Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-07T14:15:28.918277+00:00",
+    "id": "075227e9209c204b75d7cb97"
   }
 ]
