@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estágio em BI e Analytics/DataViz.",
-    "empresa": "Just Solutions",
-    "url": "https://justsolutions.gupy.io/job/eyJqb2JJZCI6MTI4OTE5MDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T18:38:25.044Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-23T18:45:31.246467+00:00",
-    "id": "4a478b41e427f7ad3520d1e6"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Sustentação de Aplicações Sênior",
-    "empresa": "Copa Energia",
-    "url": "https://carreirascopaenergia.gupy.io/job/eyJqb2JJZCI6MTI5MzA3NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T18:42:03.625Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-23T18:45:25.639637+00:00",
-    "id": "42a2000b187b3cc6ac7e250f"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "JOVEM APRENDIZ",
-    "empresa": "Rodobens",
-    "url": "https://rodobenscarreiras.gupy.io/job/eyJqb2JJZCI6MTI5MTM2MjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T18:40:51.805Z",
-    "modalidade": "Presencial",
-    "localizacao": "Feira de Santana / Bahia",
-    "identificada_em": "2026-11-23T18:45:27.003320+00:00",
-    "id": "87d93d676096476c8fafdd85"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Cientista de Dados",
     "empresa": "Ipiranga",
     "url": "https://ipiranga.gupy.io/job/eyJqb2JJZCI6MTI5MzA5MTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9887,5 +9854,27 @@
     "localizacao": "Santana / Amapá",
     "identificada_em": "2026-12-07T18:15:25.685293+00:00",
     "id": "cbb98c6d86341a91ef478084"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Sistemas | Cresol Confederação",
+    "empresa": "Cresol Oficial",
+    "url": "https://cresolcarreiras.gupy.io/job/eyJqb2JJZCI6MTI5OTY3NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T18:39:53.471Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-07T18:45:26.070635+00:00",
+    "id": "44545a63079cb5356c8d1401"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Manutenção Pleno - Supervisão de Sistemas e Aeronavegabilidade - Acessível Também para Pessoas com Deficiência.",
+    "empresa": "GOL Linhas Aéreas",
+    "url": "https://golcarreiras.gupy.io/job/eyJqb2JJZCI6MTI5OTgxMDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T18:41:33.080Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-07T18:45:30.297735+00:00",
+    "id": "58e64e825a0ca93e69379426"
   }
 ]
