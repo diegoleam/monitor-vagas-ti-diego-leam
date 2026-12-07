@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Sistemas de Automação - Servidores de aplicação - Pleno",
-    "empresa": "Lanlink Informática",
-    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTI5MTk4OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T11:55:25.441Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Fortaleza / Ceará",
-    "identificada_em": "2026-11-23T12:00:37.864138+00:00",
-    "id": "447be5376883d0d148400ef6"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor Full Stack Java/React - Sênior",
     "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
     "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5MjcxNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9348,5 +9337,60 @@
     "localizacao": "Ijuí / Rio Grande do Sul",
     "identificada_em": "2026-12-07T11:45:23.021727+00:00",
     "id": "e9c01eb63a7a3fda79908537"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Infraestrutura Middleware SR - Bilíngue Espanhol",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5OTQxMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T11:56:57.630Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-07T12:00:47.705884+00:00",
+    "id": "e1fd7b28f075470d66467a62"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Tratador(a) de Piscinas - Assistente Operacional I",
+    "empresa": "SESI - GO",
+    "url": "https://sesigo.gupy.io/job/eyJqb2JJZCI6MTI5NjY3NzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T11:55:28.827Z",
+    "modalidade": "Presencial",
+    "localizacao": "Goiânia / Goiás",
+    "identificada_em": "2026-12-07T12:00:35.557730+00:00",
+    "id": "bdc991e0075506576d22a146"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar Restaurante - Cozinha",
+    "empresa": "Usina Santa Adélia",
+    "url": "https://usinasantaadelia.gupy.io/job/eyJqb2JJZCI6MTI5OTQxMzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T11:54:26.689Z",
+    "modalidade": "Presencial",
+    "localizacao": "Pereira Barreto / São Paulo",
+    "identificada_em": "2026-12-07T12:00:36.811496+00:00",
+    "id": "3f3dcbf0102ba71848e0f82e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Agente Educacional - Assistente Operacional I (SEDUC)",
+    "empresa": "SENAI - GO",
+    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTI5NzQ2MDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T11:51:37.837Z",
+    "modalidade": "Presencial",
+    "localizacao": "Goianésia / Goiás",
+    "identificada_em": "2026-12-07T12:00:38.211428+00:00",
+    "id": "eb98b01366481c4294eb4670"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "AUXILIAR ADM APRENDIZ",
+    "empresa": "Enaex Brasil",
+    "url": "https://enaexbrasil.gupy.io/job/eyJqb2JJZCI6MTI5OTQwODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T11:49:55.924Z",
+    "modalidade": "Presencial",
+    "localizacao": "Sabará / Minas Gerais",
+    "identificada_em": "2026-12-07T12:00:38.371635+00:00",
+    "id": "f60c4fa39719790f49c84399"
   }
 ]
