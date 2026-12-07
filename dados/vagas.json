@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estágio em Redes Sociais - Criciúma",
-    "empresa": "GRUPO ND",
-    "url": "https://talentosnd.gupy.io/job/eyJqb2JJZCI6MTI5MjgyMDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T13:56:21.414Z",
-    "modalidade": "Presencial",
-    "localizacao": "Criciúma / Santa Catarina",
-    "identificada_em": "2026-11-23T14:00:49.933459+00:00",
-    "id": "28bbe8d40eb9aeda6d27493c"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "On-Site Technical Support L1",
     "empresa": "Stefanini Latam",
     "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5MjIwODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9612,5 +9601,38 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-07T13:45:31.522947+00:00",
     "id": "fc0f596be35e14cc4ec296f3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Instrutor(a) de Informática - Instrutor(a) de Educação Profissional III - Jogos Digitais (SEDUC)",
+    "empresa": "SENAI - GO",
+    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTI5NzQ1MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T13:59:28.007Z",
+    "modalidade": "Presencial",
+    "localizacao": "Goiânia / Goiás",
+    "identificada_em": "2026-12-07T14:00:44.002154+00:00",
+    "id": "6996994103892a1e2d6504ad"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE MANUTENÇÃO ELÉTRICA III",
+    "empresa": "Adimax",
+    "url": "https://adimax.gupy.io/job/eyJqb2JJZCI6MTI5NzA3OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T13:57:05.279Z",
+    "modalidade": "Presencial",
+    "localizacao": "Mandirituba / Paraná",
+    "identificada_em": "2026-12-07T14:00:46.899563+00:00",
+    "id": "94c9fbc53ecc5420c3cb0c78"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de TI",
+    "empresa": "CiX | Citizen Experience",
+    "url": "https://cixcitizenexperience.gupy.io/job/eyJqb2JJZCI6MTI5OTUxMDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T13:56:52.811Z",
+    "modalidade": "Presencial",
+    "localizacao": "Varginha / Minas Gerais",
+    "identificada_em": "2026-12-07T14:00:42.639959+00:00",
+    "id": "d0d0afc9388bc0e14783c759"
   }
 ]
