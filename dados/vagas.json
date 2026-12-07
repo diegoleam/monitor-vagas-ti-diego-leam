@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ANALISTA DE REDES E SEGURANCA JUNIOR",
-    "empresa": "Giga+",
-    "url": "https://allohafibra.gupy.io/job/eyJqb2JJZCI6MTI4Njc4NTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T20:40:11.154Z",
-    "modalidade": "Presencial",
-    "localizacao": "Fortaleza / Ceará",
-    "identificada_em": "2026-11-23T20:45:33.937624+00:00",
-    "id": "038911379e350ec77cc78073"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE REDES  N2",
-    "empresa": "Giga+",
-    "url": "https://allohafibra.gupy.io/job/eyJqb2JJZCI6MTI4NzQ4MjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T20:38:10.761Z",
-    "modalidade": "Presencial",
-    "localizacao": "Fortaleza / Ceará",
-    "identificada_em": "2026-11-23T20:45:33.938098+00:00",
-    "id": "551f5af882740d51bd1d339a"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE REDES  N2",
-    "empresa": "Giga+",
-    "url": "https://allohafibra.gupy.io/job/eyJqb2JJZCI6MTI4NzUwMjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T20:36:04.495Z",
-    "modalidade": "Presencial",
-    "localizacao": "Fortaleza / Ceará",
-    "identificada_em": "2026-11-23T20:45:33.938539+00:00",
-    "id": "a51f349cfb2d3b949fffc1e0"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Coordenador(a) de Suporte Técnico e Atendimento ao Cliente",
     "empresa": "vagasconfidenciaise",
     "url": "https://vagasconfidenciaise.gupy.io/job/eyJqb2JJZCI6MTI4Nzc5OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9942,5 +9909,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-07T20:30:34.103054+00:00",
     "id": "583950036cfd2f3dbe34f540"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor Backend Sênior - NodeJS/Java/Python",
+    "empresa": "Deliver IT",
+    "url": "https://deliverit.gupy.io/job/eyJqb2JJZCI6MTI5OTk4MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T20:32:07.527Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-07T20:45:35.153955+00:00",
+    "id": "a15bb27e1c883988a541d89c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Infraestrutura Sr.",
+    "empresa": "https://br.linkedin.com/company/imdepa",
+    "url": "https://imdepa.gupy.io/job/eyJqb2JJZCI6MTI5OTk2NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T20:40:00.662Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-12-07T20:45:37.929509+00:00",
+    "id": "614f0bbbe80e33248bd9df79"
   }
 ]
