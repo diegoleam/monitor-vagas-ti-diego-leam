@@ -9931,5 +9931,38 @@
     "localizacao": "Porto Alegre / Rio Grande do Sul",
     "identificada_em": "2026-12-07T20:45:37.929509+00:00",
     "id": "614f0bbbe80e33248bd9df79"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista SOC (Security Operations Center) Pleno",
+    "empresa": "Asaas",
+    "url": "https://asaas.gupy.io/job/eyJqb2JJZCI6MTI5NzI5NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T21:00:09.575Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-07T21:00:34.194257+00:00",
+    "id": "80cba41a7137253adad25ddc"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Desenvolvimento de software",
+    "empresa": "Gertec Brasil",
+    "url": "https://gertec.gupy.io/job/eyJqb2JJZCI6MTI5OTUxODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T20:59:47.296Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Diadema / São Paulo",
+    "identificada_em": "2026-12-07T21:00:34.213335+00:00",
+    "id": "fea567ca8109eabd0ddb3183"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE SUPORTE (N1)",
+    "empresa": "Globalweb",
+    "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI5OTgwNzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T20:51:14.756Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-07T21:00:39.394143+00:00",
+    "id": "80d720d48f50990f750c12b8"
   }
 ]
