@@ -9832,5 +9832,38 @@
     "localizacao": "Belo Horizonte / Minas Gerais",
     "identificada_em": "2026-12-07T16:45:28.114829+00:00",
     "id": "e818c2fa5bd602a9fbe3dfd2"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PROFESSOR I  A - DESENVOLVIMENTO DE SOFTWARE - VIA CORPVS  - ESTÁCIO AO VIVO",
+    "empresa": "Estácio",
+    "url": "https://vempraestacio.gupy.io/job/eyJqb2JJZCI6MTI5ODc2OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T16:55:33.706Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-07T17:00:36.540769+00:00",
+    "id": "e42c3243fb3cae531b65f85b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Sustentação Pleno",
+    "empresa": "Motz",
+    "url": "https://motz.gupy.io/job/eyJqb2JJZCI6MTI5OTY4MTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T16:56:19.542Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-07T17:00:35.309085+00:00",
+    "id": "9398aeaf9801669fe6e9f73e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Instrutor(a) de Informática (35h) - Instrutor(a) de Educação Profissional III (SEDUC)",
+    "empresa": "SENAI - GO",
+    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTI5NzQwMDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T16:57:10.511Z",
+    "modalidade": "Presencial",
+    "localizacao": "Goiânia / Goiás",
+    "identificada_em": "2026-12-07T17:00:39.654040+00:00",
+    "id": "9735632231bb8950befc6699"
   }
 ]
