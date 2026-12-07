@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor Full Stack Java/React - Sênior",
-    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5MjcxNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T12:06:22.498Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-23T12:15:29.277767+00:00",
-    "id": "2b3d3a5be533a6d951aebe23"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ANALISTA SUPORTE JR N1",
     "empresa": "ADMINISTRADOR DE REDES",
     "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5MjczMjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9392,5 +9381,49 @@
     "localizacao": "Sabará / Minas Gerais",
     "identificada_em": "2026-12-07T12:00:38.371635+00:00",
     "id": "f60c4fa39719790f49c84399"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Dados",
+    "empresa": "Votorantim Cimentos",
+    "url": "https://votorantimcimentos.gupy.io/job/eyJqb2JJZCI6MTI5NDEwNTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T12:13:27.297Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-07T12:15:37.875494+00:00",
+    "id": "1c99dd5892b483e11114f594"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "APS 261/2026 Técnico(a) de Suporte PCD (Pessoa com Deficiência) - SENAI",
+    "empresa": "Vagas no Sistema Fiems",
+    "url": "https://fiems.gupy.io/job/eyJqb2JJZCI6MTI5NzYwMzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T12:12:54.682Z",
+    "modalidade": "Presencial",
+    "localizacao": "Três Lagoas / Mato Grosso do Sul",
+    "identificada_em": "2026-12-07T12:15:28.330174+00:00",
+    "id": "5ea82509e650f4d639817fca"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Dados Sr (BI)",
+    "empresa": "Cinpal",
+    "url": "https://cinpal.gupy.io/job/eyJqb2JJZCI6MTI4OTUwMDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T12:12:16.397Z",
+    "modalidade": "Presencial",
+    "localizacao": "Taboão da Serra / São Paulo",
+    "identificada_em": "2026-12-07T12:15:37.881019+00:00",
+    "id": "05951e20ea7227184eed2c39"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Expedição",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5NzQwMjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T12:05:57.011Z",
+    "modalidade": "Presencial",
+    "localizacao": "Vitória da Conquista / Bahia",
+    "identificada_em": "2026-12-07T12:15:25.839105+00:00",
+    "id": "ddbeedb161a6a50546513fb0"
   }
 ]
