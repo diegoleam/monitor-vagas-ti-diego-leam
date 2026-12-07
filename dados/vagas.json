@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor(a) de Computação Gráfica",
-    "empresa": "Technomar Engenharia",
-    "url": "https://technomar.gupy.io/job/eyJqb2JJZCI6MTI5MjkwMDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T15:52:41.170Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-23T16:00:36.861484+00:00",
-    "id": "a8f978b38c02740dd4ca42ed"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ANALISTA DE DADOS III– Operações Omnichannel",
     "empresa": "Encantech - Lojas Renner S.A.",
     "url": "https://encantech.gupy.io/job/eyJqb2JJZCI6MTI5Mjk0NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9733,5 +9722,49 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-07T15:45:35.763379+00:00",
     "id": "b7cd903b35d6a5dfd1212688"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Desenvolvedor DevOps/SRE SR",
+    "empresa": "Grupo SysMap",
+    "url": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI5OTQzMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T15:48:51.635Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-07T16:00:56.086954+00:00",
+    "id": "53b074fd7d8151e79a6e8a7b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio em Data Analytics & FP&A- Genial Solar",
+    "empresa": "Genial Investimentos",
+    "url": "https://genial.gupy.io/job/eyJqb2JJZCI6MTI5OTY0NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T16:00:24.360Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-07T16:00:57.266425+00:00",
+    "id": "380d9e69bc6ce7b869ef570f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Atendimento - Joinville/SC",
+    "empresa": "Sicredi",
+    "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI5OTY0NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T16:00:18.120Z",
+    "modalidade": "Presencial",
+    "localizacao": "Joinville / Santa Catarina",
+    "identificada_em": "2026-12-07T16:00:46.306560+00:00",
+    "id": "90ecefbe9ac5bd703d286884"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SUPORTE TÉCNICO JÚNIOR",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5MzYxNTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T16:00:13.217Z",
+    "modalidade": "Presencial",
+    "localizacao": "Manaus / Amazonas",
+    "identificada_em": "2026-12-07T16:00:51.693798+00:00",
+    "id": "b06eda97a6853e5a840ce595"
   }
 ]
