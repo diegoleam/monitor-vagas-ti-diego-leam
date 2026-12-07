@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Software Engineer Backend (Java)",
-    "empresa": "SoftDesign",
-    "url": "https://softdesign.gupy.io/job/eyJqb2JJZCI6MTI5MjgwMjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T17:58:24.053Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-23T18:00:37.173134+00:00",
-    "id": "1077cb721da20ff0f38a3ab2"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio em BI e Analytics/DataViz.",
     "empresa": "Just Solutions",
     "url": "https://justsolutions.gupy.io/job/eyJqb2JJZCI6MTI4OTE5MDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9865,5 +9854,27 @@
     "localizacao": "Maracanaú / Ceará",
     "identificada_em": "2026-12-07T17:30:33.589949+00:00",
     "id": "ee606cc86a17cc8e7c067c38"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE IMPLANTACAO PL- MOGI DAS CRUZES",
+    "empresa": "Movida Aluguel de Carros",
+    "url": "https://movida.gupy.io/job/eyJqb2JJZCI6MTI5NzEzMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T17:57:52.631Z",
+    "modalidade": "Presencial",
+    "localizacao": "Mogi das Cruzes / São Paulo",
+    "identificada_em": "2026-12-07T18:00:33.387133+00:00",
+    "id": "bb9a4b80f8993941647040aa"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PROFESSOR A - REDES DE COMPUTADORES - LONDRINA/PR",
+    "empresa": "Cogna Educação",
+    "url": "https://cogna.gupy.io/job/eyJqb2JJZCI6MTI5NTE3MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T17:55:06.061Z",
+    "modalidade": "Presencial",
+    "localizacao": "Londrina / Paraná",
+    "identificada_em": "2026-12-07T18:00:45.821954+00:00",
+    "id": "c9490e149d053cb4f2254673"
   }
 ]
