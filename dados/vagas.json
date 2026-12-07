@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estágio em Análise de Dados e IA",
-    "empresa": "Instituto de Pesquisas ELDORADO",
-    "url": "https://institutoeldorado.gupy.io/job/eyJqb2JJZCI6MTI4NTk3NTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T11:38:02.839Z",
-    "modalidade": "Presencial",
-    "localizacao": "Campinas / São Paulo",
-    "identificada_em": "2026-11-23T11:45:31.774147+00:00",
-    "id": "50f36e27dadf76c45132daae"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Suporte Área Técnica/Informática - Júnior",
-    "empresa": "JDREL",
-    "url": "https://jdrel.gupy.io/job/eyJqb2JJZCI6MTI5MjY5OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T11:32:24.758Z",
-    "modalidade": "Presencial",
-    "localizacao": "Cuiabá / Mato Grosso",
-    "identificada_em": "2026-11-23T11:45:27.160828+00:00",
-    "id": "175bf91ea863144166667c66"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Sistemas de Automação - Servidores de aplicação - Pleno",
     "empresa": "Lanlink Informática",
     "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTI5MTk4OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9326,5 +9304,49 @@
     "localizacao": "Vitória da Conquista / Bahia",
     "identificada_em": "2026-12-07T11:30:30.968963+00:00",
     "id": "18a747b21d0d53ba414c9ed8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Engenheiro Devops",
+    "empresa": "Ituran Brasil",
+    "url": "https://vagasituran.gupy.io/job/eyJqb2JJZCI6MTI4NTU2MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T11:35:51.359Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-07T11:45:22.946868+00:00",
+    "id": "521e9f76edcc9c5917c3bdc2"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Expedição-THE",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5NzQ0MjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T11:44:30.048Z",
+    "modalidade": "Presencial",
+    "localizacao": "Teresina / Piauí",
+    "identificada_em": "2026-12-07T11:45:20.143846+00:00",
+    "id": "4e15961207d0bf6f3c068f1e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Oficial de Manutenção - Assistente Operacional I",
+    "empresa": "SESI - GO",
+    "url": "https://sesigo.gupy.io/job/eyJqb2JJZCI6MTI5ODMxMzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T11:36:57.800Z",
+    "modalidade": "Presencial",
+    "localizacao": "Goiânia / Goiás",
+    "identificada_em": "2026-12-07T11:45:26.661043+00:00",
+    "id": "5676b9ba347de08dbe4767b4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Segurança da Informação",
+    "empresa": "3tentos",
+    "url": "https://3tentos.gupy.io/job/eyJqb2JJZCI6MTI5NTM0MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T11:33:45.452Z",
+    "modalidade": "Presencial",
+    "localizacao": "Ijuí / Rio Grande do Sul",
+    "identificada_em": "2026-12-07T11:45:23.021727+00:00",
+    "id": "e9c01eb63a7a3fda79908537"
   }
 ]
