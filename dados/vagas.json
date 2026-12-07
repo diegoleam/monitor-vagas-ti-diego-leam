@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Cientista de Dados Especialista",
-    "empresa": "Vetta Tecnologia",
-    "url": "https://vetta.gupy.io/job/eyJqb2JJZCI6MTI5MjQ5MDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T14:59:55.590Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-23T15:00:44.610865+00:00",
-    "id": "18f7f658b5eb849c74d2d3f0"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "DESENVOLVEDOR JAVA JR/ TRAINEE (Micro Serviços) - São Paulo/SP",
-    "empresa": "Autbank",
-    "url": "https://autbank.gupy.io/job/eyJqb2JJZCI6MTI5Mjg3MzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T14:56:16.272Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-23T15:00:40.881168+00:00",
-    "id": "e24eba3e439d73c2e2b383b2"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Suporte Junior",
-    "empresa": "Pague Menos | Vagas na Matriz Administrativa em Fortaleza - CE",
-    "url": "https://admpmenos.gupy.io/job/eyJqb2JJZCI6MTI5Mjg1ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T14:51:35.339Z",
-    "modalidade": "Presencial",
-    "localizacao": "Fortaleza / Ceará",
-    "identificada_em": "2026-11-23T15:00:39.681425+00:00",
-    "id": "9e2d2e3921581f971595d349"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ANALISTA DESENVOLVEDOR SENIOR",
     "empresa": "Funcional Health Tech",
     "url": "https://funcionalhealthtech.gupy.io/job/eyJqb2JJZCI6MTI5Mjg5ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9711,5 +9678,27 @@
     "localizacao": "Goianésia / Goiás",
     "identificada_em": "2026-12-07T14:45:30.989800+00:00",
     "id": "1322dc3c757d8673e623be85"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "CAS | Coordenação de Engenharia de Software - Foco em Agro",
+    "empresa": "Sicredi",
+    "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI3MDQzODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T14:54:07.905Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-12-07T15:00:42.159247+00:00",
+    "id": "6471781c9735ca39d1136734"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico Telecom Sr - Governador Valadares/MG",
+    "empresa": "Vem Pra Vivo",
+    "url": "https://vivo.gupy.io/job/eyJqb2JJZCI6MTI4MTEyMjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T14:58:37.854Z",
+    "modalidade": "Presencial",
+    "localizacao": "Governador Valadares / Minas Gerais",
+    "identificada_em": "2026-12-07T15:00:39.179462+00:00",
+    "id": "8398e140cad0533296dd0074"
   }
 ]
