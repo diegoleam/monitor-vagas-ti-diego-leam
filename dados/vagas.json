@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Pessoa desenvolvedora Mobile - KMP",
-    "empresa": "Instituto de Pesquisas ELDORADO",
-    "url": "https://institutoeldorado.gupy.io/job/eyJqb2JJZCI6MTI4NjM5MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T17:23:05.518Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Brasília / Distrito Federal",
-    "identificada_em": "2026-11-23T17:30:34.728130+00:00",
-    "id": "97e8a48b41562f23d7c18a78"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estágio em Tecnologia da Informação (TI) | POA",
-    "empresa": "Silveiro Advogados",
-    "url": "https://silveiroadvogados.gupy.io/job/eyJqb2JJZCI6MTI5Mjk5NDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-23T17:27:59.364Z",
-    "modalidade": "Presencial",
-    "localizacao": "Porto Alegre / Rio Grande do Sul",
-    "identificada_em": "2026-11-23T17:30:35.916915+00:00",
-    "id": "7ba90ec21bb83537b2df39a6"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor(a) Pleno(a)",
     "empresa": "Neogrid Carreiras",
     "url": "https://neogridcarreiras.gupy.io/job/eyJqb2JJZCI6MTI4NDY3NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9876,5 +9854,38 @@
     "localizacao": "Vila Velha / Espírito Santo",
     "identificada_em": "2026-12-07T17:15:26.246869+00:00",
     "id": "e3680b61ccba908aaea942e3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "22880-Engenheiro de Dados Multicloud",
+    "empresa": "Hitss Brasil",
+    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NzMzMzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T17:23:20.665Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-07T17:30:41.814192+00:00",
+    "id": "746a712751b64e649e79b403"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Instrutor(a) de Informática - Instrutor(a) de Educação Profissional III (SEDUC)  (15h)",
+    "empresa": "SENAI - GO",
+    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTI5NzUwNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T17:21:40.359Z",
+    "modalidade": "Presencial",
+    "localizacao": "Niquelândia / Goiás",
+    "identificada_em": "2026-12-07T17:30:30.822131+00:00",
+    "id": "0f20ceaa5f49a0c5772f1133"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Manutenção - Frota",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5NzM4MzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T17:16:39.259Z",
+    "modalidade": "Presencial",
+    "localizacao": "Maracanaú / Ceará",
+    "identificada_em": "2026-12-07T17:30:33.589949+00:00",
+    "id": "ee606cc86a17cc8e7c067c38"
   }
 ]
