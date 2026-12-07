@@ -9876,5 +9876,49 @@
     "localizacao": "Nova Iguaçu / Rio de Janeiro",
     "identificada_em": "2026-12-07T19:33:50.654432+00:00",
     "id": "6cfaea4a9a22540dc2a082f8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "DESENVOLVEDOR BACK-END",
+    "empresa": "Leve Saúde",
+    "url": "https://levesaude.gupy.io/job/eyJqb2JJZCI6MTI5Njg1NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T19:45:12.631Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-07T19:45:39.273559+00:00",
+    "id": "3d976506a4bee54cb476afb3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Tecnico(a) OSP II - Brasília/DF",
+    "empresa": "Vem Pra Vivo!",
+    "url": "https://areastecnicasvivo.gupy.io/job/eyJqb2JJZCI6MTI5OTExNzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T19:44:40.737Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-07T19:45:30.001411+00:00",
+    "id": "ec8b726e1c0606e0764e2782"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE INFORMÁTICA PL",
+    "empresa": "Globalweb",
+    "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI5OTcxMTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T19:41:17.402Z",
+    "modalidade": "Presencial",
+    "localizacao": "Goiânia / Goiás",
+    "identificada_em": "2026-12-07T19:45:38.097583+00:00",
+    "id": "73afff1d5f010097b9c3210b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Expedição - Porto Velho/Ro",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5OTgyNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-07T19:40:35.641Z",
+    "modalidade": "Presencial",
+    "localizacao": "Porto Velho / Rondônia",
+    "identificada_em": "2026-12-07T19:45:32.910499+00:00",
+    "id": "2df6d6bc764741927ee0c02f"
   }
 ]
