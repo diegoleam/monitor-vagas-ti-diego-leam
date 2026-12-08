@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estagio",
-    "empresa": "Casa do Construtor",
-    "url": "https://casadoconstrutor.gupy.io/job/eyJqb2JJZCI6MTI5MjQwMDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T12:27:42.037Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio Claro / São Paulo",
-    "identificada_em": "2026-11-24T12:30:32.389710+00:00",
-    "id": "0819f0822d0b18a90ede2082"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Especialista SRE",
     "empresa": "Grupo SBF",
     "url": "https://gruposbftalentos.gupy.io/job/eyJqb2JJZCI6MTI5MzQ4OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10239,5 +10228,60 @@
     "localizacao": "Videira / Santa Catarina",
     "identificada_em": "2026-12-08T12:15:27.141190+00:00",
     "id": "d4932cef3809320e3a9b280b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Infraestrutura de Redes | Canoinhas SC",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMDI1ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T12:27:40.596Z",
+    "modalidade": "Presencial",
+    "localizacao": "Canoinhas / Santa Catarina",
+    "identificada_em": "2026-12-08T12:30:53.509166+00:00",
+    "id": "8e495e3486e23988451a413e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Ativação e Suporte | Pinhais PR",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMDI1NDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T12:24:29.093Z",
+    "modalidade": "Presencial",
+    "localizacao": "Pinhais / Paraná",
+    "identificada_em": "2026-12-08T12:30:45.245286+00:00",
+    "id": "2088f4f372fba06657dd13df"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Limpeza - Porto Nacional/TO",
+    "empresa": "Brasil Terrenos",
+    "url": "https://vemprabrasilterrenos.gupy.io/job/eyJqb2JJZCI6MTI5Njg3MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T12:24:17.717Z",
+    "modalidade": "Presencial",
+    "localizacao": "Porto Nacional / Tocantins",
+    "identificada_em": "2026-12-08T12:30:42.698137+00:00",
+    "id": "860461d66be6421a349a31ae"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "LIDER TECNICO SUPORTE I",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5ODM2MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T12:20:34.726Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-08T12:30:45.251767+00:00",
+    "id": "87ccaebe4bf48d7df5ea57cd"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Ativação e Suporte | Itaiópolis SC",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMDI1MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T12:16:11.441Z",
+    "modalidade": "Presencial",
+    "localizacao": "Itaiópolis / Santa Catarina",
+    "identificada_em": "2026-12-08T12:30:45.294838+00:00",
+    "id": "1a8be4d6af7d4d82ffa279ed"
   }
 ]
