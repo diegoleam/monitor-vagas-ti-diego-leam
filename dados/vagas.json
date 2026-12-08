@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor Java Sênior | Adquirência e Meios de Pagamento",
-    "empresa": "Leega Consultoria",
-    "url": "https://leega.gupy.io/job/eyJqb2JJZCI6MTI4OTk4NTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T17:09:15.761Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-24T17:15:28.863051+00:00",
-    "id": "03d9ad099468d1209fe4d02d"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Desenvolvedor Backend Sênior",
-    "empresa": "MedSênior",
-    "url": "https://medsenior.gupy.io/job/eyJqb2JJZCI6MTI5MzczNjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T17:02:30.244Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Vitória / Espírito Santo",
-    "identificada_em": "2026-11-24T17:15:28.863474+00:00",
-    "id": "84d72ee22060db9a287789db"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE INFRAESTRUTURA SR - SÃO BERNARDO DO CAMPO/SP",
-    "empresa": "LM Mobilidade",
-    "url": "https://lmvagas.gupy.io/job/eyJqb2JJZCI6MTI4MTk0MzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T17:01:10.603Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Bernardo do Campo / São Paulo",
-    "identificada_em": "2026-11-24T17:15:31.321719+00:00",
-    "id": "73b6d18aec34a778162badfb"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Hitss | Desenvolvedor Fullstack (JAVA + Angular)",
     "empresa": "Hitss Brasil",
     "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5Mzc0NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10437,5 +10404,38 @@
     "localizacao": "Não informada",
     "identificada_em": "2026-12-08T16:45:26.636366+00:00",
     "id": "7d046b859454ead51718590c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ESTAGIARIO DE INFRAESTRUTURA DE TI - CENTRAL POSITIVO",
+    "empresa": "Grupo Positivo",
+    "url": "https://positivo.gupy.io/job/eyJqb2JJZCI6MTI5ODYxNzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T17:14:03.592Z",
+    "modalidade": "Presencial",
+    "localizacao": "Curitiba / Paraná",
+    "identificada_em": "2026-12-08T17:15:37.998957+00:00",
+    "id": "55c9421bb10366f8ae3b9867"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Suporte JR - 12x36 (Das 19h as 7h)",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5OTk4MjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T17:11:08.298Z",
+    "modalidade": "Presencial",
+    "localizacao": "Petrópolis / Rio de Janeiro",
+    "identificada_em": "2026-12-08T17:15:29.781180+00:00",
+    "id": "7ed722fc900f64bc441d921d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) de Infraestrutura - Vaga Afirmativa PCD",
+    "empresa": "Governançabrasil",
+    "url": "https://governancabrasil.gupy.io/job/eyJqb2JJZCI6MTMwMDUxMDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T17:09:22.404Z",
+    "modalidade": "Presencial",
+    "localizacao": "Blumenau / Santa Catarina",
+    "identificada_em": "2026-12-08T17:15:38.046274+00:00",
+    "id": "4c4cda603ec53b1ccd9cb600"
   }
 ]
