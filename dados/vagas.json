@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor Java Pleno",
-    "empresa": "Join | Creative Tech",
-    "url": "https://jointecnologia.gupy.io/job/eyJqb2JJZCI6MTI5Mzc3MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T18:44:01.285Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-24T18:45:28.360619+00:00",
-    "id": "60dedb06588a0998f1ea70e4"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estagiário(a) - Central de Operações -adm pública",
     "empresa": "CIEE - Centro de Integração Empresa-Escola",
     "url": "https://ciee.gupy.io/job/eyJqb2JJZCI6MTI5Mzg3MTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10580,5 +10569,49 @@
     "localizacao": "Guarujá / São Paulo",
     "identificada_em": "2026-12-08T18:30:34.572474+00:00",
     "id": "403a5920b03b09802acde4ac"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Operações E-commerce Pleno | Vaga Exclusiva para PCD",
+    "empresa": "Pluxee Brasil",
+    "url": "https://pluxee-br.gupy.io/job/eyJqb2JJZCI6MTMwMDU2ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T18:40:29.754Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-08T18:45:33.435263+00:00",
+    "id": "3fcdb10ce5b38e81606aaa64"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SUPORTE JR (Candeias/BA)",
+    "empresa": "Engemon IT",
+    "url": "https://engemonit.gupy.io/job/eyJqb2JJZCI6MTMwMDU2OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T18:42:07.866Z",
+    "modalidade": "Presencial",
+    "localizacao": "Candeias / Bahia",
+    "identificada_em": "2026-12-08T18:45:36.889948+00:00",
+    "id": "a62d4058a25f169f115bad04"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Sistemas Sênior - Protheus",
+    "empresa": "GRUPO GR",
+    "url": "https://vemsergr.gupy.io/job/eyJqb2JJZCI6MTMwMDUxODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T18:39:52.584Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-08T18:45:33.459631+00:00",
+    "id": "f468b7c5ee267ffcb4fed2b0"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Instrutor(a) de Educação Profissional III - Instrutor(a) de Informática (SEDUC) (25h)",
+    "empresa": "SENAI - GO",
+    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTI5NzcxNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T13:08:33.562Z",
+    "modalidade": "Presencial",
+    "localizacao": "Goiânia / Goiás",
+    "identificada_em": "2026-12-08T18:45:35.844663+00:00",
+    "id": "daa085e89f43f45153db56f5"
   }
 ]
