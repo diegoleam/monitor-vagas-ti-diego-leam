@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Java Analista de Aplicação/Suporte | Junior (Remote)",
-    "empresa": "Compass UOL",
-    "url": "https://compass.gupy.io/job/eyJqb2JJZCI6MTI5MzkzNTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T21:04:42.856Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-24T21:15:27.536764+00:00",
-    "id": "75ce75d0acbe929303f20a26"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Tech Lead",
-    "empresa": "Cardapio Web",
-    "url": "https://cardapioweb.gupy.io/job/eyJqb2JJZCI6MTI5NDAwNjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T21:10:55.293Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Fortaleza / Ceará",
-    "identificada_em": "2026-11-24T21:15:24.886403+00:00",
-    "id": "0cd93f70f6778486fc7e7c00"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Sistemas Pleno",
-    "empresa": "i2GO",
-    "url": "https://vagasi2go.gupy.io/job/eyJqb2JJZCI6MTI5Mjk4NzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T21:06:02.148Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-24T21:15:26.289545+00:00",
-    "id": "36ba59cdd83a4ed934171f58"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor(a) de Mercado | Varejo 5G",
     "empresa": "Brisanet",
     "url": "https://brisanet.gupy.io/job/eyJqb2JJZCI6MTI4Nzc1MDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10624,5 +10591,16 @@
     "localizacao": "Porto Alegre / Rio Grande do Sul",
     "identificada_em": "2026-12-08T21:00:37.316501+00:00",
     "id": "bd254c8e02a5d122eca7cdeb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor Backend I - Barueri/SP",
+    "empresa": "CARDWAY",
+    "url": "https://cardway.gupy.io/job/eyJqb2JJZCI6MTI5NzYyNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T21:03:44.845Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Barueri / São Paulo",
+    "identificada_em": "2026-12-08T21:15:29.766995+00:00",
+    "id": "941ed6159f290b50368cbf55"
   }
 ]
