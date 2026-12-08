@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estagiário(a) de Implantação e Projetos",
-    "empresa": "Finnet",
-    "url": "https://finnet.gupy.io/job/eyJqb2JJZCI6MTI5MjI2MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T17:42:40.592Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-24T17:45:23.222676+00:00",
-    "id": "a55de92530fa41ee016250f7"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor Java Pleno",
     "empresa": "Join | Creative Tech",
     "url": "https://jointecnologia.gupy.io/job/eyJqb2JJZCI6MTI5Mzc3MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10448,5 +10437,60 @@
     "localizacao": "Vitória / Espírito Santo",
     "identificada_em": "2026-12-08T17:30:28.953678+00:00",
     "id": "4b12f3029fc4566f572f6145"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "12995559 -ESPECIALISTA DE DESENVOLVIMENTO",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5OTU1NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T17:41:00.660Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-08T17:45:25.605839+00:00",
+    "id": "492c649b179390996ff912c7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "12986038 -ANALISTA DE PROJETOS DE TI PL",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5ODYwMzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T17:38:50.145Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-08T17:45:27.208410+00:00",
+    "id": "9cbd42253e8229df1de4c3d6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "22872-Analista Service Desk JR",
+    "empresa": "Hitss Brasil",
+    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NTExMjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T17:42:34.727Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-08T17:45:24.220523+00:00",
+    "id": "da0142fbb40aefc45dbf192d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Suporte interno (Solução Fiscal)",
+    "empresa": "Alterdata Software",
+    "url": "https://alterdata.gupy.io/job/eyJqb2JJZCI6MTI5OTk3ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T17:41:17.005Z",
+    "modalidade": "Presencial",
+    "localizacao": "Teresópolis / Rio de Janeiro",
+    "identificada_em": "2026-12-08T17:45:29.822821+00:00",
+    "id": "35bdcc4db01e19cb8d799777"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PROFESSOR ADJUNTO I - PROJETO EM CIÊNCIA DE DADOS III - IBMEC BRASÍLIA",
+    "empresa": "Ibmec",
+    "url": "https://ibmec.gupy.io/job/eyJqb2JJZCI6MTI5NzYwNjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T17:03:29.464Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-08T17:45:39.586939+00:00",
+    "id": "f3637286ed552bb9eb5028bb"
   }
 ]
