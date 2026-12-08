@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ANALISTA DE ENGENHARIA DE DADOS / Data Engineer Analyst",
-    "empresa": "MODEC",
-    "url": "https://modec-br.gupy.io/job/eyJqb2JJZCI6MTI5MzU4ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T13:52:44.692Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-11-24T14:00:43.153778+00:00",
-    "id": "f51d7533134ec7747eab213a"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa Especialista de Sustentação",
     "empresa": "credsystem",
     "url": "https://credsystem.gupy.io/job/eyJqb2JJZCI6MTI5MzYyMzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10338,5 +10327,38 @@
     "localizacao": "Brasília / Distrito Federal",
     "identificada_em": "2026-12-08T13:45:40.074012+00:00",
     "id": "ab85e397ce2ce2c6f1978d90"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PROFESSOR ADJUNTO I - ENGENHARIA DE DADOS - IBMEC BRASILIA",
+    "empresa": "Ibmec",
+    "url": "https://ibmec.gupy.io/job/eyJqb2JJZCI6MTI5NzYwNTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T13:57:54.843Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-08T14:00:55.875703+00:00",
+    "id": "98653b60ab5397ca9be6128f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE SUPORTE JR - RHA4824",
+    "empresa": "Spread Tecnologia",
+    "url": "https://spread.gupy.io/job/eyJqb2JJZCI6MTMwMDIzNDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T13:55:45.688Z",
+    "modalidade": "Presencial",
+    "localizacao": "Jundiaí / São Paulo",
+    "identificada_em": "2026-12-08T14:00:45.951013+00:00",
+    "id": "d0cfc2394a4d39b6746de144"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "20257-Especialista Seguranca da Informacao",
+    "empresa": "Hitss Brasil",
+    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NjA2MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T13:55:44.631Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-08T14:00:41.938885+00:00",
+    "id": "b0a35e60c443c9e7ca109c0a"
   }
 ]
