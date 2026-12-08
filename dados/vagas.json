@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Pessoa Analista de Infraestrutura Júnior",
-    "empresa": "credsystem",
-    "url": "https://credsystem.gupy.io/job/eyJqb2JJZCI6MTI5MzYzMjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T14:39:36.201Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Barueri / São Paulo",
-    "identificada_em": "2026-11-24T14:45:31.177725+00:00",
-    "id": "2ff40baca8d200ce0665801b"
-  },
-  {
-    "portal": "2via",
-    "titulo": "Vaga Home Office na Spread: Técnico de Suporte JR – Service Desk N1",
-    "empresa": "Não informada",
-    "url": "https://2viabr.com.br/2026/11/24/vaga-home-office-na-spread-service-desk-n1",
-    "publicada_em": "2026-11-24T14:31:37+00:00",
-    "modalidade": "Não informada",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-24T14:45:34.640097+00:00",
-    "id": "6ebb27bd5ed98d4a0502dc99"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "TÉCNICO DE SUPORTE I - INFRAESTRUTURA",
     "empresa": "Marisol SA",
     "url": "https://marisol.gupy.io/job/eyJqb2JJZCI6MTI5MDI0NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10393,5 +10371,38 @@
     "localizacao": "Taboão da Serra / São Paulo",
     "identificada_em": "2026-12-08T14:30:33.087381+00:00",
     "id": "7ed9602b66dc38fb6203381b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PROGRAMADOR MANUTENÇÃO INDUSTRIAL",
+    "empresa": "Inpasa Brasil",
+    "url": "https://inpasabrasil.gupy.io/job/eyJqb2JJZCI6MTMwMDM5NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T14:42:26.213Z",
+    "modalidade": "Presencial",
+    "localizacao": "Balsas / Maranhão",
+    "identificada_em": "2026-12-08T14:45:45.134063+00:00",
+    "id": "96ada5171b47ff8c144af9aa"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Redes Sênior",
+    "empresa": "Go Ahead",
+    "url": "https://goahead.gupy.io/job/eyJqb2JJZCI6MTI5NjkwNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T14:39:43.757Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-08T14:45:42.399235+00:00",
+    "id": "d080d98d3c5afb5f203ad48e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Suporte JR - 12x36 (Das 19h as 7h)",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMDM3NDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T14:34:20.124Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-08T14:45:33.557683+00:00",
+    "id": "1fb5757540643672e2b7b58b"
   }
 ]
