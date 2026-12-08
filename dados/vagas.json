@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estágio em Tecnologia, Automação e IA",
-    "empresa": "Faça parte do nosso time",
-    "url": "https://limalobatocolen.gupy.io/job/eyJqb2JJZCI6MTI5Mzg3NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T19:03:11.708Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-11-24T19:15:28.936956+00:00",
-    "id": "e996671f2a47602e7958ed26"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa Desenvolvedora Ruby on Rails - Sênior",
     "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
     "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5Mzg5MTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10635,5 +10624,16 @@
     "localizacao": "Goiânia / Goiás",
     "identificada_em": "2026-12-08T19:00:40.120745+00:00",
     "id": "396290b895d0826c1827eb75"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SUPORTE JR (Ipojuca/PE)",
+    "empresa": "Engemon IT",
+    "url": "https://engemonit.gupy.io/job/eyJqb2JJZCI6MTMwMDYyMTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T19:13:36.925Z",
+    "modalidade": "Presencial",
+    "localizacao": "Ipojuca / Pernambuco",
+    "identificada_em": "2026-12-08T19:15:31.739228+00:00",
+    "id": "9e49106a1ce972a204351341"
   }
 ]
