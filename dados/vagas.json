@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Implantação Sênior",
-    "empresa": "Finnet",
-    "url": "https://finnet.gupy.io/job/eyJqb2JJZCI6MTI5MjI2OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T15:39:35.041Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-24T15:45:34.078883+00:00",
-    "id": "9d936c2a96c8fbbfbd8e4212"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estagiário(a) Engenharia Automação - Rock Processing",
     "empresa": "Sandvik Mining and Rock Technology",
     "url": "https://sandvik.gupy.io/job/eyJqb2JJZCI6MTI5MzcwMjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10437,5 +10426,27 @@
     "localizacao": "Brasília / Distrito Federal",
     "identificada_em": "2026-12-08T15:30:29.062813+00:00",
     "id": "083745b8bd9018c24abbf84b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Infraestrutura | Gestão de Mudanças de TI",
+    "empresa": "CAPEMISA Seguradora e CAPEMISA Capitalização",
+    "url": "https://capemisa.gupy.io/job/eyJqb2JJZCI6MTI5MTcxNTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T15:36:43.546Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-08T15:45:35.858839+00:00",
+    "id": "fafe8c55d5ce290b54a1d203"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Sistemas PL (Desenvolvimento - Foco em RPA)",
+    "empresa": "Unimed Juiz de Fora",
+    "url": "https://unimedjf.gupy.io/job/eyJqb2JJZCI6MTMwMDQ0NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T15:30:19.390Z",
+    "modalidade": "Presencial",
+    "localizacao": "Juiz de Fora / Minas Gerais",
+    "identificada_em": "2026-12-08T15:45:26.121086+00:00",
+    "id": "11baf69128b8488f05feb7f7"
   }
 ]
