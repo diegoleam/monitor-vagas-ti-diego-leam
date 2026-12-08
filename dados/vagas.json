@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ANALISTA DE SISTEMAS OPERACIONAIS (VIRTUALIZAÇÃO) SR",
-    "empresa": "Globalweb",
-    "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI5MTI4NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T20:12:37.536Z",
-    "modalidade": "Presencial",
-    "localizacao": "Brasília / Distrito Federal",
-    "identificada_em": "2026-11-24T20:15:22.804208+00:00",
-    "id": "3547d2307aa1269586eb7098"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estágio em Engenharia Civil/Arquitetura - Novos Negócios",
-    "empresa": "OR",
-    "url": "https://or.gupy.io/job/eyJqb2JJZCI6MTI5MjgzMTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T20:09:32.180Z",
-    "modalidade": "Presencial",
-    "localizacao": "Recife / Pernambuco",
-    "identificada_em": "2026-11-24T20:15:28.827537+00:00",
-    "id": "9abf843789c75a390f5696c8"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor de Automação de Serviços e IA",
     "empresa": "Vagas Confidenciais",
     "url": "https://vagassigilosa.gupy.io/job/eyJqb2JJZCI6MTI4Nzk3MTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10690,5 +10668,16 @@
     "localizacao": "Itu / São Paulo",
     "identificada_em": "2026-12-08T20:00:36.437222+00:00",
     "id": "b26681a780217e686b3a2aa6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Tecnico(a) OSP II - Campinas",
+    "empresa": "Vem Pra Vivo!",
+    "url": "https://areastecnicasvivo.gupy.io/job/eyJqb2JJZCI6MTI5ODAxMDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T20:12:36.303Z",
+    "modalidade": "Presencial",
+    "localizacao": "Campinas / São Paulo",
+    "identificada_em": "2026-12-08T20:15:25.406422+00:00",
+    "id": "56474356cf58a6fd3368ab62"
   }
 ]
