@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Hitss | Desenvolvedor Fullstack (JAVA + Angular)",
-    "empresa": "Hitss Brasil",
-    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5Mzc0NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T17:24:17.563Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-24T17:30:31.722534+00:00",
-    "id": "1c72bede6b70a2f384c4bc43"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Dados II- Foco em CRM",
-    "empresa": "Central Ailos",
-    "url": "https://centralailos.gupy.io/job/eyJqb2JJZCI6MTI5MDM0MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T17:21:25.562Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Blumenau / Santa Catarina",
-    "identificada_em": "2026-11-24T17:30:35.445987+00:00",
-    "id": "a21dbc917826448986e78356"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estagiário(a) de Implantação e Projetos",
     "empresa": "Finnet",
     "url": "https://finnet.gupy.io/job/eyJqb2JJZCI6MTI5MjI2MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10437,5 +10415,38 @@
     "localizacao": "Blumenau / Santa Catarina",
     "identificada_em": "2026-12-08T17:15:38.046274+00:00",
     "id": "4c4cda603ec53b1ccd9cb600"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Dados Pleno",
+    "empresa": "Compass UOL",
+    "url": "https://compass.gupy.io/job/eyJqb2JJZCI6MTI5ODk2NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T17:26:26.929Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-08T17:30:40.789250+00:00",
+    "id": "df8cbdbbe29dcae835a126d5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "22538-Analista de Redes PL",
+    "empresa": "Hitss Brasil",
+    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NDgyNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T17:27:35.270Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-08T17:30:39.340241+00:00",
+    "id": "aae45e4d1aecaf6b893b9515"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PROFESSOR AUXILIAR I - INTRODUCAO A SEGURANÇA DA INFORMAÇÃO - ESTÁCIO VITÓRIA",
+    "empresa": "Estácio",
+    "url": "https://vempraestacio.gupy.io/job/eyJqb2JJZCI6MTI5OTMzODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T17:23:58.517Z",
+    "modalidade": "Presencial",
+    "localizacao": "Vitória / Espírito Santo",
+    "identificada_em": "2026-12-08T17:30:28.953678+00:00",
+    "id": "4b12f3029fc4566f572f6145"
   }
 ]
