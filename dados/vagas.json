@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Pessoa Especialista de Sustentação",
-    "empresa": "credsystem",
-    "url": "https://credsystem.gupy.io/job/eyJqb2JJZCI6MTI5MzYyMzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T14:26:02.819Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Barueri / São Paulo",
-    "identificada_em": "2026-11-24T14:30:27.959323+00:00",
-    "id": "dc1fb97195e93080429a4a99"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa Analista de Infraestrutura Júnior",
     "empresa": "credsystem",
     "url": "https://credsystem.gupy.io/job/eyJqb2JJZCI6MTI5MzYzMjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10371,5 +10360,38 @@
     "localizacao": "Não informada",
     "identificada_em": "2026-12-08T14:15:39.476314+00:00",
     "id": "6908bf8c6543e91f738ebf15"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor (a)  Front-End Pleno",
+    "empresa": "Technomar Engenharia",
+    "url": "https://technomar.gupy.io/job/eyJqb2JJZCI6MTMwMDM4MDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T14:24:35.985Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-08T14:30:35.923624+00:00",
+    "id": "fcbfcd8d3fa7908f2df6899a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE SEGURANÇA DO TRABALHO",
+    "empresa": "Grupo Eletropoll",
+    "url": "https://eletropoll.gupy.io/job/eyJqb2JJZCI6MTMwMDM3NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T14:27:26.015Z",
+    "modalidade": "Presencial",
+    "localizacao": "Corupá / Santa Catarina",
+    "identificada_em": "2026-12-08T14:30:29.059907+00:00",
+    "id": "969d82a30d4d8d4f8818857c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Manutenção Eletroeletrônico (Forjaria)",
+    "empresa": "Cinpal",
+    "url": "https://cinpal.gupy.io/job/eyJqb2JJZCI6MTI5MTI1MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T14:18:32.836Z",
+    "modalidade": "Presencial",
+    "localizacao": "Taboão da Serra / São Paulo",
+    "identificada_em": "2026-12-08T14:30:33.087381+00:00",
+    "id": "7ed9602b66dc38fb6203381b"
   }
 ]
