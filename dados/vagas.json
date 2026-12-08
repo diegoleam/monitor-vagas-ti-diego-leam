@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "TÉCNICO DE SUPORTE JR – SERVICE DESK N1 - RHA4685",
-    "empresa": "Spread Tecnologia",
-    "url": "https://spread.gupy.io/job/eyJqb2JJZCI6MTI5MzQ3MTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T13:06:32.242Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-24T13:15:29.062542+00:00",
-    "id": "593d9243dc3c32846e3fbaa6"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Tecnico de Suporte I ( Cuibá)",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5MzUyNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T13:09:24.037Z",
-    "modalidade": "Presencial",
-    "localizacao": "Cuiabá / Mato Grosso",
-    "identificada_em": "2026-11-24T13:15:29.062022+00:00",
-    "id": "472736211fa4bb2ece55e16f"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ANALISTA DE REDES E COMUNICAÇÃO DE DADOS (TI) PLENO P/13- TJMG",
     "empresa": "Wyntech",
     "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTI4OTcxNTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10283,5 +10261,49 @@
     "localizacao": "Caxias do Sul / Rio Grande do Sul",
     "identificada_em": "2026-12-08T13:00:42.073197+00:00",
     "id": "a8157d069660995d0a117bc9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte NOC N2 | Infraestrutura | Noturno",
+    "empresa": "Trade Technology",
+    "url": "https://tradetechnology.gupy.io/job/eyJqb2JJZCI6MTMwMDMwMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T13:14:36.110Z",
+    "modalidade": "Presencial",
+    "localizacao": "Maringá / Paraná",
+    "identificada_em": "2026-12-08T13:15:40.992272+00:00",
+    "id": "6d5fb4a8172ddfb6e7888e40"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "GERENTE DE TI [SUPORTE TÉCNICO] PRESENCIAL - BAURU",
+    "empresa": "Confidencial",
+    "url": "https://vagasconfidencialp.gupy.io/job/eyJqb2JJZCI6MTMwMDI4OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T13:09:29.658Z",
+    "modalidade": "Presencial",
+    "localizacao": "Bauru / São Paulo",
+    "identificada_em": "2026-12-08T13:15:34.780307+00:00",
+    "id": "a720e5b25b7e21e588aebcfd"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Instrutor(a) de Informática - Instrutor(a) de Educação Profissional III - Desenvolvimento de Sistemas (SEDUC)",
+    "empresa": "SENAI - GO",
+    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTI5NzY4NzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T13:07:10.654Z",
+    "modalidade": "Presencial",
+    "localizacao": "Itumbiara / Goiás",
+    "identificada_em": "2026-12-08T13:15:33.729292+00:00",
+    "id": "2e0f3bc7d99a5f12d37ce7cd"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Suporte JR",
+    "empresa": "Positivo Tecnologia",
+    "url": "https://positivotecnologia.gupy.io/job/eyJqb2JJZCI6MTMwMDI4MDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T13:05:02.027Z",
+    "modalidade": "Presencial",
+    "localizacao": "Curitiba / Paraná",
+    "identificada_em": "2026-12-08T13:15:34.782472+00:00",
+    "id": "f7ec616308f108574c773c50"
   }
 ]
