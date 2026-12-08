@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ANALISTA DESENVOLVEDOR PL (Java/ Legado)",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5Mzk4NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T20:52:27.976Z",
-    "modalidade": "Presencial",
-    "localizacao": "Taboão da Serra / São Paulo",
-    "identificada_em": "2026-11-24T21:00:36.410372+00:00",
-    "id": "671eab29ea2bd7176d84d206"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Java Analista de Aplicação/Suporte | Junior (Remote)",
     "empresa": "Compass UOL",
     "url": "https://compass.gupy.io/job/eyJqb2JJZCI6MTI5MzkzNTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10591,5 +10580,49 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-08T20:30:39.246612+00:00",
     "id": "d2217f7efe51058944848d23"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor (a)",
+    "empresa": "Mendelics",
+    "url": "https://mendelics.gupy.io/job/eyJqb2JJZCI6MTMwMDcyNDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T20:59:30.297Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-08T21:00:41.327280+00:00",
+    "id": "608920ed45f05fc2eee8043d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "115 - Estagiário(a) de Ensino Médio - Auxiliar de Preços",
+    "empresa": "Vagas Tatico Goiânia",
+    "url": "https://vagastaticogoiania.gupy.io/job/eyJqb2JJZCI6MTMwMDcyMzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T21:00:05.236Z",
+    "modalidade": "Presencial",
+    "localizacao": "Goiânia / Goiás",
+    "identificada_em": "2026-12-08T21:00:31.531063+00:00",
+    "id": "6d9a537b3f956409a5fa7b05"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Exames Complementares  | Central Sul",
+    "empresa": "Rede D'Or",
+    "url": "https://rededor.gupy.io/job/eyJqb2JJZCI6MTMwMDcyMTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T20:52:08.191Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-08T21:00:34.654497+00:00",
+    "id": "202a6142ccacd10c514e00c1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Suporte ao Colaborador Júnior",
+    "empresa": "Unicred",
+    "url": "https://unicredbr.gupy.io/job/eyJqb2JJZCI6MTI5ODE0NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T20:46:16.862Z",
+    "modalidade": "Presencial",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-12-08T21:00:37.316501+00:00",
+    "id": "bd254c8e02a5d122eca7cdeb"
   }
 ]
