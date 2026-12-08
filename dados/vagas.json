@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "TÉCNICO DE INFORMÁTICA (Field Service)",
-    "empresa": "Wyntech",
-    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTI5MjQ1NzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T15:28:57.305Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-11-24T15:30:29.399345+00:00",
-    "id": "1c620af03446f5f545722b6b"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Implantação Sênior",
     "empresa": "Finnet",
     "url": "https://finnet.gupy.io/job/eyJqb2JJZCI6MTI5MjI2OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10426,5 +10415,27 @@
     "localizacao": "Brasília / Distrito Federal",
     "identificada_em": "2026-12-08T15:15:26.203177+00:00",
     "id": "409f5d0bce726774a095c71a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor SAP Full Stack / Integrações Sênior",
+    "empresa": "Almaviva Solutions",
+    "url": "https://almavivasolutions.gupy.io/job/eyJqb2JJZCI6MTI5OTc5NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T15:23:24.741Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-08T15:30:37.777571+00:00",
+    "id": "0eecf9cad82c13cef6da16fc"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Fibra Óptica - Brasília/DF",
+    "empresa": "Vem Pra Vivo!",
+    "url": "https://areastecnicasvivo.gupy.io/job/eyJqb2JJZCI6MTI5NzQyNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T15:24:27.469Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-08T15:30:29.062813+00:00",
+    "id": "083745b8bd9018c24abbf84b"
   }
 ]
