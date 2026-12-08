@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estagiário(a) - Central de Operações -adm pública",
-    "empresa": "CIEE - Centro de Integração Empresa-Escola",
-    "url": "https://ciee.gupy.io/job/eyJqb2JJZCI6MTI5Mzg3MTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T18:57:00.744Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-24T19:00:33.004928+00:00",
-    "id": "0d1b72b097a685967c4b96b7"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estágio em Engenharia - São Paulo",
-    "empresa": "Vigor Alimentos",
-    "url": "https://vigoralimentos.gupy.io/job/eyJqb2JJZCI6MTI5Mzg3MTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T18:53:30.034Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-24T19:00:37.829657+00:00",
-    "id": "f177f7b1c70afc6ee2b0bc07"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio em Tecnologia, Automação e IA",
     "empresa": "Faça parte do nosso time",
     "url": "https://limalobatocolen.gupy.io/job/eyJqb2JJZCI6MTI5Mzg3NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10613,5 +10591,49 @@
     "localizacao": "Goiânia / Goiás",
     "identificada_em": "2026-12-08T18:45:35.844663+00:00",
     "id": "daa085e89f43f45153db56f5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Power BI Analista de Dados | Senior (Remoto)",
+    "empresa": "Air Company",
+    "url": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMDU5OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T18:59:23.004Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-08T19:00:51.342403+00:00",
+    "id": "041de02880ec7f9c8a89fabd"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SUPORTE JR (São Luís/MA)",
+    "empresa": "Engemon IT",
+    "url": "https://engemonit.gupy.io/job/eyJqb2JJZCI6MTMwMDYxNDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T18:56:38.957Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Luís / Maranhão",
+    "identificada_em": "2026-12-08T19:00:41.248651+00:00",
+    "id": "7b4e207f507c6525341a21a9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SUPORTE JR (Barcarena/PA)",
+    "empresa": "Engemon IT",
+    "url": "https://engemonit.gupy.io/job/eyJqb2JJZCI6MTMwMDYwMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T18:47:22.262Z",
+    "modalidade": "Presencial",
+    "localizacao": "Barcarena / Pará",
+    "identificada_em": "2026-12-08T19:00:41.252357+00:00",
+    "id": "0d2fa9b957034fab5df63a76"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Instrutor(a) de Educação Profissional III - Instrutor(a) de Informática (SEDUC) (30h)",
+    "empresa": "SENAI - GO",
+    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTI5NzcxOTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T13:15:09.281Z",
+    "modalidade": "Presencial",
+    "localizacao": "Goiânia / Goiás",
+    "identificada_em": "2026-12-08T19:00:40.120745+00:00",
+    "id": "396290b895d0826c1827eb75"
   }
 ]
