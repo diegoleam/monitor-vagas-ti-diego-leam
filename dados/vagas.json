@@ -10514,5 +10514,38 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-08T18:00:38.253360+00:00",
     "id": "1dabafe5f67fd977806580df"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Engenheiro de Dados SR - Líder Técnico",
+    "empresa": "ADMINISTRADOR DE REDES",
+    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTMwMDUyMTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T18:00:46.711Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-08T18:15:40.637332+00:00",
+    "id": "20e4cd66e302789d30c113b2"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SUPORTE JR (Rondonópolis)",
+    "empresa": "Engemon IT",
+    "url": "https://engemonit.gupy.io/job/eyJqb2JJZCI6MTMwMDU2MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T18:09:47.492Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rondonópolis / Mato Grosso",
+    "identificada_em": "2026-12-08T18:15:30.811165+00:00",
+    "id": "b8cc5202c707c46b0a3ac766"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Instrutor(a) de Informática - Instrutor(a) de Educação Profissional III - Jogos Digitais (SEDUC) (25h)",
+    "empresa": "SENAI - GO",
+    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTI5NzY1ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T13:23:49.785Z",
+    "modalidade": "Presencial",
+    "localizacao": "Goiânia / Goiás",
+    "identificada_em": "2026-12-08T18:15:29.652172+00:00",
+    "id": "39bd1819125d7444296b922a"
   }
 ]
