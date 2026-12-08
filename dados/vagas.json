@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Pessoa Desenvolvedora Ruby on Rails - Sênior",
-    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5Mzg5MTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T19:29:55.626Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-24T19:30:40.558264+00:00",
-    "id": "ddc3c64e23eea79eb46b552f"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estágio em Data Quality",
-    "empresa": "Neogrid Carreiras",
-    "url": "https://neogridcarreiras.gupy.io/job/eyJqb2JJZCI6MTIwNDY5NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T19:23:34.364Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-24T19:30:41.650317+00:00",
-    "id": "d542452a9865367fc58e3a7e"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa Desenvolvedora Typescript - Pleno",
     "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
     "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5Mzg5NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10635,5 +10613,27 @@
     "localizacao": "Ipojuca / Pernambuco",
     "identificada_em": "2026-12-08T19:15:31.739228+00:00",
     "id": "9e49106a1ce972a204351341"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte Pleno",
+    "empresa": "Parques",
+    "url": "https://cacaushow-parques.gupy.io/job/eyJqb2JJZCI6MTMwMDYzNjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T19:24:59.155Z",
+    "modalidade": "Presencial",
+    "localizacao": "Itu / São Paulo",
+    "identificada_em": "2026-12-08T19:30:32.344044+00:00",
+    "id": "266f7f00e8b2b12d37d89db5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO EM MANUTENÇÃO MECÂNICA",
+    "empresa": "Data Engenharia",
+    "url": "https://dataengenharia.gupy.io/job/eyJqb2JJZCI6MTMwMDYzNjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T19:24:27.499Z",
+    "modalidade": "Presencial",
+    "localizacao": "Sarzedo / Minas Gerais",
+    "identificada_em": "2026-12-08T19:30:33.692014+00:00",
+    "id": "bd6289bc14bbd13369c9b64e"
   }
 ]
