@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Aprendiz Produção",
-    "empresa": "Mohawk Brasil",
-    "url": "https://mohawk.gupy.io/job/eyJqb2JJZCI6MTI5MzQzNTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T11:38:10.990Z",
-    "modalidade": "Presencial",
-    "localizacao": "Conde / Paraíba",
-    "identificada_em": "2026-11-24T11:45:21.900574+00:00",
-    "id": "d87751ce5c43592bceece9bd"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estagiário Departamento Técnico (Kasvi)",
-    "empresa": "Kasvi",
-    "url": "https://kasvi.gupy.io/job/eyJqb2JJZCI6MTI5MjM0MDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-24T11:32:38.202Z",
-    "modalidade": "Presencial",
-    "localizacao": "São José dos Pinhais / Paraná",
-    "identificada_em": "2026-11-24T11:45:23.372376+00:00",
-    "id": "5f9972eedf27001685da47f1"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estagio",
     "empresa": "Casa do Construtor",
     "url": "https://casadoconstrutor.gupy.io/job/eyJqb2JJZCI6MTI5MjQwMDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10140,5 +10118,38 @@
     "localizacao": "São Miguel do Oeste / Santa Catarina",
     "identificada_em": "2026-12-08T11:30:38.111714+00:00",
     "id": "c073208b38aaae36109010ef"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Ativação e Suporte | Caçador SC",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMDIyODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T11:43:49.172Z",
+    "modalidade": "Presencial",
+    "localizacao": "Caçador / Santa Catarina",
+    "identificada_em": "2026-12-08T11:45:28.194184+00:00",
+    "id": "897840080438add80aa402ba"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Ativação e Suporte | Chapecó SC",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMDIyNTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T11:39:30.032Z",
+    "modalidade": "Presencial",
+    "localizacao": "Chapecó / Santa Catarina",
+    "identificada_em": "2026-12-08T11:45:28.261345+00:00",
+    "id": "d6bb999f5ddcec41b62ea549"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Ativação e Suporte | Curitibanos SC",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMDIyMTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-08T11:36:18.515Z",
+    "modalidade": "Presencial",
+    "localizacao": "Curitibanos / Santa Catarina",
+    "identificada_em": "2026-12-08T11:45:28.328964+00:00",
+    "id": "b8e218f24a6c2cab85c0ed05"
   }
 ]
