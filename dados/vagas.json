@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Data Scientist - Especialista - Rio de Janeiro",
-    "empresa": "TIM Brasil",
-    "url": "https://vemprotime.gupy.io/job/eyJqb2JJZCI6MTI4ODA0ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T20:09:37.179Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-11-25T20:15:25.888498+00:00",
-    "id": "d85e54888126017e47a7ffb6"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "JOVEM APRENDIZ",
-    "empresa": "BrasilCenter Comunicações",
-    "url": "https://vemprabcc.gupy.io/job/eyJqb2JJZCI6MTI5NDQ4MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T20:09:24.327Z",
-    "modalidade": "Presencial",
-    "localizacao": "Campinas / São Paulo",
-    "identificada_em": "2026-11-25T20:15:25.894527+00:00",
-    "id": "fec1619126bed7a7f7c5f48f"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estagiário TI/RH - Pelotas, RS",
     "empresa": "LIFEMED",
     "url": "https://lifemed.gupy.io/job/eyJqb2JJZCI6MTI5NDU4NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11196,5 +11174,38 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-09T20:00:47.431856+00:00",
     "id": "0de4c086c489652be68f9b91"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "🟢Analista de Segurança da Informação — MSS/Segurança de Redes, SASE e Perímetro - REMOTO",
+    "empresa": "KRYPTUS",
+    "url": "https://kryptus.gupy.io/job/eyJqb2JJZCI6MTMwMTIzMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T20:02:02.810Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-09T20:15:51.034738+00:00",
+    "id": "28d545417a4d895ee353e0ee"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário",
+    "empresa": "Vagas Grupo Sabin",
+    "url": "https://gruposabin.gupy.io/job/eyJqb2JJZCI6MTI5ODM1MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T20:05:03.253Z",
+    "modalidade": "Presencial",
+    "localizacao": "Palmas / Tocantins",
+    "identificada_em": "2026-12-09T20:15:40.522864+00:00",
+    "id": "d6bfece9a358d41aab364ba6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Planejamento e Programação de Mnautenção | Lorena-SP",
+    "empresa": "Vagas Valgroup",
+    "url": "https://valgroup.gupy.io/job/eyJqb2JJZCI6MTMwMTI4MzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T20:02:06.528Z",
+    "modalidade": "Presencial",
+    "localizacao": "Lorena / São Paulo",
+    "identificada_em": "2026-12-09T20:15:53.816899+00:00",
+    "id": "b59b62762eb40d594ca1f00f"
   }
 ]
