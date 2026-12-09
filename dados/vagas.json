@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Help Desk Junior",
-    "empresa": "Join | Creative Tech",
-    "url": "https://jointecnologia.gupy.io/job/eyJqb2JJZCI6MTI5NDMwMDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T14:57:17.166Z",
-    "modalidade": "Presencial",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-11-25T15:00:36.513641+00:00",
-    "id": "6b36f1e878a6cf32afee682c"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente de Suporte Técnico - São José dos Campos",
-    "empresa": "Winover",
-    "url": "https://vemserwinover.gupy.io/job/eyJqb2JJZCI6MTI5NDMwMDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T14:49:28.058Z",
-    "modalidade": "Presencial",
-    "localizacao": "São José dos Campos / São Paulo",
-    "identificada_em": "2026-11-25T15:00:39.065080+00:00",
-    "id": "7a7940ae2304cd00cceba5af"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "BEMOL SERVIÇOS FINANCEIROS | PRINCIPAL SOFTWARE ENGINEER",
     "empresa": "Bemol Digital",
     "url": "https://bemoldigital.gupy.io/job/eyJqb2JJZCI6MTE4NzMxNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10833,5 +10811,115 @@
     "localizacao": "Rondonópolis / Mato Grosso",
     "identificada_em": "2026-12-09T14:45:34.064761+00:00",
     "id": "17eff76f48506474a599a243"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Consultor de Infraestrutura de TI (Exclusiva para pessoa com deficiência)",
+    "empresa": "Libbs Farmacêutica",
+    "url": "https://vempralibbs.gupy.io/job/eyJqb2JJZCI6MTMwMTAyMjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T14:47:21.293Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-09T15:00:51.769570+00:00",
+    "id": "dec7d022c9ba8e4773c48fdc"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "CAS | Cientista de Dados PL - Foco em Soluções de Crédito e Negócios",
+    "empresa": "Sicredi",
+    "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI5MDg5NzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T14:51:18.693Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-12-09T15:00:54.665726+00:00",
+    "id": "f94c2a0e77e7a71bafa300c4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte Técnico - NII (Outsourcing)",
+    "empresa": "Ayko, juntos para transformar!",
+    "url": "https://aykotech.gupy.io/job/eyJqb2JJZCI6MTMwMTAyOTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T15:00:14.286Z",
+    "modalidade": "Presencial",
+    "localizacao": "Serra / Espírito Santo",
+    "identificada_em": "2026-12-09T15:00:43.685066+00:00",
+    "id": "5b63415a751319172df102b5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Instalação e Manutenção | Jaraguá do Sul",
+    "empresa": "Unifique Telecomunicações",
+    "url": "https://vemserunifique.gupy.io/job/eyJqb2JJZCI6MTI4OTkyNjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T14:57:48.197Z",
+    "modalidade": "Presencial",
+    "localizacao": "Jaraguá do Sul / Santa Catarina",
+    "identificada_em": "2026-12-09T15:00:46.041473+00:00",
+    "id": "760304e2d8d9414afd368f74"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) Infraestrutura TI",
+    "empresa": "Deltasul Utilidades Ltda",
+    "url": "https://deltasul.gupy.io/job/eyJqb2JJZCI6MTMwMTAyOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T14:56:36.007Z",
+    "modalidade": "Presencial",
+    "localizacao": "Santa Cruz do Sul / Rio Grande do Sul",
+    "identificada_em": "2026-12-09T15:00:51.768760+00:00",
+    "id": "70308e58e0e2f69a8bba58cf"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Suporte II - Volante",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMTAzMDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T14:55:45.763Z",
+    "modalidade": "Presencial",
+    "localizacao": "Uberaba / Minas Gerais",
+    "identificada_em": "2026-12-09T15:00:43.736205+00:00",
+    "id": "bbb832c75a7cab29a9e2de02"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Help Desk Analyst L1",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5OTY0NzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T14:54:44.217Z",
+    "modalidade": "Presencial",
+    "localizacao": "Bogotá, D.c.",
+    "identificada_em": "2026-12-09T15:00:40.865154+00:00",
+    "id": "92304a804fccf1668684dc0d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Almoxarifado",
+    "empresa": "Lojas Ramsons",
+    "url": "https://ramsons.gupy.io/job/eyJqb2JJZCI6MTMwMTAyODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T14:54:32.500Z",
+    "modalidade": "Presencial",
+    "localizacao": "Manaus / Amazonas",
+    "identificada_em": "2026-12-09T15:00:40.950730+00:00",
+    "id": "10fc824d18e2ba8d0ceb82ea"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PESSOA ASSISTENTE SUPORTE II",
+    "empresa": "#VemserEcopátio🍃",
+    "url": "https://ecopatio.gupy.io/job/eyJqb2JJZCI6MTI5NzA0MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T14:52:20.117Z",
+    "modalidade": "Presencial",
+    "localizacao": "Cubatão / São Paulo",
+    "identificada_em": "2026-12-09T15:00:43.792560+00:00",
+    "id": "6a706ed16362c5643ba65b27"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiária/Estagiário | Engenharia",
+    "empresa": "Toledo do Brasil",
+    "url": "https://toledobrasil.gupy.io/job/eyJqb2JJZCI6MTI5NDgwMTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T14:48:38.072Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Bernardo do Campo / São Paulo",
+    "identificada_em": "2026-12-09T15:00:50.372900+00:00",
+    "id": "da1255055a923f4086d8f486"
   }
 ]
