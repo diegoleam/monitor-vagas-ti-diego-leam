@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Dados e Performance SR",
-    "empresa": "Elinsa do Brasil",
-    "url": "https://grupoamperelinsa.gupy.io/job/eyJqb2JJZCI6MTI5NDE0NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T12:16:39.122Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belém / Pará",
-    "identificada_em": "2026-11-25T12:30:36.832803+00:00",
-    "id": "2180ee393c4a1bce8ebaf808"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor Back End Pleno",
     "empresa": "Thymos Energia",
     "url": "https://thymosenergia.gupy.io/job/eyJqb2JJZCI6MTI5Mzk0MjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10690,5 +10679,60 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-09T12:15:27.161970+00:00",
     "id": "ebc07458c7e2144cba901f1e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Sistemas II (SAP MM)",
+    "empresa": "Unimed Porto Alegre",
+    "url": "https://unimedpoa.gupy.io/job/eyJqb2JJZCI6MTMwMDg2MzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T12:29:30.204Z",
+    "modalidade": "Presencial",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-12-09T12:30:34.507947+00:00",
+    "id": "1b475e6a99d8c93f37e8a361"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Infraestrutura e Suporte Telecom (FIELD) | Rondonópolis MT 🚀💙",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTI5ODYxNDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T12:24:34.016Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rondonópolis / Mato Grosso",
+    "identificada_em": "2026-12-09T12:30:45.597411+00:00",
+    "id": "c9cd113c3032a6ed58a735cb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PDI SW - Estágio em Desenvolvimento de Software",
+    "empresa": "Inatel",
+    "url": "https://inatel.gupy.io/job/eyJqb2JJZCI6MTI5MzA3NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T12:22:40.744Z",
+    "modalidade": "Presencial",
+    "localizacao": "Santa Rita do Sapucaí / Minas Gerais",
+    "identificada_em": "2026-12-09T12:30:44.204401+00:00",
+    "id": "2b7c3bebfefa3fe8eb4f25bf"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Produção (Turno B) - Senador Canedo/GO",
+    "empresa": "Softys Falcon",
+    "url": "https://softysfalcon.gupy.io/job/eyJqb2JJZCI6MTMwMDg2MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T12:20:53.627Z",
+    "modalidade": "Presencial",
+    "localizacao": "Senador Canedo / Goiás",
+    "identificada_em": "2026-12-09T12:30:37.119010+00:00",
+    "id": "2bfa88f9783497e08e2b164d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "12981671 - ANALISTA DE SUPORTE TÉCNICO PLENO",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5ODE2NzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T12:18:05.746Z",
+    "modalidade": "Presencial",
+    "localizacao": "Bataguassu / Mato Grosso do Sul",
+    "identificada_em": "2026-12-09T12:30:39.367638+00:00",
+    "id": "25ef4b4e82199e17d17c5617"
   }
 ]
