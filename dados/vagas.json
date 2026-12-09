@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor Pleno",
-    "empresa": "Grupo Universal Soluções Automotivas",
-    "url": "https://universalsolucoesautomotivas.gupy.io/job/eyJqb2JJZCI6MTI4NTQzODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T17:09:15.293Z",
-    "modalidade": "Presencial",
-    "localizacao": "Osasco / São Paulo",
-    "identificada_em": "2026-11-25T17:15:29.182375+00:00",
-    "id": "470de5d1d96d31d99199f5a5"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Programador de Manutenção II",
     "empresa": "Página de Carreira Confidencial",
     "url": "https://recrutamentoeselecaoconfidencial.gupy.io/job/eyJqb2JJZCI6MTI5MzczNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11053,5 +11042,27 @@
     "localizacao": "Barueri / São Paulo",
     "identificada_em": "2026-12-09T17:00:35.637635+00:00",
     "id": "93f38191b4a52a7ccc32ed19"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PESSOA DESENVOLVEDORA BACKEND NODEJS ESPECIALISTA I VENDA DIRETA ·",
+    "empresa": "Grupo Boticário",
+    "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTI5NjA2MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T17:15:15.393Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-09T17:15:32.574798+00:00",
+    "id": "7152fbaf19067e2b9bf124d8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PROGRAMADOR(A) DE CARGAS JR",
+    "empresa": "Transportes Della Volpe",
+    "url": "https://dellavolpe.gupy.io/job/eyJqb2JJZCI6MTMwMTA5MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T17:01:05.009Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-09T17:15:39.677456+00:00",
+    "id": "9929061b72e341c091cc02ee"
   }
 ]
