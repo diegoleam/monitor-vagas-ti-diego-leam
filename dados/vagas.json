@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor de Software DevOps - Sênior",
-    "empresa": "Montreal | Tecnologia e Inovação",
-    "url": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTI5Mzc1MzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T13:42:09.334Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-25T13:45:29.467206+00:00",
-    "id": "89a7a60576db1a27301b0755"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Hitss | Administrador de Banco de Dados – Teradata Vantage",
     "empresa": "Hitss Brasil",
     "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NDIwODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10778,5 +10767,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-09T13:30:26.070538+00:00",
     "id": "5eb44f793c7ef5f469dceb93"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Operações de TI e Workplace Sr.",
+    "empresa": "Unimed CNU",
+    "url": "https://unimedcnu.gupy.io/job/eyJqb2JJZCI6MTMwMDkzMDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T13:44:55.124Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-09T13:45:23.329636+00:00",
+    "id": "7b59dfddd63aa594c10d8f75"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Sales Support Professional - Assistente - São Paulo / SP",
+    "empresa": "TIM Brasil",
+    "url": "https://vemprotime.gupy.io/job/eyJqb2JJZCI6MTI5MTI1NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T13:44:16.478Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-09T13:45:23.574368+00:00",
+    "id": "32d152b500ffe72a85aa49e0"
   }
 ]
