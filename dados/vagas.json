@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Dados Sênior",
-    "empresa": "Confidencial",
-    "url": "https://vagas-confidenciais-pagina.gupy.io/job/eyJqb2JJZCI6MTI5MzgyODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T18:10:17.460Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-25T18:15:33.887751+00:00",
-    "id": "7e658afc9fac941fe9033884"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ESTAGIARIO NIVEL TECNICO - INFRAESTRUTURA E SEGURANÇA DA INFORMAÇÃO",
-    "empresa": "Hospital Mater Dei S/a",
-    "url": "https://materdei.gupy.io/job/eyJqb2JJZCI6MTI5NDQzOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T18:11:54.566Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-11-25T18:15:32.679453+00:00",
-    "id": "6703b6c2acaef89ce821d2ac"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Senior Software Engineer",
     "empresa": "Intelipost",
     "url": "https://intelipost.gupy.io/job/eyJqb2JJZCI6MTI5NDQ3NzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11108,5 +11086,38 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-09T18:00:50.120524+00:00",
     "id": "08e542052403ae23bfd89376"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Infraestrutura de IA SR",
+    "empresa": "VEM SER #GENTEALGAR",
+    "url": "https://algar.gupy.io/job/eyJqb2JJZCI6MTMwMTEzMzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T18:08:16.582Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-09T18:15:38.226637+00:00",
+    "id": "7199a5a708091b5af9087c93"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "DESENVOLVEDOR REACT NATIVE SR - RHA4842",
+    "empresa": "Spread Tecnologia",
+    "url": "https://spread.gupy.io/job/eyJqb2JJZCI6MTMwMDk2OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T18:06:44.347Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-09T18:15:35.534191+00:00",
+    "id": "6cb380a36b6fb2773a6aa26f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PROGRAMADOR(A) JR",
+    "empresa": "Grupo Positivo",
+    "url": "https://positivo.gupy.io/job/eyJqb2JJZCI6MTI5NDUxNDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T18:05:24.566Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Curitiba / Paraná",
+    "identificada_em": "2026-12-09T18:15:42.495996+00:00",
+    "id": "8f527162a068ebc3a76bfa2a"
   }
 ]
