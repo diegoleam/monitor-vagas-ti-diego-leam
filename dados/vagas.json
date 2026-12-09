@@ -616,17 +616,6 @@
     "id": "c49ea39a95b8047ab7a0d0f1"
   },
   {
-    "portal": "Gupy",
-    "titulo": "Auxiliar De Redes Sociais | BLINK",
-    "empresa": "BrasilTecpar - VagasBH",
-    "url": "https://vagasbhbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTI5NDQzNTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T18:42:13.519Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-11-26T17:30:35.710754+00:00",
-    "id": "61e67bff8294ef9273d61a41"
-  },
-  {
     "portal": "2via",
     "titulo": "Vaga Home Office na JDREL: Técnico de Suporte Sistema Domínio (R$ 3.431,41)",
     "empresa": "Não informada",
@@ -11130,5 +11119,38 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-09T18:30:26.216446+00:00",
     "id": "24f8fc43ba42ff0bdb6296fe"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "DESENVOLVEDOR FULL STACK SR (1)",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMTA2NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T18:35:29.295Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-09T18:45:30.298597+00:00",
+    "id": "b270854acd2464dd1d9a5cda"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Consultor Técnico I com foco em ensaios físicos na matriz têxtil",
+    "empresa": "SENAI CETIQT",
+    "url": "https://senaicetiqt.gupy.io/job/eyJqb2JJZCI6MTMwMTE3MTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T18:45:02.024Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-09T18:45:21.050267+00:00",
+    "id": "ff2b6608062bb84ce1f02769"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "DESENVOLVEDOR I - CARI",
+    "empresa": "Coca-Cola Andina Brasil",
+    "url": "https://koandina.gupy.io/job/eyJqb2JJZCI6MTMwMTIxMTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T18:43:55.606Z",
+    "modalidade": "Presencial",
+    "localizacao": "Cariacica / Espírito Santo",
+    "identificada_em": "2026-12-09T18:45:30.296300+00:00",
+    "id": "c654c964fe3d85544a8eefa4"
   }
 ]
