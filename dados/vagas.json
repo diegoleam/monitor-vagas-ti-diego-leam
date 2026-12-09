@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "TECNICO SUPORTE I",
-    "empresa": "ADMINISTRADOR DE REDES",
-    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5MjczMzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T14:23:44.279Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-25T14:30:34.230487+00:00",
-    "id": "58d69b18c95d7bb39fda71e8"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Especialista Relacionamento Cliente I - SAC/Suporte Técnico/ Vendas (Telefonia) Possibilidade de Home office após 90 dias - Unidade São José dos Campos",
     "empresa": "Atento Brasil",
     "url": "https://atento.gupy.io/job/eyJqb2JJZCI6MTI5NDI4MDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -790,17 +779,6 @@
     "localizacao": "Não informada",
     "identificada_em": "2026-11-26T17:30:36.966813+00:00",
     "id": "2c8cd4b34ae32fa175ad2f95"
-  },
-  {
-    "portal": "2via",
-    "titulo": "Vaga Home Office na Maxifrota: Analista de Suporte Júnior (CLT)",
-    "empresa": "Não informada",
-    "url": "https://2viabr.com.br/2026/11/25/vaga-home-office-na-maxifrota-analista-de-suporte",
-    "publicada_em": "2026-11-25T14:19:00+00:00",
-    "modalidade": "Não informada",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-26T17:30:36.967713+00:00",
-    "id": "5f2fe906028d46ed0cb19a2b"
   },
   {
     "portal": "Gupy",
@@ -10800,5 +10778,49 @@
     "localizacao": "Cáceres / Mato Grosso",
     "identificada_em": "2026-12-09T14:15:47.166024+00:00",
     "id": "758b760b961cfcb0333d6dd7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Engenheiro de Dados Jr.",
+    "empresa": "PagBank",
+    "url": "https://pagseguro.gupy.io/job/eyJqb2JJZCI6MTI5NTYzNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T14:18:45.840Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-09T14:30:44.109284+00:00",
+    "id": "22e829fad31f019fb9504f88"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ESPECIALISTA EM SISTEMAS E INOVAÇÃO",
+    "empresa": "ALS LIFE SCIENCES",
+    "url": "https://alslifesciences.gupy.io/job/eyJqb2JJZCI6MTMwMDk4ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T14:30:09.555Z",
+    "modalidade": "Presencial",
+    "localizacao": "Charqueada / São Paulo",
+    "identificada_em": "2026-12-09T14:30:28.434987+00:00",
+    "id": "1cad5503aa9906c1adb41d36"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "INSTALADOR E REPARADOR REDE EXTERNA II (BARRA DO GARÇA - MT)",
+    "empresa": "TELEMONT",
+    "url": "https://telemont.gupy.io/job/eyJqb2JJZCI6MTI5OTEyMDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T14:27:38.174Z",
+    "modalidade": "Presencial",
+    "localizacao": "Barra do Garças / Mato Grosso",
+    "identificada_em": "2026-12-09T14:30:42.375691+00:00",
+    "id": "fd22a3167f50c8d0601677b9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio em Sistemas de Informação de RH - Workday",
+    "empresa": "Nidec Global Appliance (Brasil)",
+    "url": "https://nidecga-br.gupy.io/job/eyJqb2JJZCI6MTMwMDk2ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T14:26:42.905Z",
+    "modalidade": "Presencial",
+    "localizacao": "Joinville / Santa Catarina",
+    "identificada_em": "2026-12-09T14:30:39.478192+00:00",
+    "id": "50f0b2d6ccabf8ad2b6e5c83"
   }
 ]
