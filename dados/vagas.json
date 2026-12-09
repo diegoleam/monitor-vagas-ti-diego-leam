@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Senior Software Engineer",
-    "empresa": "Intelipost",
-    "url": "https://intelipost.gupy.io/job/eyJqb2JJZCI6MTI5NDQ3NzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T18:58:41.498Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-25T19:00:38.123196+00:00",
-    "id": "63f521f15d532d893b63dc68"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Engenheira/Engenheiro de Dados Comercial I",
     "empresa": "Votorantim Cimentos",
     "url": "https://votorantimcimentos.gupy.io/job/eyJqb2JJZCI6MTI5MzUwMDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11152,5 +11141,27 @@
     "localizacao": "Cariacica / Espírito Santo",
     "identificada_em": "2026-12-09T18:45:30.296300+00:00",
     "id": "c654c964fe3d85544a8eefa4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "DESENVOLVEDOR FULL STACK SR (Java + React)",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMTA2NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T18:55:21.193Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-09T19:00:39.108292+00:00",
+    "id": "bd41c6b2ce1baee22b05a97d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Infraestrutura T.I | Aparecida de Goiânia- GNA",
+    "empresa": "Mais Pet Planos Veterinários",
+    "url": "https://vagasmaispetoficial.gupy.io/job/eyJqb2JJZCI6MTMwMTIxNzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T18:54:05.804Z",
+    "modalidade": "Presencial",
+    "localizacao": "Aparecida de Goiânia / Goiás",
+    "identificada_em": "2026-12-09T19:00:41.661870+00:00",
+    "id": "06704d005681cace417bd544"
   }
 ]
