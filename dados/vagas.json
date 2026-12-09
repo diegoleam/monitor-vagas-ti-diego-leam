@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Suporte Pl - ERP TOTVS Protheus",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5Mzk1ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T16:43:58.780Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Brasília / Distrito Federal",
-    "identificada_em": "2026-11-25T16:45:28.403734+00:00",
-    "id": "dd1ff0c850a9b53f605bc736"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "On-Site Technical Support - JR",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5MzczOTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T16:42:58.227Z",
-    "modalidade": "Presencial",
-    "localizacao": "San Borja",
-    "identificada_em": "2026-11-25T16:45:24.797050+00:00",
-    "id": "8315bf25522bf5378233e018"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Desenvolvedor Full Stack (Anápolis - GO)",
-    "empresa": "Araguaia",
-    "url": "https://araguaia.gupy.io/job/eyJqb2JJZCI6MTI4NDQ4NjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T16:40:32.270Z",
-    "modalidade": "Presencial",
-    "localizacao": "Anápolis / Goiás",
-    "identificada_em": "2026-11-25T16:45:29.593434+00:00",
-    "id": "7bdb1a06badb6c026a5de63d"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Desenvolvedor(a) de Mercado",
-    "empresa": "Solar Coca-Cola",
-    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5NDM2MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T16:36:22.457Z",
-    "modalidade": "Presencial",
-    "localizacao": "Fortaleza / Ceará",
-    "identificada_em": "2026-11-25T16:45:29.593981+00:00",
-    "id": "d6c7ac506af91d482af4a062"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor Pleno",
     "empresa": "Grupo Universal Soluções Automotivas",
     "url": "https://universalsolucoesautomotivas.gupy.io/job/eyJqb2JJZCI6MTI4NTQzODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11042,5 +10998,38 @@
     "localizacao": "Matão / São Paulo",
     "identificada_em": "2026-12-09T16:30:44.245863+00:00",
     "id": "b5b190afe01cdc3b87c136a4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) Eletrotécnico Operacional Jr (Barueri/SP)",
+    "empresa": "https://www.linkedin.com/company/avantiatecnologiaeseguranca/mycompany/",
+    "url": "https://avantia.gupy.io/job/eyJqb2JJZCI6MTMwMDA3NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T16:44:45.463Z",
+    "modalidade": "Presencial",
+    "localizacao": "Barueri / São Paulo",
+    "identificada_em": "2026-12-09T16:45:22.875256+00:00",
+    "id": "94d646c1a7f4ab2ce7fa99b6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Produção",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwMTAwMzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T16:39:39.019Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Luís / Maranhão",
+    "identificada_em": "2026-12-09T16:45:24.433632+00:00",
+    "id": "057c9714e9c2dff7858bb27a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ESTAGIÁRIO DE DADOS (E-COMMERCE)",
+    "empresa": "3corações",
+    "url": "https://3coracoes.gupy.io/job/eyJqb2JJZCI6MTI5OTQ1NzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T16:32:08.091Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-09T16:45:38.212466+00:00",
+    "id": "49707acb7a38d30968c429ed"
   }
 ]
