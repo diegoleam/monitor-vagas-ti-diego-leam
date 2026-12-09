@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Suporte II",
-    "empresa": "Vidalink - Seu Plano de Bem-Estar",
-    "url": "https://vidalink.gupy.io/job/eyJqb2JJZCI6MTI4NTU4NzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T19:40:22.277Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Caetano do Sul / São Paulo",
-    "identificada_em": "2026-11-25T19:45:27.243569+00:00",
-    "id": "5a29cd9571fbf1fc0abb8764"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Dados Pleno",
-    "empresa": "Genial Investimentos",
-    "url": "https://genial.gupy.io/job/eyJqb2JJZCI6MTI5NDUyMzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T19:30:48.098Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-25T19:45:31.719998+00:00",
-    "id": "5c781a1393026d1092c899ee"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE INFRAESTRUTURA SR",
-    "empresa": "Arcos Dorados",
-    "url": "https://corporativomc.gupy.io/job/eyJqb2JJZCI6MTI5MTM4MTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T19:39:05.888Z",
-    "modalidade": "Presencial",
-    "localizacao": "Barueri / São Paulo",
-    "identificada_em": "2026-11-25T19:45:30.585742+00:00",
-    "id": "5c48eaae104838820b757e5b"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Data Scientist - Especialista - Rio de Janeiro",
     "empresa": "TIM Brasil",
     "url": "https://vemprotime.gupy.io/job/eyJqb2JJZCI6MTI4ODA0ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11174,5 +11141,27 @@
     "localizacao": "Várzea Grande / Mato Grosso",
     "identificada_em": "2026-12-09T19:30:28.370669+00:00",
     "id": "efa3efb1dc28bd98e2fb9153"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Estagiária em Engenharia | Projeto Siemens",
+    "empresa": "Programa de Estágio da PUCPR",
+    "url": "https://estagiopucpr.gupy.io/job/eyJqb2JJZCI6MTMwMTI1OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T19:42:14.288Z",
+    "modalidade": "Presencial",
+    "localizacao": "Curitiba / Paraná",
+    "identificada_em": "2026-12-09T19:45:35.144471+00:00",
+    "id": "4a7114abe2659fbe43e39e31"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Programador de Produção",
+    "empresa": "ILPEA",
+    "url": "https://ilpea.gupy.io/job/eyJqb2JJZCI6MTMwMTI1NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T19:36:29.518Z",
+    "modalidade": "Presencial",
+    "localizacao": "Joinville / Santa Catarina",
+    "identificada_em": "2026-12-09T19:45:40.626276+00:00",
+    "id": "8e75e6ab43dbf154ca916057"
   }
 ]
