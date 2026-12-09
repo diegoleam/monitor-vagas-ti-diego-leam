@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Engenheiro de Dados Sênior - Afirmativa PCD",
-    "empresa": "Michael Page | Enterprise Solutions 2",
-    "url": "https://pageoutsourcingbr.gupy.io/job/eyJqb2JJZCI6MTI5NDI0MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T14:08:26.366Z",
-    "modalidade": "Presencial",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-11-25T14:15:31.753226+00:00",
-    "id": "6d5ba26790849ac042e4617b"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "TECNICO SUPORTE I",
     "empresa": "ADMINISTRADOR DE REDES",
     "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5MjczMzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10800,5 +10789,16 @@
     "localizacao": "Goiânia / Goiás",
     "identificada_em": "2026-12-09T14:00:39.195955+00:00",
     "id": "94c25a9dcf1ec639fa491c6b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "INSTALADOR E REPARADOR REDE EXTERNA II (CACERES - MT)",
+    "empresa": "TELEMONT",
+    "url": "https://telemont.gupy.io/job/eyJqb2JJZCI6MTI5Nzk3MjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T14:08:01.711Z",
+    "modalidade": "Presencial",
+    "localizacao": "Cáceres / Mato Grosso",
+    "identificada_em": "2026-12-09T14:15:47.166024+00:00",
+    "id": "758b760b961cfcb0333d6dd7"
   }
 ]
