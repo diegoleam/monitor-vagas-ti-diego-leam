@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Programador de Manutenção II",
-    "empresa": "Página de Carreira Confidencial",
-    "url": "https://recrutamentoeselecaoconfidencial.gupy.io/job/eyJqb2JJZCI6MTI5MzczNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T17:54:18.482Z",
-    "modalidade": "Presencial",
-    "localizacao": "Sumaré / São Paulo",
-    "identificada_em": "2026-11-25T18:00:34.546852+00:00",
-    "id": "02fd84255a2ec44f3e746867"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Coordenador(a) de Infraestrutura – DevOps e Observabilidade",
-    "empresa": "Farmácias São João",
-    "url": "https://farmaciasaojoao.gupy.io/job/eyJqb2JJZCI6MTI5NDQwNTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T17:53:05.130Z",
-    "modalidade": "Presencial",
-    "localizacao": "Passo Fundo / Rio Grande do Sul",
-    "identificada_em": "2026-11-25T18:00:39.270410+00:00",
-    "id": "e230a774a54d6a8558d8a90d"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Dados Sênior",
     "empresa": "Confidencial",
     "url": "https://vagas-confidenciais-pagina.gupy.io/job/eyJqb2JJZCI6MTI5MzgyODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11086,5 +11064,49 @@
     "localizacao": "Sabará / Minas Gerais",
     "identificada_em": "2026-12-09T17:30:38.535423+00:00",
     "id": "961072150304a5af2e9ef2da"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "DESENVOLVEDOR REACT NATIVE SR - RHA4841",
+    "empresa": "Spread Tecnologia",
+    "url": "https://spread.gupy.io/job/eyJqb2JJZCI6MTMwMDk3MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T17:56:06.978Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-09T18:00:54.251496+00:00",
+    "id": "f89ba703b4bcf73637c7a572"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Engenharia de Software Fullstack Jr | Exclusiva PCD",
+    "empresa": "Itaú Unibanco",
+    "url": "https://vemproitau.gupy.io/job/eyJqb2JJZCI6MTI5NDE0MjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T17:51:56.207Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-09T18:00:47.746857+00:00",
+    "id": "19291523d1e8aa54d56aaeb9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Entrega",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI4MzA2OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T17:52:48.967Z",
+    "modalidade": "Presencial",
+    "localizacao": "Aracaju / Sergipe",
+    "identificada_em": "2026-12-09T18:00:47.745671+00:00",
+    "id": "73a633e5ea7d35b527686dea"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ASSISTENTE DE SUPORTE TÉCNICO",
+    "empresa": "Central de Regulação de Ofertas de Serviços de Saúde - SPDM Afiliadas",
+    "url": "https://cross.gupy.io/job/eyJqb2JJZCI6MTMwMTEyNjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T17:49:01.475Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-09T18:00:50.120524+00:00",
+    "id": "08e542052403ae23bfd89376"
   }
 ]
