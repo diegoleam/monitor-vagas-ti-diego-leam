@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ANALISTA DE SERVICE DESK JR",
-    "empresa": "Engemon IT",
-    "url": "https://engemonit.gupy.io/job/eyJqb2JJZCI6MTI5NDQ5NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T19:27:31.468Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-25T19:30:27.278020+00:00",
-    "id": "a0f816b8ce80884592b53c54"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Suporte II",
     "empresa": "Vidalink - Seu Plano de Bem-Estar",
     "url": "https://vidalink.gupy.io/job/eyJqb2JJZCI6MTI4NTU4NzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -581,17 +570,6 @@
     "localizacao": "Campo Grande / Mato Grosso do Sul",
     "identificada_em": "2026-11-26T17:30:35.665839+00:00",
     "id": "c49ea39a95b8047ab7a0d0f1"
-  },
-  {
-    "portal": "2via",
-    "titulo": "Vaga Home Office na JDREL: Técnico de Suporte Sistema Domínio (R$ 3.431,41)",
-    "empresa": "Não informada",
-    "url": "https://2viabr.com.br/2026/11/25/vaga-home-office-na-jdrel-tecnico-suporte-dominio",
-    "publicada_em": "2026-11-25T19:27:20+00:00",
-    "modalidade": "Não informada",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-26T17:30:36.966813+00:00",
-    "id": "2c8cd4b34ae32fa175ad2f95"
   },
   {
     "portal": "Gupy",
@@ -11163,5 +11141,38 @@
     "localizacao": "Cuiabá / Mato Grosso",
     "identificada_em": "2026-12-09T19:15:35.459920+00:00",
     "id": "6e4ad73dea35f591da8991e3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Dados II",
+    "empresa": "Grupo RBS",
+    "url": "https://gruporbs.gupy.io/job/eyJqb2JJZCI6MTI5NzkxOTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T19:26:21.596Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-09T19:30:41.222909+00:00",
+    "id": "ca3edbb6e0836ed2350eaefc"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO INSTALADOR PLENO EM ITUPEVA SP",
+    "empresa": "Teltex Tecnologia",
+    "url": "https://teltex.gupy.io/job/eyJqb2JJZCI6MTMwMDkxOTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T19:27:57.050Z",
+    "modalidade": "Presencial",
+    "localizacao": "Itupeva / São Paulo",
+    "identificada_em": "2026-12-09T19:30:26.966331+00:00",
+    "id": "3577ae34bfe001098f9f7d0d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Expedição - VÁRZEA GRANDE",
+    "empresa": "Banco de Talentos Solar Coca-Cola",
+    "url": "https://bancodetalentossolarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5NzU1MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T19:25:26.701Z",
+    "modalidade": "Presencial",
+    "localizacao": "Várzea Grande / Mato Grosso",
+    "identificada_em": "2026-12-09T19:30:28.370669+00:00",
+    "id": "efa3efb1dc28bd98e2fb9153"
   }
 ]
