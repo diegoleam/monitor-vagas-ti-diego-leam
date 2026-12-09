@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Engenheira/Engenheiro de Dados Comercial I",
-    "empresa": "Votorantim Cimentos",
-    "url": "https://votorantimcimentos.gupy.io/job/eyJqb2JJZCI6MTI5MzUwMDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T19:06:09.727Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-25T19:15:30.837170+00:00",
-    "id": "328cb468e2f56880e6425cfa"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Suporte I",
-    "empresa": "Um Telecom",
-    "url": "https://umtelecom.gupy.io/job/eyJqb2JJZCI6MTI5MzU4ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T19:09:41.790Z",
-    "modalidade": "Presencial",
-    "localizacao": "Recife / Pernambuco",
-    "identificada_em": "2026-11-25T19:15:25.812096+00:00",
-    "id": "eb446be11d10bd1abf2d2430"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ANALISTA DE SERVICE DESK JR",
     "empresa": "Engemon IT",
     "url": "https://engemonit.gupy.io/job/eyJqb2JJZCI6MTI5NDQ5NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -625,17 +603,6 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-11-26T17:45:31.289705+00:00",
     "id": "578821028cb5dcf797275d13"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente administrativo (Dados & Performance)| Exclusiva para Pessoas com deficiência",
-    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5NDUwNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T19:05:51.277Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-26T17:45:30.126156+00:00",
-    "id": "816ab6729eac0153b10e85e2"
   },
   {
     "portal": "Gupy",
@@ -11163,5 +11130,38 @@
     "localizacao": "Aparecida de Goiânia / Goiás",
     "identificada_em": "2026-12-09T19:00:41.661870+00:00",
     "id": "06704d005681cace417bd544"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário(a) - Central de Operações",
+    "empresa": "CIEE - Centro de Integração Empresa-Escola",
+    "url": "https://ciee.gupy.io/job/eyJqb2JJZCI6MTMwMDM2MDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T19:06:15.422Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-09T19:15:26.278426+00:00",
+    "id": "9d51a3c1bacf79aa0ab3b946"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Administrador de Banco de Dados I - Foco em Oracle - 15:00 às 23:45",
+    "empresa": "Central Ailos",
+    "url": "https://centralailos.gupy.io/job/eyJqb2JJZCI6MTMwMDM2MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T19:01:08.650Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Blumenau / Santa Catarina",
+    "identificada_em": "2026-12-09T19:15:38.211870+00:00",
+    "id": "8bc727630a4c986fbb2dc25e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE INFRAESTRUTURA PL",
+    "empresa": "@novarotadooeste",
+    "url": "https://rotadooeste.gupy.io/job/eyJqb2JJZCI6MTI5OTE1MjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T19:04:57.096Z",
+    "modalidade": "Presencial",
+    "localizacao": "Cuiabá / Mato Grosso",
+    "identificada_em": "2026-12-09T19:15:35.459920+00:00",
+    "id": "6e4ad73dea35f591da8991e3"
   }
 ]
