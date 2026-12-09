@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura Cloud Sênior",
-    "empresa": "Darede",
-    "url": "https://darede.gupy.io/job/eyJqb2JJZCI6MTI5NDE0NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T12:13:07.314Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-25T12:15:29.632464+00:00",
-    "id": "5f4df136cc0b3f3e81cfe908"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estágio em Transformação Digital",
-    "empresa": "Tupy",
-    "url": "https://tupy.gupy.io/job/eyJqb2JJZCI6MTI3NjY3NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T12:03:41.059Z",
-    "modalidade": "Presencial",
-    "localizacao": "Joinville / Santa Catarina",
-    "identificada_em": "2026-11-25T12:15:28.472491+00:00",
-    "id": "4a6e08c74224b23a7ef9a12f"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Dados e Performance SR",
     "empresa": "Elinsa do Brasil",
     "url": "https://grupoamperelinsa.gupy.io/job/eyJqb2JJZCI6MTI5NDE0NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10679,5 +10657,38 @@
     "localizacao": "Porto Alegre / Rio Grande do Sul",
     "identificada_em": "2026-12-09T11:30:28.907419+00:00",
     "id": "9c9fad63b97e937a8c553b51"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Produção - Alagoinhas/Ba",
+    "empresa": "Industria São Miguel",
+    "url": "https://ism.gupy.io/job/eyJqb2JJZCI6MTI4NDIzODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T12:14:40.433Z",
+    "modalidade": "Presencial",
+    "localizacao": "Alagoinhas / Bahia",
+    "identificada_em": "2026-12-09T12:15:27.086942+00:00",
+    "id": "052fc1b6e1fe86357acdbcd5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista em Projetos de TI",
+    "empresa": "BANCO INDUSTRIAL DO BRASIL",
+    "url": "https://bib.gupy.io/job/eyJqb2JJZCI6MTMwMDQ2ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T12:13:32.639Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-09T12:15:27.161298+00:00",
+    "id": "de2dc7c2149659ea941d3613"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Automação de Processos SR (RPA - UIPATH)",
+    "empresa": "CSN - Companhia Siderúrgica Nacional",
+    "url": "https://csn.gupy.io/job/eyJqb2JJZCI6MTI5ODYyNTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T12:13:27.274Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-09T12:15:27.161970+00:00",
+    "id": "ebc07458c7e2144cba901f1e"
   }
 ]
