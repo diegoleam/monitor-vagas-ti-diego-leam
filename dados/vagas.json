@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Especialista de Sustentação",
-    "empresa": "Genial Investimentos",
-    "url": "https://genial.gupy.io/job/eyJqb2JJZCI6MTI5NDU3MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T20:57:06.069Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-25T21:00:43.173398+00:00",
-    "id": "b57c5d3b9fc0371de13a9f78"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Desenvolvedor Salesforce Sênior - Foco em Data Cloud",
-    "empresa": "Compass UOL",
-    "url": "https://compass.gupy.io/job/eyJqb2JJZCI6MTI5NDMzMTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-25T20:47:27.373Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-25T21:00:46.793651+00:00",
-    "id": "1158b1b0e53e98e00f759d53"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista Pleno de Relações Help Desk",
     "empresa": "Confidencial",
     "url": "https://vagascarreiras-confidencial.gupy.io/job/eyJqb2JJZCI6MTI5NDUzNjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11185,5 +11163,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-09T20:45:26.705458+00:00",
     "id": "0cec39190b518ec8746d302e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE SISTEMAS AUDIOVISUAIS (CACHOEIRO DE ITAPEMIRIM/ES)",
+    "empresa": "Rede Gazeta",
+    "url": "https://redegazeta.gupy.io/job/eyJqb2JJZCI6MTMwMTMyNjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T20:56:00.187Z",
+    "modalidade": "Presencial",
+    "localizacao": "Vitória / Espírito Santo",
+    "identificada_em": "2026-12-09T21:00:31.728989+00:00",
+    "id": "191d529da177a8844fe80189"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagio de Desenvolvimento de Sistemas.",
+    "empresa": "Assessoria Financeira",
+    "url": "https://assessoriafinanceira.gupy.io/job/eyJqb2JJZCI6MTMwMTMyMTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-09T20:53:38.048Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-09T21:00:40.513388+00:00",
+    "id": "b7b7f5d089684f13fd7d38f9"
   }
 ]
