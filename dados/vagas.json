@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Suporte",
-    "empresa": "Vibra Foods",
-    "url": "https://vibra.gupy.io/job/eyJqb2JJZCI6MTI5NDcwOTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T11:18:27.661Z",
-    "modalidade": "Presencial",
-    "localizacao": "Montenegro / Rio Grande do Sul",
-    "identificada_em": "2026-11-26T11:30:29.353684+00:00",
-    "id": "54345c50289755d1a7926414"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de TI - Maceió",
-    "empresa": "Grupo JRCA",
-    "url": "https://jrca.gupy.io/job/eyJqb2JJZCI6MTI5MzkyMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T11:16:32.950Z",
-    "modalidade": "Presencial",
-    "localizacao": "Maceió / Alagoas",
-    "identificada_em": "2026-11-26T11:30:27.933212+00:00",
-    "id": "f8772fe5907a98136676d5e9"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Operações III (Implantação)",
     "empresa": "Saque e Pague",
     "url": "https://saqueepague.gupy.io/job/eyJqb2JJZCI6MTI5NDUxNjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11141,5 +11119,16 @@
     "localizacao": "Atibaia / São Paulo",
     "identificada_em": "2026-12-10T10:15:20.783142+00:00",
     "id": "11419a9bdff4e7fd55c111c8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Suporte em TI",
+    "empresa": "Unimed Grande Florianópolis",
+    "url": "https://unimedgrandeflorianopolis.gupy.io/job/eyJqb2JJZCI6MTI5ODc5NDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T11:20:08.230Z",
+    "modalidade": "Presencial",
+    "localizacao": "São José / Santa Catarina",
+    "identificada_em": "2026-12-10T11:30:33.348392+00:00",
+    "id": "a6b0a3e9fac12819383d1660"
   }
 ]
