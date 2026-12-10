@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura Cloud Sênior - Plataform",
-    "empresa": "Darede",
-    "url": "https://darede.gupy.io/job/eyJqb2JJZCI6MTI5NDg0ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T17:26:54.529Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-26T17:30:33.094981+00:00",
-    "id": "d212b706e1f984722738cecd"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de TI Jr. (Irecê/BA)",
-    "empresa": "https://www.linkedin.com/company/avantiatecnologiaeseguranca/mycompany/",
-    "url": "https://avantia.gupy.io/job/eyJqb2JJZCI6MTI5NDg2NzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T17:29:40.061Z",
-    "modalidade": "Presencial",
-    "localizacao": "Irecê / Bahia",
-    "identificada_em": "2026-11-26T17:30:25.717754+00:00",
-    "id": "28677a94f3c4c8f4274613ea"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Infraestrutura Cloud Sênior - Redes",
     "empresa": "Darede",
     "url": "https://darede.gupy.io/job/eyJqb2JJZCI6MTI5NTAwMDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -328,17 +306,6 @@
     "localizacao": "Santo Antônio da Patrulha / Rio Grande do Sul",
     "identificada_em": "2026-11-26T20:15:26.710027+00:00",
     "id": "8e796cec942092a2c5289cdd"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TÉCNICO (A) DE INFORMÁTICA - PETROLINA/PE",
-    "empresa": "S3 Gestão em Saúde",
-    "url": "https://s3saude.gupy.io/job/eyJqb2JJZCI6MTI4ODg4MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T17:19:47.319Z",
-    "modalidade": "Presencial",
-    "localizacao": "Petrolina / Pernambuco",
-    "identificada_em": "2026-11-26T20:15:29.461385+00:00",
-    "id": "621d82b138990e87d66c2c78"
   },
   {
     "portal": "Gupy",
@@ -11295,5 +11262,82 @@
     "localizacao": "Resende / Rio de Janeiro",
     "identificada_em": "2026-12-10T17:00:34.379462+00:00",
     "id": "68fe240a3e4fd399ef73dc6d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "DESENVOLVEDOR DADOS BI E TRANSFORMAÇÃO DIGITAL SR - RHA4831",
+    "empresa": "Spread Tecnologia",
+    "url": "https://spread.gupy.io/job/eyJqb2JJZCI6MTMwMTUyMDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T17:28:57.198Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-10T17:30:42.419169+00:00",
+    "id": "06710888809f9aa3537c3a47"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Engenheiro de Dados (Databricks/Kafka)| PL (Remote)",
+    "empresa": "Air Company",
+    "url": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTI3ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T17:28:07.829Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-10T17:30:42.426211+00:00",
+    "id": "194007af3fe9a1ebc96c2117"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa de Infraestrutura e Redes  Analista Sênior",
+    "empresa": "Grupo Marista",
+    "url": "https://grupomarista.gupy.io/job/eyJqb2JJZCI6MTI5MTE3NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T17:30:21.845Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Curitiba / Paraná",
+    "identificada_em": "2026-12-10T17:30:40.910692+00:00",
+    "id": "27ec98385a78d7799849afce"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio em Business Intelligence e Indicadores - Controladoria",
+    "empresa": "FGC - Fundo Garantidor de Créditos",
+    "url": "https://vagasfgc.gupy.io/job/eyJqb2JJZCI6MTMwMTcwNTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T17:22:06.381Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-10T17:30:38.182458+00:00",
+    "id": "dc566c8cd56893a3f022cead"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor(a) de Software N2 – Sustentação de Sistemas",
+    "empresa": "Casa do Celular",
+    "url": "https://casadocelular.gupy.io/job/eyJqb2JJZCI6MTMwMTY5NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T17:20:55.263Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Fortaleza / Ceará",
+    "identificada_em": "2026-12-10T17:30:36.967555+00:00",
+    "id": "7166200390e657a37f5e4e85"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Suporte Técnico - TI - Todeschini",
+    "empresa": "Todeschini S.A.",
+    "url": "https://empresastodeschini.gupy.io/job/eyJqb2JJZCI6MTMwMTY4ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T17:27:47.253Z",
+    "modalidade": "Presencial",
+    "localizacao": "Bento Gonçalves / Rio Grande do Sul",
+    "identificada_em": "2026-12-10T17:30:32.833831+00:00",
+    "id": "2536b11d20e5ee8d351a957d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte JR",
+    "empresa": "Grupo SysMap",
+    "url": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTMwMTI3NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T17:19:49.933Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-10T17:30:32.836604+00:00",
+    "id": "0afa37213b5d3921461c0fdb"
   }
 ]
