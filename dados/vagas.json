@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Assistente de Operações e Faturamento",
-    "empresa": "Cimento Apodi",
-    "url": "https://cimentoapodi.gupy.io/job/eyJqb2JJZCI6MTI5NDQ1MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T20:25:13.066Z",
-    "modalidade": "Presencial",
-    "localizacao": "Quixeré / Ceará",
-    "identificada_em": "2026-11-26T20:30:30.637017+00:00",
-    "id": "1c4af3c5368c49e01877996c"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Técnico de Campo - Pleno",
     "empresa": "Confidencial",
     "url": "https://confidenciallgupy.gupy.io/job/eyJqb2JJZCI6MTI5MzY1MzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11372,5 +11361,49 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-10T20:15:34.069106+00:00",
     "id": "42eb59aa96548cccb9094e38"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Testes (Sistemas 4) | Cresol CSC (remoto)",
+    "empresa": "Cresol Oficial",
+    "url": "https://cresolcarreiras.gupy.io/job/eyJqb2JJZCI6MTMwMTI0NzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T20:24:38.832Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-10T20:30:28.250365+00:00",
+    "id": "2ee6d3ca6873451481d5c0ca"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Consultor em TI",
+    "empresa": "Pague Menos | Vagas em Tecnologia e Transformação Digital",
+    "url": "https://pmenoslab.gupy.io/job/eyJqb2JJZCI6MTMwMTg4MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T20:24:48.756Z",
+    "modalidade": "Presencial",
+    "localizacao": "Fortaleza / Ceará",
+    "identificada_em": "2026-12-10T20:30:28.130079+00:00",
+    "id": "fb4d7a934382c8cb3d9e73a6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "329722 - TECNICA OU TECNICO ELETROELETRONICA ESPECIALIZADO",
+    "empresa": "VLI - portal de vagas externas",
+    "url": "https://vli-vagas-externas.gupy.io/job/eyJqb2JJZCI6MTMwMTg4ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T20:23:43.623Z",
+    "modalidade": "Presencial",
+    "localizacao": "Cariacica / Espírito Santo",
+    "identificada_em": "2026-12-10T20:30:28.331548+00:00",
+    "id": "ff00df58f6a48883831c451b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Infraestrutura de TI I",
+    "empresa": "Savencia Brasil",
+    "url": "https://quata.gupy.io/job/eyJqb2JJZCI6MTI5ODQ4NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T20:22:04.142Z",
+    "modalidade": "Presencial",
+    "localizacao": "Itaperuna / Rio de Janeiro",
+    "identificada_em": "2026-12-10T20:30:37.513205+00:00",
+    "id": "b80c7efa85b09644f8bef1a4"
   }
 ]
