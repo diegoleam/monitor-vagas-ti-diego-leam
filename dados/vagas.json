@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ESTAGIÁRIO (A) - NÍVEL SUPERIOR",
-    "empresa": "Energisa",
-    "url": "https://grupoenergisa.gupy.io/job/eyJqb2JJZCI6MTI5NTAzMjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T18:13:02.053Z",
-    "modalidade": "Presencial",
-    "localizacao": "Cuiabá / Mato Grosso",
-    "identificada_em": "2026-11-26T18:15:26.960019+00:00",
-    "id": "0ec53fcb22fab20d276c1cf5"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente de PCP - Maringá/PR",
-    "empresa": "Cocamar Cooperativa Agroindustrial",
-    "url": "https://cocamar.gupy.io/job/eyJqb2JJZCI6MTI5NTAzNTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T18:08:06.409Z",
-    "modalidade": "Presencial",
-    "localizacao": "Maringá / Paraná",
-    "identificada_em": "2026-11-26T18:15:28.429834+00:00",
-    "id": "18c1cbef720a02cc56fd368f"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Sistemas Sênior | SAP MM/SD",
     "empresa": "Confidencial",
     "url": "https://confidencial72763.gupy.io/job/eyJqb2JJZCI6MTI4NTk2ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11317,5 +11295,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-10T18:00:42.871967+00:00",
     "id": "33322969e0800d2b56765e33"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Analista de Dados Sênior de Crédito",
+    "empresa": "Caju",
+    "url": "https://caju.gupy.io/job/eyJqb2JJZCI6MTI5NTU1ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T18:02:50.979Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-10T18:15:37.883503+00:00",
+    "id": "ec66289dc3a85811f097b42a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Dados",
+    "empresa": "Grupo SERENG",
+    "url": "https://gruposereng.gupy.io/job/eyJqb2JJZCI6MTMwMTc1MzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T18:13:34.914Z",
+    "modalidade": "Presencial",
+    "localizacao": "Nova Lima / Minas Gerais",
+    "identificada_em": "2026-12-10T18:15:37.875978+00:00",
+    "id": "b92dda34942446607b8a7f2f"
   }
 ]
