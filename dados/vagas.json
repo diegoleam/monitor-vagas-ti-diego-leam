@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Especialista Relacionamento Cliente I - SAC/Suporte Técnico/ Vendas (Telefonia) Possibilidade de Home office após 90 dias - Unidade Cabula",
-    "empresa": "Atento Brasil",
-    "url": "https://atento.gupy.io/job/eyJqb2JJZCI6MTI5NTA2MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T18:36:58.090Z",
-    "modalidade": "Presencial",
-    "localizacao": "Salvador / Bahia",
-    "identificada_em": "2026-11-26T18:45:24.890250+00:00",
-    "id": "9b743ee454f7aa56d606ce3e"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Dados e Performance de Compras Pleno",
     "empresa": "Sem Parar Corpay",
     "url": "https://semparar.gupy.io/job/eyJqb2JJZCI6MTI5NTA1MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11328,5 +11317,27 @@
     "localizacao": "Santos / São Paulo",
     "identificada_em": "2026-12-10T18:30:35.890268+00:00",
     "id": "0c27d1d0598991f9f453132c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Data Engineer - (Mid-Level) | (Remote)",
+    "empresa": "Air Company",
+    "url": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTc2NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T18:44:38.097Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-10T18:45:22.089771+00:00",
+    "id": "75d9c1b9cba58351d6f097bb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Data Engineer (Databricks) | PL (Remoto)",
+    "empresa": "Air Company",
+    "url": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTI2MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T18:39:36.448Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-10T18:45:25.171644+00:00",
+    "id": "9f63b7cc18b42ed4b9d9e961"
   }
 ]
