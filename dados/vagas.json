@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Assistente de Filial - Assistência técnica",
-    "empresa": "Loxam - A Geradora",
-    "url": "https://ageradora.gupy.io/job/eyJqb2JJZCI6MTI5Mzg3NjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T19:43:44.724Z",
-    "modalidade": "Presencial",
-    "localizacao": "Contagem / Minas Gerais",
-    "identificada_em": "2026-11-26T19:45:22.184436+00:00",
-    "id": "a31f218c7cea980b46776089"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente Administrativo (Qualidade) - Afirmativa para Pessoa com Deficiência",
     "empresa": "Vagas Unimed do Brasil",
     "url": "https://unimed-brasil.gupy.io/job/eyJqb2JJZCI6MTI5NTE0NjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11306,5 +11295,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-10T19:30:29.869275+00:00",
     "id": "5b51ee1bcea8e19dd2d371e3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Expedição",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5NzM5MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T19:41:17.250Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Luís / Maranhão",
+    "identificada_em": "2026-12-10T19:45:24.498111+00:00",
+    "id": "c9792299300ec0ea4419b455"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "12977564 - ANALISTA DE SUPORTE N2 PLENO",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5Nzc1NjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T19:39:05.339Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-10T19:45:28.401069+00:00",
+    "id": "ec4c0a5e5450410d6363b2e3"
   }
 ]
