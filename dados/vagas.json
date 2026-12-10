@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura Cloud Sênior - Redes",
-    "empresa": "Darede",
-    "url": "https://darede.gupy.io/job/eyJqb2JJZCI6MTI5NTAwMDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T17:32:45.353Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-26T17:45:31.289705+00:00",
-    "id": "578821028cb5dcf797275d13"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Sistemas de Gestão Integrados (SGI)",
     "empresa": "Reis Advogados",
     "url": "https://reisadvogados.gupy.io/job/eyJqb2JJZCI6MTI4ODc4NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -548,17 +537,6 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-11-27T11:45:29.314496+00:00",
     "id": "8b64ff5c8d650d372548259a"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Tecnologia | Analista de Suporte e Automação Pleno | São Paulo - SP",
-    "empresa": "COPASTUR VIAGENS E TURISMO",
-    "url": "https://copastur.gupy.io/job/eyJqb2JJZCI6MTI5NDg3NjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T17:43:00.596Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-27T12:00:37.632847+00:00",
-    "id": "6ca9a78f36a92941723c65a7"
   },
   {
     "portal": "Gupy",
@@ -11339,5 +11317,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-10T17:30:32.836604+00:00",
     "id": "0afa37213b5d3921461c0fdb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor Python, Automação e Agentes de IA",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMTUwOTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T17:44:58.127Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-10T17:45:35.264688+00:00",
+    "id": "e00940505dccefc266a63d5b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) em Segurança do Trabalho",
+    "empresa": "Grupo BOM JESUS IELUSC",
+    "url": "https://bomjesusielusc.gupy.io/job/eyJqb2JJZCI6MTMwMTYzMTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T17:39:12.019Z",
+    "modalidade": "Presencial",
+    "localizacao": "Joinville / Santa Catarina",
+    "identificada_em": "2026-12-10T17:45:28.951790+00:00",
+    "id": "83081f945ae03a2a127acd4b"
   }
 ]
