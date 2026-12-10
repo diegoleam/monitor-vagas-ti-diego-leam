@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ANALISTA SUPORTE BILINGUE JR N1",
-    "empresa": "ADMINISTRADOR DE REDES",
-    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5NDAxMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T20:51:32.063Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-26T21:00:35.984743+00:00",
-    "id": "50c821765e363c9c6aee846d"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Entregas | São José do Rio Preo/SP",
-    "empresa": "Baterias Moura",
-    "url": "https://redemoura.gupy.io/job/eyJqb2JJZCI6MTI5MTIxNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T20:58:05.711Z",
-    "modalidade": "Presencial",
-    "localizacao": "São José do Rio Preto / São Paulo",
-    "identificada_em": "2026-11-26T21:00:30.583308+00:00",
-    "id": "3e44c75e4e4f0b3748003218"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DESENVOLVEDOR PL - JAVA (Node.JS, React)",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5NTE0MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T20:57:48.794Z",
-    "modalidade": "Presencial",
-    "localizacao": "Taboão da Serra / São Paulo",
-    "identificada_em": "2026-11-26T21:00:39.944234+00:00",
-    "id": "06fb6f95c134bc3fdb508efb"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Pessoa Analista de Infraestrutura RJ",
-    "empresa": "Cury Construtora",
-    "url": "https://cury.gupy.io/job/eyJqb2JJZCI6MTI5NDU3MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T20:46:48.127Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-11-26T21:00:42.724941+00:00",
-    "id": "4425c3f57550c620e7b59b8a"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "1019/2026 - Analista de Dados de Produção SR (GERÊNCIA DE ESTRATÉGIA E DESEMPENHO) Cuiabá/MT",
     "empresa": "Sistema Fiemt | Fiemt, Sesi MT, Senai MT e IEL MT",
     "url": "https://sistemafiemt.gupy.io/job/eyJqb2JJZCI6MTI4NTA0MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11416,5 +11372,49 @@
     "localizacao": "Não informada",
     "identificada_em": "2026-12-10T20:45:39.921488+00:00",
     "id": "942452e03ece3cd84eb129b9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Operações Cloud Júnior | Sábado a Quarta – 08h às 17h",
+    "empresa": "Dedalus Prime",
+    "url": "https://dedalus.gupy.io/job/eyJqb2JJZCI6MTMwMDc0NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T20:47:21.399Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-10T21:00:34.406983+00:00",
+    "id": "3141ff453b51799e04f24c02"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Help Desk Analyst JR",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMDA1NDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T20:52:25.787Z",
+    "modalidade": "Presencial",
+    "localizacao": "San Borja",
+    "identificada_em": "2026-12-10T21:00:32.932657+00:00",
+    "id": "83897a2b00e547b80df12e83"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Help Desk Analyst",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMDA1MzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T20:51:38.106Z",
+    "modalidade": "Presencial",
+    "localizacao": "San Borja",
+    "identificada_em": "2026-12-10T21:00:32.933899+00:00",
+    "id": "77ac2ebdcc2e07eb27513f02"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "On-Site Technical Support L2",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMTYwNDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T20:51:07.137Z",
+    "modalidade": "Presencial",
+    "localizacao": "Surquillo",
+    "identificada_em": "2026-12-10T21:00:32.937814+00:00",
+    "id": "da12ef3d6b92d851cc4d1b57"
   }
 ]
