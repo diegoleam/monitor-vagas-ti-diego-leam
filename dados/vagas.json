@@ -56,17 +56,6 @@
   },
   {
     "portal": "Gupy",
-    "titulo": "ATENDENTE SUPORTE AO CLIENTE",
-    "empresa": "VERO",
-    "url": "https://vero.gupy.io/job/eyJqb2JJZCI6MTI5NTExODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T19:27:47.122Z",
-    "modalidade": "Presencial",
-    "localizacao": "Santo Antônio da Patrulha / Rio Grande do Sul",
-    "identificada_em": "2026-11-26T20:15:26.710027+00:00",
-    "id": "8e796cec942092a2c5289cdd"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente de Operações e Faturamento",
     "empresa": "Cimento Apodi",
     "url": "https://cimentoapodi.gupy.io/job/eyJqb2JJZCI6MTI5NDQ1MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11284,5 +11273,38 @@
     "localizacao": "Taboão da Serra / São Paulo",
     "identificada_em": "2026-12-10T19:15:25.010695+00:00",
     "id": "70adac4b55fb548635c5cd2c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Atendimento e Parcerias Publicitárias Júnior | Vaga afirmativa para pessoas com deficiência",
+    "empresa": "Confidencial",
+    "url": "https://anonymous1.gupy.io/job/eyJqb2JJZCI6MTMwMTgxMjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T19:28:30.313Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-10T19:30:28.279846+00:00",
+    "id": "ee607736c701a878a2342f36"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Entrega- Temporária",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5NzY1MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T19:29:24.354Z",
+    "modalidade": "Presencial",
+    "localizacao": "Teresina / Piauí",
+    "identificada_em": "2026-12-10T19:30:28.114776+00:00",
+    "id": "ec4075101ed2887ed4c6bc15"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário STEAM - bilingue",
+    "empresa": "Escola Lourenço Castanho - Alto da Boa Vista",
+    "url": "https://lourenco-boavista.gupy.io/job/eyJqb2JJZCI6MTMwMTcyODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T19:26:04.224Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-10T19:30:29.869275+00:00",
+    "id": "5b51ee1bcea8e19dd2d371e3"
   }
 ]
