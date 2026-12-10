@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Pessoa Estagiária de Política e Modelagem de Crédito e Cobrança",
-    "empresa": "Efí Bank",
-    "url": "https://sejaefi.gupy.io/job/eyJqb2JJZCI6MTAzNTQzMDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T13:29:34.536Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-26T13:30:32.074308+00:00",
-    "id": "32e98d83f854e66ac9388025"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura",
-    "empresa": "OXXO Brasil - Corporativo",
-    "url": "https://vemseroxxocorp.gupy.io/job/eyJqb2JJZCI6MTI5MDA3OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T13:17:07.702Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-26T13:30:33.228159+00:00",
-    "id": "11ee6dad79bc0353b362a1a0"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Técnico de TI Jr. - Rio de Janeiro (RJ)",
     "empresa": "Grupo Elo",
     "url": "https://grupoelo.gupy.io/job/eyJqb2JJZCI6MTI5NDgyNzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11240,5 +11218,16 @@
     "localizacao": "Londrina / Paraná",
     "identificada_em": "2026-12-10T13:15:27.643952+00:00",
     "id": "50b57c024ceb9ae7afad084a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Suporte de 2º nível - Temporário (Porto Seguro/BA)",
+    "empresa": "Lanlink Informática",
+    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTI5ODk0OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T13:15:51.479Z",
+    "modalidade": "Presencial",
+    "localizacao": "Porto Seguro / Bahia",
+    "identificada_em": "2026-12-10T13:30:31.998861+00:00",
+    "id": "d2e310cb723f77352f3e1964"
   }
 ]
