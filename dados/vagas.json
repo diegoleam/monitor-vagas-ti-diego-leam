@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Técnico de Campo - Pleno",
-    "empresa": "Confidencial",
-    "url": "https://confidenciallgupy.gupy.io/job/eyJqb2JJZCI6MTI5MzY1MzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T20:40:07.158Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Vinhedo / São Paulo",
-    "identificada_em": "2026-11-26T20:45:25.458464+00:00",
-    "id": "c0a24074a3c80e402f219271"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Dados Júnior (Governança e Modelagem de Dados)",
-    "empresa": "Faça parte do time Mercantil",
-    "url": "https://mercantil.gupy.io/job/eyJqb2JJZCI6MTI5NTE2OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T20:31:30.065Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-11-26T20:45:37.602293+00:00",
-    "id": "b67adf284e23b84435774cad"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ANALISTA SUPORTE BILINGUE JR N1",
     "empresa": "ADMINISTRADOR DE REDES",
     "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5NDAxMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11405,5 +11383,38 @@
     "localizacao": "Itaperuna / Rio de Janeiro",
     "identificada_em": "2026-12-10T20:30:37.513205+00:00",
     "id": "b80c7efa85b09644f8bef1a4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte Genesys Cloud Jr.",
+    "empresa": "ABT Atividades",
+    "url": "https://abtatividades.gupy.io/job/eyJqb2JJZCI6MTMwMTg4ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T20:33:52.612Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-10T20:45:27.999846+00:00",
+    "id": "3d38fad8244bff30614c25a4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PROFESSOR A CIÊNCIA DA COMPUTAÇÃO - SANTA BARBARA/SP",
+    "empresa": "Cogna Educação",
+    "url": "https://cogna.gupy.io/job/eyJqb2JJZCI6MTI5OTYzMzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T20:44:00.548Z",
+    "modalidade": "Presencial",
+    "localizacao": "Santa Bárbara D'oeste / São Paulo",
+    "identificada_em": "2026-12-10T20:45:22.680138+00:00",
+    "id": "ad03f0a37809c7231c9087f0"
+  },
+  {
+    "portal": "2via",
+    "titulo": "Vaga home office na Nola: Analista de Suporte Júnior com remuneração de R$ 2.300, cartão Caju de R$ 700 e escala 12×36",
+    "empresa": "Não informada",
+    "url": "https://2viabr.com.br/2026/12/10/vaga-home-office-na-nola-analista-suporte",
+    "publicada_em": "2026-12-10T20:35:49+00:00",
+    "modalidade": "Não informada",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-10T20:45:39.921488+00:00",
+    "id": "942452e03ece3cd84eb129b9"
   }
 ]
