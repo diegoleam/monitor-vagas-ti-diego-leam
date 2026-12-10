@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de TI Jr.",
-    "empresa": "Supergasbras",
-    "url": "https://supergasbras.gupy.io/job/eyJqb2JJZCI6MTI5NDkxMzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T15:25:55.882Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-11-26T15:30:29.617319+00:00",
-    "id": "9668e5ad481ab090baf1e356"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Dispatcher Micro Informatica",
     "empresa": "Stefanini Latam",
     "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5MzY5NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -394,17 +383,6 @@
     "localizacao": "Petrolina / Pernambuco",
     "identificada_em": "2026-11-26T20:15:29.461385+00:00",
     "id": "621d82b138990e87d66c2c78"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Programa de Estágio - T&D  Foco em Inteligência e inovação  - Lorena/SP",
-    "empresa": "Vagas Valgroup",
-    "url": "https://valgroup.gupy.io/job/eyJqb2JJZCI6MTI5NDkxMDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T15:21:20.023Z",
-    "modalidade": "Presencial",
-    "localizacao": "Lorena / São Paulo",
-    "identificada_em": "2026-11-26T20:15:37.439035+00:00",
-    "id": "8eaf462057dceeb232e5a375"
   },
   {
     "portal": "Gupy",
@@ -11196,5 +11174,38 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-10T15:15:44.294091+00:00",
     "id": "3e26bb4bbe591a2af85dbfe5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista SOC",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMDAyMTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T15:27:45.882Z",
+    "modalidade": "Presencial",
+    "localizacao": "Lima",
+    "identificada_em": "2026-12-10T15:30:28.429071+00:00",
+    "id": "4d7c69ef1540b3056ab7df66"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista do Produto (Desenvolvimento de sistemas térmicos)",
+    "empresa": "Volkswagen Group Services South America",
+    "url": "https://vwgs-sam.gupy.io/job/eyJqb2JJZCI6MTI5OTY3NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T15:25:35.393Z",
+    "modalidade": "Presencial",
+    "localizacao": "Resende / Rio de Janeiro",
+    "identificada_em": "2026-12-10T15:30:28.535851+00:00",
+    "id": "974c5ea0abaecf23426a7d89"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico Suporte JR | TI | Corporativo Rio de Janeiro",
+    "empresa": "Rede D'Or | Tecnologia",
+    "url": "https://tecnologiarededor.gupy.io/job/eyJqb2JJZCI6MTMwMTYxMzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T15:15:40.273Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-10T15:30:34.261971+00:00",
+    "id": "af6668a4eb0024725d4e9539"
   }
 ]
