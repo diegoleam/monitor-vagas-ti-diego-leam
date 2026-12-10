@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Cibersegurança Júnior",
-    "empresa": "Claranet Technology S.A.",
-    "url": "https://claranet.gupy.io/job/eyJqb2JJZCI6MTI5MjkyMzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T16:01:11.270Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Barueri / São Paulo",
-    "identificada_em": "2026-11-26T16:15:23.119596+00:00",
-    "id": "703553aa27ae797adb6fe93b"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "AI Engineering & DevOps Lead",
     "empresa": "Praxian Business & Marketing Specialists",
     "url": "https://praxianbusiness.gupy.io/job/eyJqb2JJZCI6MTI5NDkzOTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11273,5 +11262,27 @@
     "localizacao": "Bogotá, D.c.",
     "identificada_em": "2026-12-10T16:00:31.609767+00:00",
     "id": "d3e3eeb39684eeaae7c07820"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Help Desk Analyst L1",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5ODU0MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T16:14:42.948Z",
+    "modalidade": "Presencial",
+    "localizacao": "San Isidro",
+    "identificada_em": "2026-12-10T16:15:22.346380+00:00",
+    "id": "9686ee90b7fd101da8764c79"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Help Desk Analyst L1",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5ODU0MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T16:13:03.566Z",
+    "modalidade": "Presencial",
+    "localizacao": "San Isidro",
+    "identificada_em": "2026-12-10T16:15:22.387831+00:00",
+    "id": "a3fe2da26a533af9844ece57"
   }
 ]
