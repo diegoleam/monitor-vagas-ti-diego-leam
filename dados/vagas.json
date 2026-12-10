@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Dados – Produtos e Estratégia Comercial",
-    "empresa": "Viacerta Financeira",
-    "url": "https://viacerta.gupy.io/job/eyJqb2JJZCI6MTI5NDE3MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T13:55:37.948Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-26T14:00:40.093386+00:00",
-    "id": "79cf65db43c75c8ed0cbaf4c"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ESTAGIÁRIO (A) - NÍVEL SUPERIOR - ENGENHARIA ELÉTRICA",
-    "empresa": "Energisa Estágio",
-    "url": "https://estagioenergisa.gupy.io/job/eyJqb2JJZCI6MTI5NDgzODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T13:59:37.877Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio Branco / Acre",
-    "identificada_em": "2026-11-26T14:00:31.532288+00:00",
-    "id": "4502428676732db26364f89a"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA SUPORTE WP SR",
-    "empresa": "Simpress",
-    "url": "https://simpress.gupy.io/job/eyJqb2JJZCI6MTI5Mzg0MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T13:54:48.575Z",
-    "modalidade": "Presencial",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-11-26T14:00:35.384026+00:00",
-    "id": "2f81665955725224efcafa90"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA SUPORTE WP PL",
-    "empresa": "Simpress",
-    "url": "https://simpress.gupy.io/job/eyJqb2JJZCI6MTI5Mzk0NzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T13:53:19.641Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-26T14:00:35.392189+00:00",
-    "id": "f65901b398d7290228b6d889"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor(a) Delphi",
     "empresa": "Ponta>",
     "url": "https://vempraponta.gupy.io/job/eyJqb2JJZCI6MTI4OTAxNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -438,17 +394,6 @@
     "localizacao": "Belo Horizonte / Minas Gerais",
     "identificada_em": "2026-11-26T20:00:34.676074+00:00",
     "id": "069f38d585df8ed812e7192a"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Especialista em Ciência de Dados[Prevenção à Fraude] (Home Office)",
-    "empresa": "Somos BHS 💚",
-    "url": "https://bhs.gupy.io/job/eyJqb2JJZCI6MTI5NDgzMjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T13:52:23.195Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-26T20:15:36.092889+00:00",
-    "id": "b68401ada14f36c5bd2ed5f0"
   },
   {
     "portal": "Gupy",
@@ -11240,5 +11185,38 @@
     "localizacao": "Aracaju / Sergipe",
     "identificada_em": "2026-12-10T13:45:27.084552+00:00",
     "id": "4a7757e37f75998f4bc44c81"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Tech Lead de Dados & IA",
+    "empresa": "Dedalus Prime",
+    "url": "https://dedalus.gupy.io/job/eyJqb2JJZCI6MTMwMTM3NTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T13:57:09.603Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-10T14:00:49.991748+00:00",
+    "id": "000f6679c59a053a10fd454c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor DevOps",
+    "empresa": "Graal Engenharia",
+    "url": "https://graalengenharia.gupy.io/job/eyJqb2JJZCI6MTMwMTUzMDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T13:55:18.845Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-10T14:00:44.554515+00:00",
+    "id": "828d7c39519954ffa60df482"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio em TI | Hospital São Carlos",
+    "empresa": "Rede D'Or",
+    "url": "https://rededor.gupy.io/job/eyJqb2JJZCI6MTMwMTQ5NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T13:50:17.927Z",
+    "modalidade": "Presencial",
+    "localizacao": "Fortaleza / Ceará",
+    "identificada_em": "2026-12-10T14:00:45.720711+00:00",
+    "id": "88b49f0745cfb4e30d6bc383"
   }
 ]
