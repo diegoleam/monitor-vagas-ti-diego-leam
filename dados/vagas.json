@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ESTAGIÁRIO (A) NÍVEL SUPERIOR",
-    "empresa": "Energisa Estágio",
-    "url": "https://estagioenergisa.gupy.io/job/eyJqb2JJZCI6MTI5NDcyNTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T11:57:21.324Z",
-    "modalidade": "Presencial",
-    "localizacao": "Aracaju / Sergipe",
-    "identificada_em": "2026-11-26T12:00:40.898788+00:00",
-    "id": "b357e06b00ac6dc082ef169e"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de BI Sr - foco em Prevenção a Perdas",
     "empresa": "VIVARA Corporativo",
     "url": "https://vivaracorporativo.gupy.io/job/eyJqb2JJZCI6MTI4OTUyNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11130,5 +11119,16 @@
     "localizacao": "Brasília / Distrito Federal",
     "identificada_em": "2026-12-10T11:45:38.420708+00:00",
     "id": "c167145926b02596523a1453"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PROGRAMADOR JR",
+    "empresa": "JSL",
+    "url": "https://jsl.gupy.io/job/eyJqb2JJZCI6MTI5MjUzMDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T11:59:23.778Z",
+    "modalidade": "Presencial",
+    "localizacao": "Cubatão / São Paulo",
+    "identificada_em": "2026-12-10T12:00:47.796052+00:00",
+    "id": "4d5e1e9494523df4ce86b14c"
   }
 ]
