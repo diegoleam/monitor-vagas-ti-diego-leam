@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Pessoa Desenvolvedora de Software Back End - Sênior (CRM Sales)",
-    "empresa": "Grupo OLX",
-    "url": "https://vemsergrupoolx.gupy.io/job/eyJqb2JJZCI6MTI4ODY5NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T13:02:49.709Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-26T13:15:26.451194+00:00",
-    "id": "71769dcfefa9758066550e57"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Desarrollador Backend",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5NDQzNzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T13:14:15.922Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Santiago",
-    "identificada_em": "2026-11-26T13:15:21.783165+00:00",
-    "id": "768b708925e602af3134fe36"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa Estagiária de Política e Modelagem de Crédito e Cobrança",
     "empresa": "Efí Bank",
     "url": "https://sejaefi.gupy.io/job/eyJqb2JJZCI6MTAzNTQzMDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11196,5 +11174,71 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-10T13:00:49.616945+00:00",
     "id": "a853e05adf632d9908641eca"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Power BI Data Analyst | Sr (Remoto)",
+    "empresa": "Air Company",
+    "url": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTAyNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T13:11:36.291Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-10T13:15:23.469525+00:00",
+    "id": "7d9aa655dd6eae6835f68fbd"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor(a) PLSQL Sênior",
+    "empresa": "Vetta Tecnologia",
+    "url": "https://vetta.gupy.io/job/eyJqb2JJZCI6MTMwMTMyODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T13:08:49.731Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-10T13:15:31.821969+00:00",
+    "id": "1a11f23aac314f05e24b1f3b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Head de Tecnologia | Gerente Executivo de TI",
+    "empresa": "Moveon Consulting - Servicos de Consultoria Ltda",
+    "url": "https://moveon.gupy.io/job/eyJqb2JJZCI6MTMwMTQ5MjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T13:12:44.433Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-10T13:15:23.358774+00:00",
+    "id": "23776915ef202dc0d179ae8e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Estagiária em Last Mile",
+    "empresa": "Pague Menos | Vagas na Matriz Administrativa em Fortaleza - CE",
+    "url": "https://admpmenos.gupy.io/job/eyJqb2JJZCI6MTMwMTQ3OTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T13:12:17.844Z",
+    "modalidade": "Presencial",
+    "localizacao": "Fortaleza / Ceará",
+    "identificada_em": "2026-12-10T13:15:33.134041+00:00",
+    "id": "870dd3fd92ba091491245a89"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) de Segurança do Trabalho - Cremer Têxtil | Blumenau/SC",
+    "empresa": "Viveo",
+    "url": "https://viveo.gupy.io/job/eyJqb2JJZCI6MTMwMTQ4MzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T13:08:32.501Z",
+    "modalidade": "Presencial",
+    "localizacao": "Blumenau / Santa Catarina",
+    "identificada_em": "2026-12-10T13:15:24.910799+00:00",
+    "id": "bfdfb9e821bb521b212d59d2"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Suporte Jr - Tecnologia da Informação",
+    "empresa": "Instituto Filadélfia de Londrina",
+    "url": "https://institutofiladelfiadelondrina.gupy.io/job/eyJqb2JJZCI6MTMwMTQ3NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T13:00:33.718Z",
+    "modalidade": "Presencial",
+    "localizacao": "Londrina / Paraná",
+    "identificada_em": "2026-12-10T13:15:27.643952+00:00",
+    "id": "50b57c024ceb9ae7afad084a"
   }
 ]
