@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor(a) Delphi",
-    "empresa": "Ponta>",
-    "url": "https://vempraponta.gupy.io/job/eyJqb2JJZCI6MTI4OTAxNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T14:40:55.514Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-26T14:45:28.664000+00:00",
-    "id": "65c87713a0a046991a96cc19"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ESTAGIARIO NIVEL SUPERIOR",
     "empresa": "CSN - Companhia Siderúrgica Nacional",
     "url": "https://csn.gupy.io/job/eyJqb2JJZCI6MTI4Nzk4ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11207,5 +11196,16 @@
     "localizacao": "Fortaleza / Ceará",
     "identificada_em": "2026-12-10T14:00:45.720711+00:00",
     "id": "88b49f0745cfb4e30d6bc383"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "DESENVOLVEDOR PL - PJ",
+    "empresa": "Grupo Vamos",
+    "url": "https://vamos.gupy.io/job/eyJqb2JJZCI6MTMwMTQwNjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T14:32:48.751Z",
+    "modalidade": "Presencial",
+    "localizacao": "Mogi das Cruzes / São Paulo",
+    "identificada_em": "2026-12-10T14:45:34.048036+00:00",
+    "id": "e7909a0869f8d73130355655"
   }
 ]
