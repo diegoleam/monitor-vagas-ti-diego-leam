@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de BI Sr - foco em Prevenção a Perdas",
-    "empresa": "VIVARA Corporativo",
-    "url": "https://vivaracorporativo.gupy.io/job/eyJqb2JJZCI6MTI4OTUyNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T12:08:20.549Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-26T12:15:24.396728+00:00",
-    "id": "3b73383ff096f3563d8041dd"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "20211-ESPECIALISTA DESENVOLVEDOR I",
-    "empresa": "Hitss Brasil",
-    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI4OTI1OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T12:02:01.040Z",
-    "modalidade": "Presencial",
-    "localizacao": "Recife / Pernambuco",
-    "identificada_em": "2026-11-26T12:15:26.711513+00:00",
-    "id": "8b7af98b934a4c4ae3489960"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estagiário(a) | HOTEL RADISSON ALPHAVILLE",
     "empresa": "Atlantica Hospitality International",
     "url": "https://vagasahi.gupy.io/job/eyJqb2JJZCI6MTI5NDUyNzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11130,5 +11108,27 @@
     "localizacao": "Cubatão / São Paulo",
     "identificada_em": "2026-12-10T12:00:47.796052+00:00",
     "id": "4d5e1e9494523df4ce86b14c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte NOC - 12x36",
+    "empresa": "Vagas Estratégicas",
+    "url": "https://hunting.gupy.io/job/eyJqb2JJZCI6MTMwMTA0MTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T12:03:07.350Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-10T12:15:27.196188+00:00",
+    "id": "1400b7566913334d9f360a80"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar Técnico Jr (Barueri/SP)",
+    "empresa": "https://www.linkedin.com/company/avantiatecnologiaeseguranca/mycompany/",
+    "url": "https://avantia.gupy.io/job/eyJqb2JJZCI6MTMwMDg2ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T12:12:58.640Z",
+    "modalidade": "Presencial",
+    "localizacao": "Barueri / São Paulo",
+    "identificada_em": "2026-12-10T12:15:23.307558+00:00",
+    "id": "cd6c494e4fef768de7a766db"
   }
 ]
