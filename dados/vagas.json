@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor(a) Back-End Laravel - Júnior (Remoto)",
-    "empresa": "VExpenses",
-    "url": "https://vexpenses.gupy.io/job/eyJqb2JJZCI6MTI5NDk0NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T16:47:49.195Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-26T17:00:41.961128+00:00",
-    "id": "8a2df9258b008f0263c1716e"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Infraestrutura Cloud Sênior - Plataform",
     "empresa": "Darede",
     "url": "https://darede.gupy.io/job/eyJqb2JJZCI6MTI5NDg0ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11295,5 +11284,16 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-10T16:45:27.806017+00:00",
     "id": "84c6a8412d7a47a35ad83ad3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Desenvolvimento de sistemas de alta tensão ( Automotivo)",
+    "empresa": "Volkswagen Group Services South America",
+    "url": "https://vwgs-sam.gupy.io/job/eyJqb2JJZCI6MTMwMTY4MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T16:55:35.693Z",
+    "modalidade": "Presencial",
+    "localizacao": "Resende / Rio de Janeiro",
+    "identificada_em": "2026-12-10T17:00:34.379462+00:00",
+    "id": "68fe240a3e4fd399ef73dc6d"
   }
 ]
