@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estagiário(a) | HOTEL RADISSON ALPHAVILLE",
-    "empresa": "Atlantica Hospitality International",
-    "url": "https://vagasahi.gupy.io/job/eyJqb2JJZCI6MTI5NDUyNzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T12:28:46.093Z",
-    "modalidade": "Presencial",
-    "localizacao": "Barueri / São Paulo",
-    "identificada_em": "2026-11-26T12:30:26.951492+00:00",
-    "id": "7bad0b791f1e8b01c4b8da48"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Pessoa Estagiária em Last Mile",
-    "empresa": "Pague Menos | Vagas na Matriz Administrativa em Fortaleza - CE",
-    "url": "https://admpmenos.gupy.io/job/eyJqb2JJZCI6MTI5NDc0ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T12:23:20.223Z",
-    "modalidade": "Presencial",
-    "localizacao": "Fortaleza / Ceará",
-    "identificada_em": "2026-11-26T12:30:33.272247+00:00",
-    "id": "0664357b0d5e027b06f640cc"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Suporte JR - 12x36 (Das 7h as 19h)",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5NDczNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T12:17:39.131Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-26T12:30:30.832161+00:00",
-    "id": "f6b0373b58801f9e5b8edb99"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Segurança da Informação - Sênior",
     "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
     "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5NDIwODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11130,5 +11097,49 @@
     "localizacao": "Barueri / São Paulo",
     "identificada_em": "2026-12-10T12:15:23.307558+00:00",
     "id": "cd6c494e4fef768de7a766db"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Coordenadora de Desenvolvimento de Software (Remoto) - 7890",
+    "empresa": "Starian",
+    "url": "https://starian.gupy.io/job/eyJqb2JJZCI6MTI5Mzc4OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T12:28:16.013Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-10T12:30:27.176631+00:00",
+    "id": "40ac02ee404fb04075626cc6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar Técnico Operacional Jr (Barueri/SP)",
+    "empresa": "https://www.linkedin.com/company/avantiatecnologiaeseguranca/mycompany/",
+    "url": "https://avantia.gupy.io/job/eyJqb2JJZCI6MTMwMDA3NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T12:27:38.855Z",
+    "modalidade": "Presencial",
+    "localizacao": "Barueri / São Paulo",
+    "identificada_em": "2026-12-10T12:30:27.367973+00:00",
+    "id": "47ff0e8dca6c11d44b23eb39"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Entrega - João Pessoa/PB",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwMTQ0ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T12:26:21.591Z",
+    "modalidade": "Presencial",
+    "localizacao": "João Pessoa / Paraíba",
+    "identificada_em": "2026-12-10T12:30:28.673334+00:00",
+    "id": "33d52a3920b42b4c2966124c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Programador I",
+    "empresa": "Rumo Logística",
+    "url": "https://rumolog.gupy.io/job/eyJqb2JJZCI6MTMwMDExNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T12:23:23.244Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rondonópolis / Mato Grosso",
+    "identificada_em": "2026-12-10T12:30:41.650048+00:00",
+    "id": "cb777bc7ee6c64b6577c8338"
   }
 ]
