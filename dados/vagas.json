@@ -1,61 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Sistemas de Gestão Integrados (SGI)",
-    "empresa": "Reis Advogados",
-    "url": "https://reisadvogados.gupy.io/job/eyJqb2JJZCI6MTI4ODc4NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T17:53:25.288Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Bebedouro / São Paulo",
-    "identificada_em": "2026-11-26T18:00:33.451596+00:00",
-    "id": "2a9e98d2d443ed3b60f97a6a"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "22743-Especialista Desenvolvedor",
-    "empresa": "Hitss Brasil",
-    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5MjA0NzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T17:50:48.872Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Recife / Pernambuco",
-    "identificada_em": "2026-11-26T18:00:36.241280+00:00",
-    "id": "8869733fa68ad6d26ab69fda"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "AUXILIAR DE SUPORTE N1",
-    "empresa": "Tecprinters",
-    "url": "https://tecprinters.gupy.io/job/eyJqb2JJZCI6MTI5NTAyNjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T17:57:05.493Z",
-    "modalidade": "Presencial",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-11-26T18:00:34.642394+00:00",
-    "id": "61c6b7cc36a752457ef42bc6"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Tech Lead de Engenharia de Dados Sênior (Google Cloud e Aceleradores)",
-    "empresa": "Leega Consultoria",
-    "url": "https://leega.gupy.io/job/eyJqb2JJZCI6MTI5NTAxMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T17:52:08.979Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-26T18:00:40.129076+00:00",
-    "id": "3e2a50e8e1e5779b4c712196"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Desenvolvedor(a) de Software com Agentes de IA",
-    "empresa": "Multimodal",
-    "url": "https://multimodal.gupy.io/job/eyJqb2JJZCI6MTI5NDk5NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T17:49:54.748Z",
-    "modalidade": "Presencial",
-    "localizacao": "Recife / Pernambuco",
-    "identificada_em": "2026-11-26T18:00:36.241964+00:00",
-    "id": "bc7dafea869d17fa1a8e9cb6"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ESTAGIÁRIO (A) - NÍVEL SUPERIOR",
     "empresa": "Energisa",
     "url": "https://grupoenergisa.gupy.io/job/eyJqb2JJZCI6MTI5NTAzMjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11339,5 +11284,38 @@
     "localizacao": "Joinville / Santa Catarina",
     "identificada_em": "2026-12-10T17:45:28.951790+00:00",
     "id": "83081f945ae03a2a127acd4b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor Fullstack .NET - Pleno",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMDg3OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T17:51:28.101Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-10T18:00:40.327180+00:00",
+    "id": "7854b15cae669d68a5cc3427"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Implantação de Sistemas Pleno 🧡",
+    "empresa": "Diagonal",
+    "url": "https://sejadiagonal.gupy.io/job/eyJqb2JJZCI6MTMwMTcxOTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T17:54:59.135Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-10T18:00:32.744703+00:00",
+    "id": "f40a75ade9275539fa8de80c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Gerente de Projetos infraestrutura e segurança - Sênior",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMDI2MTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T17:46:17.782Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-10T18:00:42.871967+00:00",
+    "id": "33322969e0800d2b56765e33"
   }
 ]
