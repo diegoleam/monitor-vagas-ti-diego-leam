@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Dispatcher Micro Informatica",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5MzY5NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T15:44:09.826Z",
-    "modalidade": "Presencial",
-    "localizacao": "Providencia",
-    "identificada_em": "2026-11-26T15:45:24.359988+00:00",
-    "id": "34d4a68f320a1dc461605ece"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Cibersegurança Júnior",
     "empresa": "Claranet Technology S.A.",
     "url": "https://claranet.gupy.io/job/eyJqb2JJZCI6MTI5MjkyMzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11207,5 +11196,71 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-10T15:30:34.261971+00:00",
     "id": "af6668a4eb0024725d4e9539"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte Jr (Escala 12x36)",
+    "empresa": "nola",
+    "url": "https://nola.gupy.io/job/eyJqb2JJZCI6MTMwMTYyODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T15:38:39.768Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-10T15:45:26.124005+00:00",
+    "id": "59ff494a74c04ca9bf818a43"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte Pleno - Telecom",
+    "empresa": "Mamtech Tecnologia",
+    "url": "https://mamtech.gupy.io/job/eyJqb2JJZCI6MTMwMTYzNzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T15:43:16.700Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-10T15:45:26.121962+00:00",
+    "id": "1a17c8ddbdf5d7ea32d1398f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Help Desk Analyst JR",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMDA1NTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T15:41:35.759Z",
+    "modalidade": "Presencial",
+    "localizacao": "San Borja",
+    "identificada_em": "2026-12-10T15:45:20.988074+00:00",
+    "id": "ab2319f518cf0bf6f53f1c42"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Help Desk Analyst L1",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5ODUzNzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T15:37:30.430Z",
+    "modalidade": "Presencial",
+    "localizacao": "Lima",
+    "identificada_em": "2026-12-10T15:45:23.597644+00:00",
+    "id": "b34788d2ca1bfd06db89a012"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "MEDIADOR PEDAGOGICO PRESENCIAL - ANÁLISE E DESENVOLVIMENTO DE SISTEMAS - SALVADOR/BA",
+    "empresa": "Cogna Educação",
+    "url": "https://cogna.gupy.io/job/eyJqb2JJZCI6MTMwMDAzNzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T15:35:15.619Z",
+    "modalidade": "Presencial",
+    "localizacao": "Salvador / Bahia",
+    "identificada_em": "2026-12-10T15:45:23.697047+00:00",
+    "id": "ab6ba279ec44f04aa3677cd5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Help Desk Analyst L1",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5ODUzODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T15:35:05.293Z",
+    "modalidade": "Presencial",
+    "localizacao": "Lima",
+    "identificada_em": "2026-12-10T15:45:23.736242+00:00",
+    "id": "283a9125e7f020ddf40a63e2"
   }
 ]
