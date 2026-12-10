@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Assistente Administrativo (Qualidade) - Afirmativa para Pessoa com Deficiência",
-    "empresa": "Vagas Unimed do Brasil",
-    "url": "https://unimed-brasil.gupy.io/job/eyJqb2JJZCI6MTI5NTE0NjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T19:57:33.395Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-26T20:00:32.133729+00:00",
-    "id": "049d8c0071307be8ed574e55"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Serviços Gerais",
-    "empresa": "Colégio Católica Timóteo",
-    "url": "https://colegiocatolicatimoteo.gupy.io/job/eyJqb2JJZCI6MTI5NDU4MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T19:55:14.602Z",
-    "modalidade": "Presencial",
-    "localizacao": "Timóteo / Minas Gerais",
-    "identificada_em": "2026-11-26T20:00:33.498510+00:00",
-    "id": "7e051db60a2e38a5afc030b1"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ESTAGIARIO - CENTRO DE SUSTENTACAO E SUPORTE TECNICO DE SISTEMAS",
-    "empresa": "Grupo Orizonti",
-    "url": "https://grupoorizonti.gupy.io/job/eyJqb2JJZCI6MTI5NDM4MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T19:47:58.444Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-11-26T20:00:34.676074+00:00",
-    "id": "069f38d585df8ed812e7192a"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "1015/2026 - Instrutor de Áreas Específicas PL - (INFORMÁTICA) - (SENAI) - Juara/MT",
     "empresa": "Sistema Fiemt | Fiemt, Sesi MT, Senai MT e IEL MT",
     "url": "https://sistemafiemt.gupy.io/job/eyJqb2JJZCI6MTI4NjEyOTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11317,5 +11284,60 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-10T19:45:28.401069+00:00",
     "id": "ec4c0a5e5450410d6363b2e3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Gerente de Projetos Sênior | Infraestrutura de TI e Redes",
+    "empresa": "Smarthis",
+    "url": "https://smarthis.gupy.io/job/eyJqb2JJZCI6MTMwMTg1ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T19:57:29.170Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-10T20:00:43.534101+00:00",
+    "id": "83abca7d0551fbf564fe2b31"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Projetos Sênior | Infraestrutura de TI | Corporativo Rio de Janeiro",
+    "empresa": "Rede D'Or | Tecnologia",
+    "url": "https://tecnologiarededor.gupy.io/job/eyJqb2JJZCI6MTMwMTg1MTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T19:56:23.248Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-10T20:00:42.040493+00:00",
+    "id": "83f200426db93c589585f706"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte Genesys Cloud Pleno",
+    "empresa": "ABT Atividades",
+    "url": "https://abtatividades.gupy.io/job/eyJqb2JJZCI6MTMwMTY3OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T19:55:14.723Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-10T20:00:35.402577+00:00",
+    "id": "ca9a97bf3ba11849dd9e1528"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário de Atendimento",
+    "empresa": "Vagas Grupo Sabin",
+    "url": "https://gruposabin.gupy.io/job/eyJqb2JJZCI6MTMwMTg0ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T19:56:44.423Z",
+    "modalidade": "Presencial",
+    "localizacao": "Campinas / São Paulo",
+    "identificada_em": "2026-12-10T20:00:31.650783+00:00",
+    "id": "03c4169c2d3f7fc03409d4dd"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SUPORTE TÉCNICO PLENO",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5Nzk5ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T19:51:38.870Z",
+    "modalidade": "Presencial",
+    "localizacao": "Uberlândia / Minas Gerais",
+    "identificada_em": "2026-12-10T20:00:35.493286+00:00",
+    "id": "ae260675d61184eba924d86d"
   }
 ]
