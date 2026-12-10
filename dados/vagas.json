@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Segurança da Informação - Sênior",
-    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5NDIwODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T12:55:52.756Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-26T13:00:49.123182+00:00",
-    "id": "fe9ab1f617882cd9c9d796cd"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Jovem Aprendiz Gupy",
-    "empresa": "Gupy",
-    "url": "https://vempra.gupy.io/job/eyJqb2JJZCI6MTI5MzA1NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T12:53:46.310Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-26T13:00:50.288311+00:00",
-    "id": "45ccb4b9ca8454e08c126799"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa Desenvolvedora de Software Back End - Sênior (CRM Sales)",
     "empresa": "Grupo OLX",
     "url": "https://vemsergrupoolx.gupy.io/job/eyJqb2JJZCI6MTI4ODY5NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -240,17 +218,6 @@
     "localizacao": "Irecê / Bahia",
     "identificada_em": "2026-11-26T17:30:25.717754+00:00",
     "id": "28677a94f3c4c8f4274613ea"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "INSTALADOR E REPARADOR REDE EXTERNA II (CAMPO GRANDE/MS)",
-    "empresa": "TELEMONT",
-    "url": "https://telemont.gupy.io/job/eyJqb2JJZCI6MTI5MDQ4ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T12:55:53.739Z",
-    "modalidade": "Presencial",
-    "localizacao": "Campo Grande / Mato Grosso do Sul",
-    "identificada_em": "2026-11-26T17:30:35.665839+00:00",
-    "id": "c49ea39a95b8047ab7a0d0f1"
   },
   {
     "portal": "Gupy",
@@ -11185,5 +11152,49 @@
     "localizacao": "Campos dos Goytacazes / Rio de Janeiro",
     "identificada_em": "2026-12-10T12:45:28.109544+00:00",
     "id": "375596a76ceecdc1e57ba401"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) Servico Ao Cliente-Barra Funda/SP- Exclusiva Mulheres (CÓPIA)",
+    "empresa": "Mulheres de Fibra",
+    "url": "https://mulheresdefibra.gupy.io/job/eyJqb2JJZCI6MTMwMTQ3ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T13:00:08.537Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-10T13:00:33.906606+00:00",
+    "id": "1f901309fe73d0298ff6dbc3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Relações Trabalhistas (Admissão) - Vaga Temporária",
+    "empresa": "Grupo Real",
+    "url": "https://gruporeal.gupy.io/job/eyJqb2JJZCI6MTMwMTQ2MTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T12:59:32.545Z",
+    "modalidade": "Presencial",
+    "localizacao": "Uberlândia / Minas Gerais",
+    "identificada_em": "2026-12-10T13:00:34.186674+00:00",
+    "id": "7e72fe80deb2129a1a2a2607"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) Servico Ao Cliente-Barra Funda/SP- Exclusiva Mulheres",
+    "empresa": "Mulheres de Fibra",
+    "url": "https://mulheresdefibra.gupy.io/job/eyJqb2JJZCI6MTMwMTQ3MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T12:57:25.237Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-10T13:00:35.717418+00:00",
+    "id": "bb7b57914e1e4fa3bcb8a358"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE DADOS JR - SÃO PAULO/SP - Vaga EXCLUSIVA para PESSOA COM DEFICIÊNCIA, PCD",
+    "empresa": "Itaú Unibanco",
+    "url": "https://vemproitau.gupy.io/job/eyJqb2JJZCI6MTI5NjM4NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T12:46:15.545Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-10T13:00:49.616945+00:00",
+    "id": "a853e05adf632d9908641eca"
   }
 ]
