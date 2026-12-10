@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Atendimento Societário",
-    "empresa": "Contajá Contabilidade Online",
-    "url": "https://trabalhenacontaja.gupy.io/job/eyJqb2JJZCI6MTI5NDkwMzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-26T15:07:02.321Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-26T15:15:25.330846+00:00",
-    "id": "f41c3ccadba3b16e1521e27d"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de TI Jr.",
     "empresa": "Supergasbras",
     "url": "https://supergasbras.gupy.io/job/eyJqb2JJZCI6MTI5NDkxMzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11185,5 +11174,27 @@
     "localizacao": "Mogi das Cruzes / São Paulo",
     "identificada_em": "2026-12-10T14:45:34.048036+00:00",
     "id": "e7909a0869f8d73130355655"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Desenvolvedor .Net Sênior",
+    "empresa": "Montreal | Tecnologia e Inovação",
+    "url": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTMwMTYxNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T15:07:46.620Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-10T15:15:44.291760+00:00",
+    "id": "a4ddf883ac2290d309aafe6e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Desenvolvedor .Net Pleno",
+    "empresa": "Montreal | Tecnologia e Inovação",
+    "url": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTMwMTYxMzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-10T15:04:33.176Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-10T15:15:44.294091+00:00",
+    "id": "3e26bb4bbe591a2af85dbfe5"
   }
 ]
