@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Segurança da Informação SR",
-    "empresa": "CONEXA",
-    "url": "https://conexasaude.gupy.io/job/eyJqb2JJZCI6MTI5Mzg3NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T16:08:24.682Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-27T16:15:23.427354+00:00",
-    "id": "d0023683c24765a51a359784"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estágio Superior em Engenharia - Refratários",
-    "empresa": "Villares Metals",
-    "url": "https://villaresmetals.gupy.io/job/eyJqb2JJZCI6MTI5NTMzMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T16:07:45.986Z",
-    "modalidade": "Presencial",
-    "localizacao": "Sumaré / São Paulo",
-    "identificada_em": "2026-11-27T16:15:32.503296+00:00",
-    "id": "3a203b78aad280d702d7a33f"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Desenvolvimento  ( Produto e Projetos)",
     "empresa": "Volkswagen Group Services South America",
     "url": "https://vwgs-sam.gupy.io/job/eyJqb2JJZCI6MTI5NDk3NDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11449,5 +11427,16 @@
     "localizacao": "Rolândia / Paraná",
     "identificada_em": "2026-12-11T16:00:30.834494+00:00",
     "id": "0798b245a35b51458fe66c83"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "22793-Desenvolvedor Java - Full Stack",
+    "empresa": "Hitss Brasil",
+    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NDgyNDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T16:08:27.113Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-11T16:15:32.709900+00:00",
+    "id": "4512d71250e24e46096e52f9"
   }
 ]
