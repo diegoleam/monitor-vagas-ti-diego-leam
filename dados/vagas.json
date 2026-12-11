@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Dados SR",
-    "empresa": "ScanSource",
-    "url": "https://scansource.gupy.io/job/eyJqb2JJZCI6MTI5NDk4NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T11:37:35.609Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-11-27T11:45:41.015894+00:00",
-    "id": "b0e4516b39fee373d1b3f6bc"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Banco de Talentos -  Assistente de Atendimento - Área: Pronto Socorro",
-    "empresa": "BP - A Beneficência Portuguesa de São Paulo",
-    "url": "https://vemserbp.gupy.io/job/eyJqb2JJZCI6MTI5NTI5OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T11:34:21.526Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-27T11:45:29.314496+00:00",
-    "id": "8b64ff5c8d650d372548259a"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Suporte Jr",
     "empresa": "Grupo Cargolift",
     "url": "https://grupocargolift.gupy.io/job/eyJqb2JJZCI6MTI5NTMwNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11350,5 +11328,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-11T10:15:20.708070+00:00",
     "id": "2b6635a7b355824c9a000586"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Coordenador de T.I",
+    "empresa": "SecPower",
+    "url": "https://secpower.gupy.io/job/eyJqb2JJZCI6MTMwMTk5MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T11:35:43.220Z",
+    "modalidade": "Presencial",
+    "localizacao": "Diadema / São Paulo",
+    "identificada_em": "2026-12-11T11:45:25.051435+00:00",
+    "id": "07cbe726853feacc316d7e66"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE PROGRAMACAO DE MANUTENCAO",
+    "empresa": "JSL",
+    "url": "https://jsl.gupy.io/job/eyJqb2JJZCI6MTI5Nzg1NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T11:32:03.154Z",
+    "modalidade": "Presencial",
+    "localizacao": "Ribas do Rio Pardo / Mato Grosso do Sul",
+    "identificada_em": "2026-12-11T11:45:39.292155+00:00",
+    "id": "a13b5a17ac0c86948b599aeb"
   }
 ]
