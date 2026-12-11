@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "COORDENADOR TI - MTZ",
-    "empresa": "Azul Linhas Aéreas Brasileiras",
-    "url": "https://voeazul.gupy.io/job/eyJqb2JJZCI6MTI5MTcwNzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T14:29:53.385Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Barueri / São Paulo",
-    "identificada_em": "2026-11-27T14:30:34.706892+00:00",
-    "id": "3db3b10eef3441aa2e25522e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "PESSOA ANALISTA DE INFRAESTRUTURA DE TI PL",
-    "empresa": "Alvoar Lácteos",
-    "url": "https://alvoarlacteos.gupy.io/job/eyJqb2JJZCI6MTI5NTM4NTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T14:27:36.578Z",
-    "modalidade": "Presencial",
-    "localizacao": "Fortaleza / Ceará",
-    "identificada_em": "2026-11-27T14:30:45.811647+00:00",
-    "id": "f203d2605f12b76ce729b4d4"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Data Engineer AWS e Databricks | SR (Remote)",
     "empresa": "Compass UOL",
     "url": "https://compass.gupy.io/job/eyJqb2JJZCI6MTI5NTIzMDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11427,5 +11405,38 @@
     "localizacao": "Macaé / Rio de Janeiro",
     "identificada_em": "2026-12-11T14:15:27.820952+00:00",
     "id": "4d60ac215493522a91f60d98"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor(a) Fullstack Pleno",
+    "empresa": "Youse Seguros",
+    "url": "https://vagas-youse.gupy.io/job/eyJqb2JJZCI6MTMwMjE0MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T14:23:57.407Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-11T14:30:36.791677+00:00",
+    "id": "4e2b22f08b02340289f78c2a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor(a) Front-end Júnior",
+    "empresa": "Youse Seguros",
+    "url": "https://vagas-youse.gupy.io/job/eyJqb2JJZCI6MTMwMjEzNTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T14:21:02.216Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-11T14:30:36.794437+00:00",
+    "id": "a61ec54896f7bdfdd86db92d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Expedição",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwMTkzNDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T14:27:00.725Z",
+    "modalidade": "Presencial",
+    "localizacao": "Maceió / Alagoas",
+    "identificada_em": "2026-12-11T14:30:27.175850+00:00",
+    "id": "11c10333c106c49484ec2db6"
   }
 ]
