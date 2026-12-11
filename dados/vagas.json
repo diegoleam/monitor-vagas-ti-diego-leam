@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Instalador(a) de CFTV",
-    "empresa": "Brisanet",
-    "url": "https://brisanet.gupy.io/job/eyJqb2JJZCI6MTI5MzM0NzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T13:12:52.068Z",
-    "modalidade": "Presencial",
-    "localizacao": "Pereiro / Ceará",
-    "identificada_em": "2026-11-27T13:15:22.769656+00:00",
-    "id": "f0befb28fe647b2f8634ca40"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente Tecnico Externo",
-    "empresa": "ILPEA",
-    "url": "https://ilpea.gupy.io/job/eyJqb2JJZCI6MTI5MDM2MzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T13:12:51.450Z",
-    "modalidade": "Presencial",
-    "localizacao": "Joinville / Santa Catarina",
-    "identificada_em": "2026-11-27T13:15:22.810229+00:00",
-    "id": "6d7424669f72fa272c7df280"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista Desenvolvedor Junior",
-    "empresa": "VINCI Energies e suas marcas de atuação: Actemium, Axians e Omexom",
-    "url": "https://vinci-energies.gupy.io/job/eyJqb2JJZCI6MTI5NTM1MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T13:11:31.588Z",
-    "modalidade": "Presencial",
-    "localizacao": "Macaé / Rio de Janeiro",
-    "identificada_em": "2026-11-27T13:15:30.600302+00:00",
-    "id": "6afa5f2196fd2be552daefe3"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa Administradora de Banco de Dados Pleno",
     "empresa": "Neogrid Carreiras",
     "url": "https://neogridcarreiras.gupy.io/job/eyJqb2JJZCI6MTI5MTc1NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11339,5 +11306,71 @@
     "localizacao": "Sorocaba / São Paulo",
     "identificada_em": "2026-12-11T13:00:45.482228+00:00",
     "id": "d6f14a67e800e482b298720d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DESENVOLVEDOR SR (JAVA/ ANGUKAR/ SPRINGBOOT) - RHA4868",
+    "empresa": "Spread Tecnologia",
+    "url": "https://spread.gupy.io/job/eyJqb2JJZCI6MTMwMjAxNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T13:07:45.877Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-11T13:15:31.413824+00:00",
+    "id": "e02eb62685ad882eaf72d7d3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SUPORTE TÉCNICO JÚNIOR",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTMwMDY1NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T13:10:45.386Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Barueri / São Paulo",
+    "identificada_em": "2026-12-11T13:15:27.469077+00:00",
+    "id": "13de475d0a2d781b7e3f655a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "SPE-00866-26 - TÉCNICO (A) DE EDIFICAÇÕES - EDIFÍCIO SEDE - BELO HORIZONTE/MG",
+    "empresa": "Sesc em Minas Gerais",
+    "url": "https://sescmg.gupy.io/job/eyJqb2JJZCI6MTI4NTk4MzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T13:13:36.028Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-11T13:15:21.518552+00:00",
+    "id": "56c3c5133f89709b12668b6d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ESTAGIÁRIO (A) DE MANUTENÇÃO",
+    "empresa": "Enepol Compounds",
+    "url": "https://enepol.gupy.io/job/eyJqb2JJZCI6MTMwMTc3NzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T13:11:27.353Z",
+    "modalidade": "Presencial",
+    "localizacao": "Manaus / Amazonas",
+    "identificada_em": "2026-12-11T13:15:28.937138+00:00",
+    "id": "8f659f6ff0d54b08061bfe69"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Instrutor(a) de Educação Profissional III - Instrutor(a) de Informática (SEDUC)",
+    "empresa": "SENAI - GO",
+    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTI5NzU5MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T13:09:15.036Z",
+    "modalidade": "Presencial",
+    "localizacao": "Goiânia / Goiás",
+    "identificada_em": "2026-12-11T13:15:26.136950+00:00",
+    "id": "813fc57139925539fdba4376"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Suporte Pleno | TI | Corporativo São Paulo",
+    "empresa": "Rede D'Or | Tecnologia",
+    "url": "https://tecnologiarededor.gupy.io/job/eyJqb2JJZCI6MTMwMjA2MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T13:07:47.753Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-11T13:15:27.469725+00:00",
+    "id": "aa00112f48a59fe1713a4e3d"
   }
 ]
