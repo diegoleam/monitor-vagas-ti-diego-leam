@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Gerente De Relacionamento Corporativo Sr Telecom/TI Hunter/Farmer  Porto Alegre RS 🚀💙",
-    "empresa": "evo",
-    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTI5NTMzMzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T12:41:08.140Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Porto Alegre / Rio Grande do Sul",
-    "identificada_em": "2026-11-27T12:45:22.890858+00:00",
-    "id": "a7e9802e024859e4fd12839e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estagiário de Atendimento",
-    "empresa": "Vagas Grupo Sabin",
-    "url": "https://gruposabin.gupy.io/job/eyJqb2JJZCI6MTI5Mzk3NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T12:40:46.670Z",
-    "modalidade": "Presencial",
-    "localizacao": "Londrina / Paraná",
-    "identificada_em": "2026-11-27T12:45:22.962490+00:00",
-    "id": "7018ea185c294a405c5fc179"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Entrega",
-    "empresa": "Solar Coca-Cola",
-    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5MzQ4MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T12:36:46.025Z",
-    "modalidade": "Presencial",
-    "localizacao": "Simões Filho / Bahia",
-    "identificada_em": "2026-11-27T12:45:24.462921+00:00",
-    "id": "43235de41a17326c353677a5"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Técnico de Segurança do Trabalho PL - SÃO LEOPOLDO",
     "empresa": "Expresso São Miguel",
     "url": "https://sejaesm.gupy.io/job/eyJqb2JJZCI6MTE0MTQyMTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11317,5 +11284,38 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-11T12:00:33.823982+00:00",
     "id": "c77d6913772a490f7e4b1ad5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "CONSULTOR(A) PROJETOS II (TECNOLOGIA E DADOS - INDUSTRIAL)",
+    "empresa": "Suzano",
+    "url": "https://suzano.gupy.io/job/eyJqb2JJZCI6MTMwMTQzMjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T12:42:28.500Z",
+    "modalidade": "Presencial",
+    "localizacao": "Mogi das Cruzes / São Paulo",
+    "identificada_em": "2026-12-11T12:45:43.993501+00:00",
+    "id": "54e2387a739cd3ac931721b7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Consultor(a) de Sistemas (PJ)",
+    "empresa": "PRIO",
+    "url": "https://prio.gupy.io/job/eyJqb2JJZCI6MTMwMjA0MDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T12:38:45.934Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-11T12:45:32.388120+00:00",
+    "id": "880c9deb864d50814deff74f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte e Sistemas",
+    "empresa": "Viacerta Promotora",
+    "url": "https://acertapromotora.gupy.io/job/eyJqb2JJZCI6MTMwMTY5ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T12:33:45.169Z",
+    "modalidade": "Presencial",
+    "localizacao": "Santo Cristo / Rio Grande do Sul",
+    "identificada_em": "2026-12-11T12:45:34.688063+00:00",
+    "id": "f1c3d42e366d8cd15439579f"
   }
 ]
