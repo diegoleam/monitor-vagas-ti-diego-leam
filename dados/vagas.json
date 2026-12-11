@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "12952884 -PESSOA DESENVOLVEDORA SÊNIOR (BACK-END)",
-    "empresa": "Quality Digital",
-    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5NTI4ODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T19:12:13.626Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-27T19:15:31.248618+00:00",
-    "id": "623a5fb8e9967b86ab40286e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura DevOps - Goiânia/GO",
-    "empresa": "Lanlink Informática",
-    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTI5MzU5NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T19:01:13.306Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Goiânia / Goiás",
-    "identificada_em": "2026-11-27T19:15:33.847477+00:00",
-    "id": "672211a92fec4541d9ac5861"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "396588 - BLUMENAU - PROGRAMADOR PRODUÇÃO",
-    "empresa": "WEG",
-    "url": "https://weg.gupy.io/job/eyJqb2JJZCI6MTI5NTYxMzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T19:13:16.268Z",
-    "modalidade": "Presencial",
-    "localizacao": "Blumenau / Santa Catarina",
-    "identificada_em": "2026-11-27T19:15:38.233549+00:00",
-    "id": "02c32dc688825701bba19c1d"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico em Automação",
-    "empresa": "Veolia Brasil",
-    "url": "https://carreirasveo.gupy.io/job/eyJqb2JJZCI6MTI5NTYxNDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T19:07:40.338Z",
-    "modalidade": "Presencial",
-    "localizacao": "Marechal Deodoro / Alagoas",
-    "identificada_em": "2026-11-27T19:15:24.772897+00:00",
-    "id": "2c06b2e1209e7c8eaa868e20"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio em TI",
     "empresa": "Programa de Estágio | Tecon Suape",
     "url": "https://estagioteconsuape.gupy.io/job/eyJqb2JJZCI6MTI5NTYyNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11350,5 +11306,49 @@
     "localizacao": "Campina Grande / Paraíba",
     "identificada_em": "2026-12-11T18:45:40.960861+00:00",
     "id": "424ab0a0b18d4843310d5bb7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO DE CAMPO - EXTERNO (AMAPÁ)",
+    "empresa": "Wyntech",
+    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTMwMTU3ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T19:15:06.100Z",
+    "modalidade": "Presencial",
+    "localizacao": "Macapá / Amapá",
+    "identificada_em": "2026-12-11T19:15:24.783718+00:00",
+    "id": "2c4ce3de6401821a48a51917"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO DE CAMPO - EXTERNO (ALAGOAS)",
+    "empresa": "Wyntech",
+    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTMwMTU3MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T19:14:00.506Z",
+    "modalidade": "Presencial",
+    "localizacao": "Maceió / Alagoas",
+    "identificada_em": "2026-12-11T19:15:25.012734+00:00",
+    "id": "9c9acedc578d5a95441c8675"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO DE CAMPO - EXTERNO (ACRE)",
+    "empresa": "Wyntech",
+    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTMwMTU2OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T19:12:01.113Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio Branco / Acre",
+    "identificada_em": "2026-12-11T19:15:26.325468+00:00",
+    "id": "356085ab2178517e64fbe2ce"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE SUPORTE - BASE ADMINISTRATIVA",
+    "empresa": "SPDM/PAIS RIO DE JANEIRO",
+    "url": "https://spdmpaisrj.gupy.io/job/eyJqb2JJZCI6MTMwMjM1NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T19:09:19.268Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-11T19:15:30.012466+00:00",
+    "id": "fae626da118d86ded5f76a0d"
   }
 ]
