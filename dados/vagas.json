@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Suporte Jr",
-    "empresa": "Grupo Cargolift",
-    "url": "https://grupocargolift.gupy.io/job/eyJqb2JJZCI6MTI5NTMwNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T11:56:27.298Z",
-    "modalidade": "Presencial",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-11-27T12:00:37.448501+00:00",
-    "id": "24fc57be5d9b1dc655205264"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista Desenvolvedor(a) SR",
     "empresa": "Tirolez",
     "url": "https://tirolez.gupy.io/job/eyJqb2JJZCI6MTI5MjI0NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11350,5 +11339,16 @@
     "localizacao": "Ribas do Rio Pardo / Mato Grosso do Sul",
     "identificada_em": "2026-12-11T11:45:39.292155+00:00",
     "id": "a13b5a17ac0c86948b599aeb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ASSISTENTE DE TRANSPORTE I",
+    "empresa": "Grupo Yamaha Brasil",
+    "url": "https://yamaha.gupy.io/job/eyJqb2JJZCI6MTI5MzE1NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T11:56:05.616Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-11T12:00:33.823982+00:00",
+    "id": "c77d6913772a490f7e4b1ad5"
   }
 ]
