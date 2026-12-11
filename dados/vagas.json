@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "12933186 - ANALISTA DE SUPORTE TÉCNICO JÚNIOR",
-    "empresa": "Quality Digital",
-    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5MzMxODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T13:41:15.302Z",
-    "modalidade": "Presencial",
-    "localizacao": "Bragança Paulista / São Paulo",
-    "identificada_em": "2026-11-27T13:45:24.700629+00:00",
-    "id": "63fd9c6e845816fbf3a4c2a6"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "COORDENADOR TI - MTZ",
     "empresa": "Azul Linhas Aéreas Brasileiras",
     "url": "https://voeazul.gupy.io/job/eyJqb2JJZCI6MTI5MTcwNzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11361,5 +11350,27 @@
     "localizacao": "Vespasiano / Minas Gerais",
     "identificada_em": "2026-12-11T13:30:29.227069+00:00",
     "id": "a54b70acc304a3abf89fb0b8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário de Área Técnica",
+    "empresa": "Vagas Grupo Sabin",
+    "url": "https://gruposabin.gupy.io/job/eyJqb2JJZCI6MTMwMDM3OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T13:39:35.301Z",
+    "modalidade": "Presencial",
+    "localizacao": "Londrina / Paraná",
+    "identificada_em": "2026-12-11T13:45:29.619427+00:00",
+    "id": "e8c587ff7922ce9d34e7a6d7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Suporte e Reparos (Laboratório | Bancada) (CÓPIA)",
+    "empresa": "Saque e Pague",
+    "url": "https://saqueepague.gupy.io/job/eyJqb2JJZCI6MTMwMDIyOTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T13:34:57.352Z",
+    "modalidade": "Presencial",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-12-11T13:45:32.252585+00:00",
+    "id": "9b2ce27119d9770448444aef"
   }
 ]
