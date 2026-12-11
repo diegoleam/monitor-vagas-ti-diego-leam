@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Técnico de Segurança do Trabalho PL - SÃO LEOPOLDO",
-    "empresa": "Expresso São Miguel",
-    "url": "https://sejaesm.gupy.io/job/eyJqb2JJZCI6MTE0MTQyMTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T12:47:42.891Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Leopoldo / Rio Grande do Sul",
-    "identificada_em": "2026-11-27T13:00:39.368147+00:00",
-    "id": "9ee9c4d80c4bb5a86cee94c2"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Instalador(a) de CFTV",
     "empresa": "Brisanet",
     "url": "https://brisanet.gupy.io/job/eyJqb2JJZCI6MTI5MzM0NzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11317,5 +11306,38 @@
     "localizacao": "Santo Cristo / Rio Grande do Sul",
     "identificada_em": "2026-12-11T12:45:34.688063+00:00",
     "id": "f1c3d42e366d8cd15439579f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA  DESENVOLVEDOR JAVA PL",
+    "empresa": "Globalweb",
+    "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI5Njg1MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T12:46:18.320Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-11T13:00:42.766077+00:00",
+    "id": "e8da786317e1ff4377681bdf"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA SUPORTE N2",
+    "empresa": "ADMINISTRADOR DE REDES",
+    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5OTc2OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T12:58:59.591Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-11T13:00:38.370013+00:00",
+    "id": "3ba4f09f1643e95afc697a91"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Infraestrutura Sr",
+    "empresa": "IHARA - Agricultura é a nossa vida",
+    "url": "https://ihara.gupy.io/job/eyJqb2JJZCI6MTMwMjA0MDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T12:49:15.751Z",
+    "modalidade": "Presencial",
+    "localizacao": "Sorocaba / São Paulo",
+    "identificada_em": "2026-12-11T13:00:45.482228+00:00",
+    "id": "d6f14a67e800e482b298720d"
   }
 ]
