@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Backend IA Generativa",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5NTIzNjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T15:54:54.175Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Santiago",
-    "identificada_em": "2026-11-27T16:00:32.171992+00:00",
-    "id": "4244a0b5dc8c4c596b3ca11e"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Segurança da Informação SR",
     "empresa": "CONEXA",
     "url": "https://conexasaude.gupy.io/job/eyJqb2JJZCI6MTI5Mzg3NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11427,5 +11416,38 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-11T15:45:22.836040+00:00",
     "id": "f01475d69ebe30f8c57a4193"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA SISTEMAS SR (MAINFRAME)",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMjE4MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T15:54:13.291Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-11T16:00:32.323494+00:00",
+    "id": "3a932522a9b70040919aced3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auditor(a) Interno(a) de TI Sênior - Central Sicredi Sul/Sudeste",
+    "empresa": "Sicredi",
+    "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwMjA3NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T15:49:09.647Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-12-11T16:00:32.533322+00:00",
+    "id": "5ddc5196b6f1ec5b33b7c4a7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO INSTALADOR PLENO em ROLANDIA PR",
+    "empresa": "Teltex Tecnologia",
+    "url": "https://teltex.gupy.io/job/eyJqb2JJZCI6MTMwMjExNzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T15:55:29.453Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rolândia / Paraná",
+    "identificada_em": "2026-12-11T16:00:30.834494+00:00",
+    "id": "0798b245a35b51458fe66c83"
   }
 ]
