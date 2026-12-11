@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Segurança da Informação Pleno (Blue Team) | TRACK&FIELD | São Paulo - SPanalista de sey",
-    "empresa": "🚀 A seleção já está rolando na Track&Field! Vem com a gente?",
-    "url": "https://tfcarreira.gupy.io/job/eyJqb2JJZCI6MTI5NTUxOTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T17:41:30.449Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-27T17:45:30.977273+00:00",
-    "id": "6f7557a541bd252408995d41"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Dados",
-    "empresa": "Santri Sistemas",
-    "url": "https://santrisistemas.gupy.io/job/eyJqb2JJZCI6MTI5NTM0ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T17:36:43.975Z",
-    "modalidade": "Presencial",
-    "localizacao": "Goiânia / Goiás",
-    "identificada_em": "2026-11-27T17:45:43.827084+00:00",
-    "id": "c5088a674db67e836ae53d2a"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor Python, Automação e Agentes de IA",
     "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
     "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5NTM3MTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11438,5 +11416,16 @@
     "localizacao": "Alenquer / Pará",
     "identificada_em": "2026-12-11T17:30:43.972933+00:00",
     "id": "0c80ce43f6f0fe2b39c3a143"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) de Infraestrutura de Redes - Field Telecom Santa Cruz do Sul e região⚡🌐",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTI5ODIxMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T17:36:42.760Z",
+    "modalidade": "Presencial",
+    "localizacao": "Santa Cruz do Sul / Rio Grande do Sul",
+    "identificada_em": "2026-12-11T17:45:54.168588+00:00",
+    "id": "892cf053f6223a1bb8112094"
   }
 ]
