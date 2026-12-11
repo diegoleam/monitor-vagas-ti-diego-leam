@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "AUXILIAR DE PROCESSAMENTO DE NOTAS - CEV KENNEDY",
-    "empresa": "Grupo CEV",
-    "url": "https://grupocev.gupy.io/job/eyJqb2JJZCI6MTI5NDI3OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T17:24:34.923Z",
-    "modalidade": "Presencial",
-    "localizacao": "Teresina / Piauí",
-    "identificada_em": "2026-11-27T17:30:32.396864+00:00",
-    "id": "feb6f4892a33e07cc6e7c893"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estágio - Atuação na Gerência de TI | Sede - Nova Petrópolis/RS",
-    "empresa": "Sicredi",
-    "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI5NTUxMDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T17:22:08.116Z",
-    "modalidade": "Presencial",
-    "localizacao": "Nova Petrópolis / Rio Grande do Sul",
-    "identificada_em": "2026-11-27T17:30:40.386512+00:00",
-    "id": "f8406657fcd8fbf797ef78bf"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Segurança da Informação Pleno (Blue Team) | TRACK&FIELD | São Paulo - SPanalista de sey",
     "empresa": "🚀 A seleção já está rolando na Track&Field! Vem com a gente?",
     "url": "https://tfcarreira.gupy.io/job/eyJqb2JJZCI6MTI5NTUxOTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -42,17 +20,6 @@
     "localizacao": "Goiânia / Goiás",
     "identificada_em": "2026-11-27T17:45:43.827084+00:00",
     "id": "c5088a674db67e836ae53d2a"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Suporte de TI | Joinville",
-    "empresa": "Unifique Telecomunicações",
-    "url": "https://vemserunifique.gupy.io/job/eyJqb2JJZCI6MTI5Mzc2MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T17:30:34.500Z",
-    "modalidade": "Presencial",
-    "localizacao": "Joinville / Santa Catarina",
-    "identificada_em": "2026-11-27T17:45:34.695987+00:00",
-    "id": "3bc539c50e077a10fa81314f"
   },
   {
     "portal": "Gupy",
@@ -11449,5 +11416,27 @@
     "localizacao": "Araruama / Rio de Janeiro",
     "identificada_em": "2026-12-11T17:00:44.023470+00:00",
     "id": "02ea313d6bf0ede2b07ecfd9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Cibersegurança Sênior (Blue Team)",
+    "empresa": "Asaas",
+    "url": "https://asaas.gupy.io/job/eyJqb2JJZCI6MTI5OTYxMzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T17:21:49.935Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-11T17:30:40.084979+00:00",
+    "id": "d5c1cf1b5d054fccabca9fc9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico (a) em Eletrotécnica - Obras e Manutenção",
+    "empresa": "Grupo Equatorial",
+    "url": "https://equatorialenergia.gupy.io/job/eyJqb2JJZCI6MTI3NDQ4NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T17:18:25.169Z",
+    "modalidade": "Presencial",
+    "localizacao": "Alenquer / Pará",
+    "identificada_em": "2026-12-11T17:30:43.972933+00:00",
+    "id": "0c80ce43f6f0fe2b39c3a143"
   }
 ]
