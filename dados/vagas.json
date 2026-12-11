@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Hitss | Desenvolvedor Front-end (Angular)",
-    "empresa": "Hitss Brasil",
-    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NTYzODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T19:37:23.262Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-27T19:45:33.368428+00:00",
-    "id": "c20f40a0c947337bf2766a41"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Redes Sociais Pleno",
     "empresa": "Omie",
     "url": "https://carreirasomie.gupy.io/job/eyJqb2JJZCI6MTI5NTYxNzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11427,5 +11416,82 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-11T19:30:39.362689+00:00",
     "id": "289058dbdf41f1083ffc66b2"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "22929-Especialista em Cloud e Infraestrutura Microsoft",
+    "empresa": "Hitss Brasil",
+    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5Njc0OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T19:32:19.047Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-11T19:45:35.341225+00:00",
+    "id": "4aa36bdbcece324a4a70d0cf"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista de SRE",
+    "empresa": "MICHELIN Connected Fleet",
+    "url": "https://michelinconnectedfleet.gupy.io/job/eyJqb2JJZCI6MTMwMjM3NDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T19:37:50.434Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Curitiba / Paraná",
+    "identificada_em": "2026-12-11T19:45:26.131047+00:00",
+    "id": "bb223e9a014177e370630e55"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista de Segurança da Informação - Red Team",
+    "empresa": "Pague Menos | Vagas em Tecnologia e Transformação Digital",
+    "url": "https://pmenoslab.gupy.io/job/eyJqb2JJZCI6MTMwMjM4MDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T19:37:32.930Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Fortaleza / Ceará",
+    "identificada_em": "2026-12-11T19:45:36.891339+00:00",
+    "id": "dd9bcfea3b88486c64c8c2fd"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO DE CAMPO - EXTERNO (SANTA CATARINA)",
+    "empresa": "Wyntech",
+    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTMwMTYwOTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T19:44:58.767Z",
+    "modalidade": "Presencial",
+    "localizacao": "Florianópolis / Santa Catarina",
+    "identificada_em": "2026-12-11T19:45:22.899768+00:00",
+    "id": "63024a2de8918736b9d5b0a6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO DE CAMPO - EXTERNO (RORAIMA)",
+    "empresa": "Wyntech",
+    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTMwMTYwNjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T19:43:52.809Z",
+    "modalidade": "Presencial",
+    "localizacao": "Boa Vista / Roraima",
+    "identificada_em": "2026-12-11T19:45:23.060749+00:00",
+    "id": "f3ee42f280afcc7e474c8d05"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO DE CAMPO - EXTERNO (RONDONIA)",
+    "empresa": "Wyntech",
+    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTMwMTYwNTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T19:41:13.038Z",
+    "modalidade": "Presencial",
+    "localizacao": "Porto Velho / Rondônia",
+    "identificada_em": "2026-12-11T19:45:24.646483+00:00",
+    "id": "7c0f9b83132dfbcf502e1694"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO DE CAMPO - EXTERNO (RIO GRANDE DO SUL)",
+    "empresa": "Wyntech",
+    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTMwMTYwODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T19:38:15.657Z",
+    "modalidade": "Presencial",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-12-11T19:45:26.039890+00:00",
+    "id": "37bc2ccf9c78cb222236d2f7"
   }
 ]
