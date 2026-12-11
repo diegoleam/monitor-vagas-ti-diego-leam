@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor Delphi",
-    "empresa": "Aliare",
-    "url": "https://aliare.gupy.io/job/eyJqb2JJZCI6MTI5NDg5NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T20:36:39.071Z",
-    "modalidade": "Presencial",
-    "localizacao": "Goiânia / Goiás",
-    "identificada_em": "2026-11-27T20:45:35.988424+00:00",
-    "id": "29bc217d572c5e9b22a624ce"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Banco de Talento Docente Engenharia de Software I PUCPR Campus Toledo",
     "empresa": "Grupo Marista",
     "url": "https://pucpr.gupy.io/job/eyJqb2JJZCI6MTI5NTcwMDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11482,5 +11471,16 @@
     "localizacao": "Duque de Caxias / Rio de Janeiro",
     "identificada_em": "2026-12-11T20:30:32.154895+00:00",
     "id": "814f6ae5e9916129e3fd3081"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) Serviço Cliente",
+    "empresa": "Vem Pra Vivo!",
+    "url": "https://areastecnicasvivo.gupy.io/job/eyJqb2JJZCI6MTMwMTkxNzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T20:42:41.020Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-11T20:45:30.575208+00:00",
+    "id": "3cebab71179120f0318b09c0"
   }
 ]
