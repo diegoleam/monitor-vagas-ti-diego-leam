@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estágio em TI",
-    "empresa": "Programa de Estágio | Tecon Suape",
-    "url": "https://estagioteconsuape.gupy.io/job/eyJqb2JJZCI6MTI5NTYyNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T19:21:39.488Z",
-    "modalidade": "Presencial",
-    "localizacao": "Ipojuca / Pernambuco",
-    "identificada_em": "2026-11-27T19:30:38.133671+00:00",
-    "id": "c18c34a2b560ea282778afd2"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Hitss | Desenvolvedor Front-end (Angular)",
     "empresa": "Hitss Brasil",
     "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NTYzODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11350,5 +11339,93 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-11T19:15:30.012466+00:00",
     "id": "fae626da118d86ded5f76a0d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Cientista de Dados Sr",
+    "empresa": "Vem Pra Vivo",
+    "url": "https://vivo.gupy.io/job/eyJqb2JJZCI6MTMwMDMyMDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T19:24:46.239Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-11T19:30:42.229342+00:00",
+    "id": "7207bf14e866097d628ec1db"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário de Biomedicina - Núcleo Técnico",
+    "empresa": "Vagas Grupo Sabin",
+    "url": "https://gruposabin.gupy.io/job/eyJqb2JJZCI6MTI5NjIxNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T19:30:03.596Z",
+    "modalidade": "Presencial",
+    "localizacao": "Tangará da Serra / Mato Grosso",
+    "identificada_em": "2026-12-11T19:30:26.660187+00:00",
+    "id": "b34df9cc47329e8f138913b4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO DE CAMPO - EXTERNO (PARAIBA)",
+    "empresa": "Wyntech",
+    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTMwMTU5NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T19:29:07.480Z",
+    "modalidade": "Presencial",
+    "localizacao": "João Pessoa / Paraíba",
+    "identificada_em": "2026-12-11T19:30:26.800734+00:00",
+    "id": "56531cac5e6fec111552ec10"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO DE CAMPO - EXTERNO (MINAS GERAIS)",
+    "empresa": "Wyntech",
+    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTMwMTU5MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T19:27:34.928Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-11T19:30:28.246246+00:00",
+    "id": "d7d6f70636fede71ccda6eb8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO DE CAMPO - EXTERNO (MATO GROSSO)",
+    "empresa": "Wyntech",
+    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTMwMTU5NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T19:26:27.763Z",
+    "modalidade": "Presencial",
+    "localizacao": "Várzea Grande / Mato Grosso",
+    "identificada_em": "2026-12-11T19:30:28.534853+00:00",
+    "id": "e44cbb761cc8df48d369e059"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO DE CAMPO - EXTERNO (MATO GROSSO DO SUL)",
+    "empresa": "Wyntech",
+    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTMwMTU5NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T19:25:09.240Z",
+    "modalidade": "Presencial",
+    "localizacao": "Campo Grande / Mato Grosso do Sul",
+    "identificada_em": "2026-12-11T19:30:29.949533+00:00",
+    "id": "d842af3dc1ae8d66dd784689"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO DE CAMPO - EXTERNO (MARANHAO)",
+    "empresa": "Wyntech",
+    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTMwMTU5MTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T19:24:00.821Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Luís / Maranhão",
+    "identificada_em": "2026-12-11T19:30:30.174103+00:00",
+    "id": "8ce60a3fde00ac59c5e89fc0"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Infraestrutura Jr.",
+    "empresa": "Montreal | Tecnologia e Inovação",
+    "url": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTMwMjM1NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T19:17:17.928Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-11T19:30:39.362689+00:00",
+    "id": "289058dbdf41f1083ffc66b2"
   }
 ]
