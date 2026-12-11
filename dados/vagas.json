@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Pesquisa Operacional Jr - Python",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5NDk5MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T18:27:04.586Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-11-27T18:30:30.438572+00:00",
-    "id": "dbbb5cc09d2de3c0a82bc8df"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "22706-Analista Field Service",
-    "empresa": "Hitss Brasil",
-    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5MjA0NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T18:26:39.502Z",
-    "modalidade": "Presencial",
-    "localizacao": "Barueri / São Paulo",
-    "identificada_em": "2026-11-27T18:30:30.498180+00:00",
-    "id": "34152546650bb1e5717a44cf"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Coordenadora de Operações de Suporte e Field Services – Vaga Afirmativa para Mulheres",
-    "empresa": "ADMINISTRADOR DE REDES",
-    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5NTU2NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T18:21:48.802Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-27T18:30:34.347858+00:00",
-    "id": "580e2572bdcfb5ca8f3e20c5"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor(a) Fullstack Sênior",
     "empresa": "Clicksign",
     "url": "https://clicksign.gupy.io/job/eyJqb2JJZCI6MTI5NTU2NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11383,5 +11350,16 @@
     "localizacao": "Quatro Barras / Paraná",
     "identificada_em": "2026-12-11T18:15:29.545317+00:00",
     "id": "31d8c1cc38e6313921837fcc"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Coordenador de Sistemas Diagnósticos",
+    "empresa": "MedSênior",
+    "url": "https://medsenior.gupy.io/job/eyJqb2JJZCI6MTMwMjMxNTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T18:23:42.286Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Vitória / Espírito Santo",
+    "identificada_em": "2026-12-11T18:30:29.010431+00:00",
+    "id": "97c40069afef6e13d1537cd7"
   }
 ]
