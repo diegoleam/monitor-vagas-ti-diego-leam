@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Desenvolvimento  ( Produto e Projetos)",
-    "empresa": "Volkswagen Group Services South America",
-    "url": "https://vwgs-sam.gupy.io/job/eyJqb2JJZCI6MTI5NDk3NDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T16:44:39.120Z",
-    "modalidade": "Presencial",
-    "localizacao": "Resende / Rio de Janeiro",
-    "identificada_em": "2026-11-27T16:45:22.793032+00:00",
-    "id": "a90299673e4ecaf390433c8d"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Produto (Desenvolvimento e Integração)",
-    "empresa": "Volkswagen Group Services South America",
-    "url": "https://vwgs-sam.gupy.io/job/eyJqb2JJZCI6MTI5NDk2MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T16:40:51.685Z",
-    "modalidade": "Presencial",
-    "localizacao": "Resende / Rio de Janeiro",
-    "identificada_em": "2026-11-27T16:45:24.460928+00:00",
-    "id": "a73563da6ea162cf06471b33"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "CONSULTOR TECNICO PL",
     "empresa": "Automob",
     "url": "https://automob.gupy.io/job/eyJqb2JJZCI6MTI5MTE4MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11449,5 +11427,38 @@
     "localizacao": "Goiânia / Goiás",
     "identificada_em": "2026-12-11T16:30:38.088599+00:00",
     "id": "870dd217ac99683f7cde7310"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "AUXILIAR DE SUPORTE N1",
+    "empresa": "Tecprinters",
+    "url": "https://tecprinters.gupy.io/job/eyJqb2JJZCI6MTMwMjIyNTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T16:40:14.090Z",
+    "modalidade": "Presencial",
+    "localizacao": "Curitiba / Paraná",
+    "identificada_em": "2026-12-11T16:45:28.967941+00:00",
+    "id": "4c81d5ddf8ee3493cf991554"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Gerente de TI - Arquitetura e Segurança (Recife - Presencial)",
+    "empresa": "Bel Cosméticos",
+    "url": "https://grupobel.gupy.io/job/eyJqb2JJZCI6MTI5MjkyNzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T16:37:47.074Z",
+    "modalidade": "Presencial",
+    "localizacao": "Recife / Pernambuco",
+    "identificada_em": "2026-12-11T16:45:24.622620+00:00",
+    "id": "97fa4e483164aa2be4cc9aad"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Operações",
+    "empresa": "Kinross Brasil",
+    "url": "https://kinross.gupy.io/job/eyJqb2JJZCI6MTMwMjIwODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T16:32:05.069Z",
+    "modalidade": "Presencial",
+    "localizacao": "Paracatu / Minas Gerais",
+    "identificada_em": "2026-12-11T16:45:26.459094+00:00",
+    "id": "6874528e941897577dd6bdc7"
   }
 ]
