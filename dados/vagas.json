@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "CONSULTOR TECNICO PL",
-    "empresa": "Automob",
-    "url": "https://automob.gupy.io/job/eyJqb2JJZCI6MTI5MTE4MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-27T16:57:09.184Z",
-    "modalidade": "Presencial",
-    "localizacao": "Ponta Grossa / Paraná",
-    "identificada_em": "2026-11-27T17:00:35.208817+00:00",
-    "id": "9051982538d38a377e888e93"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor(a) de Mercado | Varejo 5G",
     "empresa": "Brisanet",
     "url": "https://brisanet.gupy.io/job/eyJqb2JJZCI6MTI4Nzc0MTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11460,5 +11449,27 @@
     "localizacao": "Paracatu / Minas Gerais",
     "identificada_em": "2026-12-11T16:45:26.459094+00:00",
     "id": "6874528e941897577dd6bdc7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO(A) OPERAÇÕES FLORESTAIS I",
+    "empresa": "Suzano",
+    "url": "https://suzano.gupy.io/job/eyJqb2JJZCI6MTI5ODI1MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T16:58:38.983Z",
+    "modalidade": "Presencial",
+    "localizacao": "Três Lagoas / Mato Grosso do Sul",
+    "identificada_em": "2026-12-11T17:00:30.205283+00:00",
+    "id": "7a222e3bd0406d06f1d7694c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico De Infraestrutura De Redes (Field) | Araruama RJ 🚀💙",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMTYxNzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-11T16:48:41.491Z",
+    "modalidade": "Presencial",
+    "localizacao": "Araruama / Rio de Janeiro",
+    "identificada_em": "2026-12-11T17:00:44.023470+00:00",
+    "id": "02ea313d6bf0ede2b07ecfd9"
   }
 ]
