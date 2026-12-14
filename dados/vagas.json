@@ -11394,5 +11394,60 @@
     "localizacao": "Amparo / São Paulo",
     "identificada_em": "2026-12-14T13:00:34.632741+00:00",
     "id": "9e3087fe11881cafd2281b0b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico Telecom Corporativo Pleno",
+    "empresa": "Vem Pra Vivo",
+    "url": "https://vivo.gupy.io/job/eyJqb2JJZCI6MTMwMjQ2MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T13:14:41.866Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-14T13:15:19.529233+00:00",
+    "id": "58f28a18ff91601bb96d349f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ESTAGIÁRIO(A) DEVOPS (INFRAESTRUTURA DE TI)",
+    "empresa": "3corações",
+    "url": "https://3coracoes.gupy.io/job/eyJqb2JJZCI6MTI5OTUxMTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T13:12:35.715Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Eusébio / Ceará",
+    "identificada_em": "2026-12-14T13:15:30.817636+00:00",
+    "id": "bbfaad089d8b30802f86a808"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagio em Comércio Exterior",
+    "empresa": "Olam Agri Brasil",
+    "url": "https://ogacarreiras.gupy.io/job/eyJqb2JJZCI6MTMwMjY0NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T13:12:10.063Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-14T13:15:29.561031+00:00",
+    "id": "6edceb95781042516d599359"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor(a) de Software Sênior | Mobile (React Native)",
+    "empresa": "Grupo Panvel",
+    "url": "https://corporativopanvel.gupy.io/job/eyJqb2JJZCI6MTMwMjY0NTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T13:05:32.392Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Eldorado do Sul / Rio Grande do Sul",
+    "identificada_em": "2026-12-14T13:15:28.471932+00:00",
+    "id": "f668f95c4142a3c1f75988f9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Infraestrutura PL",
+    "empresa": "Grupo SysMap",
+    "url": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTMwMjM0NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T13:01:32.046Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-14T13:15:30.820756+00:00",
+    "id": "acb48d5f9989429a4bcf3ef2"
   }
 ]
