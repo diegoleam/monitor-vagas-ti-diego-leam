@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estágio em Product Design - Vaga afirmativa para pessoas negras",
-    "empresa": "WayCarbon",
-    "url": "https://waycarbon.gupy.io/job/eyJqb2JJZCI6MTI5MDg3ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T14:04:11.587Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-30T14:15:35.032723+00:00",
-    "id": "c201172d30fd42a166d9d24f"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "DESENVOLVEDOR DE NEGÓCIOS AUTOMAÇÃO (EXTERNO) - RIBEIRÃO PRETO-SP",
-    "empresa": "Grupo Mater",
-    "url": "https://grupomater.gupy.io/job/eyJqb2JJZCI6MTI4OTk0NDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T14:11:06.396Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Ribeirão Preto / São Paulo",
-    "identificada_em": "2026-11-30T14:15:33.833101+00:00",
-    "id": "a95c3d11e58973e98f7a16a0"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "DESENVOLVEDOR DE NEGÓCIOS AUTOMAÇÃO/MOTORES (EXTERNO) - SÃO PAULO - SP",
-    "empresa": "Grupo Mater",
-    "url": "https://grupomater.gupy.io/job/eyJqb2JJZCI6MTI5NDIyNjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T14:08:54.494Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-30T14:15:33.837417+00:00",
-    "id": "b515e554b7a9011fcf9e748c"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Dados e Inteligência Artificial",
-    "empresa": "Programa de Estágio Arcor 2026",
-    "url": "https://programadeestagioarcor.gupy.io/job/eyJqb2JJZCI6MTI5NjAzNDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T14:05:40.873Z",
-    "modalidade": "Presencial",
-    "localizacao": "Campinas / São Paulo",
-    "identificada_em": "2026-11-30T14:15:39.592934+00:00",
-    "id": "e32991341d7a0054e19b7b5a"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor de Software Full Cycle - Pleno",
     "empresa": "Montreal | Tecnologia e Inovação",
     "url": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTI5NTQ2ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11471,5 +11427,60 @@
     "localizacao": "Brasília / Distrito Federal",
     "identificada_em": "2026-12-14T14:00:45.683874+00:00",
     "id": "8335aa7914cb8e7a82f19d00"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Backend Developer",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMjY2NzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T14:09:58.706Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-14T14:15:24.123421+00:00",
+    "id": "fc6f925dfd5d21d711908208"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Suporte Junior (Dynatrace) - Pessoa com Deficiência",
+    "empresa": "Vivo Vita",
+    "url": "https://vivovita.gupy.io/job/eyJqb2JJZCI6MTMwMjcyNzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T14:14:35.375Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-14T14:15:26.360205+00:00",
+    "id": "6ec8fc399d9f278fca854f21"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Developer Flex Cube",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMjQ0NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T14:14:03.920Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Santiago",
+    "identificada_em": "2026-12-14T14:15:21.232093+00:00",
+    "id": "31f52d02e6b8fd680cf9ddb2"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Cientista de Dados Senior | Hibrido- BH",
+    "empresa": "Novas oportunidades na Onfly!",
+    "url": "https://onfly.gupy.io/job/eyJqb2JJZCI6MTMwMTQ3NjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T14:03:44.595Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-14T14:15:35.747079+00:00",
+    "id": "31998ba2836fea5d378051f2"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO(A) INSTRUMENTISTA III",
+    "empresa": "ERO",
+    "url": "https://vempraerobrasil.gupy.io/job/eyJqb2JJZCI6MTI5NjA3NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T14:13:11.420Z",
+    "modalidade": "Presencial",
+    "localizacao": "Jaguarari / Bahia",
+    "identificada_em": "2026-12-14T14:15:21.425722+00:00",
+    "id": "1b4922d6d5279f4f31eb5d2a"
   }
 ]
