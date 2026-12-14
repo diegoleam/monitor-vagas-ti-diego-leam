@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ANALISTA TI SENIOR",
-    "empresa": "Rinnai Brasil",
-    "url": "https://rinnai.gupy.io/job/eyJqb2JJZCI6MTI4OTA4ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T21:04:01.287Z",
-    "modalidade": "Presencial",
-    "localizacao": "Mogi das Cruzes / São Paulo",
-    "identificada_em": "2026-11-30T21:15:23.997715+00:00",
-    "id": "b922980e0af8d062044a7356"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Segurança da Informação III - Foco em AppSec & DevSecOps",
     "empresa": "Central Ailos",
     "url": "https://centralailos.gupy.io/job/eyJqb2JJZCI6MTI5Mzc5MTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11284,5 +11273,16 @@
     "localizacao": "Não informada",
     "identificada_em": "2026-12-14T21:00:40.170125+00:00",
     "id": "0c1dca2d52f8e9d15d650128"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor(a) Fullstack Sênior | MiniApps",
+    "empresa": "PhizChat",
+    "url": "https://phiz.gupy.io/job/eyJqb2JJZCI6MTI5NzY2NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T21:01:05.929Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-14T21:15:39.016112+00:00",
+    "id": "960c93619fafeac4ec9358f3"
   }
 ]
