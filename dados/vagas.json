@@ -11306,5 +11306,27 @@
     "localizacao": "Porto Seguro / Bahia",
     "identificada_em": "2026-12-14T16:45:25.037779+00:00",
     "id": "4289736c3c21a9e408a032a7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico Telecom I - Brasília (DF)",
+    "empresa": "Atento Brasil",
+    "url": "https://atento.gupy.io/job/eyJqb2JJZCI6MTMwMjg1NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T16:57:11.771Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-14T17:00:34.101097+00:00",
+    "id": "4920efe7ba4c8af1b9720379"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Sistemas",
+    "empresa": "Usina Pagrisa",
+    "url": "https://pagrisa.gupy.io/job/eyJqb2JJZCI6MTMwMjg0OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T16:55:56.107Z",
+    "modalidade": "Presencial",
+    "localizacao": "Ulianópolis / Pará",
+    "identificada_em": "2026-12-14T17:00:34.204951+00:00",
+    "id": "aa30c4fb3beb30f3306bfd5e"
   }
 ]
