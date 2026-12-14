@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Especialista Red Team - Segurança da Informação",
-    "empresa": "Central Ailos",
-    "url": "https://centralailos.gupy.io/job/eyJqb2JJZCI6MTI5NDc5MjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T19:36:16.040Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-30T19:45:38.094923+00:00",
-    "id": "6bafcf138e7de7ddaafa0765"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Desenvolvedor de IA Pleno",
-    "empresa": "CostaFoods Brasil",
-    "url": "https://costafoodsbrasil.gupy.io/job/eyJqb2JJZCI6MTI5NjI2MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T19:32:22.498Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Divinópolis / Minas Gerais",
-    "identificada_em": "2026-11-30T19:45:34.211053+00:00",
-    "id": "7f3147a21a5e775865814995"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estágio em Programação e Robótica - Ensine crianças e adolescentes a criar games, apps e robôs! (Manhã/Tarde)",
-    "empresa": "CNA Idiomas",
-    "url": "https://cnaidiomas.gupy.io/job/eyJqb2JJZCI6MTI5NjMzNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T19:43:56.680Z",
-    "modalidade": "Presencial",
-    "localizacao": "Goiânia / Goiás",
-    "identificada_em": "2026-11-30T19:45:41.270822+00:00",
-    "id": "481d9eb1cf1cd8bf45b043ce"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Segurança da Informação Sênior",
-    "empresa": "Fundação Itaú",
-    "url": "https://fundacaoitau.gupy.io/job/eyJqb2JJZCI6MTI5NTQwNDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T19:37:55.874Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-30T19:45:27.165170+00:00",
-    "id": "48fba6a55875761a288dff18"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa Técnica Eletromecânica III | São José dos Pinhais/PR",
     "empresa": "Grupo Boticário",
     "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTI5NDg4MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11339,5 +11295,16 @@
     "localizacao": "Primavera do Leste / Mato Grosso",
     "identificada_em": "2026-12-14T19:30:30.228972+00:00",
     "id": "4fed8a1e68e5c2d253ce9db1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de PCM (Planejamento e Controle da Manutenção)",
+    "empresa": "Plena Alimentos",
+    "url": "https://plena.gupy.io/job/eyJqb2JJZCI6MTMwMzAzNjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T19:42:53.561Z",
+    "modalidade": "Presencial",
+    "localizacao": "Contagem / Minas Gerais",
+    "identificada_em": "2026-12-14T19:45:28.479211+00:00",
+    "id": "5491f25ae080f9d83d1da449"
   }
 ]
