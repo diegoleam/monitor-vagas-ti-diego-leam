@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estágio de Nível Superior - Ag. Pantano Grande",
-    "empresa": "Sicredi",
-    "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI5MzkyMTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T13:45:14.650Z",
-    "modalidade": "Presencial",
-    "localizacao": "Pantano Grande / Rio Grande do Sul",
-    "identificada_em": "2026-11-30T13:45:44.307424+00:00",
-    "id": "a01110fc8e8bb258ba740b8f"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "12947584|Analista de Dados SR",
     "empresa": "Almaviva Solutions",
     "url": "https://almavivasolutions.gupy.io/job/eyJqb2JJZCI6MTI5NDc1ODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11416,5 +11405,49 @@
     "localizacao": "Jacareí / São Paulo",
     "identificada_em": "2026-12-14T13:30:36.443724+00:00",
     "id": "0185ca4a52e1fec9016d874c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente Suporte TI - Pessoa com Deficiência",
+    "empresa": "Vivo Vita",
+    "url": "https://vivovita.gupy.io/job/eyJqb2JJZCI6MTMwMjY4NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T13:42:52.224Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-14T13:45:36.235126+00:00",
+    "id": "16c6b3cce5bc5d66646bdf94"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiária/Estagiário Inteligência de Mercado",
+    "empresa": "Votorantim Cimentos - Jovens Talentos",
+    "url": "https://votorantimcimentostalentos.gupy.io/job/eyJqb2JJZCI6MTMwMjY2MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T13:35:11.630Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-14T13:45:41.235998+00:00",
+    "id": "b340de46c3f62a6f1b44c782"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO DE RIGGING",
+    "empresa": "Makro Engenharia",
+    "url": "https://makroengenharia.gupy.io/job/eyJqb2JJZCI6MTMwMjY4NjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T13:44:42.859Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Luís / Maranhão",
+    "identificada_em": "2026-12-14T13:45:31.035458+00:00",
+    "id": "d1713428f57f99bec8d91a4d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Produtor - Programação RPC Curitiba",
+    "empresa": "GRPCOM",
+    "url": "https://grpcom.gupy.io/job/eyJqb2JJZCI6MTMwMjYzMjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T13:31:51.463Z",
+    "modalidade": "Presencial",
+    "localizacao": "Curitiba / Paraná",
+    "identificada_em": "2026-12-14T13:45:47.124389+00:00",
+    "id": "61b450e52dcdf8be1996d056"
   }
 ]
