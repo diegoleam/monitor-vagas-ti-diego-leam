@@ -1,61 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estágio em NOC | Operações de Rede",
-    "empresa": "ELETRONET S.A",
-    "url": "https://eletronet.gupy.io/job/eyJqb2JJZCI6MTI5NjM2NDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T20:11:09.385Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-30T20:15:40.215546+00:00",
-    "id": "fa31fbb95a72182785d7ae54"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assessor de Controles Internos – Supervisão Auxiliar - Central Sicredi Sul Sudeste",
-    "empresa": "Sicredi",
-    "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI5NjM1OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T20:08:29.783Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Porto Alegre / Rio Grande do Sul",
-    "identificada_em": "2026-11-30T20:15:29.398852+00:00",
-    "id": "ea34b3a3dee7d441993771b1"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Projetos de Tecnologia Pleno",
-    "empresa": "Fundação Itaú",
-    "url": "https://fundacaoitau.gupy.io/job/eyJqb2JJZCI6MTI5NjMzNjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T20:11:16.392Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-30T20:15:27.725360+00:00",
-    "id": "f41acd3cde632d3bec0ed1dd"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estagiário de Cibersegurança",
-    "empresa": "Go Ahead",
-    "url": "https://goahead.gupy.io/job/eyJqb2JJZCI6MTI5MzI1OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T20:09:19.395Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-30T20:15:29.279250+00:00",
-    "id": "241b1dbc3327348d7c2e3fdc"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura- São Bernardo do Campo",
-    "empresa": "Winner RH",
-    "url": "https://winnerrh.gupy.io/job/eyJqb2JJZCI6MTI5NjM2MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T20:03:23.958Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Bernardo do Campo / São Paulo",
-    "identificada_em": "2026-11-30T20:15:38.826741+00:00",
-    "id": "986d529ba9dc7bcbe8bfbdca"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ASSISTENTE DE TI I (CAMPINAS/SP)",
     "empresa": "Confidencial",
     "url": "https://confidentialopportunity.gupy.io/job/eyJqb2JJZCI6MTI5NjM4MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11306,5 +11251,27 @@
     "localizacao": "Guarulhos / São Paulo",
     "identificada_em": "2026-12-14T20:00:48.508603+00:00",
     "id": "9c76a64644e254fabab9f91b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Soporte Técnico en Informática",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMzA1NzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T20:09:20.647Z",
+    "modalidade": "Presencial",
+    "localizacao": "Huechuraba",
+    "identificada_em": "2026-12-14T20:15:41.031411+00:00",
+    "id": "7b78769f5b1ad91266d8b09f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO I Região de Jundiaí/SP",
+    "empresa": "Tecban",
+    "url": "https://tecban.gupy.io/job/eyJqb2JJZCI6MTMwMTY5MjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T20:07:57.677Z",
+    "modalidade": "Presencial",
+    "localizacao": "Sorocaba / São Paulo",
+    "identificada_em": "2026-12-14T20:15:35.753443+00:00",
+    "id": "f21abed38e4f0f4cc1674750"
   }
 ]
