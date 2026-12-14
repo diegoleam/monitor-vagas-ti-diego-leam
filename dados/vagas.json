@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Assistente de Operações de Polo | Afya Universidade Unigranrio - Duque de Caxias",
-    "empresa": "Afya",
-    "url": "https://afya.gupy.io/job/eyJqb2JJZCI6MTI4OTYwNDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T18:54:48.799Z",
-    "modalidade": "Presencial",
-    "localizacao": "Duque de Caxias / Rio de Janeiro",
-    "identificada_em": "2026-11-30T19:00:35.448862+00:00",
-    "id": "b6444e137e18b8c24a3589db"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TECNICO DE INFORMATICA  JR - ESCALA DAS 08:00 AS 17:48 (2ªa 6ª) - AMEI",
-    "empresa": "Instituto de Responsabilidade Social Sírio-Libanês",
-    "url": "https://irssl.gupy.io/job/eyJqb2JJZCI6MTI5NDAzNjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T18:47:24.219Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-30T19:00:42.746219+00:00",
-    "id": "d9ea58c1d0a559c240b2e5b8"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Dados Sênior",
     "empresa": "teste",
     "url": "https://teste.gupy.io/job/eyJqb2JJZCI6MTI5NjIxMTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11251,5 +11229,93 @@
     "localizacao": "Uberaba / Minas Gerais",
     "identificada_em": "2026-12-14T18:45:28.548897+00:00",
     "id": "0c8653b29f0c64c180cfab37"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Tech Lead Sênior - Engenharia de Software",
+    "empresa": "Clicksign",
+    "url": "https://clicksign.gupy.io/job/eyJqb2JJZCI6MTMwMjk4NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T18:55:53.765Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-14T19:00:42.838319+00:00",
+    "id": "f4e1b7e293138a612d9268a6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor(a) Front End Sênior",
+    "empresa": "Clicksign",
+    "url": "https://clicksign.gupy.io/job/eyJqb2JJZCI6MTMwMjk3OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T18:47:34.812Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-14T19:00:49.952746+00:00",
+    "id": "85236f5f3f7f135720da98a8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor(a) Backend Sênior (Ruby on Rails ou Go) - 2 vagas",
+    "empresa": "Clicksign",
+    "url": "https://clicksign.gupy.io/job/eyJqb2JJZCI6MTMwMjk3NDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T18:46:09.368Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-14T19:00:49.955474+00:00",
+    "id": "2dab33493f7eb60f8a823a97"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Infraestrutura Sênior",
+    "empresa": "Vagas Grupo Santa Joana",
+    "url": "https://gruposantajoana.gupy.io/job/eyJqb2JJZCI6MTMwMjk4MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T18:53:58.334Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-14T19:00:52.370771+00:00",
+    "id": "30bceb66496dd40aec415051"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "JOVEM APRENDIZ",
+    "empresa": "Rodobens",
+    "url": "https://rodobenscarreiras.gupy.io/job/eyJqb2JJZCI6MTMwMjAyMDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T18:57:25.315Z",
+    "modalidade": "Presencial",
+    "localizacao": "áGua Boa / Mato Grosso",
+    "identificada_em": "2026-12-14T19:00:42.699845+00:00",
+    "id": "22a97052cafd6415bcaf0854"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "13004713 - Técnico de Suporte - Pleno",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTMwMDQ3MTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T18:51:46.612Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Gonçalo do Amarante / Ceará",
+    "identificada_em": "2026-12-14T19:00:46.304726+00:00",
+    "id": "92872727668814a0fbdfeaea"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte PL -  (12x36 das 10h as 22h)",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMjU1OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T18:45:52.287Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Bernardo do Campo / São Paulo",
+    "identificada_em": "2026-12-14T19:00:46.307047+00:00",
+    "id": "3d8acd6d16f2c519d08acad8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "22334-Analista de Dados e BI",
+    "empresa": "Hitss Brasil",
+    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTMwMTE0MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T18:45:47.332Z",
+    "modalidade": "Presencial",
+    "localizacao": "Campinas / São Paulo",
+    "identificada_em": "2026-12-14T19:00:54.902876+00:00",
+    "id": "771bedd4a5f1f90706493755"
   }
 ]
