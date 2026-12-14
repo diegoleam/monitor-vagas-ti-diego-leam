@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "AZZAS 2154 | Estágio em Infraestrutura e Suporte de TI | Labs",
-    "empresa": "AZZAS 2154 FASHION & LIFESTYLE",
-    "url": "https://azzasfashion.gupy.io/job/eyJqb2JJZCI6MTI4MjUwODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T17:33:14.881Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-11-30T17:45:34.078880+00:00",
-    "id": "a6901ade112efa88fb409227"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Observabilidade e SRE Jr/Pleno (CÓPIA)",
     "empresa": "Stefanini Group",
     "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5NjE5MzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11328,5 +11317,16 @@
     "localizacao": "Triunfo / Rio Grande do Sul",
     "identificada_em": "2026-12-14T17:30:38.323221+00:00",
     "id": "e7d0ed8390aa08a65bbd485c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio TI - Desenvolvimento",
+    "empresa": "Cebrace",
+    "url": "https://cebrace.gupy.io/job/eyJqb2JJZCI6MTI2ODk0ODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T17:35:51.913Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Jacareí / São Paulo",
+    "identificada_em": "2026-12-14T17:45:31.307747+00:00",
+    "id": "aa46b92fd8672890e832bd7c"
   }
 ]
