@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Segurança da Informação III - Foco em AppSec & DevSecOps",
-    "empresa": "Central Ailos",
-    "url": "https://centralailos.gupy.io/job/eyJqb2JJZCI6MTI5Mzc5MTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T21:24:27.909Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-30T21:30:28.317900+00:00",
-    "id": "f9b7ccb436183748fd11eaa8"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "SRE Engineer - REMOTO",
-    "empresa": "#sejaveriter",
-    "url": "https://verity.gupy.io/job/eyJqb2JJZCI6MTI5NjQxNTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T21:21:16.757Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-30T21:30:28.429251+00:00",
-    "id": "c5b93f496170f5ed26633719"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Enfermagem C.T.I Adulto",
-    "empresa": "Hospital Adventista de Manaus",
-    "url": "https://hospitaladventistademanaus.gupy.io/job/eyJqb2JJZCI6MTI4NzI4ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T21:29:51.468Z",
-    "modalidade": "Presencial",
-    "localizacao": "Manaus / Amazonas",
-    "identificada_em": "2026-11-30T21:30:26.969032+00:00",
-    "id": "a8d53e90d8232c265487f260"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente Relacionamento III - Benefícios",
-    "empresa": "Alper Carreiras",
-    "url": "https://alpercarreiras.gupy.io/job/eyJqb2JJZCI6MTI3NjkzMzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T21:30:34.690Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-30T21:45:27.699559+00:00",
-    "id": "ad88cc07035be075667112f5"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Gerente de Desenvolvimento de Software",
     "empresa": "Oportunidades - Tech Recruitment",
     "url": "https://vagaconfidencial14.gupy.io/job/eyJqb2JJZCI6MTI5NjQwNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11284,5 +11240,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-14T21:15:39.016112+00:00",
     "id": "960c93619fafeac4ec9358f3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Data Engineer (Databricks) | Mid/SR (Remote)",
+    "empresa": "Air Company",
+    "url": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMjc0MjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T21:19:03.241Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-14T21:30:30.743054+00:00",
+    "id": "c337e8d183c82a1425fe123a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Gerente de Contas Comercial | Mercado Governo (B2G) – Telecom & TI- Porto Alegre RS 🏛️🚀💙",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTI0OTg0MDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T21:27:36.077Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-12-14T21:30:29.060311+00:00",
+    "id": "c4dad302a155bce91b9b0fa1"
   }
 ]
