@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Dados Sênior",
-    "empresa": "teste",
-    "url": "https://teste.gupy.io/job/eyJqb2JJZCI6MTI5NjIxMTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T19:01:11.918Z",
-    "modalidade": "Presencial",
-    "localizacao": "Joinville / Santa Catarina",
-    "identificada_em": "2026-11-30T19:15:46.417970+00:00",
-    "id": "229ebe4413e927945c7a7e4d"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Programador de Serviços",
     "empresa": "Grupo Sinosserra",
     "url": "https://gruposinosserra.gupy.io/job/eyJqb2JJZCI6MTI5NDQwNzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11317,5 +11306,27 @@
     "localizacao": "Campinas / São Paulo",
     "identificada_em": "2026-12-14T19:00:54.902876+00:00",
     "id": "771bedd4a5f1f90706493755"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Logística - Programação",
+    "empresa": "betunel-oficial",
+    "url": "https://betunel.gupy.io/job/eyJqb2JJZCI6MTMwMjkyMTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T19:01:47.672Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-14T19:15:48.669767+00:00",
+    "id": "df558baa38d468fa059cb29a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de manipulação I",
+    "empresa": "Viveo",
+    "url": "https://viveo.gupy.io/job/eyJqb2JJZCI6MTMwMzAwMjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T19:12:36.320Z",
+    "modalidade": "Presencial",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-12-14T19:15:32.982829+00:00",
+    "id": "8d0fc04d143479979722f7c9"
   }
 ]
