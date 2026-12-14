@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Técnico(a) de Manutenção Jr",
-    "empresa": "Vibra Energia",
-    "url": "https://vibraenergia.gupy.io/job/eyJqb2JJZCI6MTI5NjEwNjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T15:03:43.475Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Brasília / Distrito Federal",
-    "identificada_em": "2026-11-30T15:15:30.699859+00:00",
-    "id": "4d199a933b1314d01a36a88f"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ESTAGIÁRIO DE PESQUISA | SALVADOR",
-    "empresa": "Florence Hospital de Transição",
-    "url": "https://clinicaflorence.gupy.io/job/eyJqb2JJZCI6MTI5NjA5ODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T15:09:03.684Z",
-    "modalidade": "Presencial",
-    "localizacao": "Salvador / Bahia",
-    "identificada_em": "2026-11-30T15:15:24.628234+00:00",
-    "id": "f680ff584816e22eecdeeca1"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Arquiteto de Sistemas Sênior",
     "empresa": "Join | Creative Tech",
     "url": "https://jointecnologia.gupy.io/job/eyJqb2JJZCI6MTI5NjEyMjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11394,5 +11372,16 @@
     "localizacao": "Anápolis / Goiás",
     "identificada_em": "2026-12-14T14:30:25.280220+00:00",
     "id": "ffaca0b293d8c2b153118f2c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Analista de Dados Pl (Setor Público) - (Presencial em São Paulo/SP) - 4653",
+    "empresa": "Softplan",
+    "url": "https://softplan.gupy.io/job/eyJqb2JJZCI6MTMwMTQ2NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T15:03:08.776Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-14T15:15:43.461979+00:00",
+    "id": "842b02e9d2c58a697484b5d0"
   }
 ]
