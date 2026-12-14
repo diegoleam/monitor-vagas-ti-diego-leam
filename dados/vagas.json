@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor de Software Full Cycle - Pleno",
-    "empresa": "Montreal | Tecnologia e Inovação",
-    "url": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTI5NTQ2ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T14:29:58.819Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-30T14:30:39.903987+00:00",
-    "id": "8c1c762665e58af72db1f668"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista em Infraestrutura de TI Pleno",
-    "empresa": "Celeo",
-    "url": "https://celeo.gupy.io/job/eyJqb2JJZCI6MTI4ODE4NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T14:27:09.979Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-11-30T14:30:42.653333+00:00",
-    "id": "8746f25d6afa53d867133031"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente de PCM",
-    "empresa": "Orguel",
-    "url": "https://trabalheconoscoorguel.gupy.io/job/eyJqb2JJZCI6MTI5NTMxNjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T14:25:33.447Z",
-    "modalidade": "Presencial",
-    "localizacao": "Cachoeirinha / Rio Grande do Sul",
-    "identificada_em": "2026-11-30T14:30:31.694008+00:00",
-    "id": "71bc866c53cefa65debfc0a7"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor(a) Back end .Net Especialista",
     "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
     "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5NTk1MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11482,5 +11449,27 @@
     "localizacao": "Jaguarari / Bahia",
     "identificada_em": "2026-12-14T14:15:21.425722+00:00",
     "id": "1b4922d6d5279f4f31eb5d2a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Suporte Técnico | Grupo Telles",
+    "empresa": "Grupo Telles",
+    "url": "https://vemsergrupotelles.gupy.io/job/eyJqb2JJZCI6MTMwMjcxMzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T14:29:18.489Z",
+    "modalidade": "Presencial",
+    "localizacao": "Fortaleza / Ceará",
+    "identificada_em": "2026-12-14T14:30:29.188754+00:00",
+    "id": "cb0696630bb8f8d082f3794d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Sistemas - SAP MM / FI ou SD  (Anápolis,GO)",
+    "empresa": "Araguaia",
+    "url": "https://araguaia.gupy.io/job/eyJqb2JJZCI6MTI4NTg1ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T14:25:50.348Z",
+    "modalidade": "Presencial",
+    "localizacao": "Anápolis / Goiás",
+    "identificada_em": "2026-12-14T14:30:25.280220+00:00",
+    "id": "ffaca0b293d8c2b153118f2c"
   }
 ]
