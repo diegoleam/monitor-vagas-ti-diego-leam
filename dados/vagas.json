@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estágio em Projetos e Melhoria Contínua | São Paulo/SP",
-    "empresa": "Cyrela",
-    "url": "https://cyrela.gupy.io/job/eyJqb2JJZCI6MTI5NTY3NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T18:18:13.066Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-30T18:30:43.089942+00:00",
-    "id": "92c5c6fd697ef07a52440a09"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor (a) Fullstack .NET React - Pleno",
     "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
     "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5NjA4NDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11251,5 +11240,27 @@
     "localizacao": "Santarém / Pará",
     "identificada_em": "2026-12-14T18:15:22.727607+00:00",
     "id": "e685e8c7d9944ed208f32d48"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Entrega -  (Várzea Grande - MT)",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5ODEyMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T18:26:45.294Z",
+    "modalidade": "Presencial",
+    "localizacao": "Várzea Grande / Mato Grosso",
+    "identificada_em": "2026-12-14T18:30:25.793453+00:00",
+    "id": "abd276e871e980947fba4122"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE SUPORTE JÚNIOR",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5ODkyODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T18:21:03.879Z",
+    "modalidade": "Presencial",
+    "localizacao": "Extrema / Minas Gerais",
+    "identificada_em": "2026-12-14T18:30:29.611677+00:00",
+    "id": "cf455702a46a3497813f21f8"
   }
 ]
