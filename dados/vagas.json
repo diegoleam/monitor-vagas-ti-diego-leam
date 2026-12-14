@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor de Sistemas Fullstack Java e React | Crédito 2 | CSC (remoto)",
-    "empresa": "Cresol Oficial",
-    "url": "https://cresolcarreiras.gupy.io/job/eyJqb2JJZCI6MTI5MjcwNzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T12:59:05.813Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-30T13:00:39.824137+00:00",
-    "id": "fce28cdc314427006391a5af"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico(a) de Informática II",
-    "empresa": "Santa Casa BH",
-    "url": "https://santacasabh.gupy.io/job/eyJqb2JJZCI6MTI5MzAwODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T12:57:51.035Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-11-30T13:00:38.609680+00:00",
-    "id": "54256a8043a5c911e9cda227"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estágio em TI - Infraestrutura (CÓPIA)",
-    "empresa": "Programa de Estágio | Tecon Suape",
-    "url": "https://estagioteconsuape.gupy.io/job/eyJqb2JJZCI6MTI5NTk3NjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T12:52:04.579Z",
-    "modalidade": "Presencial",
-    "localizacao": "Ipojuca / Pernambuco",
-    "identificada_em": "2026-11-30T13:00:42.489145+00:00",
-    "id": "d54890731c9d5b9fc7a229bb"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE DADOS PL- MOGI DAS CRUZES SP",
-    "empresa": "Movida Aluguel de Carros",
-    "url": "https://movida.gupy.io/job/eyJqb2JJZCI6MTI5MzQyNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T12:51:48.179Z",
-    "modalidade": "Presencial",
-    "localizacao": "Mogi das Cruzes / São Paulo",
-    "identificada_em": "2026-11-30T13:00:45.484849+00:00",
-    "id": "f91d79ff63e7bb9e1899732b"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor de Sistemas | Fullstack | Java e React | Sistemas 4 | Financeiro | Cresol Confederação (Remoto)",
     "empresa": "Cresol Oficial",
     "url": "https://cresolcarreiras.gupy.io/job/eyJqb2JJZCI6MTI5NTYxNDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11383,5 +11339,60 @@
     "localizacao": "Guarulhos / São Paulo",
     "identificada_em": "2026-12-14T12:45:28.119128+00:00",
     "id": "9c9bd6f56c8e4e75dc35c592"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ALMOXARIFE (TI) P/205- TIC- RECIFE",
+    "empresa": "Wyntech",
+    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTMwMTA5MzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T12:59:22.946Z",
+    "modalidade": "Presencial",
+    "localizacao": "Recife / Pernambuco",
+    "identificada_em": "2026-12-14T13:00:31.664557+00:00",
+    "id": "4840cdbffb462a87c5d54c21"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "0710/SP - Assistente de Negócios - Agência São Geraldo - Taubaté/SP",
+    "empresa": "Sicredi",
+    "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwMjYzMDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T12:57:50.129Z",
+    "modalidade": "Presencial",
+    "localizacao": "Céu Azul / Paraná",
+    "identificada_em": "2026-12-14T13:00:33.145861+00:00",
+    "id": "4b1ff0fd4e6827fce193c210"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Atendimento",
+    "empresa": "Lesta Atendimento",
+    "url": "https://vagaslesta.gupy.io/job/eyJqb2JJZCI6MTMwMjYzNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T12:56:23.177Z",
+    "modalidade": "Presencial",
+    "localizacao": "Ouro Preto / Minas Gerais",
+    "identificada_em": "2026-12-14T13:00:33.352287+00:00",
+    "id": "b2dfad721ff6a409f1f52377"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte JR - Tocantins",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMjU3MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T12:55:04.769Z",
+    "modalidade": "Presencial",
+    "localizacao": "Porto Nacional / Tocantins",
+    "identificada_em": "2026-12-14T13:00:37.177198+00:00",
+    "id": "471c437b6bdd61e3ba4b39f6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) Controle Qualidade",
+    "empresa": "Carreiras Ypê",
+    "url": "https://carreirasype.gupy.io/job/eyJqb2JJZCI6MTMwMjYzNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T12:54:38.739Z",
+    "modalidade": "Presencial",
+    "localizacao": "Amparo / São Paulo",
+    "identificada_em": "2026-12-14T13:00:34.632741+00:00",
+    "id": "9e3087fe11881cafd2281b0b"
   }
 ]
