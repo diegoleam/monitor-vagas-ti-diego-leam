@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "FullStack Developer",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5NjM4MTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T20:41:50.169Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Lima",
-    "identificada_em": "2026-11-30T20:45:23.382313+00:00",
-    "id": "0d385a9d7a54f30ebb14cf67"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Entrega (Lucas do Rio Verde-MT)",
-    "empresa": "Solar Coca-Cola",
-    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5MDQwMTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T20:40:55.761Z",
-    "modalidade": "Presencial",
-    "localizacao": "Lucas do Rio Verde / Mato Grosso",
-    "identificada_em": "2026-11-30T20:45:23.532226+00:00",
-    "id": "a3f76790a988d320c9422e45"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista Suporte & Compras TI JR | 100% presencial em São Paulo",
-    "empresa": "ofi",
-    "url": "https://oficarreiras.gupy.io/job/eyJqb2JJZCI6MTI5NjM4MDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T20:38:10.204Z",
-    "modalidade": "Presencial",
-    "localizacao": "Santos / São Paulo",
-    "identificada_em": "2026-11-30T20:45:27.334756+00:00",
-    "id": "9a8a02de85b819f83985616a"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Atendente Serviço Suporte 1N (Fortaleza/Ce)",
-    "empresa": "Lanlink Informática",
-    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTI5NDE0MTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T20:35:59.263Z",
-    "modalidade": "Presencial",
-    "localizacao": "Fortaleza / Ceará",
-    "identificada_em": "2026-11-30T20:45:27.379299+00:00",
-    "id": "b59ac39da8d4b8fd61317d84"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Especialista em Arquitetura e Plataforma de Dados (Staff Data Engineer) — GCP & AI",
     "empresa": "Stefanini Group",
     "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5NjMyNTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11273,5 +11229,38 @@
     "localizacao": "Vinhedo / São Paulo",
     "identificada_em": "2026-12-14T20:30:40.720596+00:00",
     "id": "c0f489535962dd3f9d180438"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor PL",
+    "empresa": "Nexdom Healthtech",
+    "url": "https://vempranexdom.gupy.io/job/eyJqb2JJZCI6MTI5OTA4MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T20:34:32.379Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-14T20:45:31.298816+00:00",
+    "id": "a9ea888ac7d6ac6f8a563ee7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Coordenador de infraestrutura e segurança",
+    "empresa": "Mycon",
+    "url": "https://mycon.gupy.io/job/eyJqb2JJZCI6MTMwMzA0NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T20:38:35.601Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-14T20:45:34.019798+00:00",
+    "id": "28b310b44ff6dab9b2e086e8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ASSISTENTE ADMINISTRATIVO - TI",
+    "empresa": "Way Brasil",
+    "url": "https://waybrasil.gupy.io/job/eyJqb2JJZCI6MTMwMzEwMzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T20:44:01.837Z",
+    "modalidade": "Presencial",
+    "localizacao": "Uberaba / Minas Gerais",
+    "identificada_em": "2026-12-14T20:45:21.739054+00:00",
+    "id": "a48c4637f41b9b19a898d421"
   }
 ]
