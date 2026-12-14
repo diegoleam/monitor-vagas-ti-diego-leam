@@ -34,17 +34,6 @@
   },
   {
     "portal": "Gupy",
-    "titulo": "SJMR Brasil - Estágio em Vídeo e Fotografia",
-    "empresa": "Jesuítas Brasil",
-    "url": "https://jesuitasbrasil.gupy.io/job/eyJqb2JJZCI6MTI5NTk0NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T12:30:40.357Z",
-    "modalidade": "Presencial",
-    "localizacao": "Brasília / Distrito Federal",
-    "identificada_em": "2026-11-30T12:45:36.977221+00:00",
-    "id": "8df6ba3b62ef15ce32b8ed0c"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor de Sistemas Fullstack Java e React | Crédito 2 | CSC (remoto)",
     "empresa": "Cresol Oficial",
     "url": "https://cresolcarreiras.gupy.io/job/eyJqb2JJZCI6MTI5MjcwNzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11383,5 +11372,38 @@
     "localizacao": "Vitória / Espírito Santo",
     "identificada_em": "2026-12-14T12:15:32.450124+00:00",
     "id": "b6101a9dd757fc3febdbff34"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Técnica de Planejamento II",
+    "empresa": "Timenow",
+    "url": "https://time-now.gupy.io/job/eyJqb2JJZCI6MTMwMjEzODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T12:24:00.142Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Vitória / Espírito Santo",
+    "identificada_em": "2026-12-14T12:30:35.637751+00:00",
+    "id": "45431041f2dbdcefa91965a4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analistas de Mesa de Ayuda (Help Desk)",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMjM2ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T12:25:31.306Z",
+    "modalidade": "Presencial",
+    "localizacao": "Ciudad de Buenos Aires",
+    "identificada_em": "2026-12-14T12:30:34.238820+00:00",
+    "id": "f282c369a42dcb5e23ddbddc"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário | T.I| UBL SP",
+    "empresa": "Castrolanda Cooperativa Agroindustrial",
+    "url": "https://castrolanda.gupy.io/job/eyJqb2JJZCI6MTMwMjYxMDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T12:24:36.088Z",
+    "modalidade": "Presencial",
+    "localizacao": "Itapetininga / São Paulo",
+    "identificada_em": "2026-12-14T12:30:35.555860+00:00",
+    "id": "a4565ce0d5284a439aad173d"
   }
 ]
