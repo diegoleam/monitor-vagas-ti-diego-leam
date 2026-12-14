@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor (a) Fullstack .NET React - Pleno",
-    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5NjA4NDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T18:35:13.717Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-11-30T18:45:34.420700+00:00",
-    "id": "e31206e03a25699b7077630f"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TECNICO EM COMUNICACAO DADOS II (PASSO FUNDO - RS)",
-    "empresa": "TELEMONT",
-    "url": "https://telemont.gupy.io/job/eyJqb2JJZCI6MTI4NDY2MjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T18:42:38.928Z",
-    "modalidade": "Presencial",
-    "localizacao": "Passo Fundo / Rio Grande do Sul",
-    "identificada_em": "2026-11-30T18:45:40.412515+00:00",
-    "id": "193067ac464062696082a2cb"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA SUPORTE WP PL",
-    "empresa": "Simpress",
-    "url": "https://simpress.gupy.io/job/eyJqb2JJZCI6MTI5NDg4MDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T18:41:14.757Z",
-    "modalidade": "Presencial",
-    "localizacao": "Santana de Parnaíba / São Paulo",
-    "identificada_em": "2026-11-30T18:45:29.222329+00:00",
-    "id": "1a15748e3970ffcc3486556e"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente de Operações de Polo | Afya Universidade Unigranrio - Duque de Caxias",
     "empresa": "Afya",
     "url": "https://afya.gupy.io/job/eyJqb2JJZCI6MTI4OTYwNDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11262,5 +11229,27 @@
     "localizacao": "Extrema / Minas Gerais",
     "identificada_em": "2026-12-14T18:30:29.611677+00:00",
     "id": "cf455702a46a3497813f21f8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor Backend Pleno - NodeJS/Java/Python",
+    "empresa": "Deliver IT",
+    "url": "https://deliverit.gupy.io/job/eyJqb2JJZCI6MTMwMjk2NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T18:40:17.825Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-14T18:45:32.742963+00:00",
+    "id": "13f193871bab73f1d01228b9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SUPORTE TÉCNICO PLENO",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI4MzI2ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T18:37:11.867Z",
+    "modalidade": "Presencial",
+    "localizacao": "Uberaba / Minas Gerais",
+    "identificada_em": "2026-12-14T18:45:28.548897+00:00",
+    "id": "0c8653b29f0c64c180cfab37"
   }
 ]
