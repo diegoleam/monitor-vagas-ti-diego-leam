@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "12947584|Analista de Dados SR",
-    "empresa": "Almaviva Solutions",
-    "url": "https://almavivasolutions.gupy.io/job/eyJqb2JJZCI6MTI5NDc1ODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T13:55:04.427Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-30T14:00:47.422418+00:00",
-    "id": "735f06cc3263e4a9fdac08f9"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Desenvolvedor de Software Full Stack Sr. II",
-    "empresa": "Prophix Latam",
-    "url": "https://prophixlatam.gupy.io/job/eyJqb2JJZCI6MTI1NjkzMjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T13:49:08.296Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-11-30T14:00:41.923564+00:00",
-    "id": "6d231a43d6636f756db34e5b"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio em Product Design - Vaga afirmativa para pessoas negras",
     "empresa": "WayCarbon",
     "url": "https://waycarbon.gupy.io/job/eyJqb2JJZCI6MTI5MDg3ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11449,5 +11427,49 @@
     "localizacao": "Curitiba / Paraná",
     "identificada_em": "2026-12-14T13:45:47.124389+00:00",
     "id": "61b450e52dcdf8be1996d056"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio Nível Superior- Gerência da Qualidade",
+    "empresa": "Santa Casa BH",
+    "url": "https://santacasabh.gupy.io/job/eyJqb2JJZCI6MTI5NzE2MjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T13:54:27.767Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-14T14:00:50.810135+00:00",
+    "id": "560b806ccd5526f937ecdb79"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente Suporte TI - Power BI",
+    "empresa": "Vivo Vita",
+    "url": "https://vivovita.gupy.io/job/eyJqb2JJZCI6MTMwMjY4OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T13:47:28.083Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-14T14:00:45.684271+00:00",
+    "id": "bae50885311544a3ae711529"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO(A) MANUTENÇÃO EQUIP MOVÉIS II",
+    "empresa": "vemsercbmm",
+    "url": "https://vemsercbmm.gupy.io/job/eyJqb2JJZCI6MTExNjQ0NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T13:59:00.502Z",
+    "modalidade": "Presencial",
+    "localizacao": "Araxá / Minas Gerais",
+    "identificada_em": "2026-12-14T14:00:47.098976+00:00",
+    "id": "8db2bc8c04b8752154bea274"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte Pleno l SD-WAN",
+    "empresa": "Mamtech Tecnologia",
+    "url": "https://mamtech.gupy.io/job/eyJqb2JJZCI6MTMwMjY5MjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T13:48:33.127Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-14T14:00:45.683874+00:00",
+    "id": "8335aa7914cb8e7a82f19d00"
   }
 ]
