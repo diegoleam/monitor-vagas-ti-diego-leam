@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Especialista em Arquitetura e Plataforma de Dados (Staff Data Engineer) — GCP & AI",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5NjMyNTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T20:47:50.483Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-11-30T21:00:43.651496+00:00",
-    "id": "c3c501045b629e0779d4c037"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Entrega (Lucas do Rio Verde-MT)",
-    "empresa": "Solar Coca-Cola",
-    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5MDQwMTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T20:53:06.930Z",
-    "modalidade": "Presencial",
-    "localizacao": "Lucas do Rio Verde / Mato Grosso",
-    "identificada_em": "2026-11-30T21:00:30.442537+00:00",
-    "id": "3a512da675f1dc1d820dedb5"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Entrega (Lucas do Rio Verde-MT)",
-    "empresa": "Solar Coca-Cola",
-    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5MDQwNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T20:49:44.882Z",
-    "modalidade": "Presencial",
-    "localizacao": "Lucas do Rio Verde / Mato Grosso",
-    "identificada_em": "2026-11-30T21:00:32.163337+00:00",
-    "id": "f824e8a65153328071b73bdd"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ANALISTA TI SENIOR",
     "empresa": "Rinnai Brasil",
     "url": "https://rinnai.gupy.io/job/eyJqb2JJZCI6MTI4OTA4ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11262,5 +11229,60 @@
     "localizacao": "Uberaba / Minas Gerais",
     "identificada_em": "2026-12-14T20:45:21.739054+00:00",
     "id": "a48c4637f41b9b19a898d421"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) de Suporte",
+    "empresa": "Carreiras SoftExpert",
+    "url": "https://softexpert.gupy.io/job/eyJqb2JJZCI6MTMwMzEwMDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T20:45:51.336Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-14T21:00:36.204770+00:00",
+    "id": "a2feb82af5a9e6e1339c92e4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Automação de Processos – Sênior",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMjk0MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T20:54:43.643Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-14T21:00:32.174938+00:00",
+    "id": "8f706abc70d1449b6610f6b1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Desenvolvedora Ruby on Rails - Especialista",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMjk0ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T20:49:42.975Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-14T21:00:40.169002+00:00",
+    "id": "74c776d85deefcc9c3adeaa5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor Full Stack Java/React",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMzA5MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T20:48:48.646Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-14T21:00:40.169567+00:00",
+    "id": "554a6b2b11b2a07af69a43f0"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor Java Angular Bilíngue Pleno",
+    "empresa": "ADMINISTRADOR DE REDES",
+    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTMwMTQ3ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T20:48:48.129Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-14T21:00:40.170125+00:00",
+    "id": "0c1dca2d52f8e9d15d650128"
   }
 ]
