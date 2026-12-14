@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Pessoa Técnica Eletromecânica III | São José dos Pinhais/PR",
-    "empresa": "Grupo Boticário",
-    "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTI5NDg4MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T19:54:30.712Z",
-    "modalidade": "Presencial",
-    "localizacao": "São José dos Pinhais / Paraná",
-    "identificada_em": "2026-11-30T20:00:34.472951+00:00",
-    "id": "2553e846abac9fcf69e2379a"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Manutenção I - Hospitalar | Hospital São Lucas",
-    "empresa": "São Lucas Hospital",
-    "url": "https://saolucashospital.gupy.io/job/eyJqb2JJZCI6MTI5NjExMjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-11-30T19:53:36.178Z",
-    "modalidade": "Presencial",
-    "localizacao": "Ribeirão Preto / São Paulo",
-    "identificada_em": "2026-11-30T20:00:40.014955+00:00",
-    "id": "29f276623caf47a14b96f1ef"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio em NOC | Operações de Rede",
     "empresa": "ELETRONET S.A",
     "url": "https://eletronet.gupy.io/job/eyJqb2JJZCI6MTI5NjM2NDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11306,5 +11284,27 @@
     "localizacao": "Contagem / Minas Gerais",
     "identificada_em": "2026-12-14T19:45:28.479211+00:00",
     "id": "5491f25ae080f9d83d1da449"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa desenvolvedora Especialista I (Kotlin/Node.js + React) - OMNI",
+    "empresa": "Grupo Boticário",
+    "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTMwMzA1NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T19:57:57.390Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-14T20:00:41.336144+00:00",
+    "id": "692393bf32af8ad5024ab98c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Controlador de Transporte (Guarulhos - Programação)",
+    "empresa": "Covre Transportes e Logística",
+    "url": "https://covre.gupy.io/job/eyJqb2JJZCI6MTMwMTcxMTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T19:50:26.030Z",
+    "modalidade": "Presencial",
+    "localizacao": "Guarulhos / São Paulo",
+    "identificada_em": "2026-12-14T20:00:48.508603+00:00",
+    "id": "9c76a64644e254fabab9f91b"
   }
 ]
