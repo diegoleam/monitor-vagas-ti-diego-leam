@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Platform Engineer Senior (DevOps)",
-    "empresa": "Asaas",
-    "url": "https://asaas.gupy.io/job/eyJqb2JJZCI6MTE1NTA2MjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T21:25:10.002Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-01T21:30:26.195924+00:00",
-    "id": "70f5eb86a7b59fb512ea4b99"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Infraestrutura e Suporte Telecom (FIELD) | Claudia MT 🚀💙",
-    "empresa": "evo",
-    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTI5NTY0MjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T21:28:48.204Z",
-    "modalidade": "Presencial",
-    "localizacao": "Cláudia / Mato Grosso",
-    "identificada_em": "2026-12-01T21:30:38.592972+00:00",
-    "id": "c6e0d5bd22a6c5ef1746f1a2"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Instalador(a) de CFTV",
     "empresa": "Brisanet",
     "url": "https://brisanet.gupy.io/job/eyJqb2JJZCI6MTI5NTkyMzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11702,5 +11680,27 @@
     "localizacao": "Não informada",
     "identificada_em": "2026-12-15T21:15:22.143629+00:00",
     "id": "68fcaef1071eb57f51bc67f6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SUPORTE TÉCNICO PLENO",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTMwMTA3NTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T21:25:46.480Z",
+    "modalidade": "Presencial",
+    "localizacao": "Araxá / Minas Gerais",
+    "identificada_em": "2026-12-15T21:30:41.384138+00:00",
+    "id": "62d1d82686c72c66559fa3ab"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Técnico de Produto - Engenharia de Dados: EGI",
+    "empresa": "EDAG Group",
+    "url": "https://edag.gupy.io/job/eyJqb2JJZCI6MTMwMzc5MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T21:25:19.527Z",
+    "modalidade": "Presencial",
+    "localizacao": "Resende / Rio de Janeiro",
+    "identificada_em": "2026-12-15T21:30:50.790598+00:00",
+    "id": "a04470f5b7aa92aa1af0fa20"
   }
 ]
