@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "SRE/Observabilidade",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5Njg3MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T18:41:27.211Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-01T18:45:25.029041+00:00",
-    "id": "7b846f9bd5fabc1075e97930"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Especialista Técnico em Operações de Telecomunicação",
-    "empresa": "V.tal | o futuro passa por aqui",
-    "url": "https://vtal.gupy.io/job/eyJqb2JJZCI6MTI4NDIzNTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T18:41:20.401Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-12-01T18:45:25.134353+00:00",
-    "id": "199bc5b1e5560d9df70eddb4"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Programa de Estágio - Inteligência Artificial / Desenvolvimento - Lorena/SP",
-    "empresa": "Vagas Valgroup",
-    "url": "https://valgroup.gupy.io/job/eyJqb2JJZCI6MTI5Njg3ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T18:37:56.438Z",
-    "modalidade": "Presencial",
-    "localizacao": "Lorena / São Paulo",
-    "identificada_em": "2026-12-01T18:45:38.985493+00:00",
-    "id": "1e6e32a0bb9c5a268babdaec"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Manutenção Mecânica II - Cabreúva/SP",
-    "empresa": "Lojas Renner S.A.",
-    "url": "https://renner.gupy.io/job/eyJqb2JJZCI6MTI5Njg3MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T18:31:25.878Z",
-    "modalidade": "Presencial",
-    "localizacao": "Jundiaí / São Paulo",
-    "identificada_em": "2026-12-01T18:45:29.052972+00:00",
-    "id": "aefda11e2360ec88e63e60a9"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio | Vaga Afirmativa para mulheres | Químico de Pesquisa e Desenvolvimento LATAM - SOLENIS",
     "empresa": "Michael Page | Enterprise Solutions 2",
     "url": "https://pageoutsourcingbr.gupy.io/job/eyJqb2JJZCI6MTI5Njg5MjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11427,5 +11383,27 @@
     "localizacao": "Fortaleza / Ceará",
     "identificada_em": "2026-12-15T18:30:42.167693+00:00",
     "id": "b28a8e3069b5aea9b4240b52"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor(a) de TI Pleno — Sales IT",
+    "empresa": "Scania Latin America",
+    "url": "https://scania.gupy.io/job/eyJqb2JJZCI6MTMwMzYyNTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T18:44:35.452Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Bernardo do Campo / São Paulo",
+    "identificada_em": "2026-12-15T18:45:31.958953+00:00",
+    "id": "9ca619f8522e794a261f8d38"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Infraestrutura e Suporte Telecom (FIELD) | Rondonópolis MT 🚀💙",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMjg2OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T18:34:29.094Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rondonópolis / Mato Grosso",
+    "identificada_em": "2026-12-15T18:45:35.056376+00:00",
+    "id": "a4e23a5bd67b530d4d628025"
   }
 ]
