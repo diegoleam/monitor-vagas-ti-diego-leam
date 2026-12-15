@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Técnico Telecom I - Volante SP",
-    "empresa": "Atento Brasil",
-    "url": "https://atento.gupy.io/job/eyJqb2JJZCI6MTI5NjU4MzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T12:59:12.510Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Caetano do Sul / São Paulo",
-    "identificada_em": "2026-12-01T13:00:36.477820+00:00",
-    "id": "aa943da6af13e3ef65d71efd"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Enfermagem C.T.I Adulto",
-    "empresa": "Hospital Adventista de Manaus",
-    "url": "https://hospitaladventistademanaus.gupy.io/job/eyJqb2JJZCI6MTI4NjM2MTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T12:58:24.717Z",
-    "modalidade": "Presencial",
-    "localizacao": "Manaus / Amazonas",
-    "identificada_em": "2026-12-01T13:00:36.546589+00:00",
-    "id": "2a6fe3069cd9887a5e3f20ad"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Enfermagem C.T.I Adulto",
-    "empresa": "Hospital Adventista de Manaus",
-    "url": "https://hospitaladventistademanaus.gupy.io/job/eyJqb2JJZCI6MTI4NjM0MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T12:53:08.272Z",
-    "modalidade": "Presencial",
-    "localizacao": "Manaus / Amazonas",
-    "identificada_em": "2026-12-01T13:00:39.319369+00:00",
-    "id": "0c8436a40dffb0d636e083aa"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Infraestrutura e Suporte Telecom (FIELD) | Araruama RJ 🚀💙",
-    "empresa": "evo",
-    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTI4NDk0ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T12:49:23.393Z",
-    "modalidade": "Presencial",
-    "localizacao": "Araruama / Rio de Janeiro",
-    "identificada_em": "2026-12-01T13:00:49.282588+00:00",
-    "id": "08d278408222a6da82906c98"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de SRE Pleno",
     "empresa": "ClickBus",
     "url": "https://clickbus.gupy.io/job/eyJqb2JJZCI6MTI5NjYwMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11372,5 +11328,104 @@
     "localizacao": "Criciúma / Santa Catarina",
     "identificada_em": "2026-12-15T12:45:37.520246+00:00",
     "id": "f8f59446188aa17e80806ee3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Analista de Dados",
+    "empresa": "EnergyBBDO",
+    "url": "https://energybbdo.gupy.io/job/eyJqb2JJZCI6MTMwMzI4MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T12:58:56.205Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-15T13:00:48.046935+00:00",
+    "id": "0704d78590a35302f58bfcb3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Analista de Dados",
+    "empresa": "EnergyBBDO",
+    "url": "https://energybbdo.gupy.io/job/eyJqb2JJZCI6MTMwMzI3NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T12:53:19.671Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-15T13:00:48.052704+00:00",
+    "id": "edbc515a4fb73accc92592c9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Analista de Dados",
+    "empresa": "EnergyBBDO",
+    "url": "https://energybbdo.gupy.io/job/eyJqb2JJZCI6MTMwMzI3MjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T12:50:26.280Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-15T13:00:48.058525+00:00",
+    "id": "3d44b8ce91b35a8e0939fd4f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO SUPORTE I",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5ODM0NDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T12:59:35.591Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-15T13:00:38.609953+00:00",
+    "id": "1084f8520c8d4944be3db95e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Comunicação Visual -  (Várzea Grande - MT)",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwMTM1MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T12:59:21.406Z",
+    "modalidade": "Presencial",
+    "localizacao": "Várzea Grande / Mato Grosso",
+    "identificada_em": "2026-12-15T13:00:33.051922+00:00",
+    "id": "d537bfe4161137fe273bd704"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Entrega -  (Várzea Grande - MT)",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5ODEyMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T12:56:58.687Z",
+    "modalidade": "Presencial",
+    "localizacao": "Várzea Grande / Mato Grosso",
+    "identificada_em": "2026-12-15T13:00:34.705052+00:00",
+    "id": "cc36f572551745bf1c6e268b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SISTEMAS SENIOR",
+    "empresa": "Hospital Mater Dei S/a",
+    "url": "https://materdei.gupy.io/job/eyJqb2JJZCI6MTMwMzI3NjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T12:55:27.951Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-15T13:00:36.042289+00:00",
+    "id": "e6758e6c6724c48df1e58251"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE EDIFICAÇÕES - CENTRO CARIOCA DO OLHO",
+    "empresa": "SPDM/PAIS RIO DE JANEIRO",
+    "url": "https://spdmpaisrj.gupy.io/job/eyJqb2JJZCI6MTMwMzI3OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T12:55:27.622Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-15T13:00:36.089950+00:00",
+    "id": "0c23ba6b248ca3d53087375b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Entrega -  (Várzea Grande - MT)",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5ODEyMjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T12:55:22.430Z",
+    "modalidade": "Presencial",
+    "localizacao": "Várzea Grande / Mato Grosso",
+    "identificada_em": "2026-12-15T13:00:36.136198+00:00",
+    "id": "78953c780e4e41e0a2b650bb"
   }
 ]
