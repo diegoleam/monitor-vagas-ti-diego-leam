@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estágio em TI",
-    "empresa": "Sun Pharma",
-    "url": "https://sunpharma.gupy.io/job/eyJqb2JJZCI6MTI5NjUwNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T11:14:16.562Z",
-    "modalidade": "Presencial",
-    "localizacao": "Barueri / São Paulo",
-    "identificada_em": "2026-12-01T11:15:33.436842+00:00",
-    "id": "6fb251ac723efdf2f10bfd10"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Técnico de Enfermagem C.T.I Adulto",
     "empresa": "Hospital Adventista de Manaus",
     "url": "https://hospitaladventistademanaus.gupy.io/job/eyJqb2JJZCI6MTI4NjA2ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11372,5 +11361,16 @@
     "localizacao": "Porto Alegre / Rio Grande do Sul",
     "identificada_em": "2026-12-15T11:00:42.985734+00:00",
     "id": "12b3f256338c819158e45c2f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista de Gestão de Demandas e Tecnologia I TI",
+    "empresa": "VempraFTD",
+    "url": "https://vempraftd.gupy.io/job/eyJqb2JJZCI6MTMwMjI4OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T11:09:49.243Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-15T11:15:21.523593+00:00",
+    "id": "69673ce0d680eed3dc4b3601"
   }
 ]
