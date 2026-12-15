@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "On-Site Technical Support L1",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5Njc4MjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T16:59:45.000Z",
-    "modalidade": "Presencial",
-    "localizacao": "Bogotá, D.c.",
-    "identificada_em": "2026-12-01T17:00:35.736356+00:00",
-    "id": "9ac0ceed0ad9c6f332ebbb5e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA SUPORTE PL (Rio de Janeiro)",
-    "empresa": "ADMINISTRADOR DE REDES",
-    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5NjY4MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T16:53:27.270Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-01T17:00:41.065177+00:00",
-    "id": "0c516a05d4a3cd19dc7df320"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ASSISTENTE DE ATENDIMENTO (PITSTOP MOVIDA) - CAMPINAS (SP)",
-    "empresa": "Movida Aluguel de Carros",
-    "url": "https://movida.gupy.io/job/eyJqb2JJZCI6MTI5MTE4MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T16:51:25.859Z",
-    "modalidade": "Presencial",
-    "localizacao": "Campinas / São Paulo",
-    "identificada_em": "2026-12-01T17:00:38.685166+00:00",
-    "id": "bbd03f97b7e5db9dcc71ea41"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TECNICO SUPORTE I ( Minas Gerais)",
-    "empresa": "ADMINISTRADOR DE REDES",
-    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5Njc3MTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T16:47:36.980Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-12-01T17:00:41.112771+00:00",
-    "id": "d0ff478e9a340a179c2be59c"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Operações Sênior - Randon Consórcios | Rands",
     "empresa": "Randoncorp",
     "url": "https://randoncorp.gupy.io/job/eyJqb2JJZCI6MTI5NDczNDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11438,5 +11394,27 @@
     "localizacao": "João Pessoa / Paraíba",
     "identificada_em": "2026-12-15T16:45:29.133206+00:00",
     "id": "277785276425146d7d5e17db"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Suporte Júnior - Gestão Operacional de Ativação | São Paulo",
+    "empresa": "Voke",
+    "url": "https://voke.gupy.io/job/eyJqb2JJZCI6MTI4NTg0NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T16:59:41.425Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-15T17:00:46.413478+00:00",
+    "id": "33d5daa7e4d8ab8f88e30d90"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) de Planejamento de Paradas de Manutenção Industrial",
+    "empresa": "Planit Gerenciamento de Projetos",
+    "url": "https://planit.gupy.io/job/eyJqb2JJZCI6MTMwMzUwMTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T16:52:48.641Z",
+    "modalidade": "Presencial",
+    "localizacao": "Paulínia / São Paulo",
+    "identificada_em": "2026-12-15T17:00:47.939840+00:00",
+    "id": "ab3a55098ad4a14ce1af238e"
   }
 ]
