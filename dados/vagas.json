@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "CONSULTOR EXPERIENCIA TECNOLOGIA EDUCACIONAL",
-    "empresa": "Bernoulli Educação",
-    "url": "https://bernoullieducacao.gupy.io/job/eyJqb2JJZCI6MTI5NzA2NjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T22:12:28.953Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-12-01T22:15:23.760913+00:00",
-    "id": "a961286f47e1c1c7cd958c31"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista Pl | Contratação de Fornecedores de TI",
     "empresa": "Vivo Digital",
     "url": "https://vivodigital.gupy.io/job/eyJqb2JJZCI6MTI5NjkzMjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11713,5 +11702,16 @@
     "localizacao": "Araxá / Minas Gerais",
     "identificada_em": "2026-12-15T21:45:28.189286+00:00",
     "id": "d702af1267aed4edeca8fd56"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Manutenção Preventiva",
+    "empresa": "Grupo Mendes",
+    "url": "https://grupomendes.gupy.io/job/eyJqb2JJZCI6MTMwMzgxMDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T22:12:42.538Z",
+    "modalidade": "Presencial",
+    "localizacao": "Boituva / São Paulo",
+    "identificada_em": "2026-12-15T22:15:29.794839+00:00",
+    "id": "ab566541c55610d1211310df"
   }
 ]
