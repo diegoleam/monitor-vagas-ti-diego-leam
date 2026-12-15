@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Auxiliar Administrativo - Governança Financeira de TI JR",
-    "empresa": "Grupo SysMap",
-    "url": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI5NjQxMjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T13:29:20.029Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-01T13:30:29.688194+00:00",
-    "id": "ed496ecffeaad9525da9916f"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Infraestrutura e Suporte Telecom (FIELD) | Saquarema RJ 🚀💙",
-    "empresa": "evo",
-    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTI4NDkyNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T13:28:53.462Z",
-    "modalidade": "Presencial",
-    "localizacao": "Saquarema / Rio de Janeiro",
-    "identificada_em": "2026-12-01T13:30:42.547754+00:00",
-    "id": "b5b9cda1311fefd5911483b3"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estágio em Desenvolvimento de Software",
-    "empresa": "Gertec Brasil",
-    "url": "https://gertec.gupy.io/job/eyJqb2JJZCI6MTI4OTYzMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T13:20:23.849Z",
-    "modalidade": "Presencial",
-    "localizacao": "Diadema / São Paulo",
-    "identificada_em": "2026-12-01T13:30:40.940660+00:00",
-    "id": "6fb31f69ec529660286a372d"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Engenheiro(a) de Soluções | Pré-vendas – Cibersegurança",
     "empresa": "Moveon Consulting - Servicos de Consultoria Ltda",
     "url": "https://moveon.gupy.io/job/eyJqb2JJZCI6MTI5NjYzNTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11460,5 +11427,38 @@
     "localizacao": "Santa Rita do Sapucaí / Minas Gerais",
     "identificada_em": "2026-12-15T13:15:31.878379+00:00",
     "id": "d63a0ce7c96cc1b444b71cfa"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio no Setor Gestão de Ativos Ilíquidos",
+    "empresa": "Oportunidades Petros",
+    "url": "https://petros.gupy.io/job/eyJqb2JJZCI6MTMwMzMwNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T13:26:48.582Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-15T13:30:36.164336+00:00",
+    "id": "a814ba428ea0cb7828b3a20e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Programador de Produção Junior",
+    "empresa": "ILPEA",
+    "url": "https://ilpea.gupy.io/job/eyJqb2JJZCI6MTMwMzMwOTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T13:30:01.390Z",
+    "modalidade": "Presencial",
+    "localizacao": "Joinville / Santa Catarina",
+    "identificada_em": "2026-12-15T13:30:41.845503+00:00",
+    "id": "cd1e3314baac8549715a2430"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "CIENTISTA DE DADOS PL",
+    "empresa": "Afinz",
+    "url": "https://afinz.gupy.io/job/eyJqb2JJZCI6MTI5NjI5NzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T13:22:39.169Z",
+    "modalidade": "Presencial",
+    "localizacao": "Sorocaba / São Paulo",
+    "identificada_em": "2026-12-15T13:30:40.549916+00:00",
+    "id": "198574db37c33ccec9f45a1d"
   }
 ]
