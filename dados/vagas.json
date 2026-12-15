@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Suporte de TI Pleno I",
-    "empresa": "Elgin",
-    "url": "https://sejaelgin.gupy.io/job/eyJqb2JJZCI6MTI5MTY4MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T14:02:36.604Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-01T14:15:29.150824+00:00",
-    "id": "456bbec21bdc2e431ac89208"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Software Engineer iOS",
     "empresa": "SoftDesign",
     "url": "https://softdesign.gupy.io/job/eyJqb2JJZCI6MTI5NjU2NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11460,5 +11449,60 @@
     "localizacao": "Não informada",
     "identificada_em": "2026-12-15T14:00:31.919453+00:00",
     "id": "d89b5f54c2c484ce08c4421e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Engenharia de Dados Júnior",
+    "empresa": "Casa dos Ventos",
+    "url": "https://casadosventos.gupy.io/job/eyJqb2JJZCI6MTI5OTE3NjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T14:11:13.172Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Fortaleza / Ceará",
+    "identificada_em": "2026-12-15T14:15:37.373300+00:00",
+    "id": "33322d06160a62929d73868c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Suporte Volante Pleno - DF",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMjU0NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T14:11:01.976Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-15T14:15:28.090351+00:00",
+    "id": "1b0cd49956c458340ccdb322"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Gerente de Segurança da Informação e Infraestrutura de TI | ARGENTA",
+    "empresa": "Ecossistema ARGENTA",
+    "url": "https://argenta.gupy.io/job/eyJqb2JJZCI6MTMwMzEwNDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T14:08:16.760Z",
+    "modalidade": "Presencial",
+    "localizacao": "Flores da Cunha / Rio Grande do Sul",
+    "identificada_em": "2026-12-15T14:15:34.596511+00:00",
+    "id": "2a59828ccecbcbde68146eb2"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Gerente de Projetos de Infraestrutura | Itaim - SP",
+    "empresa": "DC-DinsmoreCompass",
+    "url": "https://dc.gupy.io/job/eyJqb2JJZCI6MTMwMzMxNzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T14:07:51.010Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-15T14:15:34.648739+00:00",
+    "id": "c50473a0599d1c9e846782f5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "AUXILIAR SERVICOS GERAIS - VSE",
+    "empresa": "Bernoulli Educação",
+    "url": "https://bernoullieducacao.gupy.io/job/eyJqb2JJZCI6MTI4NDMzNjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T14:07:50.749Z",
+    "modalidade": "Presencial",
+    "localizacao": "Nova Lima / Minas Gerais",
+    "identificada_em": "2026-12-15T14:15:25.876660+00:00",
+    "id": "fd086c89de99837acf712ee2"
   }
 ]
