@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Técnico de Enfermagem C.T.I Adulto",
-    "empresa": "Hospital Adventista de Manaus",
-    "url": "https://hospitaladventistademanaus.gupy.io/job/eyJqb2JJZCI6MTI4NjA2ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T11:18:55.628Z",
-    "modalidade": "Presencial",
-    "localizacao": "Manaus / Amazonas",
-    "identificada_em": "2026-12-01T11:30:27.086206+00:00",
-    "id": "778bc56140b06365fef9f77e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Enfermagem C.T.I Adulto",
-    "empresa": "Hospital Adventista de Manaus",
-    "url": "https://hospitaladventistademanaus.gupy.io/job/eyJqb2JJZCI6MTI4NzI4NDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T11:17:01.359Z",
-    "modalidade": "Presencial",
-    "localizacao": "Manaus / Amazonas",
-    "identificada_em": "2026-12-01T11:30:28.293598+00:00",
-    "id": "b9d091e1a39fc89213d642ed"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente de TI - Informática (PCD) | Novo Horizonte - VCA",
     "empresa": "Viação Novo Horizonte",
     "url": "https://novohorizonte.gupy.io/job/eyJqb2JJZCI6MTI5NjUxNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11372,5 +11350,38 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-15T11:15:21.523593+00:00",
     "id": "69673ce0d680eed3dc4b3601"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Segurança da Informação SR - Cyber Engineering",
+    "empresa": "Quem somos",
+    "url": "https://abcbrasil.gupy.io/job/eyJqb2JJZCI6MTMwMjYxNjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T11:19:00.105Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-15T11:30:26.373038+00:00",
+    "id": "87479eca5b40eacba7348a26"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista TI.",
+    "empresa": "Marka Veículos",
+    "url": "https://markaveiculos.gupy.io/job/eyJqb2JJZCI6MTMwMDk3NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T11:30:02.985Z",
+    "modalidade": "Presencial",
+    "localizacao": "Jaú / São Paulo",
+    "identificada_em": "2026-12-15T11:30:24.694464+00:00",
+    "id": "8749af91e1d8735ca396dc94"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio Planejamento Manutenção - Belo Horizonte",
+    "empresa": "TAM Aviação Executiva",
+    "url": "https://tamaviacaoexecutiva.gupy.io/job/eyJqb2JJZCI6MTMwMzIxMjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T11:22:57.774Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-15T11:30:35.838199+00:00",
+    "id": "3077165f7b1ca09958ea6ba3"
   }
 ]
