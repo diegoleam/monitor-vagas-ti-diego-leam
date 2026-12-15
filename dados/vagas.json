@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Help Desk Analyst N1 Portugues",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5Njk3MjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T19:55:46.957Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Bogotá",
-    "identificada_em": "2026-12-01T20:00:32.513336+00:00",
-    "id": "eccf1472b49f82a2ec6ea3f2"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "CAS | Especialista de Engenharia de Software - Foco em Risco de Crédito",
     "empresa": "Sicredi",
     "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI5MTAwMzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11427,5 +11416,60 @@
     "localizacao": "Araruama / Rio de Janeiro",
     "identificada_em": "2026-12-15T19:45:38.797458+00:00",
     "id": "2d307e5cee869d3427013a15"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Coordenador de Cloud/SRE e DBA",
+    "empresa": "Vem Pra Pixeon",
+    "url": "https://vemprapixeon.gupy.io/job/eyJqb2JJZCI6MTI5OTk5NzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T19:56:05.633Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Caetano do Sul / São Paulo",
+    "identificada_em": "2026-12-15T20:00:32.057164+00:00",
+    "id": "85b5329f967cab037cfd49c8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "RODOVIA | ESPECIALISTA ATENDIMENTO TECNICO OBRA",
+    "empresa": "Motiva",
+    "url": "https://motiva.gupy.io/job/eyJqb2JJZCI6MTMwMjE2NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T19:55:53.746Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Pouso Alegre / Minas Gerais",
+    "identificada_em": "2026-12-15T20:00:33.237494+00:00",
+    "id": "69fd7056ab080be1b30a62d9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte Junior",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMzY0NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T19:59:05.992Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-15T20:00:35.818738+00:00",
+    "id": "2840b941638168e3e58f7529"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Infraestrutura e Suporte Telecom (FIELD) | Alto Garças MT 🚀💙",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMzQxNzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T19:58:36.964Z",
+    "modalidade": "Presencial",
+    "localizacao": "Alto Garças / Mato Grosso",
+    "identificada_em": "2026-12-15T20:00:43.341854+00:00",
+    "id": "fc84b7f63a47bce7b0f498c6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de  Suporte Pleno",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMzY0ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T19:03:45.881Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-15T20:00:36.153785+00:00",
+    "id": "780978e0eacceea499a91aaf"
   }
 ]
