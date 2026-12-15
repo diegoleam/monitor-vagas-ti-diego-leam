@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de SRE Pleno",
-    "empresa": "ClickBus",
-    "url": "https://clickbus.gupy.io/job/eyJqb2JJZCI6MTI5NjYwMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T13:13:18.205Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-01T13:15:22.295627+00:00",
-    "id": "257210415bc26e7cbaf13ca8"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Suporte PL",
-    "empresa": "Grupo SysMap",
-    "url": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI5NjQyNzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T13:12:49.202Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-01T13:15:27.502799+00:00",
-    "id": "1df9cc13993868125d197c3d"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Suporte JR",
-    "empresa": "Grupo SysMap",
-    "url": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI5NjQyNzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T13:05:50.104Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-01T13:15:27.505315+00:00",
-    "id": "9b37ce3cc52950133a167fce"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Auxiliar Administrativo - Governança Financeira de TI JR",
     "empresa": "Grupo SysMap",
     "url": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI5NjQxMjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11427,5 +11394,71 @@
     "localizacao": "Várzea Grande / Mato Grosso",
     "identificada_em": "2026-12-15T13:00:36.136198+00:00",
     "id": "78953c780e4e41e0a2b650bb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Desenvolvedora Fullstack Pleno - React/Node.js/Chatbots",
+    "empresa": "Akross",
+    "url": "https://akross.gupy.io/job/eyJqb2JJZCI6MTI5OTU2NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T13:07:30.168Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-15T13:15:30.681702+00:00",
+    "id": "3d4321ebeece7ca968eac474"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "23061-Analista de Suporte",
+    "empresa": "Hitss Brasil",
+    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTMwMDczODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T13:08:42.728Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-15T13:15:26.629993+00:00",
+    "id": "afcefc82f8cd091fd8b1b2a8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PROGRAMADOR DE CARGAS - CONTAGEM",
+    "empresa": "Transportes Della Volpe",
+    "url": "https://dellavolpe.gupy.io/job/eyJqb2JJZCI6MTMwMzI5MDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T13:12:02.415Z",
+    "modalidade": "Presencial",
+    "localizacao": "Contagem / Minas Gerais",
+    "identificada_em": "2026-12-15T13:15:37.454222+00:00",
+    "id": "338e78e03b9ce5f7e5bdb89e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte TI",
+    "empresa": "Santa Marcelina Educação",
+    "url": "https://vemprafamiliamarcelina.gupy.io/job/eyJqb2JJZCI6MTExNDYyOTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T13:09:34.962Z",
+    "modalidade": "Presencial",
+    "localizacao": "Piraí do Sul / Paraná",
+    "identificada_em": "2026-12-15T13:15:26.580802+00:00",
+    "id": "ab456b09d386c9d954e02037"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SISTEMAS JR",
+    "empresa": "Arteris Tecnologia e Inovação",
+    "url": "https://arteristecnologia.gupy.io/job/eyJqb2JJZCI6MTMwMTEwOTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T13:08:54.604Z",
+    "modalidade": "Presencial",
+    "localizacao": "Ribeirão Preto / São Paulo",
+    "identificada_em": "2026-12-15T13:15:23.832742+00:00",
+    "id": "6a3bd4bb86a6ac47d64eda1b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PDI HW/FW - Estágio em Desenvolvimento de Hardware/Software Embarcado (Não Remunerado)",
+    "empresa": "Inatel",
+    "url": "https://inatel.gupy.io/job/eyJqb2JJZCI6MTMwMDg0NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T13:08:33.725Z",
+    "modalidade": "Presencial",
+    "localizacao": "Santa Rita do Sapucaí / Minas Gerais",
+    "identificada_em": "2026-12-15T13:15:31.878379+00:00",
+    "id": "d63a0ce7c96cc1b444b71cfa"
   }
 ]
