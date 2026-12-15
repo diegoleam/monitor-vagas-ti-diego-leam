@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Assistente De Manutenção E Instalação De Redes De Telecom (FIELD) - | Sinop MT 🚀💙",
-    "empresa": "evo",
-    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTI5MDc0NzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T14:38:04.861Z",
-    "modalidade": "Presencial",
-    "localizacao": "Sinop / Mato Grosso",
-    "identificada_em": "2026-12-01T14:45:38.958215+00:00",
-    "id": "c3431d2595519dc897eb290a"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista Suporte JR | TI | Copa",
-    "empresa": "Rede D'Or | Tecnologia",
-    "url": "https://tecnologiarededor.gupy.io/job/eyJqb2JJZCI6MTI5NjY2NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T14:36:17.413Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-01T14:45:29.539999+00:00",
-    "id": "5bc6a07e745e285810ee3ad0"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor de Sistemas Pleno",
     "empresa": "Um Telecom",
     "url": "https://umtelecom.gupy.io/job/eyJqb2JJZCI6MTI5Mzc1NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -42,17 +20,6 @@
     "localizacao": "Campinas / São Paulo",
     "identificada_em": "2026-12-01T15:00:51.254451+00:00",
     "id": "7b33e2883be47ad30c814d49"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Manutenção de Geradores III | Pedra Branca do Amapari | AP",
-    "empresa": "Tecnogera Geradores",
-    "url": "https://tecnogera.gupy.io/job/eyJqb2JJZCI6MTI5MTc2MzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T14:45:20.592Z",
-    "modalidade": "Presencial",
-    "localizacao": "Pedra Branca do Amapari / Amapá",
-    "identificada_em": "2026-12-01T15:00:42.187312+00:00",
-    "id": "8c4ee5ca51eaa1e8308691bf"
   },
   {
     "portal": "Gupy",
@@ -11504,5 +11471,49 @@
     "localizacao": "Não informada",
     "identificada_em": "2026-12-15T14:30:25.627250+00:00",
     "id": "5627e6cf79dca9888eb5f497"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "FullStack Developer",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMzQwODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T14:39:31.894Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-15T14:45:32.976886+00:00",
+    "id": "4d65924b1e87abe8f456da55"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "22958-Analista de Monitoramento em TI",
+    "empresa": "Hitss Brasil",
+    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTMwMTkzMDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T14:45:02.659Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-15T14:45:30.114155+00:00",
+    "id": "07449358b7d2a67284ee39d9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Campo | Batatais - SP",
+    "empresa": "PagBank",
+    "url": "https://pagseguro.gupy.io/job/eyJqb2JJZCI6MTMwMzQxMTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T14:44:10.807Z",
+    "modalidade": "Presencial",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-15T14:45:30.247322+00:00",
+    "id": "4e84fbd1292818443574b46a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Tech Lead | AI Security",
+    "empresa": "Itaú Unibanco",
+    "url": "https://vemproitau.gupy.io/job/eyJqb2JJZCI6MTMwMjQzNzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T14:42:09.316Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-15T14:45:32.845428+00:00",
+    "id": "640ec4720c4bb35329de0fa4"
   }
 ]
