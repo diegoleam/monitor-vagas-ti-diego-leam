@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "TÉCNICO INSTALADOR EM PETROLINA EM PE",
-    "empresa": "Teltex Tecnologia",
-    "url": "https://teltex.gupy.io/job/eyJqb2JJZCI6MTI4NzUxMDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T20:38:48.540Z",
-    "modalidade": "Presencial",
-    "localizacao": "Petrolina / Pernambuco",
-    "identificada_em": "2026-12-01T20:45:22.935492+00:00",
-    "id": "2e760f5afe2d65638d5a08cd"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Negócios de TI Pleno | Backoffice Financeiro e Contábil",
     "empresa": "CVC Corp",
     "url": "https://cvccorp.gupy.io/job/eyJqb2JJZCI6MTI5NDI4NDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11548,5 +11537,49 @@
     "localizacao": "Chapada dos Guimarães / Mato Grosso",
     "identificada_em": "2026-12-15T20:30:40.875096+00:00",
     "id": "f811b52a48d06860b442399a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Devops Júnior - Exclusivo para PcD",
+    "empresa": "Vivo Diversidade",
+    "url": "https://vivodiversidade.gupy.io/job/eyJqb2JJZCI6MTMwMzUyMjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T20:43:17.030Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-15T20:45:22.185684+00:00",
+    "id": "e881496ea008bd3505db8136"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio no Setor de Desenvolvimento, Dados e Portfólio de TI",
+    "empresa": "Oportunidades Petros",
+    "url": "https://petros.gupy.io/job/eyJqb2JJZCI6MTMwMzc2NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T20:38:06.594Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-15T20:45:37.703800+00:00",
+    "id": "970cc3e8a2ba198f8143e3a1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Suporte - Pleno - Viracopos (SP)",
+    "empresa": "Lanlink Informática",
+    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTMwMjc2MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T20:42:14.439Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-15T20:45:27.558150+00:00",
+    "id": "c293280457902f04e366195a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Suporte Pleno - Blumenau",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMjU0NjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T20:39:21.949Z",
+    "modalidade": "Presencial",
+    "localizacao": "Blumenau / Santa Catarina",
+    "identificada_em": "2026-12-15T20:45:27.571797+00:00",
+    "id": "0b192fc125a7f9e1bf986079"
   }
 ]
