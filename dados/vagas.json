@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Desenvolvimento de SW I",
-    "empresa": "Mobbuy",
-    "url": "https://mobbuy.gupy.io/job/eyJqb2JJZCI6MTI5MDU2NzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T17:29:45.063Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-01T17:30:28.175828+00:00",
-    "id": "028b280892bab5a667b40ff8"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ARQUITETO SISTEMAS II ( GENESYS)",
-    "empresa": "ADMINISTRADOR DE REDES",
-    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5NDAxMjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T17:29:37.884Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-01T17:30:28.294274+00:00",
-    "id": "53e5aaf846088b1794b1bc71"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TECNICO SUPORTE I ( Pernambuco)",
-    "empresa": "ADMINISTRADOR DE REDES",
-    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5NDAxMjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T17:20:32.458Z",
-    "modalidade": "Presencial",
-    "localizacao": "Recife / Pernambuco",
-    "identificada_em": "2026-12-01T17:30:33.654318+00:00",
-    "id": "a77a282d922a2d7f05ccdd68"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estagiário LEM - Atendimento",
     "empresa": "Vagas Grupo Sabin",
     "url": "https://gruposabin.gupy.io/job/eyJqb2JJZCI6MTI5MzAwNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11416,5 +11383,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-15T17:15:26.784105+00:00",
     "id": "cfdcdaedbd440a5dfa9d115f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Desenvolvedor de Sistemas  - Protheus",
+    "empresa": "Gertec Brasil",
+    "url": "https://gertec.gupy.io/job/eyJqb2JJZCI6MTMwMDQ0MDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T17:18:52.475Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Diadema / São Paulo",
+    "identificada_em": "2026-12-15T17:30:35.191179+00:00",
+    "id": "6c5a9e49a0d80d381c1b757a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Campo | Campinas - SP",
+    "empresa": "PagBank",
+    "url": "https://pagseguro.gupy.io/job/eyJqb2JJZCI6MTMwMzUzNTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T17:25:04.675Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-15T17:30:28.585570+00:00",
+    "id": "22cc5b4986236935c258b13e"
   }
 ]
