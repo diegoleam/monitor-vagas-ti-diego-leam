@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Especialista de Tecnologia da Informação | Foco Arquitetura de Soluções",
-    "empresa": "Grupo Marista",
-    "url": "https://pucpr.gupy.io/job/eyJqb2JJZCI6MTI5NjUyNjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T12:13:31.678Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-12-01T12:15:31.862154+00:00",
-    "id": "38301bde0a0b8e9de2c9f9c8"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TÉCNICO DE SUPORTE",
-    "empresa": "Grupo Positivo",
-    "url": "https://positivo.gupy.io/job/eyJqb2JJZCI6MTI5MTU1ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T12:13:29.566Z",
-    "modalidade": "Presencial",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-12-01T12:15:36.477347+00:00",
-    "id": "b2aeed11df7b0dc1df5248bc"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "DESENVOLVEDOR FULLSTACK SR - .NET/REACT",
     "empresa": "Stefanini Group",
     "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5NTQyODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11416,5 +11394,38 @@
     "localizacao": "Fortaleza / Ceará",
     "identificada_em": "2026-12-15T12:00:50.330893+00:00",
     "id": "030fea79396e63abf6d489d5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Ciência de Dados Júnior",
+    "empresa": "Casa dos Ventos",
+    "url": "https://casadosventos.gupy.io/job/eyJqb2JJZCI6MTI5OTE1OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T12:14:32.002Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Fortaleza / Ceará",
+    "identificada_em": "2026-12-15T12:15:40.626108+00:00",
+    "id": "ee850a50d62a5031031dd9c0"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Limpeza",
+    "empresa": "Página Externa",
+    "url": "https://unifecaf.gupy.io/job/eyJqb2JJZCI6MTI5OTY0OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T12:12:21.293Z",
+    "modalidade": "Presencial",
+    "localizacao": "Taboão da Serra / São Paulo",
+    "identificada_em": "2026-12-15T12:15:27.419549+00:00",
+    "id": "5b44f811e2af2e70ef3ca46a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Limpeza",
+    "empresa": "Página Externa",
+    "url": "https://unifecaf.gupy.io/job/eyJqb2JJZCI6MTI5OTY0MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T12:11:11.580Z",
+    "modalidade": "Presencial",
+    "localizacao": "Taboão da Serra / São Paulo",
+    "identificada_em": "2026-12-15T12:15:27.566997+00:00",
+    "id": "70d2ee12318e83825688d797"
   }
 ]
