@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Especialista de Segurança da Informação - BeFly",
-    "empresa": "BeFly",
-    "url": "https://befly.gupy.io/job/eyJqb2JJZCI6MTI4NDg1NjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T11:54:51.627Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-01T12:00:35.226586+00:00",
-    "id": "b2e86126bdd9ce6ad6a37346"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Especialista de Tecnologia da Informação | Foco Arquitetura de Soluções",
     "empresa": "Grupo Marista",
     "url": "https://pucpr.gupy.io/job/eyJqb2JJZCI6MTI5NjUyNjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11383,5 +11372,49 @@
     "localizacao": "Ribeirão Preto / São Paulo",
     "identificada_em": "2026-12-15T11:45:37.133566+00:00",
     "id": "8e6bfc122b5b995f8bad0390"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO I - Juiz de Fora/ MG",
+    "empresa": "Tecban",
+    "url": "https://tecban.gupy.io/job/eyJqb2JJZCI6MTMwMTkxNTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T11:56:53.956Z",
+    "modalidade": "Presencial",
+    "localizacao": "Juiz de Fora / Minas Gerais",
+    "identificada_em": "2026-12-15T12:00:33.543205+00:00",
+    "id": "b8917c5d5a96516216d7470e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PROFESSOR A - ANALISE E DESENVOLVIMENTO DE SISTEMAS - SANTO ANDÉ/SP",
+    "empresa": "Cogna Educação",
+    "url": "https://cogna.gupy.io/job/eyJqb2JJZCI6MTI5NTYwNjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T11:53:06.646Z",
+    "modalidade": "Presencial",
+    "localizacao": "Santo André / São Paulo",
+    "identificada_em": "2026-12-15T12:00:34.981100+00:00",
+    "id": "1277966447ac9aa2b71cd9ec"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Manutenção (Santarém-PA)",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwMDA0MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T11:48:35.274Z",
+    "modalidade": "Presencial",
+    "localizacao": "Santarém / Pará",
+    "identificada_em": "2026-12-15T12:00:40.517845+00:00",
+    "id": "ddae1a26f05a66abc944b39b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Programadora/Programador de Serviços",
+    "empresa": "Toledo do Brasil",
+    "url": "https://toledobrasil.gupy.io/job/eyJqb2JJZCI6MTI4MzczMjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T11:46:40.547Z",
+    "modalidade": "Presencial",
+    "localizacao": "Fortaleza / Ceará",
+    "identificada_em": "2026-12-15T12:00:50.330893+00:00",
+    "id": "030fea79396e63abf6d489d5"
   }
 ]
