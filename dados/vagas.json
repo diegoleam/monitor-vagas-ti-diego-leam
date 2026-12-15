@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "AUXILIAR DE SUPORTE CABEAMENTO",
-    "empresa": "Quality Digital",
-    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5MDE4MDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T19:11:32.245Z",
-    "modalidade": "Presencial",
-    "localizacao": "Oriximiná / Pará",
-    "identificada_em": "2026-12-01T19:15:29.042310+00:00",
-    "id": "908f13e3ebaffd7c0ba99c2e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "AUXILIAR DE MANUTENÇÃO A",
-    "empresa": "MRO",
-    "url": "https://mroativa.gupy.io/job/eyJqb2JJZCI6MTI5NjkwNzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T19:02:53.096Z",
-    "modalidade": "Presencial",
-    "localizacao": "Santo André / São Paulo",
-    "identificada_em": "2026-12-01T19:15:30.768838+00:00",
-    "id": "7bf58e5ee64ec41ee33cc168"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Suporte de TI Pleno I",
     "empresa": "Elgin",
     "url": "https://sejaelgin.gupy.io/job/eyJqb2JJZCI6MTI5MTY5NTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11394,5 +11372,27 @@
     "localizacao": "Santos / São Paulo",
     "identificada_em": "2026-12-15T19:00:36.182685+00:00",
     "id": "b19550c1a5b397a4138a601d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "22851-Analista de Produção de TI (Aplicações Java)",
+    "empresa": "Hitss Brasil",
+    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTMwMTkyOTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T19:14:12.749Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-15T19:15:22.863266+00:00",
+    "id": "24e6472b1e89a45c65b08e5d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Infraestrutura e Suporte Telecom (FIELD) | Saquarema RJ 🚀💙",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMTc1MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T19:13:49.973Z",
+    "modalidade": "Presencial",
+    "localizacao": "Saquarema / Rio de Janeiro",
+    "identificada_em": "2026-12-15T19:15:36.416240+00:00",
+    "id": "b88553079f83bc0f503a4637"
   }
 ]
