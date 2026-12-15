@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "FullStack Developer",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5NDk1NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T13:59:08.411Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Panama",
-    "identificada_em": "2026-12-01T14:00:38.434944+00:00",
-    "id": "27a684198b05efa20565f8e3"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura de TI - Cloud",
-    "empresa": "Cebrace",
-    "url": "https://cebrace.gupy.io/job/eyJqb2JJZCI6MTI4MjQ5NzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T13:56:57.893Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Jacareí / São Paulo",
-    "identificada_em": "2026-12-01T14:00:50.090761+00:00",
-    "id": "7f77479609ee421c23418c17"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente Transporte- Ferista",
-    "empresa": "Grupo TIX",
-    "url": "https://grupotix.gupy.io/job/eyJqb2JJZCI6MTI5NjY0NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T13:57:57.388Z",
-    "modalidade": "Presencial",
-    "localizacao": "Amparo / São Paulo",
-    "identificada_em": "2026-12-01T14:00:38.507230+00:00",
-    "id": "3ff49e3869021fd0ec4ade33"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA SUPORTE JR",
-    "empresa": "ADMINISTRADOR DE REDES",
-    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5NTE2OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T13:54:34.044Z",
-    "modalidade": "Presencial",
-    "localizacao": "Brasília / Distrito Federal",
-    "identificada_em": "2026-12-01T14:00:43.705065+00:00",
-    "id": "c3fd9c265818d5eb6a188aa3"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Suporte de TI Pleno I",
     "empresa": "Elgin",
     "url": "https://sejaelgin.gupy.io/job/eyJqb2JJZCI6MTI5MTY4MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11449,5 +11405,60 @@
     "localizacao": "Ipatinga / Minas Gerais",
     "identificada_em": "2026-12-15T13:45:25.352872+00:00",
     "id": "0bb9d611a18b840759b2ed53"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor(a) Java/.NET (foco em SRE)",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMTQ5MDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T13:55:42.238Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-15T14:00:39.826242+00:00",
+    "id": "d4c80187f9e5468a97cdc491"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio no Gestão de Renda Variável",
+    "empresa": "Oportunidades Petros",
+    "url": "https://petros.gupy.io/job/eyJqb2JJZCI6MTMwMzMzODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T13:55:11.761Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-15T14:00:41.058386+00:00",
+    "id": "62b2b7ec5346275c8f599ac4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico Telecom Sênior - Formato: 100% Presencial - Horário: Seg/Sex -Das 15h30 às 01h00 - Central Luxemburgo - Exclusiva para Mulheres",
+    "empresa": "Vivo Diversidade",
+    "url": "https://vivodiversidade.gupy.io/job/eyJqb2JJZCI6MTMwMzM0NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T13:58:25.727Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-15T14:00:30.634959+00:00",
+    "id": "9f2d9bdcb6ef0a38a0db9f34"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Programador(a) de Operação - Vaga afirmativa para Pessoas com Deficiência",
+    "empresa": "Iguá Saneamento",
+    "url": "https://vemserigua.gupy.io/job/eyJqb2JJZCI6MTI5NzI1NjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T13:58:14.937Z",
+    "modalidade": "Presencial",
+    "localizacao": "Aracaju / Sergipe",
+    "identificada_em": "2026-12-15T14:00:46.370511+00:00",
+    "id": "ec9a5b33e6764e50308ce1c0"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Campo | Florianópolis - SC",
+    "empresa": "PagBank",
+    "url": "https://pagseguro.gupy.io/job/eyJqb2JJZCI6MTMwMzM0NTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T13:56:23.666Z",
+    "modalidade": "Presencial",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-15T14:00:31.919453+00:00",
+    "id": "d89b5f54c2c484ce08c4421e"
   }
 ]
