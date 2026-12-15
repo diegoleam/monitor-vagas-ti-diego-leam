@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Docente de Ciência da Computação",
-    "empresa": "Centro Universitário Católica do Leste de Minas Gerais",
-    "url": "https://unileste.gupy.io/job/eyJqb2JJZCI6MTI4ODE2NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T16:40:41.601Z",
-    "modalidade": "Presencial",
-    "localizacao": "Coronel Fabriciano / Minas Gerais",
-    "identificada_em": "2026-12-01T16:45:26.133544+00:00",
-    "id": "473a5f0b2e5871e93cb9b4e5"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Encarregado de InfraEstrutura | São Luís (MA)",
-    "empresa": "Mobit Tecnologia",
-    "url": "https://mobit.gupy.io/job/eyJqb2JJZCI6MTI5NTk2MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T16:35:52.411Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Luís / Maranhão",
-    "identificada_em": "2026-12-01T16:45:37.623444+00:00",
-    "id": "4a5d999dd75bb451c8361d7e"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "On-Site Technical Support L1",
     "empresa": "Stefanini Latam",
     "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5Njc4MjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11438,5 +11416,27 @@
     "localizacao": "Sidrolândia / Mato Grosso do Sul",
     "identificada_em": "2026-12-15T16:15:27.385596+00:00",
     "id": "b40b32c5e8c63875a23ab5c5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de TI - Porto Alegre (Zona Norte)",
+    "empresa": "Grupo IESA",
+    "url": "https://grupoiesa.gupy.io/job/eyJqb2JJZCI6MTMwMzQ4NjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T16:41:25.548Z",
+    "modalidade": "Presencial",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-12-15T16:45:27.823314+00:00",
+    "id": "0303f47237729b837df2449f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Instalador de Acessórios GWM - João Pessoa/PB",
+    "empresa": "Grupo PG Prime",
+    "url": "https://grupopgprime.gupy.io/job/eyJqb2JJZCI6MTMwMzQ3OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T16:38:12.233Z",
+    "modalidade": "Presencial",
+    "localizacao": "João Pessoa / Paraíba",
+    "identificada_em": "2026-12-15T16:45:29.133206+00:00",
+    "id": "277785276425146d7d5e17db"
   }
 ]
