@@ -870,17 +870,6 @@
   },
   {
     "portal": "Gupy",
-    "titulo": "Analista de TI – Infraestrutura e Suporte",
-    "empresa": "HORIBA",
-    "url": "https://vaga-ja.com/vagas/horiba/analista-de-ti-infraestrutura-e-suporte?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T00:00:00.000Z",
-    "modalidade": "Presencial",
-    "localizacao": "Diadema / São Paulo",
-    "identificada_em": "2026-12-01T19:00:52.340277+00:00",
-    "id": "fead4bafa56ae56ffd266505"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "AUXILIAR DE SUPORTE CABEAMENTO",
     "empresa": "Quality Digital",
     "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5MDE4MDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11295,5 +11284,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-14T22:15:27.048833+00:00",
     "id": "3b424ee580f4a95bc0e0e95d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário(a) Laboratório",
+    "empresa": "Página Externa",
+    "url": "https://unifecaf.gupy.io/job/eyJqb2JJZCI6MTMwMjg1OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T00:00:10.319Z",
+    "modalidade": "Presencial",
+    "localizacao": "Taboão da Serra / São Paulo",
+    "identificada_em": "2026-12-15T00:00:29.248650+00:00",
+    "id": "25020caa780e2b0932abec24"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente Técnico de Solda – Eutectic",
+    "empresa": "ESAB",
+    "url": "https://esab.gupy.io/job/eyJqb2JJZCI6MTMwMzE2NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-14T23:56:08.457Z",
+    "modalidade": "Presencial",
+    "localizacao": "Indaiatuba / São Paulo",
+    "identificada_em": "2026-12-15T00:00:29.349465+00:00",
+    "id": "26322f89bdc4ede57c77014a"
   }
 ]
