@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista Produção TI Sênior",
-    "empresa": "Vivo Digital",
-    "url": "https://vivodigital.gupy.io/job/eyJqb2JJZCI6MTI5Njg3MzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T18:28:23.690Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-01T18:30:28.778352+00:00",
-    "id": "8f2b575e19f8603690c0e961"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Programa de Estágio - TI / Soluções Digitais - Lorena/SP",
-    "empresa": "Vagas Valgroup",
-    "url": "https://valgroup.gupy.io/job/eyJqb2JJZCI6MTI5Njg3MTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T18:27:35.708Z",
-    "modalidade": "Presencial",
-    "localizacao": "Lorena / São Paulo",
-    "identificada_em": "2026-12-01T18:30:46.630720+00:00",
-    "id": "7b635e0ab72bd6f30608e336"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "SRE/Observabilidade",
     "empresa": "Stefanini Group",
     "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5Njg3MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11383,5 +11361,71 @@
     "localizacao": "Maracanaú / Ceará",
     "identificada_em": "2026-12-15T18:15:25.675236+00:00",
     "id": "9ae86039cf8f7c904d2e6ec3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Agendamento - Agendamentos com Clientes | Belo Horizonte",
+    "empresa": "Voke",
+    "url": "https://voke.gupy.io/job/eyJqb2JJZCI6MTI5NjYyNTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T18:25:14.953Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-15T18:30:38.317948+00:00",
+    "id": "123e5643c60f4012411f2c39"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Governança de T.I I | Grupo Autoglass",
+    "empresa": "Grupo Autoglass Tech",
+    "url": "https://autoglasstech.gupy.io/job/eyJqb2JJZCI6MTMwMzU5ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T18:22:50.508Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Vila Velha / Espírito Santo",
+    "identificada_em": "2026-12-15T18:30:39.798944+00:00",
+    "id": "a572569eec5627c95d6e2f16"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ESPECIALISTA DE ENGENHARIA DE DADOS",
+    "empresa": "Quem somos",
+    "url": "https://abcbrasil.gupy.io/job/eyJqb2JJZCI6MTMwMDMyNTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T18:18:12.217Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-15T18:30:51.639467+00:00",
+    "id": "ce552dde794b12cc828df618"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Atendente de Serviço de Suporte 1N (Belém/PA)",
+    "empresa": "Lanlink Informática",
+    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTI5NzI4MTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T18:23:45.936Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belém / Pará",
+    "identificada_em": "2026-12-15T18:30:42.123824+00:00",
+    "id": "50e8d2a68998563bf3519a7e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Laboratório de Informática - Escola de Humanidades",
+    "empresa": "Pontifícia Universidade Católica do Rio Grande do Sul - PUCRS",
+    "url": "https://pucrs.gupy.io/job/eyJqb2JJZCI6MTMwMzM0NzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T18:22:04.071Z",
+    "modalidade": "Presencial",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-12-15T18:30:40.961197+00:00",
+    "id": "d9b33c2496ec3fe54499c90c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Atendente Serviço Suporte 1N (Fortaleza/CE)",
+    "empresa": "Lanlink Informática",
+    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTMwMjYyNTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T18:18:48.537Z",
+    "modalidade": "Presencial",
+    "localizacao": "Fortaleza / Ceará",
+    "identificada_em": "2026-12-15T18:30:42.167693+00:00",
+    "id": "b28a8e3069b5aea9b4240b52"
   }
 ]
