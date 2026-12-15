@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Software Engineer iOS",
-    "empresa": "SoftDesign",
-    "url": "https://softdesign.gupy.io/job/eyJqb2JJZCI6MTI5NjU2NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T14:22:03.756Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-01T14:30:31.200787+00:00",
-    "id": "70c80c451713c66e5cb3b9c9"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente de Operações",
-    "empresa": "Construtora Tenda",
-    "url": "https://tenda.gupy.io/job/eyJqb2JJZCI6MTI5MzQ0MDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T14:26:13.345Z",
-    "modalidade": "Presencial",
-    "localizacao": "Porto Alegre / Rio Grande do Sul",
-    "identificada_em": "2026-12-01T14:30:29.361662+00:00",
-    "id": "0b1d705abc1b5ea1f4d22217"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente de Operações",
-    "empresa": "Construtora Tenda",
-    "url": "https://tenda.gupy.io/job/eyJqb2JJZCI6MTI5MzQzMjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T14:24:32.965Z",
-    "modalidade": "Presencial",
-    "localizacao": "Porto Alegre / Rio Grande do Sul",
-    "identificada_em": "2026-12-01T14:30:29.642408+00:00",
-    "id": "c9749ced500fb2f6a6f54c76"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente De Manutenção E Instalação De Redes De Telecom (FIELD) - | Sinop MT 🚀💙",
     "empresa": "evo",
     "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTI5MDc0NzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11504,5 +11471,38 @@
     "localizacao": "Nova Lima / Minas Gerais",
     "identificada_em": "2026-12-15T14:15:25.876660+00:00",
     "id": "fd086c89de99837acf712ee2"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista Suporte Atendimento I -  Home Office - (Unidade Base: São José dos Campos)",
+    "empresa": "Atento Brasil",
+    "url": "https://atento.gupy.io/job/eyJqb2JJZCI6MTMwMzM4NDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T14:22:33.530Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-15T14:30:30.797596+00:00",
+    "id": "34076eb94dc9634586b4648c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Analista de Infraestrutura Pleno",
+    "empresa": "Akross",
+    "url": "https://akross.gupy.io/job/eyJqb2JJZCI6MTMwMTMxMzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T14:30:04.649Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-15T14:30:37.581455+00:00",
+    "id": "ce00d9038493599054822021"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Líder Técnico Senior",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMzEyNDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T14:26:37.044Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-15T14:30:25.627250+00:00",
+    "id": "5627e6cf79dca9888eb5f497"
   }
 ]
