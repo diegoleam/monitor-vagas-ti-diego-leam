@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Administrador de Banco de Dados Pleno",
-    "empresa": "Montreal | Tecnologia e Inovação",
-    "url": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTI5NjY4MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T15:03:02.363Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-01T15:15:48.107254+00:00",
-    "id": "a8dfe9465bdf93d5ce0f0ad1"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ASSISTENTE DE TI",
-    "empresa": "Palato Supermercado",
-    "url": "https://palato.gupy.io/job/eyJqb2JJZCI6MTI5NjYyMTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T15:08:49.006Z",
-    "modalidade": "Presencial",
-    "localizacao": "Maceió / Alagoas",
-    "identificada_em": "2026-12-01T15:15:35.844359+00:00",
-    "id": "3caa0fddde385c382e456bf2"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "BANCO DE TALENTOS | PESSOA TÉCNICA DE SUPORTE II (PA 24/7)",
-    "empresa": "Nexa Vagas",
-    "url": "https://nexatecnologia.gupy.io/job/eyJqb2JJZCI6MTI5NjcxMDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T15:03:41.492Z",
-    "modalidade": "Presencial",
-    "localizacao": "Vitória / Espírito Santo",
-    "identificada_em": "2026-12-01T15:15:39.688986+00:00",
-    "id": "3b756b674548c426e2283460"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Auxiliar de Design Gráfico",
     "empresa": "Fundação Osesp",
     "url": "https://fundacaoosesp.gupy.io/job/eyJqb2JJZCI6MTI5NDUzMjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11515,5 +11482,27 @@
     "localizacao": "Brasília / Distrito Federal",
     "identificada_em": "2026-12-15T15:00:54.506879+00:00",
     "id": "c8c418fd5e354cd26614ea22"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "DESENVOLVEDOR BACK END SR (Java+Python)",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5MDU3MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T15:14:21.594Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-15T15:15:35.945796+00:00",
+    "id": "4a3d1336f4de2cde36c95376"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA INFRAESTRUTURA PL",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMDk3OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T15:01:14.118Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-15T15:15:38.838251+00:00",
+    "id": "44ad7763d2a7a362f959ee4b"
   }
 ]
