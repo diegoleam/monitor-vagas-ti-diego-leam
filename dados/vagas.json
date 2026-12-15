@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista Produção TI Sênior",
-    "empresa": "Vivo Digital",
-    "url": "https://vivodigital.gupy.io/job/eyJqb2JJZCI6MTI5NzAwNTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T20:26:17.618Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-01T20:30:36.766590+00:00",
-    "id": "3a7272525e49bf4ae73371f3"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Suporte",
-    "empresa": "Saipos | Sistema para Restaurante",
-    "url": "https://saipos.gupy.io/job/eyJqb2JJZCI6MTI5Njk4ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T20:20:15.981Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Leopoldo / Rio Grande do Sul",
-    "identificada_em": "2026-12-01T20:30:40.766964+00:00",
-    "id": "a915bc0bf97631356993d30f"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "TÉCNICO INSTALADOR EM PETROLINA EM PE",
     "empresa": "Teltex Tecnologia",
     "url": "https://teltex.gupy.io/job/eyJqb2JJZCI6MTI4NzUxMDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11493,5 +11471,82 @@
     "localizacao": "Coxim / Mato Grosso do Sul",
     "identificada_em": "2026-12-15T20:15:36.392582+00:00",
     "id": "b391d38d4f13fea04a308620"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor(a) Java/.NET (foco em SRE)",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMTQ5MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T20:24:26.382Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-15T20:30:36.214920+00:00",
+    "id": "6750c6d275bf50feef664a12"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Desenvolvedora Backend Java/Kotlin Especialista II (E-commerce)",
+    "empresa": "Grupo Boticário",
+    "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTMwMDUyMDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T20:21:50.851Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-15T20:30:36.215818+00:00",
+    "id": "17e92ba4e566c0254bf99389"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Coordenadora de TI – Experiência do Usuário e Computação Pessoal (Afirmativa para mulheres) (CÓPIA)",
+    "empresa": "Conecte seu talento a projetos que impulsionam a pesquisa, a educação e a inovação no Brasil e no mundo. Vem para a RNP!",
+    "url": "https://rnp.gupy.io/job/eyJqb2JJZCI6MTMwMzc1ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T20:30:00.814Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-15T20:30:26.175516+00:00",
+    "id": "798c7212f797e6f621cbfd37"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Tesouraria - Jundiaí/SP",
+    "empresa": "Messer Gases Brasil",
+    "url": "https://messergases.gupy.io/job/eyJqb2JJZCI6MTMwMzIyMzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T20:29:18.140Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Jundiaí / São Paulo",
+    "identificada_em": "2026-12-15T20:30:26.332219+00:00",
+    "id": "46b0ef06aa76e40c3c2c296b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio no Setor de Desenvolvimento Web",
+    "empresa": "Oportunidades Petros",
+    "url": "https://petros.gupy.io/job/eyJqb2JJZCI6MTMwMzc1MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T20:22:58.985Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-15T20:30:37.607330+00:00",
+    "id": "3d7cb5d056a23e8cd216a5c4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Coordenador de Infraestrutura e Segurança da Informação",
+    "empresa": "Vem Pra Pixeon",
+    "url": "https://vemprapixeon.gupy.io/job/eyJqb2JJZCI6MTI5OTk5MjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T20:17:47.375Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Caetano do Sul / São Paulo",
+    "identificada_em": "2026-12-15T20:30:39.070497+00:00",
+    "id": "bf29270e5285911abd0fe54b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente De Infraestrutura De Redes (Field) | Chapada dos Guimarães MT e Região 💙🚀",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMzQxODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T20:27:45.713Z",
+    "modalidade": "Presencial",
+    "localizacao": "Chapada dos Guimarães / Mato Grosso",
+    "identificada_em": "2026-12-15T20:30:40.875096+00:00",
+    "id": "f811b52a48d06860b442399a"
   }
 ]
