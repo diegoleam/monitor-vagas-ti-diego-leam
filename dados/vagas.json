@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Assistente de TI - Informática (PCD) | Novo Horizonte - VCA",
-    "empresa": "Viação Novo Horizonte",
-    "url": "https://novohorizonte.gupy.io/job/eyJqb2JJZCI6MTI5NjUxNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T11:35:42.069Z",
-    "modalidade": "Presencial",
-    "localizacao": "Vitória da Conquista / Bahia",
-    "identificada_em": "2026-12-01T11:45:25.860246+00:00",
-    "id": "338dc03e2a683b77994a66bf"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Especialista de Segurança da Informação - BeFly",
     "empresa": "BeFly",
     "url": "https://befly.gupy.io/job/eyJqb2JJZCI6MTI4NDg1NjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11383,5 +11372,16 @@
     "localizacao": "Belo Horizonte / Minas Gerais",
     "identificada_em": "2026-12-15T11:30:35.838199+00:00",
     "id": "3077165f7b1ca09958ea6ba3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO EM SUPORTE DE TI JÚNIOR",
+    "empresa": "Vagas e oportunidades no Grupo Rodonaves",
+    "url": "https://rodonaves.gupy.io/job/eyJqb2JJZCI6MTMwMTg4MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T11:30:36.082Z",
+    "modalidade": "Presencial",
+    "localizacao": "Ribeirão Preto / São Paulo",
+    "identificada_em": "2026-12-15T11:45:37.133566+00:00",
+    "id": "8e6bfc122b5b995f8bad0390"
   }
 ]
