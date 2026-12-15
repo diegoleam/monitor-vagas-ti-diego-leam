@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Programador(a) de Operação",
-    "empresa": "Iguá Saneamento",
-    "url": "https://vemserigua.gupy.io/job/eyJqb2JJZCI6MTI3NDc4MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T16:09:40.894Z",
-    "modalidade": "Presencial",
-    "localizacao": "Aracaju / Sergipe",
-    "identificada_em": "2026-12-01T16:15:41.396827+00:00",
-    "id": "8add86f97aa9f237ef6d467e"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "On-Site Technical Support L2",
     "empresa": "Stefanini Latam",
     "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5NjQ2ODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11482,5 +11471,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-15T15:45:35.362234+00:00",
     "id": "265cbdfd61a01c6820e82304"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de TI - Porto Alegre (Zona Norte)",
+    "empresa": "Grupo IESA",
+    "url": "https://grupoiesa.gupy.io/job/eyJqb2JJZCI6MTMwMzQ3MzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T16:14:54.978Z",
+    "modalidade": "Presencial",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-12-15T16:15:20.571284+00:00",
+    "id": "494d3a3a732ce772d7e63ed6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO MANUTENÇÃO PREDITIVA",
+    "empresa": "Inpasa Brasil",
+    "url": "https://inpasabrasil.gupy.io/job/eyJqb2JJZCI6MTMwMzQ2ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T16:11:22.261Z",
+    "modalidade": "Presencial",
+    "localizacao": "Sidrolândia / Mato Grosso do Sul",
+    "identificada_em": "2026-12-15T16:15:27.385596+00:00",
+    "id": "b40b32c5e8c63875a23ab5c5"
   }
 ]
