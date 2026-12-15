@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "12968369 - Analista DevOps Sênior",
-    "empresa": "MTP Métodos e Tecnologia – Brasil",
-    "url": "https://mtpbrasil.gupy.io/job/eyJqb2JJZCI6MTI5NjgzNjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T18:14:02.339Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-01T18:15:23.044406+00:00",
-    "id": "a96afbf4751cac71c9345b0c"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Jovem Aprendiz - Suporte Técnico",
-    "empresa": "Aprova",
-    "url": "https://aprovadigital.gupy.io/job/eyJqb2JJZCI6MTI5Njg0MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T18:06:16.653Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Cascavel / Paraná",
-    "identificada_em": "2026-12-01T18:15:28.545877+00:00",
-    "id": "6b3ad89bd1e8b415bf7179ce"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista Produção TI Sênior",
     "empresa": "Vivo Digital",
     "url": "https://vivodigital.gupy.io/job/eyJqb2JJZCI6MTI5Njg3MzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11383,5 +11361,27 @@
     "localizacao": "Várzea Grande / Mato Grosso",
     "identificada_em": "2026-12-15T17:45:24.611616+00:00",
     "id": "f7c3c083c749a907b11723f1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Dados Júnior",
+    "empresa": "Grupo Delta Energia",
+    "url": "https://deltaenergia.gupy.io/job/eyJqb2JJZCI6MTMwMzU5NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T18:14:13.096Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-15T18:15:39.460337+00:00",
+    "id": "cf8c2a78d3006ec2a6478c69"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Produção - Turno C",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwMDk1MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T18:10:11.678Z",
+    "modalidade": "Presencial",
+    "localizacao": "Maracanaú / Ceará",
+    "identificada_em": "2026-12-15T18:15:25.675236+00:00",
+    "id": "9ae86039cf8f7c904d2e6ec3"
   }
 ]
