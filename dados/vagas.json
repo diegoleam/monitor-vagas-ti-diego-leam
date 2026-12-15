@@ -1,61 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ANALISTA DE REDES III",
-    "empresa": "Energisa TECH",
-    "url": "https://energisatech.gupy.io/job/eyJqb2JJZCI6MTI5NjU2NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T12:38:03.085Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Cataguases / Minas Gerais",
-    "identificada_em": "2026-12-01T12:45:34.774564+00:00",
-    "id": "e133504bb7d625c49b630dcf"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Enfermagem C.T.I Adulto",
-    "empresa": "Hospital Adventista de Manaus",
-    "url": "https://hospitaladventistademanaus.gupy.io/job/eyJqb2JJZCI6MTI4NjM3MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T12:44:40.883Z",
-    "modalidade": "Presencial",
-    "localizacao": "Manaus / Amazonas",
-    "identificada_em": "2026-12-01T12:45:21.619727+00:00",
-    "id": "1a4adf81f72ac8530eaaccc9"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Enfermagem C.T.I Adulto",
-    "empresa": "Hospital Adventista de Manaus",
-    "url": "https://hospitaladventistademanaus.gupy.io/job/eyJqb2JJZCI6MTI4NjM2MzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T12:42:42.040Z",
-    "modalidade": "Presencial",
-    "localizacao": "Manaus / Amazonas",
-    "identificada_em": "2026-12-01T12:45:23.298907+00:00",
-    "id": "3182fae4f13745a997c75e8d"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TECNICO SUPORTE",
-    "empresa": "ADMINISTRADOR DE REDES",
-    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5NTE2MDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T12:41:04.729Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Luís / Maranhão",
-    "identificada_em": "2026-12-01T12:45:27.072027+00:00",
-    "id": "c90d7892bc6b383b2cad78da"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "JOVEM APRENDIZ BANCO",
-    "empresa": "Rodobens",
-    "url": "https://rodobenscarreiras.gupy.io/job/eyJqb2JJZCI6MTI5Mzc5MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T12:37:47.511Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-01T12:45:24.676715+00:00",
-    "id": "93101badd22e77a9fa8841ee"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Técnico Telecom I - Volante SP",
     "empresa": "Atento Brasil",
     "url": "https://atento.gupy.io/job/eyJqb2JJZCI6MTI5NjU4MzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11394,5 +11339,38 @@
     "localizacao": "Taboão da Serra / São Paulo",
     "identificada_em": "2026-12-15T12:15:27.566997+00:00",
     "id": "70d2ee12318e83825688d797"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "IA Data Scientist | Mid (Remote)",
+    "empresa": "Air Company",
+    "url": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMzAzNjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T12:40:31.704Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-15T12:45:26.080963+00:00",
+    "id": "832a08485d0afec6f900935e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE SUPORTE I",
+    "empresa": "Natto",
+    "url": "https://natto.gupy.io/job/eyJqb2JJZCI6MTMwMzI1OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T12:42:05.920Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Jardim / Pernambuco",
+    "identificada_em": "2026-12-15T12:45:28.500152+00:00",
+    "id": "59f44b045b1101b3988dee8f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Dados",
+    "empresa": "Next Fit",
+    "url": "https://nextfit.gupy.io/job/eyJqb2JJZCI6MTMwMzIxMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T12:33:17.657Z",
+    "modalidade": "Presencial",
+    "localizacao": "Criciúma / Santa Catarina",
+    "identificada_em": "2026-12-15T12:45:37.520246+00:00",
+    "id": "f8f59446188aa17e80806ee3"
   }
 ]
