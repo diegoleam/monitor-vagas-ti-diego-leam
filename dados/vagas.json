@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "CAS | Especialista de Engenharia de Software - Foco em Risco de Crédito",
-    "empresa": "Sicredi",
-    "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI5MTAwMzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T20:14:01.939Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-01T20:15:23.801204+00:00",
-    "id": "852cf4b7928eb9364b7313e3"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE SISTEMAS SENIOR",
-    "empresa": "Adimax",
-    "url": "https://adimax.gupy.io/job/eyJqb2JJZCI6MTI4NTkxMjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-01T20:11:41.005Z",
-    "modalidade": "Presencial",
-    "localizacao": "Sorocaba / São Paulo",
-    "identificada_em": "2026-12-01T20:15:25.227987+00:00",
-    "id": "3fe988f958ee832c17c9e44c"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista Produção TI Sênior",
     "empresa": "Vivo Digital",
     "url": "https://vivodigital.gupy.io/job/eyJqb2JJZCI6MTI5NzAwNTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11471,5 +11449,49 @@
     "localizacao": "Belo Horizonte / Minas Gerais",
     "identificada_em": "2026-12-15T20:00:36.153785+00:00",
     "id": "780978e0eacceea499a91aaf"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Infraestrutura de TI Pl",
+    "empresa": "Fundação Cásper Líbero",
+    "url": "https://fcl.gupy.io/job/eyJqb2JJZCI6MTMwMzczNjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T20:12:45.119Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-15T20:15:36.322879+00:00",
+    "id": "1b7ee2228d685ecc05383aeb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Infraestrutura",
+    "empresa": "Winner RH",
+    "url": "https://winnerrh.gupy.io/job/eyJqb2JJZCI6MTMwMzczODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T20:12:42.220Z",
+    "modalidade": "Presencial",
+    "localizacao": "Guarulhos / São Paulo",
+    "identificada_em": "2026-12-15T20:15:36.327045+00:00",
+    "id": "d0d12b98365df92324198fb5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Técnica de Planejamento",
+    "empresa": "Qualidados",
+    "url": "https://qualidados.gupy.io/job/eyJqb2JJZCI6MTMwMzI2OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T20:11:10.321Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Francisco do Conde / Bahia",
+    "identificada_em": "2026-12-15T20:15:26.197886+00:00",
+    "id": "9abf5df3dead12232b7ef72e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Infraestrutura e Suporte Telecom (FIELD) | Coxim/MS 🚀💙",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMzQxODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-15T20:07:55.211Z",
+    "modalidade": "Presencial",
+    "localizacao": "Coxim / Mato Grosso do Sul",
+    "identificada_em": "2026-12-15T20:15:36.392582+00:00",
+    "id": "b391d38d4f13fea04a308620"
   }
 ]
