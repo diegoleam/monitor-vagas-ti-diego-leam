@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Auxiliar de Produção",
-    "empresa": "Solar Coca-Cola",
-    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5MTI0NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T18:44:34.325Z",
-    "modalidade": "Presencial",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-02T18:45:22.489183+00:00",
-    "id": "a17da162f1848ad912a350af"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estagiário de Branding e Redes Sociais",
-    "empresa": "Gurpo Afeet",
-    "url": "https://afeet.gupy.io/job/eyJqb2JJZCI6MTI5NjQ3MjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T18:33:18.743Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-02T18:45:36.198830+00:00",
-    "id": "b9b6f1fb107a095d9543e580"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "DESENVOLVEDOR FULL STACK SR",
     "empresa": "Stefanini Group",
     "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5NTU5MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11933,5 +11911,49 @@
     "localizacao": "João Pessoa / Paraíba",
     "identificada_em": "2026-12-16T18:30:37.871279+00:00",
     "id": "505226a18babac78af7b25b4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE SAC - MANAUS/AM",
+    "empresa": "Trabalhe Conosco - Rodrigues Colchões",
+    "url": "https://vagasrodriguescolchoes.gupy.io/job/eyJqb2JJZCI6MTMwNDMwMjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T18:44:57.873Z",
+    "modalidade": "Presencial",
+    "localizacao": "Manaus / Amazonas",
+    "identificada_em": "2026-12-16T18:45:20.274051+00:00",
+    "id": "6e33f9f65e153cc0a0d107b0"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio",
+    "empresa": "Lojas Renner S.A.",
+    "url": "https://realize.gupy.io/job/eyJqb2JJZCI6MTMwNDI3NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T18:42:25.893Z",
+    "modalidade": "Presencial",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-12-16T18:45:30.624938+00:00",
+    "id": "8329c01455b1f2a67872162c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de PPCP - Matriz (Av. 7 de Setembro)",
+    "empresa": "Grupo Master",
+    "url": "https://grupomaster.gupy.io/job/eyJqb2JJZCI6MTMwNDI5ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T18:41:47.358Z",
+    "modalidade": "Presencial",
+    "localizacao": "Erechim / Rio Grande do Sul",
+    "identificada_em": "2026-12-16T18:45:21.740151+00:00",
+    "id": "a07830264b9464bed13ff770"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE REDES PL",
+    "empresa": "Engemon IT",
+    "url": "https://engemonit.gupy.io/job/eyJqb2JJZCI6MTMwNDI4ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T18:34:07.386Z",
+    "modalidade": "Presencial",
+    "localizacao": "Barueri / São Paulo",
+    "identificada_em": "2026-12-16T18:45:33.398188+00:00",
+    "id": "141698f220ac15c67dc8fe2b"
   }
 ]
