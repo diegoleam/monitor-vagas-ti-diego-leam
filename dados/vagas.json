@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Engenheiro de Dados",
-    "empresa": "Hitss Brasil",
-    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NzE4ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T12:00:49.809Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-02T12:15:36.175707+00:00",
-    "id": "4f7fb0a8e04f50269499ecb2"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "22865-Operador NOC",
     "empresa": "Hitss Brasil",
     "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NDkxNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11691,5 +11680,16 @@
     "localizacao": "São Bernardo do Campo / São Paulo",
     "identificada_em": "2026-12-16T11:45:26.542735+00:00",
     "id": "3584b42a6fe7fbdfdafb2a47"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente Técnico - Rio de Janeiro/RJ",
+    "empresa": "Vem Pra Vivo",
+    "url": "https://vivo.gupy.io/job/eyJqb2JJZCI6MTMwMjY1MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T11:49:29.574Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-16T12:00:39.047116+00:00",
+    "id": "72688e04d169c105f7dd6c00"
   }
 ]
