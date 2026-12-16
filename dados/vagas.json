@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura | Cloud (HomeOffice)",
-    "empresa": "Somos BHS 💚",
-    "url": "https://bhs.gupy.io/job/eyJqb2JJZCI6MTI5NzA0MzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T11:20:05.289Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-02T11:30:38.214620+00:00",
-    "id": "0515283932e45b7e6cbe1000"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "GERENTE DE DESENVOLVIMENTO DE SOFTWARE",
-    "empresa": "Opotunidade_Confidencial",
-    "url": "https://oportunidade_confidencial.gupy.io/job/eyJqb2JJZCI6MTI5NzE2MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T11:27:08.081Z",
-    "modalidade": "Presencial",
-    "localizacao": "Mogi das Cruzes / São Paulo",
-    "identificada_em": "2026-12-02T11:30:26.514218+00:00",
-    "id": "941aa2ed531efd5504f2398b"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura de TI",
-    "empresa": "Um Telecom",
-    "url": "https://umtelecom.gupy.io/job/eyJqb2JJZCI6MTI5NDQ5OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T11:17:24.057Z",
-    "modalidade": "Presencial",
-    "localizacao": "Paulista / Pernambuco",
-    "identificada_em": "2026-12-02T11:30:38.214938+00:00",
-    "id": "a628932e8a153aa12b094ed2"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estagiário (a) em  Tecnologia da Informação  - Fazenda Palmares - BA",
-    "empresa": "SLC Agrícola",
-    "url": "https://slcagricola.gupy.io/job/eyJqb2JJZCI6MTI5NzE0OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T11:16:18.492Z",
-    "modalidade": "Presencial",
-    "localizacao": "Barreiras / Bahia",
-    "identificada_em": "2026-12-02T11:30:29.251503+00:00",
-    "id": "7decebb667f53b8766340210"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor Front-end React Native Sr",
     "empresa": "Stefanini Group",
     "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5NjcyNTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11702,5 +11658,27 @@
     "localizacao": "Bauru / São Paulo",
     "identificada_em": "2026-12-16T11:00:38.878494+00:00",
     "id": "4f502f0c3f13b1ffdd0d3d4d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "SESI/ES - Técnico Segurança do Trabalho MS - VL",
+    "empresa": "FINDES",
+    "url": "https://findes.gupy.io/job/eyJqb2JJZCI6MTMwMjYxMTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T11:20:18.262Z",
+    "modalidade": "Presencial",
+    "localizacao": "Vitória / Espírito Santo",
+    "identificada_em": "2026-12-16T11:30:33.224304+00:00",
+    "id": "6ec3767fbfdb4ffad9b30b08"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Suporte JR - Itu/SP",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMzQ4NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T11:18:25.588Z",
+    "modalidade": "Presencial",
+    "localizacao": "Itu / São Paulo",
+    "identificada_em": "2026-12-16T11:30:37.072127+00:00",
+    "id": "d3981260ef6bf255dd622a7c"
   }
 ]
