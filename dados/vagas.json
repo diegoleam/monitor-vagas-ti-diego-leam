@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ANALISTA SEGURANCA TI SENIOR I GOIÂNIA/GO",
-    "empresa": "Grupo Piracanjuba",
-    "url": "https://piracanjuba.gupy.io/job/eyJqb2JJZCI6MTI5NDczMjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T21:07:42.660Z",
-    "modalidade": "Presencial",
-    "localizacao": "Goiânia / Goiás",
-    "identificada_em": "2026-12-02T21:15:27.111205+00:00",
-    "id": "c0e4ecda643d2c857da9fdc2"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente Transporte",
-    "empresa": "Tegma Gestão Logística",
-    "url": "https://tegma.gupy.io/job/eyJqb2JJZCI6MTI4NDIzOTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T21:03:40.874Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Bernardo do Campo / São Paulo",
-    "identificada_em": "2026-12-02T21:15:28.712425+00:00",
-    "id": "14cde7a2c397138230d3f871"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Auxiliar de Manobra",
     "empresa": "Rumo Logística",
     "url": "https://rumolog.gupy.io/job/eyJqb2JJZCI6MTI5NTcwNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11867,5 +11845,16 @@
     "localizacao": "Foz do Iguaçu / Paraná",
     "identificada_em": "2026-12-16T21:00:31.003236+00:00",
     "id": "f65f297ee7b647c9e082796f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Software Engineer Mobile (React Native)",
+    "empresa": "SoftDesign",
+    "url": "https://softdesign.gupy.io/job/eyJqb2JJZCI6MTMwNDQyNzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T21:04:42.853Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-16T21:15:23.531127+00:00",
+    "id": "d0137a5f9d20aca41eafb0c2"
   }
 ]
