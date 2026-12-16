@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Especialista Suporte Atendimento I - Unidade São Caetano do Sul (Home Office - 90 primeiros dias presencial para adaptação do produto)",
-    "empresa": "Atento Brasil",
-    "url": "https://atento.gupy.io/job/eyJqb2JJZCI6MTI5NTc2MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T13:29:49.135Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Caetano do Sul / São Paulo",
-    "identificada_em": "2026-12-02T13:30:36.625642+00:00",
-    "id": "fd10f220f20193f32eddb506"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "12955781 - TÉCNICO DE SUPORTE JÚNIOR",
     "empresa": "Quality Digital",
     "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5NTU3ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11669,5 +11658,60 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-16T13:15:27.518264+00:00",
     "id": "029abd10a2c041af7d40e297"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte Junior (5)",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMzY1NzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T13:28:54.977Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-16T13:30:40.030542+00:00",
+    "id": "316ff5ae1a1e4a4b54c08a50"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ASSISTENTE DE E-COMMERCE",
+    "empresa": "Trabalhe Conosco - Rodrigues Colchões",
+    "url": "https://vagasrodriguescolchoes.gupy.io/job/eyJqb2JJZCI6MTMwNDAzMTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T13:27:28.359Z",
+    "modalidade": "Presencial",
+    "localizacao": "Manaus / Amazonas",
+    "identificada_em": "2026-12-16T13:30:36.001070+00:00",
+    "id": "f7ad1689279313c834a27815"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Tech Lead de Infraestrutura Corporativa",
+    "empresa": "Franq",
+    "url": "https://franq.gupy.io/job/eyJqb2JJZCI6MTMwNDAyNjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T13:26:18.626Z",
+    "modalidade": "Presencial",
+    "localizacao": "Florianópolis / Santa Catarina",
+    "identificada_em": "2026-12-16T13:30:47.105919+00:00",
+    "id": "a3dfa6ff8f257ee011b02434"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TI E SISTEMAS | Analista de Suporte I - Macaé/RJ",
+    "empresa": "VINCI Energies e suas marcas de atuação: Actemium, Axians e Omexom",
+    "url": "https://vinci-energies.gupy.io/job/eyJqb2JJZCI6MTMwMzk4NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T13:21:34.807Z",
+    "modalidade": "Presencial",
+    "localizacao": "Macaé / Rio de Janeiro",
+    "identificada_em": "2026-12-16T13:30:40.031018+00:00",
+    "id": "bbc1362ba8e6f2a1cc4627ce"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor(a) Fullstack",
+    "empresa": "Instituto de Pesquisas ELDORADO",
+    "url": "https://institutoeldorado.gupy.io/job/eyJqb2JJZCI6MTMwMTI3NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T13:15:58.864Z",
+    "modalidade": "Presencial",
+    "localizacao": "Campinas / São Paulo",
+    "identificada_em": "2026-12-16T13:30:44.274789+00:00",
+    "id": "06cb91e60b7a5716746a1aad"
   }
 ]
