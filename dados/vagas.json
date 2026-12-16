@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "2304517 - AUXILIAR DE CAMPO SGO",
-    "empresa": "Administração",
-    "url": "https://medmais.gupy.io/job/eyJqb2JJZCI6MTI5NzM0NDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T14:28:25.111Z",
-    "modalidade": "Presencial",
-    "localizacao": "Salvador / Bahia",
-    "identificada_em": "2026-12-02T14:30:39.092773+00:00",
-    "id": "d73c0b7d0b8322098641ddef"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente de Roteirização",
     "empresa": "Beep Saúde",
     "url": "https://beepsaude.gupy.io/job/eyJqb2JJZCI6MTI3ODQ1MTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11735,5 +11724,27 @@
     "localizacao": "Santa Maria / Rio Grande do Sul",
     "identificada_em": "2026-12-16T14:15:30.463156+00:00",
     "id": "6b9e1c4357e77dc0bcb4d6f4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte Junior",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMzY1NjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T14:17:49.854Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-16T14:30:36.514790+00:00",
+    "id": "f8674fbf1dad56337a2a88a4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Suporte I - Volante",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwNDA2OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T14:16:02.978Z",
+    "modalidade": "Presencial",
+    "localizacao": "Nova Iguaçu / Rio de Janeiro",
+    "identificada_em": "2026-12-16T14:30:36.527888+00:00",
+    "id": "a912f5147e7e2c97e1ee948f"
   }
 ]
