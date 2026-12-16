@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor Front-end React Native Sr",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5NjcyNTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T11:44:40.436Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-02T11:45:41.259161+00:00",
-    "id": "07c55545b1d3b5abbc2bd7b9"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TÉCNICO INSTALADOR EM JARU RO",
-    "empresa": "Teltex Tecnologia",
-    "url": "https://teltex.gupy.io/job/eyJqb2JJZCI6MTI5NzE3MTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T11:42:42.113Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-12-02T11:45:29.404193+00:00",
-    "id": "74bd88c542b36de95cb6fc31"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Engenheiro de Dados",
     "empresa": "Hitss Brasil",
     "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NzE4ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11680,5 +11658,38 @@
     "localizacao": "Itu / São Paulo",
     "identificada_em": "2026-12-16T11:30:37.072127+00:00",
     "id": "d3981260ef6bf255dd622a7c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Suporte JR - Santa Cruz do Sul/RS",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMzkxNjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T11:43:15.984Z",
+    "modalidade": "Presencial",
+    "localizacao": "Santa Cruz do Sul / Rio Grande do Sul",
+    "identificada_em": "2026-12-16T11:45:30.708387+00:00",
+    "id": "b7240640e347e59bd8f9e02c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente Técnico - Rio de Janeiro/RJ",
+    "empresa": "Vem Pra Vivo",
+    "url": "https://vivo.gupy.io/job/eyJqb2JJZCI6MTMwMjY2NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T11:42:27.452Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-16T11:45:25.058152+00:00",
+    "id": "c4b1b36959debdab7b0d4682"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ENGENHEIRO (A) DE DESENVOLVIMENTO DE PRODUTO - SISTEMA DE INJEÇÃO",
+    "empresa": "Mercedes-Benz Caminhões & Ônibus",
+    "url": "https://mercedes-benzcaminhoeseonibus.gupy.io/job/eyJqb2JJZCI6MTMwMzkxNzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T11:38:29.136Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Bernardo do Campo / São Paulo",
+    "identificada_em": "2026-12-16T11:45:26.542735+00:00",
+    "id": "3584b42a6fe7fbdfdafb2a47"
   }
 ]
