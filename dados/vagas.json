@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Sistemas - PL (Desenvolvedor, Integração e DevOps)",
-    "empresa": "Ibyte | Get",
-    "url": "https://ibyte.gupy.io/job/eyJqb2JJZCI6MTI5NjY5ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T12:53:22.340Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-02T13:00:46.349981+00:00",
-    "id": "ba939cbcc7148d0428565a5a"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Águas do Sertão / Analista de Dados",
-    "empresa": "Águas do Sertão: nosso compromisso é transformar o futuro!",
-    "url": "https://aguasdosertao.gupy.io/job/eyJqb2JJZCI6MTI2MTM0ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T13:00:13.196Z",
-    "modalidade": "Presencial",
-    "localizacao": "Maceió / Alagoas",
-    "identificada_em": "2026-12-02T13:00:51.682623+00:00",
-    "id": "a8b23fadddefff7bef36e824"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Produção",
-    "empresa": "Solar Coca-Cola",
-    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5NzA4NjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T12:50:13.147Z",
-    "modalidade": "Presencial",
-    "localizacao": "Simões Filho / Bahia",
-    "identificada_em": "2026-12-02T13:00:39.870596+00:00",
-    "id": "d904cd9575db10f4f3ec72c4"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Especialista Suporte Atendimento I - Unidade São Caetano do Sul (Home Office - 90 primeiros dias presencial para adaptação do produto)",
     "empresa": "Atento Brasil",
     "url": "https://atento.gupy.io/job/eyJqb2JJZCI6MTI5NTc2MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11647,5 +11614,38 @@
     "localizacao": "Barueri / São Paulo",
     "identificada_em": "2026-12-16T12:30:30.217158+00:00",
     "id": "9d382a72ce0c20f713c6462d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "[Field Service] Instalador Reparador de Serviços de Telecom",
+    "empresa": "Valenet Carreiras",
+    "url": "https://valenetcarreiras.gupy.io/job/eyJqb2JJZCI6MTMwMDc3NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T13:00:06.609Z",
+    "modalidade": "Presencial",
+    "localizacao": "Ribeirão das Neves / Minas Gerais",
+    "identificada_em": "2026-12-16T13:00:52.637346+00:00",
+    "id": "639eabe57cb45f8d03327e03"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "AZZAS F&L | Analista de Dados e AI | Banco de Talentos",
+    "empresa": "AZZAS 2154 FASHION & LIFESTYLE",
+    "url": "https://azzasfashion.gupy.io/job/eyJqb2JJZCI6MTI5NzA3NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T12:54:33.732Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-16T13:01:08.168075+00:00",
+    "id": "446b705d84c2beb3647bb522"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Técnica de Operação e Instalação Júnior | Missão Crítica",
+    "empresa": "Globo",
+    "url": "https://globo.gupy.io/job/eyJqb2JJZCI6MTMwMzk3MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T12:53:09.429Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-16T13:00:55.472838+00:00",
+    "id": "d43fd5e548c487f39ff5f335"
   }
 ]
