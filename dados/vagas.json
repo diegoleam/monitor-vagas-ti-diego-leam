@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Help Desk Lead",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5NzQ3NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T17:43:16.690Z",
-    "modalidade": "Presencial",
-    "localizacao": "Colombia",
-    "identificada_em": "2026-12-02T17:45:24.013259+00:00",
-    "id": "1e46b498a235a00582ded26a"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico(a) de Manutenção Pl - Base Goiânia(GO)",
-    "empresa": "Vibra Energia",
-    "url": "https://vibraenergia.gupy.io/job/eyJqb2JJZCI6MTI5NzQ3OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T17:33:33.685Z",
-    "modalidade": "Presencial",
-    "localizacao": "Goiânia / Goiás",
-    "identificada_em": "2026-12-02T17:45:31.772742+00:00",
-    "id": "fbc49e462410a7b3adc894f5"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Infraestrutura e Rede Sr",
     "empresa": "GrupoSC Distribuidora de Medicamentos",
     "url": "https://gruposc.gupy.io/job/eyJqb2JJZCI6MTI5NzQ3NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11834,5 +11812,38 @@
     "localizacao": "São Roque / São Paulo",
     "identificada_em": "2026-12-16T17:30:25.536045+00:00",
     "id": "3bd3bd399c18dba167f55f5d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio em Dados Mestres - São Paulo",
+    "empresa": "Vigor Alimentos",
+    "url": "https://vigoralimentos.gupy.io/job/eyJqb2JJZCI6MTMwNDIxNTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T17:36:50.214Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-16T17:45:40.916335+00:00",
+    "id": "db46e4eecb1f8db9ae78bc6e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "13023664 - TÉCNICO DE SUPORTE JÚNIOR",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTMwMjM2NjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T17:43:16.291Z",
+    "modalidade": "Presencial",
+    "localizacao": "Quatro Barras / Paraná",
+    "identificada_em": "2026-12-16T17:45:31.587186+00:00",
+    "id": "9dbe358fd5f1060b53b0c4fe"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Entrega",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwNDIyNjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T17:38:45.981Z",
+    "modalidade": "Presencial",
+    "localizacao": "Manaus / Amazonas",
+    "identificada_em": "2026-12-16T17:45:29.083029+00:00",
+    "id": "51014e049d0f6730b2d92d89"
   }
 ]
