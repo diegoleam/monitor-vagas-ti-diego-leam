@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Redes (Cisco e Huawei)",
-    "empresa": "Encontre aqui uma vaga na Logicalis Brasil",
-    "url": "https://vagaslogicalisbrasil.gupy.io/job/eyJqb2JJZCI6MTI5NjM2NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T13:48:45.549Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Barueri / São Paulo",
-    "identificada_em": "2026-12-02T14:00:48.058270+00:00",
-    "id": "32d78c3c5683a53db7b5ee98"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estágio - Pesquisa, Desenvolvimento e Inovação",
-    "empresa": "Estágio na Trombini",
-    "url": "https://trombini-estagio.gupy.io/job/eyJqb2JJZCI6MTI5NzI5NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T13:47:17.373Z",
-    "modalidade": "Presencial",
-    "localizacao": "Fraiburgo / Santa Catarina",
-    "identificada_em": "2026-12-02T14:00:45.216650+00:00",
-    "id": "3440b15809feb2f6bbb771f2"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor(a) SharePoint e Project — Power Platform",
     "empresa": "Lanlink Informática",
     "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTI5NTE0NzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11680,5 +11658,16 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-16T13:45:36.158914+00:00",
     "id": "6c07337e9b2b7f1a7477b82b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte Bilingue Sr (Inglês/Português)",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMjQ2NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T13:56:27.963Z",
+    "modalidade": "Presencial",
+    "localizacao": "Uberlândia / Minas Gerais",
+    "identificada_em": "2026-12-16T14:00:39.980956+00:00",
+    "id": "a880e124c2bfd8cd5f4d69fe"
   }
 ]
