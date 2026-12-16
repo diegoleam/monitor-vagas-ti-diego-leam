@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de BI Pleno (Atendimento Publicitário)",
-    "empresa": "LOUD",
-    "url": "https://loud.gupy.io/job/eyJqb2JJZCI6MTI5NzM5MTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T15:28:30.237Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-02T15:30:42.471052+00:00",
-    "id": "cf61007543e183e34ad0e8b3"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Enfermeiro(a) C.T.I Adulto",
     "empresa": "Hospital Adventista de Manaus",
     "url": "https://hospitaladventistademanaus.gupy.io/job/eyJqb2JJZCI6MTI5NzA0ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11812,5 +11801,16 @@
     "localizacao": "Canoas / Rio Grande do Sul",
     "identificada_em": "2026-12-16T15:15:23.809911+00:00",
     "id": "0947b275461cee2eddc2a5ee"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor Salesforce Junior/Pleno - Vaga afirmativa para pessoas com deficiencia",
+    "empresa": "Air Company",
+    "url": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwNDE0MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T15:18:22.633Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-16T15:30:38.791409+00:00",
+    "id": "6b61e0d52a61c3356631ce59"
   }
 ]
