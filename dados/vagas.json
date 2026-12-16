@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estagiário de Suporte e Infraestrutura de TI",
-    "empresa": "betunel-oficial",
-    "url": "https://betunel.gupy.io/job/eyJqb2JJZCI6MTI5NzQyMDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T16:07:16.031Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-02T16:15:35.961972+00:00",
-    "id": "21c2fbeaaaba3794483394d7"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Developer analyst",
     "empresa": "topazlatam",
     "url": "https://topaz.gupy.io/job/eyJqb2JJZCI6MTI2Njk0MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11823,5 +11812,16 @@
     "localizacao": "Salvador / Bahia",
     "identificada_em": "2026-12-16T16:00:41.067119+00:00",
     "id": "f51fc7eac4b10fd40f8b2f06"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Infraestrutura Cloud Sênior – AWS",
+    "empresa": "Darede",
+    "url": "https://darede.gupy.io/job/eyJqb2JJZCI6MTMwNDE2NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T16:11:09.834Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-16T16:15:37.735151+00:00",
+    "id": "3d1b85cc33ba0ba6bfd551ce"
   }
 ]
