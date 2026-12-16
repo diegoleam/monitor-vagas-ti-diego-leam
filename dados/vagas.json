@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ANALISTA DE SUPORTE TECNICO JUNIOR VOLANTE C4 - Passos - TJMG",
-    "empresa": "Wyntech",
-    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTI5NDI5OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T19:43:27.240Z",
-    "modalidade": "Presencial",
-    "localizacao": "Passos / Minas Gerais",
-    "identificada_em": "2026-12-02T19:45:31.144736+00:00",
-    "id": "16c81930ffce88233252eea2"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TECNICO INFORMATICA JR - LONDRINA/PR",
-    "empresa": "Cogna Educação",
-    "url": "https://cogna.gupy.io/job/eyJqb2JJZCI6MTI5Njk0OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T19:42:16.838Z",
-    "modalidade": "Presencial",
-    "localizacao": "Londrina / Paraná",
-    "identificada_em": "2026-12-02T19:45:34.323460+00:00",
-    "id": "35efc4aea270296127eb9b88"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE SUPORTE TECNICO JUNIOR VOLANTE C4 - UBERABA TJMG",
-    "empresa": "Wyntech",
-    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTI5MDM5NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T19:33:33.561Z",
-    "modalidade": "Presencial",
-    "localizacao": "Uberaba / Minas Gerais",
-    "identificada_em": "2026-12-02T19:45:31.214188+00:00",
-    "id": "cdee34a219cbe4092bae981c"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor(a) Backend .NET - Sênior",
     "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
     "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5NzQyMTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11977,5 +11944,16 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-16T19:30:47.823593+00:00",
     "id": "528cde4bb1cccb3b6eed20da"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SUPORTE TÉCNICO BILINGUE",
+    "empresa": "IT Universe",
+    "url": "https://ituniverse.gupy.io/job/eyJqb2JJZCI6MTMwNDAzMDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T19:35:19.342Z",
+    "modalidade": "Presencial",
+    "localizacao": "Osasco / São Paulo",
+    "identificada_em": "2026-12-16T19:45:36.964014+00:00",
+    "id": "bd3cc88e497f909bcede4fad"
   }
 ]
