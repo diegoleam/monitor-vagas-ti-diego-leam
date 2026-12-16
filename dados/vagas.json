@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Pessoa Desenvolvedora Back-End Sênior",
-    "empresa": "Caju",
-    "url": "https://caju.gupy.io/job/eyJqb2JJZCI6MTI5NzM4MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T16:44:06.478Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-02T16:45:35.029593+00:00",
-    "id": "95458b7194dfc55fd73ac054"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Programa Aprendiz - 1º semestre 2027",
-    "empresa": "Sabará Hospital Infantil",
-    "url": "https://sabarahospitalinfantil.gupy.io/job/eyJqb2JJZCI6MTI5NzQzMjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T16:43:59.225Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-02T16:45:42.415863+00:00",
-    "id": "b77e8a5514a8d6355ca9297c"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio Engenharia de Processos e Inteligência de Dados | Catalão/GO",
     "empresa": "HPE Automotores do Brasil",
     "url": "https://hpe.gupy.io/job/eyJqb2JJZCI6MTI5NzM1ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11801,5 +11779,27 @@
     "localizacao": "Patrocínio / Minas Gerais",
     "identificada_em": "2026-12-16T16:30:27.244630+00:00",
     "id": "6a88091a1b0e4974e2677126"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor de Software Sênior (IA aplicada ao desenvolvimento)",
+    "empresa": "Leega Consultoria",
+    "url": "https://leega.gupy.io/job/eyJqb2JJZCI6MTMwNDEyMjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T16:44:29.937Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-16T16:45:44.680128+00:00",
+    "id": "34fd6dec2176bf2978826da1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Engenheiro de Dados Sênior (Governança e Arquitetura de Dados)",
+    "empresa": "Leega Consultoria",
+    "url": "https://leega.gupy.io/job/eyJqb2JJZCI6MTMwNDEyNjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T16:41:39.741Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-16T16:45:49.831488+00:00",
+    "id": "01cb6d81ddaed34aa09c0fb7"
   }
 ]
