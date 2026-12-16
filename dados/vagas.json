@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor(a) Backend .NET - Pleno",
-    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5NzQwOTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T20:00:59.573Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-02T20:15:37.980708+00:00",
-    "id": "96e087fcb07e9f58ed09f3d5"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Desenvolvedor Power Plataform - Sênior/Especialista (CÓPIA)",
-    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5NzU2OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T20:03:35.561Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-02T20:15:37.974457+00:00",
-    "id": "b7fb5de86d6e731426b515a2"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Desenvolvedor(a) Backend .NET - Sênior",
-    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5NzQxNzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T20:01:57.693Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-02T20:15:37.977559+00:00",
-    "id": "fc162e226ebee0add0637cab"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Serviços de TI Sênior",
-    "empresa": "Hypera Pharma",
-    "url": "https://hyperapharma.gupy.io/job/eyJqb2JJZCI6MTI4OTc1MDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T20:12:34.919Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-02T20:15:29.787128+00:00",
-    "id": "a16b35a1fc67e11d9d01a82b"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Especialista em Segurança da Informação (GRC) | TRACK&FIELD | São Paulo",
     "empresa": "🚀 A seleção já está rolando na Track&Field! Vem com a gente?",
     "url": "https://tfcarreira.gupy.io/job/eyJqb2JJZCI6MTI5NzY4NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11900,5 +11856,38 @@
     "localizacao": "Juiz de Fora / Minas Gerais",
     "identificada_em": "2026-12-16T20:00:44.501333+00:00",
     "id": "52a0d8296c5b172d2577b425"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio em People Analytics e Planejamento de RH",
+    "empresa": "Quem somos",
+    "url": "https://abcbrasil.gupy.io/job/eyJqb2JJZCI6MTMwMzk3MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T20:10:19.399Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-16T20:15:32.843775+00:00",
+    "id": "dfe058336025e8d605e17854"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Service Desk",
+    "empresa": "Cortex",
+    "url": "https://cortex.gupy.io/job/eyJqb2JJZCI6MTMwMzQ3MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T20:11:59.201Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-16T20:15:23.255081+00:00",
+    "id": "3020651d935ad6b3a5e77b0b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista Relacionamento Cliente I (SAC e Suporte Técnico - Máquina de Cartão) - Unidade Sede (Zona Sul de São Paulo)",
+    "empresa": "Atento Brasil",
+    "url": "https://atento.gupy.io/job/eyJqb2JJZCI6MTMwNDM1NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T20:06:28.377Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-16T20:15:27.506595+00:00",
+    "id": "ef6d7dc02a3b40deecb11044"
   }
 ]
