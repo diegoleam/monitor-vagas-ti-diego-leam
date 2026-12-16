@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "APOIO DE LOGISTICA - TÉCNICO DE MANUTENÇÃO DE (TI) P/C11- TJMG ( PARACATU)",
-    "empresa": "Wyntech",
-    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTI5NDc1MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T19:12:40.045Z",
-    "modalidade": "Presencial",
-    "localizacao": "Paracatu / Minas Gerais",
-    "identificada_em": "2026-12-02T19:15:34.884377+00:00",
-    "id": "b59e138fe5492f9488a06870"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desarrollador FullStack",
     "empresa": "Stefanini Latam",
     "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5NzUwODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11955,5 +11944,49 @@
     "localizacao": "Brasília / Distrito Federal",
     "identificada_em": "2026-12-16T19:00:33.717533+00:00",
     "id": "40474564266df275f6731dc8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Programa Jovem Aprendiz - Tim Lab",
+    "empresa": "TIM Brasil",
+    "url": "https://vemprotime.gupy.io/job/eyJqb2JJZCI6MTMwNDAzNzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T19:01:36.095Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-16T19:15:37.597473+00:00",
+    "id": "f34adbfeede1d325e017ba06"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Expedição - Noturno (Tangará da Serra-MT)",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5MDQwNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T19:11:05.375Z",
+    "modalidade": "Presencial",
+    "localizacao": "Tangará da Serra / Mato Grosso",
+    "identificada_em": "2026-12-16T19:15:23.596154+00:00",
+    "id": "1bc44ca6b29c7217e0b1916c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA SUPORTE I",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwNDMxODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T19:08:07.329Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-16T19:15:27.255019+00:00",
+    "id": "5f3709d9aeb26dcc6c00fee8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista em Infraestrutura de TI - Campinas SP",
+    "empresa": "Lanlink Informática",
+    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTMwMjgzMTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T19:02:25.031Z",
+    "modalidade": "Presencial",
+    "localizacao": "Campinas / São Paulo",
+    "identificada_em": "2026-12-16T19:15:33.442876+00:00",
+    "id": "3c8bc51f985a88a81f8af967"
   }
 ]
