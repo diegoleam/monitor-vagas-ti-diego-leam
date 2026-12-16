@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura e Rede Sr",
-    "empresa": "GrupoSC Distribuidora de Medicamentos",
-    "url": "https://gruposc.gupy.io/job/eyJqb2JJZCI6MTI5NzQ3NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T18:20:02.380Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-02T18:30:49.989526+00:00",
-    "id": "cbeb4e239e38554adea78053"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente de Inventário | Sumaré",
-    "empresa": "Trust Group",
-    "url": "https://grupotrust.gupy.io/job/eyJqb2JJZCI6MTI5NzUzNzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T18:29:42.024Z",
-    "modalidade": "Presencial",
-    "localizacao": "Sumaré / São Paulo",
-    "identificada_em": "2026-12-02T18:30:35.969319+00:00",
-    "id": "3cf81d946a062437208c5177"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico em Manutenção Elétrica JR",
-    "empresa": "Food Brands Alimentos",
-    "url": "https://kisabor.gupy.io/job/eyJqb2JJZCI6MTI5NzUzMjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T18:29:12.253Z",
-    "modalidade": "Presencial",
-    "localizacao": "Jundiaí / São Paulo",
-    "identificada_em": "2026-12-02T18:30:43.015102+00:00",
-    "id": "7f226bf036e7cd45af682006"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Auxiliar de Produção",
     "empresa": "Solar Coca-Cola",
     "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5MTI0NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11933,5 +11900,38 @@
     "localizacao": "São Jerônimo / Rio Grande do Sul",
     "identificada_em": "2026-12-16T18:15:32.504622+00:00",
     "id": "d377dd0624eee2215623ef63"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Consultor de Segurança da Informação Pleno",
+    "empresa": "Redbelt Security",
+    "url": "https://redbeltsecurity.gupy.io/job/eyJqb2JJZCI6MTMwMDY3NzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T18:23:25.477Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-16T18:30:40.508006+00:00",
+    "id": "4e04fe4418a0eed6bef056f6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO DE INFORMATICA",
+    "empresa": "Wyntech",
+    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTI5OTE3NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T18:30:24.362Z",
+    "modalidade": "Presencial",
+    "localizacao": "Manaus / Amazonas",
+    "identificada_em": "2026-12-16T18:30:45.562883+00:00",
+    "id": "7f4b377731c7b09a8b20d4a3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Entregas | João Pessoa - PB",
+    "empresa": "Baterias Moura",
+    "url": "https://redemoura.gupy.io/job/eyJqb2JJZCI6MTMwNDI3MzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T18:28:09.271Z",
+    "modalidade": "Presencial",
+    "localizacao": "João Pessoa / Paraíba",
+    "identificada_em": "2026-12-16T18:30:37.871279+00:00",
+    "id": "505226a18babac78af7b25b4"
   }
 ]
