@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Enfermeiro(a) C.T.I Adulto",
-    "empresa": "Hospital Adventista de Manaus",
-    "url": "https://hospitaladventistademanaus.gupy.io/job/eyJqb2JJZCI6MTI5NzA0ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T15:46:05.522Z",
-    "modalidade": "Presencial",
-    "localizacao": "Manaus / Amazonas",
-    "identificada_em": "2026-12-02T16:00:35.490608+00:00",
-    "id": "392919386c5cda63625bc174"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estagiário de Suporte e Infraestrutura de TI",
     "empresa": "betunel-oficial",
     "url": "https://betunel.gupy.io/job/eyJqb2JJZCI6MTI5NzQyMDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11812,5 +11801,27 @@
     "localizacao": "Não informada",
     "identificada_em": "2026-12-16T15:30:38.791409+00:00",
     "id": "6b61e0d52a61c3356631ce59"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Operador Programador CNC - 2 Turno - Stampway",
+    "empresa": "Stampway Ferramentaria",
+    "url": "https://stampway.gupy.io/job/eyJqb2JJZCI6MTMwMTI5MTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T15:54:46.165Z",
+    "modalidade": "Presencial",
+    "localizacao": "Limeira / São Paulo",
+    "identificada_em": "2026-12-16T16:00:53.239262+00:00",
+    "id": "a3f0bb9064a406e0ab346173"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de TI",
+    "empresa": "Grupo SEB",
+    "url": "https://gruposeb.gupy.io/job/eyJqb2JJZCI6MTMwNDEzMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T15:48:11.705Z",
+    "modalidade": "Presencial",
+    "localizacao": "Salvador / Bahia",
+    "identificada_em": "2026-12-16T16:00:41.067119+00:00",
+    "id": "f51fc7eac4b10fd40f8b2f06"
   }
 ]
