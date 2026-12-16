@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "DESENVOLVEDOR FULL STACK SR",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5NTU5MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T18:49:04.988Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-12-02T19:00:43.662617+00:00",
-    "id": "070ce3beda15a4f84da3191b"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Programador de Serviços - Maceió",
-    "empresa": "Grupo JRCA",
-    "url": "https://jrca.gupy.io/job/eyJqb2JJZCI6MTI5NDQxNjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T18:56:41.806Z",
-    "modalidade": "Presencial",
-    "localizacao": "Maceió / Alagoas",
-    "identificada_em": "2026-12-02T19:00:50.537935+00:00",
-    "id": "ce5f050a954012216cc3c7e1"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "APOIO DE LOGISTICA - TÉCNICO DE MANUTENÇÃO DE (TI) P/C11- TJMG ( PARACATU)",
     "empresa": "Wyntech",
     "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTI5NDc1MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11955,5 +11933,27 @@
     "localizacao": "Barueri / São Paulo",
     "identificada_em": "2026-12-16T18:45:33.398188+00:00",
     "id": "141698f220ac15c67dc8fe2b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Infraestrutura de TI Pl",
+    "empresa": "Vibra Energia",
+    "url": "https://vibraenergia.gupy.io/job/eyJqb2JJZCI6MTMwNDI5ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T18:54:20.063Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-16T19:00:40.141326+00:00",
+    "id": "ed68cef86d34745a65635a2f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Suporte Volante Pleno - DF (CÓPIA)",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwNDMwMzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T18:45:46.493Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-16T19:00:33.717533+00:00",
+    "id": "40474564266df275f6731dc8"
   }
 ]
