@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ARQUITETO DEVOPS",
-    "empresa": "Globalweb",
-    "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI5NzQ2MDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T17:11:01.688Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-02T17:15:22.662036+00:00",
-    "id": "e17a875fb2d6e1040285bbfd"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "[Field Service] Auxiliar Técnico Trainee",
-    "empresa": "Valenet Carreiras",
-    "url": "https://valenetcarreiras.gupy.io/job/eyJqb2JJZCI6MTI5NzQ1NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T17:14:07.705Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-12-02T17:15:21.288967+00:00",
-    "id": "8e9b1d328884278d1dc56281"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estágio Pintura de Peças | Catalão/GO",
-    "empresa": "HPE Automotores do Brasil",
-    "url": "https://hpe.gupy.io/job/eyJqb2JJZCI6MTI5NzMzNzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T17:07:18.840Z",
-    "modalidade": "Presencial",
-    "localizacao": "Catalão / Goiás",
-    "identificada_em": "2026-12-02T17:15:31.728934+00:00",
-    "id": "08abe94dbee131d729ffa552"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "TÉCNICO DE LABORATÓRIO",
     "empresa": "Centro Universitário Cesuca",
     "url": "https://cesuca.gupy.io/job/eyJqb2JJZCI6MTI5NzQzMzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11812,5 +11779,38 @@
     "localizacao": "Não informada",
     "identificada_em": "2026-12-16T17:00:50.825436+00:00",
     "id": "21741e323325ab709dd9b1a1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "(Banco de Talentos) Cientista de Dados Sênior (Foco: IA Generativa)",
+    "empresa": "Minerva Foods Tecnologia – Inovação que conecta, tecnologia que transforma.",
+    "url": "https://minervatech.gupy.io/job/eyJqb2JJZCI6MTI5NzA0NzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T17:12:01.806Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-16T17:15:36.104386+00:00",
+    "id": "f13578d87eb6280ceae3170a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "(Banco de Talentos) Cientista de Dados Pleno (Foco em agentes de IA/LLM)",
+    "empresa": "Minerva Foods Tecnologia – Inovação que conecta, tecnologia que transforma.",
+    "url": "https://minervatech.gupy.io/job/eyJqb2JJZCI6MTI5NzAzODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T17:09:32.337Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-16T17:15:36.110850+00:00",
+    "id": "27727f53fc40be260d38a78c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ASSISTENTE DE PROGRAMAÇÃO - ENGENHARIA MOTOR",
+    "empresa": "Data Engenharia",
+    "url": "https://dataengenharia.gupy.io/job/eyJqb2JJZCI6MTMwNDE5MjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T17:02:42.392Z",
+    "modalidade": "Presencial",
+    "localizacao": "Sarzedo / Minas Gerais",
+    "identificada_em": "2026-12-16T17:15:37.335505+00:00",
+    "id": "84b1816e51bf1c6229c4327f"
   }
 ]
