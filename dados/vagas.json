@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Especialista em Segurança da Informação (GRC) | TRACK&FIELD | São Paulo",
-    "empresa": "🚀 A seleção já está rolando na Track&Field! Vem com a gente?",
-    "url": "https://tfcarreira.gupy.io/job/eyJqb2JJZCI6MTI5NzY4NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T20:27:48.098Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-02T20:30:30.430722+00:00",
-    "id": "4529e5a7a66e7f77cf394547"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Instrutor(a) - Tecnologia da Informação | Itajubá",
-    "empresa": "Senac Minas",
-    "url": "https://trabalheconoscosenacmg.gupy.io/job/eyJqb2JJZCI6MTI5NzY3NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T20:22:43.063Z",
-    "modalidade": "Presencial",
-    "localizacao": "Itajubá / Minas Gerais",
-    "identificada_em": "2026-12-02T20:30:33.276435+00:00",
-    "id": "970e838cb84b1646a6633426"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor .Net Bilíngue Pleno",
     "empresa": "ADMINISTRADOR DE REDES",
     "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5NzA1NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11889,5 +11867,49 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-16T20:15:27.506595+00:00",
     "id": "ef6d7dc02a3b40deecb11044"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "DESENVOLVEDOR FRONT-END REACT",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNDI0MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T20:28:30.821Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-16T20:30:40.652780+00:00",
+    "id": "375ffc506a382623db807586"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor .NET Pleno",
+    "empresa": "Vertem",
+    "url": "https://queroservertem.gupy.io/job/eyJqb2JJZCI6MTI5MjQxNzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T20:20:17.469Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Barueri / São Paulo",
+    "identificada_em": "2026-12-16T20:30:40.656470+00:00",
+    "id": "1a4aff996fb34f4dc37c6130"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico De Ativação E Suporte Telecom- Santa Cruz do Sul RS 🚀💙",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTI5ODIwNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T20:30:21.785Z",
+    "modalidade": "Presencial",
+    "localizacao": "Santa Cruz do Sul / Rio Grande do Sul",
+    "identificada_em": "2026-12-16T20:30:36.293368+00:00",
+    "id": "48c30f9513e82adcdbb263b1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) de Manutenção de Aparelhos Odontológicos | Afya Universidade Unigranrio – Barra da Tijuca",
+    "empresa": "Afya",
+    "url": "https://afya.gupy.io/job/eyJqb2JJZCI6MTMwMDU3OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T20:18:08.275Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-16T20:30:37.919439+00:00",
+    "id": "ec8a4418ebbbcac5445188dd"
   }
 ]
