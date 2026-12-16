@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Assistente de Roteirização",
-    "empresa": "Beep Saúde",
-    "url": "https://beepsaude.gupy.io/job/eyJqb2JJZCI6MTI3ODQ1MTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T14:44:54.408Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-02T14:45:23.174969+00:00",
-    "id": "efda9e532fa3fc3a06d3e520"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Engenheiro de Software - Sênior (Construção base de dados)",
-    "empresa": "V.tal | o futuro passa por aqui",
-    "url": "https://vtal.gupy.io/job/eyJqb2JJZCI6MTI5MTI0NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-02T14:35:33.292Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-02T14:45:38.514470+00:00",
-    "id": "50be007e6ab888b7698dd3ed"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de BI Pleno (Atendimento Publicitário)",
     "empresa": "LOUD",
     "url": "https://loud.gupy.io/job/eyJqb2JJZCI6MTI5NzM5MTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11746,5 +11724,27 @@
     "localizacao": "Nova Iguaçu / Rio de Janeiro",
     "identificada_em": "2026-12-16T14:30:36.527888+00:00",
     "id": "a912f5147e7e2c97e1ee948f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor(a) Full Stack - PJ",
+    "empresa": "Ativa GR",
+    "url": "https://ativagr.gupy.io/job/eyJqb2JJZCI6MTMwNDEwODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T14:43:47.386Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-16T14:45:27.551147+00:00",
+    "id": "31206918d0b43c6ec828b599"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Programador de Manutenção | Simões Filho | BA",
+    "empresa": "Tecnogera Geradores",
+    "url": "https://tecnogera.gupy.io/job/eyJqb2JJZCI6MTI5NzY1MTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-16T14:32:50.855Z",
+    "modalidade": "Presencial",
+    "localizacao": "Simões Filho / Bahia",
+    "identificada_em": "2026-12-16T14:45:34.002451+00:00",
+    "id": "e14250ff759b7c5fac1bec08"
   }
 ]
