@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "DESENVOLVEDOR PLSQL SR - RHA4775",
-    "empresa": "Spread Tecnologia",
-    "url": "https://spread.gupy.io/job/eyJqb2JJZCI6MTI5ODA4ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T16:18:33.661Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-03T16:30:38.827930+00:00",
-    "id": "156d844470921d5d78536c8d"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Ciência e Tecnologia II (Mobilidade) - Instituto Hercílio Randon",
-    "empresa": "Instituto Hercílio Randon",
-    "url": "https://ihr.gupy.io/job/eyJqb2JJZCI6MTI5ODE0MTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T16:23:48.460Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Farroupilha / Rio Grande do Sul",
-    "identificada_em": "2026-12-03T16:30:30.252398+00:00",
-    "id": "93dc8016068c8d6484bb6356"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Tecnico Suporte I",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5NDAxMTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T16:17:48.706Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-03T16:30:34.681732+00:00",
-    "id": "2697fc2f791dbe8847db1be4"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio em Desenvolvimento de Software (Data Operations)",
     "empresa": "SiDi",
     "url": "https://sidi.gupy.io/job/eyJqb2JJZCI6MTI5ODAxMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -12032,5 +11999,16 @@
     "localizacao": "Anápolis / Goiás",
     "identificada_em": "2026-12-17T16:15:34.218475+00:00",
     "id": "7a5813bd122b0930382f6088"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Gerente de Engenharia de Plataformas, DevOps e Cloud",
+    "empresa": "Tecban",
+    "url": "https://tecban.gupy.io/job/eyJqb2JJZCI6MTMwMTYxMzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T16:26:57.509Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-17T16:30:32.251886+00:00",
+    "id": "0fdda82df2f61eefed19b22c"
   }
 ]
