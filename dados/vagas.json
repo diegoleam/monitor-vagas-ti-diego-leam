@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "22535-Analista de Infraestrutura",
-    "empresa": "Hitss Brasil",
-    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NDgyNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T19:43:30.759Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-03T19:45:43.461055+00:00",
-    "id": "e45cafb92dc3491e53260b37"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "OPERADOR TÉCNICO JR",
-    "empresa": "Globalweb",
-    "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI4OTA1MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T19:41:34.109Z",
-    "modalidade": "Presencial",
-    "localizacao": "Brasília / Distrito Federal",
-    "identificada_em": "2026-12-03T19:45:33.602784+00:00",
-    "id": "fa53fc3623b7ed2df0748229"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Desenvolvedor(a) de Mercado- Teresina/PI",
-    "empresa": "Solar Coca-Cola",
-    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5NzM3NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T19:33:50.437Z",
-    "modalidade": "Presencial",
-    "localizacao": "Teresina / Piauí",
-    "identificada_em": "2026-12-03T19:45:41.024385+00:00",
-    "id": "790fcebdf1ea09adf63f5797"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Engenheiro de Dados, Analytics e Automação (100% HOME OFFICE)",
     "empresa": "NÚCLEO ENGENHARIA CONSULTIVA S.A.",
     "url": "https://nucleoengenharia.gupy.io/job/eyJqb2JJZCI6MTI5ODM2NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11823,5 +11790,16 @@
     "localizacao": "Araucária / Paraná",
     "identificada_em": "2026-12-17T19:30:39.812735+00:00",
     "id": "f4566be5009720d93a9ab9a4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Cientista de Dados Pl.",
+    "empresa": "PagBank",
+    "url": "https://pagseguro.gupy.io/job/eyJqb2JJZCI6MTMwNDk4OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T19:43:52.917Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-17T19:45:50.534012+00:00",
+    "id": "92d46f41ef26f5c6e7460b00"
   }
 ]
