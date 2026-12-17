@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ANALISTA BANCO DE DADOS SR (003990)",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5ODIzMjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T20:33:28.786Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-03T20:45:44.155972+00:00",
-    "id": "6cef1dc3e36026937097c882"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Tecnologia - Analista de Qualidade - QA",
     "empresa": "Finx",
     "url": "https://finx.gupy.io/job/eyJqb2JJZCI6MTI5ODQyOTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11801,5 +11790,49 @@
     "localizacao": "Curitiba / Paraná",
     "identificada_em": "2026-12-17T20:30:55.335527+00:00",
     "id": "a3376fa2f1b2944502b99ae1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Dados Sênior – Data Intelligence",
+    "empresa": "ClickBus",
+    "url": "https://clickbus.gupy.io/job/eyJqb2JJZCI6MTMwNDU2MTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T10:59:42.082Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-17T20:45:35.809721+00:00",
+    "id": "13de6f83f5bd7c70aa2f5852"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO INSTALADOR PLENO EM PRAIA GRANDE",
+    "empresa": "Teltex Tecnologia",
+    "url": "https://teltex.gupy.io/job/eyJqb2JJZCI6MTEwNDQ1OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T20:39:43.768Z",
+    "modalidade": "Presencial",
+    "localizacao": "Praia Grande / São Paulo",
+    "identificada_em": "2026-12-17T20:45:22.004910+00:00",
+    "id": "039a8ed157e75d7a7f6a697d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário - People Analytics | Diretoria RH",
+    "empresa": "Programa Super Talentos",
+    "url": "https://supertalentoseldorado.gupy.io/job/eyJqb2JJZCI6MTMwNTA0MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T20:38:31.794Z",
+    "modalidade": "Presencial",
+    "localizacao": "Três Lagoas / Mato Grosso do Sul",
+    "identificada_em": "2026-12-17T20:45:22.121298+00:00",
+    "id": "8e4c3ffe24d5b495f9eddb42"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Tecnico de Segurança do Trabalho-Barueri",
+    "empresa": "Porto",
+    "url": "https://porto.gupy.io/job/eyJqb2JJZCI6MTMwMjIzMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T20:38:18.067Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-17T20:45:23.276333+00:00",
+    "id": "b0abe7c2818409cf46fd2dcf"
   }
 ]
