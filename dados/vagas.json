@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Assistente de Inteligência de Mercado - Vitória/ES",
-    "empresa": "wmtrading",
-    "url": "https://wmtrading.gupy.io/job/eyJqb2JJZCI6MTI5Nzk0MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T12:45:04.915Z",
-    "modalidade": "Presencial",
-    "localizacao": "Vitória / Espírito Santo",
-    "identificada_em": "2026-12-03T12:45:34.832099+00:00",
-    "id": "622f80d306d9ea384f81f646"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estágio em Engenharia - Phoenix Contact",
-    "empresa": "Nube - Vagas",
-    "url": "https://nubevagasefetivas.gupy.io/job/eyJqb2JJZCI6MTI5NzkzMjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T12:43:07.029Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-03T12:45:45.614901+00:00",
-    "id": "538af8f2aac68d8acd5752e4"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "PROFESSOR ADJUNTO I - PROJETO BACK-END - IBMEC BARRA DA TIJUCA RIO DE JANEIRO",
-    "empresa": "Ibmec",
-    "url": "https://ibmec.gupy.io/job/eyJqb2JJZCI6MTI5NzYwNDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T12:37:45.931Z",
-    "modalidade": "Presencial",
-    "localizacao": "Brasília / Distrito Federal",
-    "identificada_em": "2026-12-03T12:45:37.769071+00:00",
-    "id": "4e798baaa82306006e64b6c2"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio em Desenvolvimento Android",
     "empresa": "SiDi",
     "url": "https://sidi.gupy.io/job/eyJqb2JJZCI6MTI5NzkyNjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11944,5 +11911,49 @@
     "localizacao": "Vitória / Espírito Santo",
     "identificada_em": "2026-12-17T12:30:38.302605+00:00",
     "id": "7b6650297a55eef7ef0ef1f5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ASSISTENTE DE ATENDIMENTO (PITSTOP MOVIDA) - CAMPINAS/SP",
+    "empresa": "Movida Aluguel de Carros",
+    "url": "https://movida.gupy.io/job/eyJqb2JJZCI6MTI5OTI1MDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T12:45:08.539Z",
+    "modalidade": "Presencial",
+    "localizacao": "Campinas / São Paulo",
+    "identificada_em": "2026-12-17T12:45:21.821826+00:00",
+    "id": "d7b978274d04d18b3e9f838f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte Windows - Vitória ES",
+    "empresa": "Lanlink Informática",
+    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTMwNDIzOTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T12:39:01.432Z",
+    "modalidade": "Presencial",
+    "localizacao": "Vitória / Espírito Santo",
+    "identificada_em": "2026-12-17T12:45:27.578698+00:00",
+    "id": "a390177995baf797cd003e82"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ASSISTENTE DE ATENDIMENTO (PITSTOP MOVIDA) - VILA SANTA EULÁLIA/SP",
+    "empresa": "Movida Aluguel de Carros",
+    "url": "https://movida.gupy.io/job/eyJqb2JJZCI6MTI5OTI0NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T12:37:05.519Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-17T12:45:25.021730+00:00",
+    "id": "15ad0994e93df4e75f937c14"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte Linux - Vitoria ES",
+    "empresa": "Lanlink Informática",
+    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTMwMjk0NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T12:33:04.748Z",
+    "modalidade": "Presencial",
+    "localizacao": "Vitória / Espírito Santo",
+    "identificada_em": "2026-12-17T12:45:27.629316+00:00",
+    "id": "279a66b887bec8412b29ee7b"
   }
 ]
