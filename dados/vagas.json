@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Jovem Aprendiz em Segurança da Informação",
-    "empresa": "Maismobi",
-    "url": "https://maismobi.gupy.io/job/eyJqb2JJZCI6MTI4MTQzNzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T20:26:36.366Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-03T20:30:32.139594+00:00",
-    "id": "cac086252736cb7072936967"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "SUPERVISOR TÉCNICO PL",
-    "empresa": "Globalweb",
-    "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI5MzI5NDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T20:27:05.402Z",
-    "modalidade": "Presencial",
-    "localizacao": "Brasília / Distrito Federal",
-    "identificada_em": "2026-12-03T20:30:32.089816+00:00",
-    "id": "2e860cb9fb2a6fcad0e90be5"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ANALISTA BANCO DE DADOS SR (003990)",
     "empresa": "Stefanini Group",
     "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5ODIzMjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11812,5 +11790,16 @@
     "localizacao": "Lagoa da Prata / Minas Gerais",
     "identificada_em": "2026-12-17T20:15:27.543270+00:00",
     "id": "a6991811814ac70e106b5163"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "MEDIADOR PEDAGOGICO PRESENCIAL I - CIENCIA DA COMPUTAÇÃO - POLO CAPÃO RASO - CURITIBA - PR",
+    "empresa": "Estácio",
+    "url": "https://vempraestacio.gupy.io/job/eyJqb2JJZCI6MTMwNDAyMDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T20:30:06.755Z",
+    "modalidade": "Presencial",
+    "localizacao": "Curitiba / Paraná",
+    "identificada_em": "2026-12-17T20:30:55.335527+00:00",
+    "id": "a3376fa2f1b2944502b99ae1"
   }
 ]
