@@ -11834,5 +11834,38 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-17T21:01:09.496164+00:00",
     "id": "fc0751c76ae4383cef0bd214"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Desenvolvedora Fullstack Java/React Especialista I - Tech Demanda, Operações e Finanças",
+    "empresa": "Grupo Boticário",
+    "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTMwNTA0MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T21:09:47.764Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-17T21:15:30.630376+00:00",
+    "id": "c3e019e5fd5a198a3d93a44b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Engenheira de Planejamento de Desenvolvimento de Mina Sênior",
+    "empresa": "Atlantic Nickel",
+    "url": "https://atlanticnickel.gupy.io/job/eyJqb2JJZCI6MTMwMzc5NjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T21:03:07.179Z",
+    "modalidade": "Presencial",
+    "localizacao": "Itagibá / Bahia",
+    "identificada_em": "2026-12-17T21:15:22.782121+00:00",
+    "id": "859c6dafe42a45415c7e0d07"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário - Inovação e Tecnologia (Gerencia de Confiabilidade) | Diretoria Industrial",
+    "empresa": "Programa Super Talentos",
+    "url": "https://supertalentoseldorado.gupy.io/job/eyJqb2JJZCI6MTMwNTA1NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T21:01:47.269Z",
+    "modalidade": "Presencial",
+    "localizacao": "Três Lagoas / Mato Grosso do Sul",
+    "identificada_em": "2026-12-17T21:15:24.078985+00:00",
+    "id": "a22610b189842e683f38f0f8"
   }
 ]
