@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Data Engineer",
-    "empresa": "ioasys",
-    "url": "https://ioasys.gupy.io/job/eyJqb2JJZCI6MTI5ODIzNDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T18:00:00.507Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Santa Rita / Paraíba",
-    "identificada_em": "2026-12-03T18:00:32.756315+00:00",
-    "id": "867d6f1ac0c2010d4501aa98"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Expedição",
-    "empresa": "Solar Coca-Cola",
-    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5ODEyMTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T17:57:03.472Z",
-    "modalidade": "Presencial",
-    "localizacao": "Manaus / Amazonas",
-    "identificada_em": "2026-12-03T18:00:32.956835+00:00",
-    "id": "fcb8361163be73aec73b6ded"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Produção",
-    "empresa": "Solar Coca-Cola",
-    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5NzQwNjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T17:53:47.129Z",
-    "modalidade": "Presencial",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-03T18:00:36.019107+00:00",
-    "id": "87729b218a521dcb0bc1a1f7"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Líder Técnico - Java",
     "empresa": "Stefanini Group",
     "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5ODI1NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11944,5 +11911,38 @@
     "localizacao": "Manaus / Amazonas",
     "identificada_em": "2026-12-17T17:45:24.876705+00:00",
     "id": "17980d09229ada86f310274d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Serviço e Suporte - Pecuária de Precisão",
+    "empresa": "Ponta>",
+    "url": "https://vempraponta.gupy.io/job/eyJqb2JJZCI6MTMwNDYwODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T17:53:36.640Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-17T18:00:34.669886+00:00",
+    "id": "98110230521235e0d9bd1de1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Banco de Talentos - Assistente Atendimento - Hospitalidade",
+    "empresa": "BP - A Beneficência Portuguesa de São Paulo",
+    "url": "https://vemserbp.gupy.io/job/eyJqb2JJZCI6MTMwNDg4NjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T17:57:19.055Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-17T18:00:30.070769+00:00",
+    "id": "09e28ced71221524650c6626"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) de Suporte Jr - Joinville/SC",
+    "empresa": "CLAMED Administrativo",
+    "url": "https://clamed.gupy.io/job/eyJqb2JJZCI6MTMwNDg1ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T17:55:07.463Z",
+    "modalidade": "Presencial",
+    "localizacao": "Joinville / Santa Catarina",
+    "identificada_em": "2026-12-17T18:00:34.617932+00:00",
+    "id": "355e3bdc707bb96a4c6f5e82"
   }
 ]
