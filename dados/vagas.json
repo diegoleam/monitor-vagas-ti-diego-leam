@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Suporte Pleno (Presencial/BH)",
-    "empresa": "Somos BHS 💚",
-    "url": "https://bhs.gupy.io/job/eyJqb2JJZCI6MTI5NzkwNDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T12:06:41.449Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-12-03T12:15:30.503371+00:00",
-    "id": "b86898acc11d3cb736e36037"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Jovem Aprendiz TI (Recife/PE)",
-    "empresa": "https://www.linkedin.com/company/avantiatecnologiaeseguranca/mycompany/",
-    "url": "https://avantia.gupy.io/job/eyJqb2JJZCI6MTI5NjUzMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T12:06:10.023Z",
-    "modalidade": "Presencial",
-    "localizacao": "Recife / Pernambuco",
-    "identificada_em": "2026-12-03T12:15:27.756031+00:00",
-    "id": "c873e37f770c515ef436efcc"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ESTÁGIO TI SUPORTE - CEV KENNEDY",
-    "empresa": "Grupo CEV",
-    "url": "https://grupocev.gupy.io/job/eyJqb2JJZCI6MTI5NzM2OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T12:01:10.774Z",
-    "modalidade": "Presencial",
-    "localizacao": "Teresina / Piauí",
-    "identificada_em": "2026-12-03T12:15:36.364911+00:00",
-    "id": "6e69275f456bd8a46c43d987"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor Full Stack IA Sr",
     "empresa": "GrupoSC Distribuidora de Medicamentos",
     "url": "https://gruposc.gupy.io/job/eyJqb2JJZCI6MTI5NzkxMzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11933,5 +11900,38 @@
     "localizacao": "Poços de Caldas / Minas Gerais",
     "identificada_em": "2026-12-17T12:00:37.853692+00:00",
     "id": "74aad689b95b305914003c93"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de TI - SAP PM e PS",
+    "empresa": "Supergasbras",
+    "url": "https://supergasbras.gupy.io/job/eyJqb2JJZCI6MTMwNDU5NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T12:09:29.470Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-17T12:15:22.530261+00:00",
+    "id": "45ddf6c54406f132e1ed92fb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico Servce Desk Junior - Salvador/BA",
+    "empresa": "https://www.linkedin.com/company/avantiatecnologiaeseguranca/mycompany/",
+    "url": "https://avantia.gupy.io/job/eyJqb2JJZCI6MTMwNDU4MjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T12:12:02.447Z",
+    "modalidade": "Presencial",
+    "localizacao": "Salvador / Bahia",
+    "identificada_em": "2026-12-17T12:15:21.239238+00:00",
+    "id": "71be748c54b4f1eb8d31868d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário(a) de Instrumentação | RIO DE JANEIRO/RJ",
+    "empresa": "Programa de Estágio Kempetro",
+    "url": "https://programadeestagiokemp.gupy.io/job/eyJqb2JJZCI6MTMwNDU5NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T12:05:57.011Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-17T12:15:23.732419+00:00",
+    "id": "3a05d665b18b8935378f65e3"
   }
 ]
