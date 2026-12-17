@@ -1,61 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Assistente de Patrimônio e Fundiário II",
-    "empresa": "Auren Energia",
-    "url": "https://aurenenergia.gupy.io/job/eyJqb2JJZCI6MTI5NjM4NjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T18:57:00.486Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-03T19:00:38.193547+00:00",
-    "id": "da0134d03ee13e5d351304c7"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista Infraestrutura de TI Pl",
-    "empresa": "Tegma Gestão Logística",
-    "url": "https://tegma.gupy.io/job/eyJqb2JJZCI6MTI4ODAzMTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T18:48:18.987Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Bernardo do Campo / São Paulo",
-    "identificada_em": "2026-12-03T19:00:50.430272+00:00",
-    "id": "1d44463e7f34a52d8705df8c"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estagiário",
-    "empresa": "Vagas Grupo Sabin",
-    "url": "https://gruposabin.gupy.io/job/eyJqb2JJZCI6MTI5NzI4MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T18:59:54.485Z",
-    "modalidade": "Presencial",
-    "localizacao": "Palmas / Tocantins",
-    "identificada_em": "2026-12-03T19:00:36.257340+00:00",
-    "id": "79d1d62fdd23775740b527a8"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Gerente Regional de TI / Segurança da Informação (IT/IS Manager LATAM)",
-    "empresa": "MAMINFO SOLUCOES E SERVICOS EM TECNOLOGIA S.A.",
-    "url": "https://maminfo.gupy.io/job/eyJqb2JJZCI6MTI5ODMwMDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T18:56:14.777Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Caetano do Sul / São Paulo",
-    "identificada_em": "2026-12-03T19:00:39.649168+00:00",
-    "id": "84c2b7c71a73d69dc42d21ba"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA SUPORTE PL",
-    "empresa": "ADMINISTRADOR DE REDES",
-    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5ODEwNzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T18:49:18.473Z",
-    "modalidade": "Presencial",
-    "localizacao": "Cotia / São Paulo",
-    "identificada_em": "2026-12-03T19:00:42.341501+00:00",
-    "id": "a4bec359e8e4198c5e22ed7d"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Infraestrutura Jr",
     "empresa": "Trust Group",
     "url": "https://grupotrust.gupy.io/job/eyJqb2JJZCI6MTI5ODI3MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11834,5 +11779,38 @@
     "localizacao": "Blumenau / Santa Catarina",
     "identificada_em": "2026-12-17T18:45:34.742122+00:00",
     "id": "b357166322470466d5dfbd7a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista Infraestrutura - Edenred",
+    "empresa": "Michael Page | Enterprise Solutions 2",
+    "url": "https://pageoutsourcingbr.gupy.io/job/eyJqb2JJZCI6MTMwNDkyOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T18:46:03.389Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-17T19:00:45.157414+00:00",
+    "id": "e39ca9575ac461986fa87323"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de TI Sr",
+    "empresa": "Confidencial",
+    "url": "https://vagasvagas-confidenciais-empresa.gupy.io/job/eyJqb2JJZCI6MTMwNDk0MjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T18:55:55.214Z",
+    "modalidade": "Presencial",
+    "localizacao": "Campinas / São Paulo",
+    "identificada_em": "2026-12-17T19:00:34.670526+00:00",
+    "id": "8667cb6b88309b44341235e4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO DE AUTOMAÇÃO E CONTROLE",
+    "empresa": "AMG Brasil",
+    "url": "https://amgbrasil.gupy.io/job/eyJqb2JJZCI6MTA4MDc0MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T18:53:36.253Z",
+    "modalidade": "Presencial",
+    "localizacao": "São João Del Rei / Minas Gerais",
+    "identificada_em": "2026-12-17T19:00:36.297999+00:00",
+    "id": "defa1f7f737ebb8c1af78a19"
   }
 ]
