@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Engenheiro de Software Sr. (Android)",
-    "empresa": "PagBank",
-    "url": "https://pagseguro.gupy.io/job/eyJqb2JJZCI6MTI4NDQ1OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T20:14:09.288Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-03T20:15:33.128231+00:00",
-    "id": "b7319da1e2cf9cbe4c161929"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Programador de CAM (PowerMill)",
-    "empresa": "Thomriss Soluções em Embalagens",
-    "url": "https://thomriss.gupy.io/job/eyJqb2JJZCI6MTI5ODM1OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T20:04:05.442Z",
-    "modalidade": "Presencial",
-    "localizacao": "Lençóis Paulista / São Paulo",
-    "identificada_em": "2026-12-03T20:15:49.455400+00:00",
-    "id": "10cc448723de5aee94cb9015"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Jovem Aprendiz em Segurança da Informação",
     "empresa": "Maismobi",
     "url": "https://maismobi.gupy.io/job/eyJqb2JJZCI6MTI4MTQzNzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11812,5 +11790,27 @@
     "localizacao": "Santos / São Paulo",
     "identificada_em": "2026-12-17T20:00:34.720482+00:00",
     "id": "489390ed071a08db92c92437"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário - TI Negócios | Diretoria TI",
+    "empresa": "Programa Super Talentos",
+    "url": "https://supertalentoseldorado.gupy.io/job/eyJqb2JJZCI6MTMwNTAxNTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T20:13:51.188Z",
+    "modalidade": "Presencial",
+    "localizacao": "Três Lagoas / Mato Grosso do Sul",
+    "identificada_em": "2026-12-17T20:15:27.480610+00:00",
+    "id": "63578fafa087f702c0b9680c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Coordenador (a) Desenvolvimento - Galênico",
+    "empresa": "Pharlab Indústria Farmacêutica",
+    "url": "https://pharlab.gupy.io/job/eyJqb2JJZCI6MTMwNDk5NTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T20:13:42.221Z",
+    "modalidade": "Presencial",
+    "localizacao": "Lagoa da Prata / Minas Gerais",
+    "identificada_em": "2026-12-17T20:15:27.543270+00:00",
+    "id": "a6991811814ac70e106b5163"
   }
 ]
