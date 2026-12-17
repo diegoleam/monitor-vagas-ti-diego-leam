@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estágio em Desenvolvimento de Software (Data Operations)",
-    "empresa": "SiDi",
-    "url": "https://sidi.gupy.io/job/eyJqb2JJZCI6MTI5ODAxMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T16:41:37.206Z",
-    "modalidade": "Presencial",
-    "localizacao": "Campinas / São Paulo",
-    "identificada_em": "2026-12-03T16:45:34.557533+00:00",
-    "id": "6ea8b88da1727576e10705d1"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa Desenvolvedora Fullstack Java/React Especialista I - Tech Demanda, Operações e Finanças",
     "empresa": "Grupo Boticário",
     "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTI5NjA2MTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -12010,5 +11999,38 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-17T16:30:32.251886+00:00",
     "id": "0fdda82df2f61eefed19b22c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ENGENHEIRO(A) DE DESENVOLVIMENTO DE PRODUTO – SISTEMAS ELETRÔNICOS DE POWERTRAIN, TRANSMISSÃO, DIAGNÓSTICO E IA",
+    "empresa": "Mercedes-Benz Caminhões & Ônibus",
+    "url": "https://mercedes-benzcaminhoeseonibus.gupy.io/job/eyJqb2JJZCI6MTMwNDgyNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T16:38:55.827Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Bernardo do Campo / São Paulo",
+    "identificada_em": "2026-12-17T16:45:25.497367+00:00",
+    "id": "6f6bc7a17bc4b7445877b305"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "AUXILIAR DE OPERAÇÕES LOGÍSTICAS",
+    "empresa": "ArcelorMittal Tuper",
+    "url": "https://tuper.gupy.io/job/eyJqb2JJZCI6MTMwNDgyNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T16:36:53.293Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Bento do Sul / Santa Catarina",
+    "identificada_em": "2026-12-17T16:45:26.802609+00:00",
+    "id": "c64864c1200cf0bd2466b500"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PESSOA TÉCNICA DE SUPORTE II (ONSHORE e OFFSHORE)",
+    "empresa": "Nexa Vagas",
+    "url": "https://nexatecnologia.gupy.io/job/eyJqb2JJZCI6MTMwMjQxNjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T16:32:01.300Z",
+    "modalidade": "Presencial",
+    "localizacao": "Macaé / Rio de Janeiro",
+    "identificada_em": "2026-12-17T16:45:29.315961+00:00",
+    "id": "186b7c3716fdc6944b8a41e1"
   }
 ]
