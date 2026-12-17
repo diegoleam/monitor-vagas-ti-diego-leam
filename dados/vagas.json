@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Tecnologia - Analista de Qualidade - QA",
-    "empresa": "Finx",
-    "url": "https://finx.gupy.io/job/eyJqb2JJZCI6MTI5ODQyOTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T20:59:21.083Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-03T21:00:33.098177+00:00",
-    "id": "cf3baf459a47eeadcb56db24"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura- Barra Funda/SP",
-    "empresa": "Winner RH",
-    "url": "https://winnerrh.gupy.io/job/eyJqb2JJZCI6MTI5ODQyMjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T20:47:46.927Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-03T21:00:45.915329+00:00",
-    "id": "1112b39025e94cd4a00ae635"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura TI Pleno | Infraestrutura Corporativa",
-    "empresa": "Núclea",
-    "url": "https://nuclea.gupy.io/job/eyJqb2JJZCI6MTI5ODQyNTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T21:00:54.211Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-03T21:15:49.791718+00:00",
-    "id": "02de1d1f4f7efc933bbfcd9f"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "TÉCNICO DE SUPORTE (N1)",
     "empresa": "Globalweb",
     "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI4OTkwMzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11834,5 +11801,38 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-17T20:45:23.276333+00:00",
     "id": "b0abe7c2818409cf46fd2dcf"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Dados I - Núcleo de Inovação e Melhoria | Grupo Autoglass​",
+    "empresa": "Grupo Autoglass Tech",
+    "url": "https://autoglasstech.gupy.io/job/eyJqb2JJZCI6MTI5MjMwMDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T20:50:26.352Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Vila Velha / Espírito Santo",
+    "identificada_em": "2026-12-17T21:01:09.501246+00:00",
+    "id": "3461ff9c6f69cdd795e7de2c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Implantação de Sistemas 🧡",
+    "empresa": "Diagonal",
+    "url": "https://sejadiagonal.gupy.io/job/eyJqb2JJZCI6MTMwNTA1MDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T20:48:51.926Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-17T21:00:56.144376+00:00",
+    "id": "645897cac95bb82bd194fecb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE DADOS - HRMJ",
+    "empresa": "Instituto Social Mais Saúde",
+    "url": "https://institutomaissaude.gupy.io/job/eyJqb2JJZCI6MTMwNTAwMzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T20:56:58.213Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-17T21:01:09.496164+00:00",
+    "id": "fc0751c76ae4383cef0bd214"
   }
 ]
