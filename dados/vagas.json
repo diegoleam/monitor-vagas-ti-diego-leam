@@ -1,72 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Engenheiro de Dados, Analytics e Automação (100% HOME OFFICE)",
-    "empresa": "NÚCLEO ENGENHARIA CONSULTIVA S.A.",
-    "url": "https://nucleoengenharia.gupy.io/job/eyJqb2JJZCI6MTI5ODM2NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T19:55:10.697Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-03T20:00:45.205328+00:00",
-    "id": "ceb133d88a76ff9a7e50dbfe"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Dados Sr - Collection",
-    "empresa": "Omni&co",
-    "url": "https://vemseromni.gupy.io/job/eyJqb2JJZCI6MTI5ODM1MTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T19:53:54.267Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-03T20:00:45.210135+00:00",
-    "id": "d00ad28c36eb001fd0e1090c"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista Banco de Dados (DBA) Sr.",
-    "empresa": "Suhai Seguradora",
-    "url": "https://suhaiseguradora.gupy.io/job/eyJqb2JJZCI6MTI4MDQ0MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T19:50:32.945Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-03T20:00:45.210812+00:00",
-    "id": "964bb92dbc755d841b7a20a8"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de TI Sr (Redes/Segurança)",
-    "empresa": "JBS",
-    "url": "https://grupojbs.gupy.io/job/eyJqb2JJZCI6MTI4NDE1NzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T19:55:16.112Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-03T20:00:43.961363+00:00",
-    "id": "3d2268164de9abf5bfb5f79c"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Suporte interno (Solução Varejo e Food)",
-    "empresa": "Alterdata Software",
-    "url": "https://alterdata.gupy.io/job/eyJqb2JJZCI6MTI5Nzg5MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T19:55:05.373Z",
-    "modalidade": "Presencial",
-    "localizacao": "Teresópolis / Rio de Janeiro",
-    "identificada_em": "2026-12-03T20:00:35.827448+00:00",
-    "id": "6b294b55238aeb4aab3eca71"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Suporte ao Negócio PL",
-    "empresa": "Agrofel",
-    "url": "https://agrofel.gupy.io/job/eyJqb2JJZCI6MTI5NzQ2NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T19:49:59.191Z",
-    "modalidade": "Presencial",
-    "localizacao": "Porto Alegre / Rio Grande do Sul",
-    "identificada_em": "2026-12-03T20:00:35.873953+00:00",
-    "id": "17777ee00413ed0ed2f5c1ac"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Engenheiro de Software Sr. (Android)",
     "empresa": "PagBank",
     "url": "https://pagseguro.gupy.io/job/eyJqb2JJZCI6MTI4NDQ1OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11801,5 +11735,82 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-17T19:45:50.534012+00:00",
     "id": "92d46f41ef26f5c6e7460b00"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Engenheiro de Dados Sênior (4857)",
+    "empresa": "Keep Simple",
+    "url": "https://keepsimple.gupy.io/job/eyJqb2JJZCI6MTMwNDg1OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T19:59:52.256Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-17T20:00:44.344012+00:00",
+    "id": "9641f604b5de0e44e7b99bbf"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Data Engineer (Azure Databricks) - (Mid-Level) | (Remote",
+    "empresa": "Air Company",
+    "url": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwNDk0NDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T19:57:03.542Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-17T20:00:29.264948+00:00",
+    "id": "3fa99cf44eff3edea17bac33"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "AI Developer Fullstack - Pleno/Sênior",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNDc4MDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T19:53:11.346Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-17T20:00:31.905821+00:00",
+    "id": "b38eb62be8d7edae86659b53"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Professor de graduação - Ciência da Computação e Engenharia de Software",
+    "empresa": "Instituto Filadélfia de Londrina",
+    "url": "https://institutofiladelfiadelondrina.gupy.io/job/eyJqb2JJZCI6MTMwNDk5OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T19:55:06.224Z",
+    "modalidade": "Presencial",
+    "localizacao": "Londrina / Paraná",
+    "identificada_em": "2026-12-17T20:00:30.477549+00:00",
+    "id": "b612619ae5f9d07c25ba28fd"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Consultor SAP FI/CO Sênior – S/4HANA (Migração SAP para SAP) – Itaim Bibi/SP",
+    "empresa": "DC-DinsmoreCompass",
+    "url": "https://dc.gupy.io/job/eyJqb2JJZCI6MTMwNDk3NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T19:52:29.535Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-17T20:00:32.098171+00:00",
+    "id": "b2fd7103005fe6d7774b8156"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário de Dados - Núcleo de Inovação e Melhoria | Grupo Autoglass",
+    "empresa": "Grupo Autoglass Estágio",
+    "url": "https://autoglassestagio.gupy.io/job/eyJqb2JJZCI6MTMwMTQyMzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T19:47:35.651Z",
+    "modalidade": "Presencial",
+    "localizacao": "Vila Velha / Espírito Santo",
+    "identificada_em": "2026-12-17T20:00:44.417110+00:00",
+    "id": "f39ad10ea0a66e4b1cd17bc8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário - Suporte Técnico | Diretoria TI",
+    "empresa": "Programa Super Talentos",
+    "url": "https://supertalentoseldorado.gupy.io/job/eyJqb2JJZCI6MTMwNDk4ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T19:47:07.308Z",
+    "modalidade": "Presencial",
+    "localizacao": "Santos / São Paulo",
+    "identificada_em": "2026-12-17T20:00:34.720482+00:00",
+    "id": "489390ed071a08db92c92437"
   }
 ]
