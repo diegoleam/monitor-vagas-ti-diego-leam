@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Cientista de Dados Sênior – Semântica e IA",
-    "empresa": "Auren Energia",
-    "url": "https://aurenenergia.gupy.io/job/eyJqb2JJZCI6MTI5NDE5ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T15:02:21.920Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-03T15:15:43.692127+00:00",
-    "id": "5c8c400e8f5ca54be334c812"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Atendente de Suporte",
-    "empresa": "Cardapio Web",
-    "url": "https://cardapioweb.gupy.io/job/eyJqb2JJZCI6MTI5ODA4OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T15:11:26.061Z",
-    "modalidade": "Presencial",
-    "localizacao": "Fortaleza / Ceará",
-    "identificada_em": "2026-12-03T15:15:34.374640+00:00",
-    "id": "b7ea39dc748217118875024b"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "TECH LEAD .NET / C# – MICROSSERVIÇOS, AZURE & IA - RHA4751",
     "empresa": "Spread Tecnologia",
     "url": "https://spread.gupy.io/job/eyJqb2JJZCI6MTI5ODEwNjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -12065,5 +12043,16 @@
     "localizacao": "Resende / Rio de Janeiro",
     "identificada_em": "2026-12-17T15:00:41.007573+00:00",
     "id": "132429c753b0272b3107310e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "BANCO TALENTOS | PESSOA ANALISTA DE REDES III",
+    "empresa": "Nexa Vagas",
+    "url": "https://nexatecnologia.gupy.io/job/eyJqb2JJZCI6MTMwNDcwMDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T15:05:12.502Z",
+    "modalidade": "Presencial",
+    "localizacao": "Inocência / Mato Grosso do Sul",
+    "identificada_em": "2026-12-17T15:15:40.720006+00:00",
+    "id": "962b900d7973c2a512604802"
   }
 ]
