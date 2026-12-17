@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura Jr",
-    "empresa": "Trust Group",
-    "url": "https://grupotrust.gupy.io/job/eyJqb2JJZCI6MTI5ODI3MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T19:14:56.026Z",
-    "modalidade": "Presencial",
-    "localizacao": "Itajaí / Santa Catarina",
-    "identificada_em": "2026-12-03T19:15:38.467472+00:00",
-    "id": "a5ccf850529324580ae197ad"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Informática N1 - São Jose do Rio Preto",
-    "empresa": "Vagas Estratégicas",
-    "url": "https://hunting.gupy.io/job/eyJqb2JJZCI6MTI5ODMwNDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T19:02:23.855Z",
-    "modalidade": "Presencial",
-    "localizacao": "São José do Rio Preto / São Paulo",
-    "identificada_em": "2026-12-03T19:15:34.278193+00:00",
-    "id": "a5b27d42aaa7950237fc4cb9"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "FINDES - Técnico Suporte de TI - Grande Vitória",
     "empresa": "FINDES",
     "url": "https://findes.gupy.io/job/eyJqb2JJZCI6MTI5NDcwNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11812,5 +11790,16 @@
     "localizacao": "São João Del Rei / Minas Gerais",
     "identificada_em": "2026-12-17T19:00:36.297999+00:00",
     "id": "defa1f7f737ebb8c1af78a19"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE DADOS E PROCESSOS DE REGULARIZAÇÃO SÊNIOR | BELO HORIZONTE/MG",
+    "empresa": "Localiza&Co",
+    "url": "https://localiza.gupy.io/job/eyJqb2JJZCI6MTI5NjAwNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T19:01:14.221Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-17T19:15:38.132674+00:00",
+    "id": "f5fe312c23bf227e6d737ba5"
   }
 ]
