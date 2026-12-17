@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura PL",
-    "empresa": "Grupo SysMap",
-    "url": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI5NzUxMzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T13:04:58.692Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-03T13:15:33.973098+00:00",
-    "id": "2938f5be8748f1b3b0ea798b"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Operações Junior (O&M)",
     "empresa": "E1 Energia",
     "url": "https://e1.gupy.io/job/eyJqb2JJZCI6MTI5NzkzODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11966,5 +11955,16 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-17T13:00:35.148687+00:00",
     "id": "a18cfad995f1e8914122b36f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Tecnologia Sênior - Automação e Inteligência Artificial",
+    "empresa": "Rumo Logística",
+    "url": "https://rumolog.gupy.io/job/eyJqb2JJZCI6MTMwNDI1NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T13:10:34.123Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Indaiatuba / São Paulo",
+    "identificada_em": "2026-12-17T13:15:22.515075+00:00",
+    "id": "92aeaf93ffdb57329e365f02"
   }
 ]
