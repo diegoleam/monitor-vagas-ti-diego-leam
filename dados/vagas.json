@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor Sharepoint",
-    "empresa": "Montreal | Tecnologia e Inovação",
-    "url": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTI5ODAwODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T13:58:53.701Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-03T14:00:50.927063+00:00",
-    "id": "f49aeb3a7c50c3fdb576ac89"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente Operacional II",
     "empresa": "Cargolift",
     "url": "https://cargolift.gupy.io/job/eyJqb2JJZCI6MTI5ODA0NzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11988,5 +11977,148 @@
     "localizacao": "Uberaba / Minas Gerais",
     "identificada_em": "2026-12-17T13:45:32.585233+00:00",
     "id": "15ab8119eb01fb351d25b42c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Professor de Programação | Pinhais",
+    "empresa": "Tom Educação",
+    "url": "https://tomeducacao.gupy.io/job/eyJqb2JJZCI6MTMwNDUxNTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T13:50:31.125Z",
+    "modalidade": "Presencial",
+    "localizacao": "Pinhais / Paraná",
+    "identificada_em": "2026-12-17T14:00:50.337781+00:00",
+    "id": "3539722c0201f5c9628504b9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Professor de Programação | Ponta Grossa",
+    "empresa": "Tom Educação",
+    "url": "https://tomeducacao.gupy.io/job/eyJqb2JJZCI6MTMwNDUxNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T13:50:31.093Z",
+    "modalidade": "Presencial",
+    "localizacao": "Ponta Grossa / Paraná",
+    "identificada_em": "2026-12-17T14:00:50.338536+00:00",
+    "id": "80f4155cf873e3ba33a18f4b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Professor de Programação | Matelândia",
+    "empresa": "Tom Educação",
+    "url": "https://tomeducacao.gupy.io/job/eyJqb2JJZCI6MTMwNDUxNTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T13:50:31.067Z",
+    "modalidade": "Presencial",
+    "localizacao": "Matelandia / Paraná",
+    "identificada_em": "2026-12-17T14:00:50.339230+00:00",
+    "id": "e71cd4ec3a72c3c4156146e5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Professor de Programação | Porecatu",
+    "empresa": "Tom Educação",
+    "url": "https://tomeducacao.gupy.io/job/eyJqb2JJZCI6MTMwNDUxNTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T13:50:30.824Z",
+    "modalidade": "Presencial",
+    "localizacao": "Porecatu / Paraná",
+    "identificada_em": "2026-12-17T14:00:50.339923+00:00",
+    "id": "332c36d5a2cc7ab15d13b398"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Professor de Programação | Piraí do Sul e Castro",
+    "empresa": "Tom Educação",
+    "url": "https://tomeducacao.gupy.io/job/eyJqb2JJZCI6MTMwNDUxNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T13:50:30.139Z",
+    "modalidade": "Presencial",
+    "localizacao": "Pirai do Sul / Paraná",
+    "identificada_em": "2026-12-17T14:00:50.340670+00:00",
+    "id": "b697f758690dc33db2bbd81b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Professor de Programação | Palmeira",
+    "empresa": "Tom Educação",
+    "url": "https://tomeducacao.gupy.io/job/eyJqb2JJZCI6MTMwNDUxNTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T13:50:30.090Z",
+    "modalidade": "Presencial",
+    "localizacao": "Palmeira / Paraná",
+    "identificada_em": "2026-12-17T14:00:50.341337+00:00",
+    "id": "706970a6f629c62d5ccaa0a5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Professor de Programação | Londrina, Cambé e Ibiporã",
+    "empresa": "Tom Educação",
+    "url": "https://tomeducacao.gupy.io/job/eyJqb2JJZCI6MTMwNDUxNTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T13:50:30.089Z",
+    "modalidade": "Presencial",
+    "localizacao": "Londrina / Paraná",
+    "identificada_em": "2026-12-17T14:00:50.342070+00:00",
+    "id": "cc009497e504826050f8f049"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Professor de Programação | Apucarana e Arapongas",
+    "empresa": "Tom Educação",
+    "url": "https://tomeducacao.gupy.io/job/eyJqb2JJZCI6MTMwNDUxNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T13:50:30.074Z",
+    "modalidade": "Presencial",
+    "localizacao": "Arapongas / Paraná",
+    "identificada_em": "2026-12-17T14:00:50.342789+00:00",
+    "id": "42ecf0c99129ec0342a9e00a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Professor de Programação | Jaguariaíva",
+    "empresa": "Tom Educação",
+    "url": "https://tomeducacao.gupy.io/job/eyJqb2JJZCI6MTMwNDUxNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T13:50:29.998Z",
+    "modalidade": "Presencial",
+    "localizacao": "Jaguariaiva / Paraná",
+    "identificada_em": "2026-12-17T14:00:50.343469+00:00",
+    "id": "d7ffab272cc9c623e332b12c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Professor de Programação | Foz do Iguaçu",
+    "empresa": "Tom Educação",
+    "url": "https://tomeducacao.gupy.io/job/eyJqb2JJZCI6MTMwNDUxNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T13:50:29.042Z",
+    "modalidade": "Presencial",
+    "localizacao": "Foz do Iguacu / Paraná",
+    "identificada_em": "2026-12-17T14:00:50.344243+00:00",
+    "id": "d814c84833da4c5a995f06b7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Professor de Programação | Andirá",
+    "empresa": "Tom Educação",
+    "url": "https://tomeducacao.gupy.io/job/eyJqb2JJZCI6MTMwNDUxNDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T13:50:28.990Z",
+    "modalidade": "Presencial",
+    "localizacao": "Andira / Paraná",
+    "identificada_em": "2026-12-17T14:00:50.344947+00:00",
+    "id": "a25998739bfc342ffbbb553b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Professor de Programação | Curitiba",
+    "empresa": "Tom Educação",
+    "url": "https://tomeducacao.gupy.io/job/eyJqb2JJZCI6MTMwNDUxNTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T13:50:28.952Z",
+    "modalidade": "Presencial",
+    "localizacao": "Curitiba / Paraná",
+    "identificada_em": "2026-12-17T14:00:50.345630+00:00",
+    "id": "414e4bab58f13528f0402429"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Redes Jr",
+    "empresa": "Santa Marcelina Educação",
+    "url": "https://vemprafamiliamarcelina.gupy.io/job/eyJqb2JJZCI6MTMwMTUyNzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T13:47:45.858Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-17T14:00:47.572065+00:00",
+    "id": "bbda4fa1ddf45ce7754b406f"
   }
 ]
