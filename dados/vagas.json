@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estagiário de Manutenção - PCM (São Carlos)",
-    "empresa": "Vagas Faber-Castell Brasil",
-    "url": "https://fabercastell.gupy.io/job/eyJqb2JJZCI6MTI5NjgyNzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T15:34:11.365Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Carlos / São Paulo",
-    "identificada_em": "2026-12-03T15:45:31.236541+00:00",
-    "id": "b75c36b61f0a9cfe47ff74a7"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estagiário de Projetos",
     "empresa": "Eletrobidu Energia Solar",
     "url": "https://eletrobidu.gupy.io/job/eyJqb2JJZCI6MTI5ODAzNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -12054,5 +12043,27 @@
     "localizacao": "Fortaleza / Ceará",
     "identificada_em": "2026-12-17T15:30:36.729862+00:00",
     "id": "4f997eca7867e7f4d94bcd35"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de GATE",
+    "empresa": "Costa Brasil",
+    "url": "https://costabrasil.gupy.io/job/eyJqb2JJZCI6MTI5ODM1MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T15:39:31.757Z",
+    "modalidade": "Presencial",
+    "localizacao": "Manaus / Amazonas",
+    "identificada_em": "2026-12-17T15:45:21.045708+00:00",
+    "id": "186f6d0f73fc3a18ef4756f6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ASSISTENTE DE ATENDIMENTO (PITSTOP MOVIDA) - MIGUEL SUTIL (CUIABÁ)",
+    "empresa": "Movida Aluguel de Carros",
+    "url": "https://movida.gupy.io/job/eyJqb2JJZCI6MTI5OTI1MjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T15:30:21.001Z",
+    "modalidade": "Presencial",
+    "localizacao": "Cuiabá / Mato Grosso",
+    "identificada_em": "2026-12-17T15:45:23.929389+00:00",
+    "id": "7e6fce616494ab7f96c1caa0"
   }
 ]
