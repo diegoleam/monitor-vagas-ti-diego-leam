@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Assistente de obras | São José do Rio Preto",
-    "empresa": "BRN Construtora",
-    "url": "https://brnpar.gupy.io/job/eyJqb2JJZCI6MTI5Nzk5ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T13:40:56.251Z",
-    "modalidade": "Presencial",
-    "localizacao": "São José do Rio Preto / São Paulo",
-    "identificada_em": "2026-12-03T13:45:22.782217+00:00",
-    "id": "b1afe2a72e96b8dbef0d0c5e"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor Sharepoint",
     "empresa": "Montreal | Tecnologia e Inovação",
     "url": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTI5ODAwODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11966,5 +11955,38 @@
     "localizacao": "Osasco / São Paulo",
     "identificada_em": "2026-12-17T13:30:35.227762+00:00",
     "id": "e3a9481134c3ff2319dad006"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Atendimento - Joinville/SC",
+    "empresa": "Sicredi",
+    "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwNDY4NDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T13:45:05.856Z",
+    "modalidade": "Presencial",
+    "localizacao": "Joinville / Santa Catarina",
+    "identificada_em": "2026-12-17T13:45:29.662714+00:00",
+    "id": "dd07a4a1e35f1c7b50757780"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ASSISTENTE DE ATENDIMENTO (PITSTOP MOVIDA) - SHOPPING GUARARAPES/PE",
+    "empresa": "Movida Aluguel de Carros",
+    "url": "https://movida.gupy.io/job/eyJqb2JJZCI6MTI5OTI1MjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T13:38:23.227Z",
+    "modalidade": "Presencial",
+    "localizacao": "Recife / Pernambuco",
+    "identificada_em": "2026-12-17T13:45:32.441243+00:00",
+    "id": "c19574e122aae34e4dceecc3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário (Banco de Talentos)",
+    "empresa": "Vagas Grupo Sabin",
+    "url": "https://gruposabin.gupy.io/job/eyJqb2JJZCI6MTMwNDY1ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T13:38:03.545Z",
+    "modalidade": "Presencial",
+    "localizacao": "Uberaba / Minas Gerais",
+    "identificada_em": "2026-12-17T13:45:32.585233+00:00",
+    "id": "15ab8119eb01fb351d25b42c"
   }
 ]
