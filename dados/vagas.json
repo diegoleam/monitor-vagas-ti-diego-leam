@@ -1,16 +1,5 @@
 [
   {
-    "portal": "Gupy",
-    "titulo": "Desenvolvedor Fullstack SR (PHP e React)",
-    "empresa": "Join | Creative Tech",
-    "url": "https://jointecnologia.gupy.io/job/eyJqb2JJZCI6MTI5ODQ4MjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T22:40:01.428Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-03T22:45:30.578895+00:00",
-    "id": "6a4b2e22a8dec99f11572149"
-  },
-  {
     "portal": "2via",
     "titulo": "Vaga home office na Quality Digital: Técnico de Suporte Júnior com ensino médio, escala 5×2 e benefícios",
     "empresa": "Não informada",
@@ -11845,5 +11834,16 @@
     "localizacao": "Bogotá",
     "identificada_em": "2026-12-17T21:45:25.464432+00:00",
     "id": "7c9771ce970ca50b5260cf44"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Representante Técnico(a) | Inocência-MS",
+    "empresa": "Michael Page | Enterprise Solutions 2",
+    "url": "https://pageoutsourcingbr.gupy.io/job/eyJqb2JJZCI6MTMwNTA4OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T22:35:48.300Z",
+    "modalidade": "Presencial",
+    "localizacao": "Inocência / Mato Grosso do Sul",
+    "identificada_em": "2026-12-17T22:45:26.018247+00:00",
+    "id": "bc099e1344422657f1792af4"
   }
 ]
