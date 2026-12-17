@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ATENDENTE DE SUPORTE | CSC",
-    "empresa": "Oportunidades Confidenciais",
-    "url": "https://oportunidadesconfidenciais.gupy.io/job/eyJqb2JJZCI6MTI5NTk3MjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T18:31:35.100Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-12-03T18:45:26.819875+00:00",
-    "id": "06ed89e9f8e1a788beb77948"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Instrutor(a) de Informática - Instrutor(a) de Educação Profissional III - Desenvolvimento de Sistemas (CADASTRO RESERVA)",
-    "empresa": "SENAI - GO",
-    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTI5NzYyODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T18:38:38.063Z",
-    "modalidade": "Presencial",
-    "localizacao": "Catalão / Goiás",
-    "identificada_em": "2026-12-03T18:45:25.582341+00:00",
-    "id": "068899c8423701259b6812ee"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE DADOS SR",
-    "empresa": "Página de Carreira",
-    "url": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTI5ODI4MjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T18:37:58.780Z",
-    "modalidade": "Presencial",
-    "localizacao": "Fortaleza / Ceará",
-    "identificada_em": "2026-12-03T18:45:36.156566+00:00",
-    "id": "697349e72175be67d8679813"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente de Patrimônio e Fundiário II",
     "empresa": "Auren Energia",
     "url": "https://aurenenergia.gupy.io/job/eyJqb2JJZCI6MTI5NjM4NjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11856,5 +11823,16 @@
     "localizacao": "Itapeva / São Paulo",
     "identificada_em": "2026-12-17T18:30:39.643863+00:00",
     "id": "296f94af2c03a93c48202f2f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Recuperação de Crédito I – Foco em Dados e Automação",
+    "empresa": "Central Ailos",
+    "url": "https://centralailos.gupy.io/job/eyJqb2JJZCI6MTMwNDkxODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T18:38:15.585Z",
+    "modalidade": "Presencial",
+    "localizacao": "Blumenau / Santa Catarina",
+    "identificada_em": "2026-12-17T18:45:34.742122+00:00",
+    "id": "b357166322470466d5dfbd7a"
   }
 ]
