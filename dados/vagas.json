@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ASSISTENTE PATRIMONIO - HOSPITAL MUNICIPAL PEDRO II",
-    "empresa": "SPDM/PAIS RIO DE JANEIRO",
-    "url": "https://spdmpaisrj.gupy.io/job/eyJqb2JJZCI6MTI5ODQ2MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T21:42:59.612Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-03T21:45:21.716176+00:00",
-    "id": "0bcdcd5796b871a73434343b"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Chile - Técnico Soporte Terreno Nivel 1",
-    "empresa": "Logicalis Chile",
-    "url": "https://vacanteslogicalischile.gupy.io/job/eyJqb2JJZCI6MTI5MjMyMTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T21:40:40.577Z",
-    "modalidade": "Presencial",
-    "localizacao": "Salamanca",
-    "identificada_em": "2026-12-03T21:45:21.834387+00:00",
-    "id": "0bc3cea1a0898e36417e834b"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ANALISTA DE DADOS TRIBUTARIO SENIOR | HIBRIDO - BELO HORIZONTE",
     "empresa": "Localiza&Co",
     "url": "https://localiza.gupy.io/job/eyJqb2JJZCI6MTIxNzkwODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11856,5 +11834,27 @@
     "localizacao": "Três Lagoas / Mato Grosso do Sul",
     "identificada_em": "2026-12-17T21:15:24.078985+00:00",
     "id": "a22610b189842e683f38f0f8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Chile - Operador NOC",
+    "empresa": "Logicalis Chile",
+    "url": "https://vacanteslogicalischile.gupy.io/job/eyJqb2JJZCI6MTMwMTg3ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T21:41:53.851Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Las Condes",
+    "identificada_em": "2026-12-17T21:45:24.051685+00:00",
+    "id": "bc0809c664d4d77e7746dd2e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Cybersecurity Analyst - P8 - Colombia",
+    "empresa": "Logicalis Latam",
+    "url": "https://vacanteslogicalislatam.gupy.io/job/eyJqb2JJZCI6MTMwMDA2ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T21:34:35.813Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Bogotá",
+    "identificada_em": "2026-12-17T21:45:25.464432+00:00",
+    "id": "7c9771ce970ca50b5260cf44"
   }
 ]
