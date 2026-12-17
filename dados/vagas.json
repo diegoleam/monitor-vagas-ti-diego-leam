@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Dados Sênior - RevOps | Remoto",
-    "empresa": "Aurum",
-    "url": "https://aurum.gupy.io/job/eyJqb2JJZCI6MTI5ODA0NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T14:42:28.170Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-03T14:45:41.973361+00:00",
-    "id": "f5220a8fbc9e9421d811c501"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Programador de Manutenção Pl",
-    "empresa": "Complexos Industriais - Fábricas",
-    "url": "https://cacaushow-industria.gupy.io/job/eyJqb2JJZCI6MTI5ODA2NjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T14:43:00.719Z",
-    "modalidade": "Presencial",
-    "localizacao": "Itapevi / São Paulo",
-    "identificada_em": "2026-12-03T14:45:43.124635+00:00",
-    "id": "07efbc536c45089ce404edd3"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista Sênior - AI Software Developer",
-    "empresa": "Rede Américas Corporativo",
-    "url": "https://saudeamericascorp.gupy.io/job/eyJqb2JJZCI6MTI0OTg3OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T14:40:17.979Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-03T14:45:28.207488+00:00",
-    "id": "7f5a6f40a2c4e4248a377efe"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de TI",
-    "empresa": "Empresa Confidencial",
-    "url": "https://vagas-reservadas.gupy.io/job/eyJqb2JJZCI6MTI5ODA1MjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T14:39:04.762Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-03T14:45:28.308884+00:00",
-    "id": "39ac72d08ff8d5e8799bde20"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Engenheiro de Dados Sênior",
     "empresa": "Mycon",
     "url": "https://mycon.gupy.io/job/eyJqb2JJZCI6MTI5Nzk2NDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -12109,5 +12065,27 @@
     "localizacao": "Campinas / São Paulo",
     "identificada_em": "2026-12-17T14:30:37.202122+00:00",
     "id": "44badc9201f694fa38eae87a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio em Testes de Software",
+    "empresa": "SiDi",
+    "url": "https://sidi.gupy.io/job/eyJqb2JJZCI6MTMwNDY4NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T14:38:57.343Z",
+    "modalidade": "Presencial",
+    "localizacao": "Recife / Pernambuco",
+    "identificada_em": "2026-12-17T14:45:31.045838+00:00",
+    "id": "ac6949ca4a08145215263173"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ASSISTENTE DE ATENDIMENTO (PITSTOP MOVIDA) - SHOPPING CIDADE (BH)",
+    "empresa": "Movida Aluguel de Carros",
+    "url": "https://movida.gupy.io/job/eyJqb2JJZCI6MTMwMDE3NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T14:35:39.810Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-17T14:45:23.206785+00:00",
+    "id": "aa42b366a59d4787d4765900"
   }
 ]
