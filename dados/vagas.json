@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "TECH LEAD .NET / C# – MICROSSERVIÇOS, AZURE & IA - RHA4751",
-    "empresa": "Spread Tecnologia",
-    "url": "https://spread.gupy.io/job/eyJqb2JJZCI6MTI5ODEwNjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T15:25:28.477Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-03T15:30:39.676087+00:00",
-    "id": "5412ff814d5daaecc91f980d"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista Suporte TI Jr.",
-    "empresa": "Vivo Vita",
-    "url": "https://vivovita.gupy.io/job/eyJqb2JJZCI6MTI5ODExMDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T15:27:53.805Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-03T15:30:43.473549+00:00",
-    "id": "4e934e66700374041968e7e3"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico Redes - Pessoa com deficiência",
-    "empresa": "Vivo Vita",
-    "url": "https://vivovita.gupy.io/job/eyJqb2JJZCI6MTI5ODEwMTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T15:19:46.557Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-03T15:30:51.420746+00:00",
-    "id": "d125a3261ee90255fb872721"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Especialista de Engenharia de Dados Sênior (Google Cloud)",
-    "empresa": "Leega Consultoria",
-    "url": "https://leega.gupy.io/job/eyJqb2JJZCI6MTI5ODExMDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T15:24:01.995Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-03T15:30:52.766858+00:00",
-    "id": "8dce1ad224e26cb485dcafc2"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estagiário de Manutenção - PCM (São Carlos)",
     "empresa": "Vagas Faber-Castell Brasil",
     "url": "https://fabercastell.gupy.io/job/eyJqb2JJZCI6MTI5NjgyNzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -12054,5 +12010,49 @@
     "localizacao": "Inocência / Mato Grosso do Sul",
     "identificada_em": "2026-12-17T15:15:40.720006+00:00",
     "id": "962b900d7973c2a512604802"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Consultora RPA Júnior",
+    "empresa": "BIP Brasil",
+    "url": "https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTMwNDc4NTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T15:23:21.908Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-17T15:30:34.029298+00:00",
+    "id": "6657402a8467d4cc438e1453"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Arquiteto(a) RPA | Líder Técnico",
+    "empresa": "BIP Brasil",
+    "url": "https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTMwNDc4MzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T15:20:04.969Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-17T15:30:35.320250+00:00",
+    "id": "417c14ae578341cf9bb9d89d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO SERVICE DESK JR",
+    "empresa": "Movida Aluguel de Carros",
+    "url": "https://movida.gupy.io/job/eyJqb2JJZCI6MTI5ODU3NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T15:22:55.349Z",
+    "modalidade": "Presencial",
+    "localizacao": "Mogi das Cruzes / São Paulo",
+    "identificada_em": "2026-12-17T15:30:35.200174+00:00",
+    "id": "1debbfbd7a0740838d8e1e8d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ASSISTENTE DE ATENDIMENTO (PITSTOP MOVIDA) - NORTH SHOPPING JÓQUEI (FORTALEZA)",
+    "empresa": "Movida Aluguel de Carros",
+    "url": "https://movida.gupy.io/job/eyJqb2JJZCI6MTI5OTI1MDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T15:16:37.833Z",
+    "modalidade": "Presencial",
+    "localizacao": "Fortaleza / Ceará",
+    "identificada_em": "2026-12-17T15:30:36.729862+00:00",
+    "id": "4f997eca7867e7f4d94bcd35"
   }
 ]
