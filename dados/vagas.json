@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "|LOJAS RENNER| Auxiliar de Expedição - SH PENHA",
-    "empresa": "Lojas Renner S.A.",
-    "url": "https://renner.gupy.io/job/eyJqb2JJZCI6MTEwODk0ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T11:03:02.510Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-03T11:15:32.968963+00:00",
-    "id": "4f4e9f40a7b57f18992b1fe9"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Aprendiz - Atendimento",
     "empresa": "BP - A Beneficência Portuguesa de São Paulo",
     "url": "https://vemserbp.gupy.io/job/eyJqb2JJZCI6MTI4NTQyMzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11966,5 +11955,16 @@
     "localizacao": "Várzea Grande / Mato Grosso",
     "identificada_em": "2026-12-16T22:30:47.964818+00:00",
     "id": "601f05706ba3f26da1226cc2"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Gerente de Engenharia de Software",
+    "empresa": "Unimed Fortaleza",
+    "url": "https://unimedfortaleza.gupy.io/job/eyJqb2JJZCI6MTMwNDU2MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T11:05:44.405Z",
+    "modalidade": "Presencial",
+    "localizacao": "Fortaleza / Ceará",
+    "identificada_em": "2026-12-17T11:15:30.638755+00:00",
+    "id": "2b507b2267f0b3b603ed68b0"
   }
 ]
