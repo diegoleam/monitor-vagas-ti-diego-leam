@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ANALISTA  DESENVOLVEDOR JAVA PL",
-    "empresa": "Globalweb",
-    "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI4MjUyNDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T17:26:50.274Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-03T17:30:40.705595+00:00",
-    "id": "fa55c39de3b712f9913bb117"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "22768-Cientista de Dados",
-    "empresa": "Hitss Brasil",
-    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI3OTM5NjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T17:23:47.103Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-03T17:30:46.703496+00:00",
-    "id": "cd4548079c4776e26e9cca92"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Desenvolvedor de Sistemas, Oracle Forms",
-    "empresa": "Certsys",
-    "url": "https://certsys.gupy.io/job/eyJqb2JJZCI6MTI5NzAyNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T17:20:12.951Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-03T17:30:40.709655+00:00",
-    "id": "637f5d204940d498555980df"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Produção | Alagoinhas/BA | Vaga Exclusiva para PCD",
-    "empresa": "Industria São Miguel",
-    "url": "https://ism.gupy.io/job/eyJqb2JJZCI6MTI5ODIwMTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T17:29:46.242Z",
-    "modalidade": "Presencial",
-    "localizacao": "Alagoinhas / Bahia",
-    "identificada_em": "2026-12-03T17:30:29.824997+00:00",
-    "id": "283ce7e5489f179dd9004cb5"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "OPERADOR TÉCNICO SR",
     "empresa": "Globalweb",
     "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI5MTY3MDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11944,5 +11900,16 @@
     "localizacao": "Itatiba / São Paulo",
     "identificada_em": "2026-12-17T17:15:24.949513+00:00",
     "id": "0c16e3e751d3e0a2c35a8c40"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE TI Jr",
+    "empresa": "Elinsa do Brasil",
+    "url": "https://grupoamperelinsa.gupy.io/job/eyJqb2JJZCI6MTMwNDg1NDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T17:26:06.297Z",
+    "modalidade": "Presencial",
+    "localizacao": "Paragominas / Pará",
+    "identificada_em": "2026-12-17T17:30:29.435077+00:00",
+    "id": "dd5f7ad8e2032bd4676fbcc4"
   }
 ]
