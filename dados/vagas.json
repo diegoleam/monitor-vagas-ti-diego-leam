@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Operações Junior (O&M)",
-    "empresa": "E1 Energia",
-    "url": "https://e1.gupy.io/job/eyJqb2JJZCI6MTI5NzkzODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T13:29:12.743Z",
-    "modalidade": "Presencial",
-    "localizacao": "Fortaleza / Ceará",
-    "identificada_em": "2026-12-03T13:30:29.159093+00:00",
-    "id": "feba4cc4f8baf48aae07fd8a"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente de obras | São José do Rio Preto",
     "empresa": "BRN Construtora",
     "url": "https://brnpar.gupy.io/job/eyJqb2JJZCI6MTI5Nzk5ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11966,5 +11955,16 @@
     "localizacao": "Indaiatuba / São Paulo",
     "identificada_em": "2026-12-17T13:15:22.515075+00:00",
     "id": "92aeaf93ffdb57329e365f02"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ASSISTENTE DE ATENDIMENTO (PITSTOP MOVIDA) - OSASCO/SP",
+    "empresa": "Movida Aluguel de Carros",
+    "url": "https://movida.gupy.io/job/eyJqb2JJZCI6MTI5OTI1OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T13:24:41.558Z",
+    "modalidade": "Presencial",
+    "localizacao": "Osasco / São Paulo",
+    "identificada_em": "2026-12-17T13:30:35.227762+00:00",
+    "id": "e3a9481134c3ff2319dad006"
   }
 ]
