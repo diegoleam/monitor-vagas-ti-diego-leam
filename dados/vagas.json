@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "FINDES - Técnico Suporte de TI - Grande Vitória",
-    "empresa": "FINDES",
-    "url": "https://findes.gupy.io/job/eyJqb2JJZCI6MTI5NDcwNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T19:29:20.475Z",
-    "modalidade": "Presencial",
-    "localizacao": "Serra / Espírito Santo",
-    "identificada_em": "2026-12-03T19:30:33.535131+00:00",
-    "id": "8eb64c51c807405bf4ea6b54"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "22535-Analista de Infraestrutura",
     "empresa": "Hitss Brasil",
     "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NDgyNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11801,5 +11790,38 @@
     "localizacao": "Belo Horizonte / Minas Gerais",
     "identificada_em": "2026-12-17T19:15:38.132674+00:00",
     "id": "f5fe312c23bf227e6d737ba5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "DESENVOLVEDOR FULL STACK SR",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwNDY2MjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T19:19:13.179Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-17T19:30:44.326782+00:00",
+    "id": "ce30bff4554429d1ae33d30d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) de Suporte de TI",
+    "empresa": "3tentos",
+    "url": "https://3tentos.gupy.io/job/eyJqb2JJZCI6MTMwMTE1MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T19:29:53.050Z",
+    "modalidade": "Presencial",
+    "localizacao": "Cruz Alta / Rio Grande do Sul",
+    "identificada_em": "2026-12-17T19:30:39.812227+00:00",
+    "id": "76a6cbb8b81e72d5c66c4e0e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SUPORTE TI - PLENO",
+    "empresa": "CSN - Companhia Siderúrgica Nacional",
+    "url": "https://csn.gupy.io/job/eyJqb2JJZCI6MTMwNDk1NzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T19:20:34.816Z",
+    "modalidade": "Presencial",
+    "localizacao": "Araucária / Paraná",
+    "identificada_em": "2026-12-17T19:30:39.812735+00:00",
+    "id": "f4566be5009720d93a9ab9a4"
   }
 ]
