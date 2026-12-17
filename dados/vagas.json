@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor Full Stack IA Sr",
-    "empresa": "GrupoSC Distribuidora de Medicamentos",
-    "url": "https://gruposc.gupy.io/job/eyJqb2JJZCI6MTI5NzkxMzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T12:21:19.194Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-03T12:30:38.585066+00:00",
-    "id": "621a3d8055a0d4b22f441a88"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente de Planejamento de Manutenção e Suprimentos (PCD) – São Bernardo do Campo/SP",
-    "empresa": "Confidencial",
-    "url": "https://confidencialindustriaquimica.gupy.io/job/eyJqb2JJZCI6MTI5NDgwNjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T12:23:41.268Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Bernardo do Campo / São Paulo",
-    "identificada_em": "2026-12-03T12:30:35.937033+00:00",
-    "id": "4cf67787a5d9998a405f238a"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente de Inteligência de Mercado - Vitória/ES",
     "empresa": "wmtrading",
     "url": "https://wmtrading.gupy.io/job/eyJqb2JJZCI6MTI5Nzk0MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11933,5 +11911,38 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-17T12:15:23.732419+00:00",
     "id": "3a05d665b18b8935378f65e3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista de Infraestrutura & Cloud",
+    "empresa": "Imediato",
+    "url": "https://imediatonexway.gupy.io/job/eyJqb2JJZCI6MTMwNDU5MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T12:16:19.634Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Ribeirão Preto / São Paulo",
+    "identificada_em": "2026-12-17T12:30:36.973684+00:00",
+    "id": "33e9b5dc674395b861e3d95a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ASSISTENTE DE ATENDIMENTO (PITSTOP MOVIDA) - JARDIM SÃO LUIS/SP",
+    "empresa": "Movida Aluguel de Carros",
+    "url": "https://movida.gupy.io/job/eyJqb2JJZCI6MTI5ODU3MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T12:29:48.988Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-17T12:30:24.972323+00:00",
+    "id": "a4d697533e68dd038712bbcb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Rede e Segurança da Informação - Vitória ES",
+    "empresa": "Lanlink Informática",
+    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTMwNDI0NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T12:25:07.168Z",
+    "modalidade": "Presencial",
+    "localizacao": "Vitória / Espírito Santo",
+    "identificada_em": "2026-12-17T12:30:38.302605+00:00",
+    "id": "7b6650297a55eef7ef0ef1f5"
   }
 ]
