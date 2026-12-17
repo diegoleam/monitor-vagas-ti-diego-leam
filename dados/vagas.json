@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Assistente Operacional II",
-    "empresa": "Cargolift",
-    "url": "https://cargolift.gupy.io/job/eyJqb2JJZCI6MTI5ODA0NzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T14:26:54.534Z",
-    "modalidade": "Presencial",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-12-03T14:30:33.893210+00:00",
-    "id": "4ab8e80e7859b374789715f2"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Sistemas SR - Foco em sistema MV e Tasy",
-    "empresa": "Rede Américas Corporativo",
-    "url": "https://saudeamericascorp.gupy.io/job/eyJqb2JJZCI6MTI1MDU5NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T14:25:52.116Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-03T14:30:34.002844+00:00",
-    "id": "21be02967f93526f4da99d28"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "1111013-TECNICO(A) MANUTENCAO FLORESTAL III",
-    "empresa": "Suzano",
-    "url": "https://suzano.gupy.io/job/eyJqb2JJZCI6MTI5NTM5NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T14:25:49.702Z",
-    "modalidade": "Presencial",
-    "localizacao": "Caçapava / São Paulo",
-    "identificada_em": "2026-12-03T14:30:37.897310+00:00",
-    "id": "30bc358979d3290b4875b6c1"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Supervisor de Suporte Técnico, NOC e SOC",
-    "empresa": "Tempo",
-    "url": "https://tempo.gupy.io/job/eyJqb2JJZCI6MTI5ODA0MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-03T14:17:44.658Z",
-    "modalidade": "Presencial",
-    "localizacao": "Barueri / São Paulo",
-    "identificada_em": "2026-12-03T14:30:36.380938+00:00",
-    "id": "c9e65021aa868c0b8921c4b7"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Dados Sênior - RevOps | Remoto",
     "empresa": "Aurum",
     "url": "https://aurum.gupy.io/job/eyJqb2JJZCI6MTI5ODA0NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -12120,5 +12076,38 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-17T14:00:47.572065+00:00",
     "id": "bbda4fa1ddf45ce7754b406f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário",
+    "empresa": "Vagas Grupo Sabin",
+    "url": "https://gruposabin.gupy.io/job/eyJqb2JJZCI6MTMwMjAyMjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T14:24:35.251Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belém / Pará",
+    "identificada_em": "2026-12-17T14:30:30.071294+00:00",
+    "id": "d2fe71d58e98da76d07072d1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ASSISTENTE DE ATENDIMENTO (PITSTOP MOVIDA) - SHOPPING CURITIBA",
+    "empresa": "Movida Aluguel de Carros",
+    "url": "https://movida.gupy.io/job/eyJqb2JJZCI6MTI5OTI1ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T14:22:30.190Z",
+    "modalidade": "Presencial",
+    "localizacao": "Curitiba / Paraná",
+    "identificada_em": "2026-12-17T14:30:30.524956+00:00",
+    "id": "d2ed40524c63443e30a6bea6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "20211-Especialista Desenvolvedor",
+    "empresa": "Hitss Brasil",
+    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTMwMjc1MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-17T14:17:36.131Z",
+    "modalidade": "Presencial",
+    "localizacao": "Campinas / São Paulo",
+    "identificada_em": "2026-12-17T14:30:37.202122+00:00",
+    "id": "44badc9201f694fa38eae87a"
   }
 ]
