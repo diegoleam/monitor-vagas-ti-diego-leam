@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "TÉCNICO DE SUPORTE - HOSPITAL MUNICIPAL PEDRO II",
-    "empresa": "SPDM/PAIS RIO DE JANEIRO",
-    "url": "https://spdmpaisrj.gupy.io/job/eyJqb2JJZCI6MTI5OTE0MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T20:26:26.049Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-04T20:30:33.507908+00:00",
-    "id": "4d91e42ec3a1f41951e74c1f"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE REDES JR",
-    "empresa": "ADMINISTRADOR DE REDES",
-    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5OTEzNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T20:16:59.124Z",
-    "modalidade": "Presencial",
-    "localizacao": "Santa Cruz do Sul / Rio Grande do Sul",
-    "identificada_em": "2026-12-04T20:30:41.641280+00:00",
-    "id": "77b51d6295ec259e86bf9c42"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa Data Scientist - Especialista",
     "empresa": "SmartTravel",
     "url": "https://smart.gupy.io/job/eyJqb2JJZCI6MTI5NzQ1NjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11768,5 +11746,49 @@
     "localizacao": "Tiros / Minas Gerais",
     "identificada_em": "2026-12-18T20:15:30.631702+00:00",
     "id": "396191d86ced918fce48e417"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Automação (RPA)",
+    "empresa": "Grupo SysMap",
+    "url": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTMwMTAzODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T20:27:37.633Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-18T20:30:31.448479+00:00",
+    "id": "fa534548ee6385687b6cacc0"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Redes (Network Security)",
+    "empresa": "ISH Tecnologia",
+    "url": "https://ishtecnologia.gupy.io/job/eyJqb2JJZCI6MTMwMTAwMDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T20:18:46.252Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-18T20:30:44.709310+00:00",
+    "id": "8deebafe4b7a0e7c8c08380f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Operações de Trading Sênior",
+    "empresa": "Brava Energia",
+    "url": "https://bravaenergia.gupy.io/job/eyJqb2JJZCI6MTMwNTUwOTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T20:26:18.253Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-18T20:30:31.634704+00:00",
+    "id": "939532715611ec3f73149943"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) de Manutenção Pl",
+    "empresa": "Vibra Energia",
+    "url": "https://vibraenergia.gupy.io/job/eyJqb2JJZCI6MTMwNTYyOTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T20:16:05.736Z",
+    "modalidade": "Presencial",
+    "localizacao": "Guamaré / Rio Grande do Norte",
+    "identificada_em": "2026-12-18T20:30:38.005886+00:00",
+    "id": "5b23d25aa8bf9aed66e162de"
   }
 ]
