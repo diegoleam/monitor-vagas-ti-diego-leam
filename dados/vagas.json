@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Treinamento - Especialista em Sistemas I (Educação Continuada)",
-    "empresa": "Inatel",
-    "url": "https://inatel.gupy.io/job/eyJqb2JJZCI6MTI5ODY1NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T12:43:42.846Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Santa Rita do Sapucaí / Minas Gerais",
-    "identificada_em": "2026-12-04T12:45:22.223472+00:00",
-    "id": "765852dc234b599190698acb"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "12974987 - Analista de Operações",
-    "empresa": "MTP Métodos e Tecnologia – Brasil",
-    "url": "https://mtpbrasil.gupy.io/job/eyJqb2JJZCI6MTI5NzQ5ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T12:38:21.828Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-04T12:45:24.979139+00:00",
-    "id": "31deeb1a9cb1057d0965e3f5"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TÉCNICO DE MANUTENÇÃO (TI) P/C9- TJMG - Governador Valadares",
-    "empresa": "Wyntech",
-    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTI5NzMwMDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T12:39:57.509Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-12-04T12:45:28.921294+00:00",
-    "id": "fdf7066001046133d14460a2"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "TÉCNICO DE SUPORTE (TI) P/103- TIC",
     "empresa": "Wyntech",
     "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTI5ODM0MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11812,5 +11779,60 @@
     "localizacao": "Fortaleza / Ceará",
     "identificada_em": "2026-12-18T12:15:34.222092+00:00",
     "id": "8c7964db0b7ce886da965cdd"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Programador iOS SR",
+    "empresa": "Grupo SysMap",
+    "url": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTMwNTA0NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T12:31:41.402Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-18T12:45:33.742733+00:00",
+    "id": "d32029adf631b242e198b0c6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE DADOS SENIOR",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTMwMjIwNzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T12:36:58.018Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-18T12:45:32.464717+00:00",
+    "id": "9ce119893aaf53d52bfca5a3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Expedição",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwMjgyMzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T12:41:24.568Z",
+    "modalidade": "Presencial",
+    "localizacao": "Simões Filho / Bahia",
+    "identificada_em": "2026-12-18T12:45:18.632655+00:00",
+    "id": "dc80f68b1010b73d3eb66d3f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Produção",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwMjgyNDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T12:40:24.481Z",
+    "modalidade": "Presencial",
+    "localizacao": "Simões Filho / Bahia",
+    "identificada_em": "2026-12-18T12:45:18.700936+00:00",
+    "id": "bdb489ae677d50093cace673"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Expedição",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwMjgyOTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T12:39:19.210Z",
+    "modalidade": "Presencial",
+    "localizacao": "Simões Filho / Bahia",
+    "identificada_em": "2026-12-18T12:45:19.917151+00:00",
+    "id": "ec059411574e5cd5e278cb68"
   }
 ]
