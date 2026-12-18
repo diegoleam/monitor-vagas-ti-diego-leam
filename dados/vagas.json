@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Help Desk Analyst N1",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5ODM1OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T17:58:54.098Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Bogotá",
-    "identificada_em": "2026-12-04T18:00:33.677523+00:00",
-    "id": "276db6044c1781b7275ce022"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista Segurança da Informação Sr",
-    "empresa": "Grupo Ultra",
-    "url": "https://grupoultra.gupy.io/job/eyJqb2JJZCI6MTI5ODk0ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T17:57:12.318Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-04T18:00:34.950169+00:00",
-    "id": "babfa447daa647d5bcd52b6e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "SERTAOZINHO - PROGRAMA DE ESTAGIO 2027.1 [ENGENHARIA ]",
-    "empresa": "WEG - Estágio",
-    "url": "https://wegestagio.gupy.io/job/eyJqb2JJZCI6MTI5ODk3NjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T17:51:58.350Z",
-    "modalidade": "Presencial",
-    "localizacao": "Sertãozinho / São Paulo",
-    "identificada_em": "2026-12-04T18:00:49.971742+00:00",
-    "id": "55bff5a1a1c5e1222fb1c865"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Engenheiro de Dados Especialista (FinOps | AWS/GCP)",
     "empresa": "Leega Consultoria",
     "url": "https://leega.gupy.io/job/eyJqb2JJZCI6MTI5ODg1NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11823,5 +11790,38 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-18T17:45:27.757043+00:00",
     "id": "8d95f017e8bcb1ac5e87c282"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Desenvolvedora de Software PL - BU SWI",
+    "empresa": "NOVUS Automation",
+    "url": "https://novusprodutoseletronicos.gupy.io/job/eyJqb2JJZCI6MTMwNTMxNjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T14:09:56.811Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Canoas / Rio Grande do Sul",
+    "identificada_em": "2026-12-18T18:00:50.559141+00:00",
+    "id": "ff1a7e2ba6411a2841e2da7d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Suprimentos - Tiros/MG",
+    "empresa": "Tirolez",
+    "url": "https://tirolez.gupy.io/job/eyJqb2JJZCI6MTMwMDMzMDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T17:59:41.644Z",
+    "modalidade": "Presencial",
+    "localizacao": "Tiros / Minas Gerais",
+    "identificada_em": "2026-12-18T18:00:41.005643+00:00",
+    "id": "5d7c64a8059bcbc549fb37cb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "INSTALADOR E REPARADOR REDE EXTERNA II (SINOP/MT)",
+    "empresa": "TELEMONT",
+    "url": "https://telemont.gupy.io/job/eyJqb2JJZCI6MTMwNDI4ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T17:57:22.580Z",
+    "modalidade": "Presencial",
+    "localizacao": "Cuiabá / Mato Grosso",
+    "identificada_em": "2026-12-18T18:00:55.060413+00:00",
+    "id": "0024f6b23c0dcd730bd8c169"
   }
 ]
