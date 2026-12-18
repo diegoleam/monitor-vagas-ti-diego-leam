@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor Full Stack Pleno | Fortaleza (CE)",
-    "empresa": "Mobit Tecnologia",
-    "url": "https://mobit.gupy.io/job/eyJqb2JJZCI6MTI5NzM1OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T19:26:12.245Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Fortaleza / Ceará",
-    "identificada_em": "2026-12-04T19:30:39.000751+00:00",
-    "id": "38422b3f7236f7e68a5d3f00"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Laboratorista Química - Técnico(a) I (SEDUC)",
-    "empresa": "SENAI - GO",
-    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTI5NzU3MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T19:26:37.327Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio Verde / Goiás",
-    "identificada_em": "2026-12-04T19:30:32.257210+00:00",
-    "id": "8bc301b496a3b188ed927393"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Processos (Desenvolvedor RPA) | Cresol Raiz (Novo Hamburgo/RS)",
     "empresa": "Cresol Oficial",
     "url": "https://cresolcarreiras.gupy.io/job/eyJqb2JJZCI6MTI5OTA0ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11735,5 +11713,49 @@
     "localizacao": "Vila Velha / Espírito Santo",
     "identificada_em": "2026-12-18T19:15:59.356001+00:00",
     "id": "3378eaffd9dc0785e6eb5611"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "LINHARES - PROGRAMA DE ESTÁGIO 2027.1 [ENGENHARIA E TECNOLOGIA DA INFORMAÇÃO]",
+    "empresa": "WEG - Estágio",
+    "url": "https://wegestagio.gupy.io/job/eyJqb2JJZCI6MTMwNTIwMDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T19:29:36.558Z",
+    "modalidade": "Presencial",
+    "localizacao": "Linhares / Espírito Santo",
+    "identificada_em": "2026-12-18T19:30:49.596040+00:00",
+    "id": "2ad285560893c5d92ce95c0b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte N2",
+    "empresa": "PensoJobs",
+    "url": "https://penso.gupy.io/job/eyJqb2JJZCI6MTMwMjg5NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T19:26:00.683Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-18T19:30:38.161436+00:00",
+    "id": "41db64e83b80692d6d35f31d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "0703 - Assistente de BI - Sede Administrativa - Guarapuava/PR",
+    "empresa": "Sicredi",
+    "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwNTU0NDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T19:24:04.340Z",
+    "modalidade": "Presencial",
+    "localizacao": "Guarapuava / Paraná",
+    "identificada_em": "2026-12-18T19:30:34.085834+00:00",
+    "id": "194079f19dba228c5ea44e19"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte Técnico PL",
+    "empresa": "Grupo Moura",
+    "url": "https://grupomoura.gupy.io/job/eyJqb2JJZCI6MTI4NDk0NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T19:21:59.971Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Jardim / Pernambuco",
+    "identificada_em": "2026-12-18T19:30:38.206452+00:00",
+    "id": "b0914455a53a1deba1b059be"
   }
 ]
