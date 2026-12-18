@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estagiário de Sistemas",
-    "empresa": "aberttasaúde",
-    "url": "https://aberttasaude.gupy.io/job/eyJqb2JJZCI6MTI5OTE3MzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T21:22:54.046Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-12-04T21:30:28.049521+00:00",
-    "id": "0a00ab6b6dd6bfaace0e10fe"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio em Planejamento e Performance",
     "empresa": "betunel-oficial",
     "url": "https://betunel.gupy.io/job/eyJqb2JJZCI6MTI5OTE4MTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11724,5 +11713,27 @@
     "localizacao": "Dom Pedrito / Rio Grande do Sul",
     "identificada_em": "2026-12-18T21:15:39.977595+00:00",
     "id": "8846be5a06aadad76d5fc0b3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "GERENTE DE ENGENHARIA DE TI - COMUNIDADE PESSOAS",
+    "empresa": "Itaú Unibanco",
+    "url": "https://vemproitau.gupy.io/job/eyJqb2JJZCI6MTI5Njg1MTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T21:27:08.109Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-18T21:30:30.778096+00:00",
+    "id": "345454d2fc5ea0150e20d88c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Instalações de Vídeo | Cacau Park",
+    "empresa": "Parques",
+    "url": "https://cacaushow-parques.gupy.io/job/eyJqb2JJZCI6MTMwNTY3MjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T21:24:26.024Z",
+    "modalidade": "Presencial",
+    "localizacao": "Itu / São Paulo",
+    "identificada_em": "2026-12-18T21:30:30.987498+00:00",
+    "id": "ef53df9bbe27200dcf0ddb53"
   }
 ]
