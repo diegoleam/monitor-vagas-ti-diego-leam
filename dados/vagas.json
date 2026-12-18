@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura de T.I. Pleno | Holding",
-    "empresa": "Grupo Iter",
-    "url": "https://grupoiter.gupy.io/job/eyJqb2JJZCI6MTI5ODc1NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T14:10:31.987Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-04T14:15:36.630780+00:00",
-    "id": "31975f39b0b05346a3c587bf"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Desenvolvedor Fullstack Senior (Java & Angular) | SP ou DF",
-    "empresa": "Keggo Tech",
-    "url": "https://keeggotech.gupy.io/job/eyJqb2JJZCI6MTI5ODIwNjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T14:09:19.980Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-04T14:15:34.083932+00:00",
-    "id": "483d31f75e7e3ea48d9a75d5"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista Suporte TI Jr. - Pessoa com Deficiência",
-    "empresa": "Vivo Vita",
-    "url": "https://vivovita.gupy.io/job/eyJqb2JJZCI6MTI5ODc1MDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T14:05:00.397Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-04T14:15:30.110407+00:00",
-    "id": "8e1f610f6a283ce95f49a263"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Jovem aprendiz em TI (Redes de Computadores)",
-    "empresa": "Encontre aqui uma vaga na Logicalis Brasil",
-    "url": "https://vagaslogicalisbrasil.gupy.io/job/eyJqb2JJZCI6MTI5NDE1ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T14:03:18.344Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Barueri / São Paulo",
-    "identificada_em": "2026-12-04T14:15:37.890184+00:00",
-    "id": "be3469686a789c130ac09d32"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Dados Pleno",
     "empresa": "Quod",
     "url": "https://vempraquod.gupy.io/job/eyJqb2JJZCI6MTI4NjUwMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11889,5 +11845,16 @@
     "localizacao": "Manaus / Amazonas",
     "identificada_em": "2026-12-18T14:00:39.663919+00:00",
     "id": "ff193a79c3c5da47f7bb309c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário(a) NPJ",
+    "empresa": "Página Externa",
+    "url": "https://unifecaf.gupy.io/job/eyJqb2JJZCI6MTMwMzc4MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T14:13:50.181Z",
+    "modalidade": "Presencial",
+    "localizacao": "Taboão da Serra / São Paulo",
+    "identificada_em": "2026-12-18T14:15:28.195969+00:00",
+    "id": "68d0fee03833b273af582fcc"
   }
 ]
