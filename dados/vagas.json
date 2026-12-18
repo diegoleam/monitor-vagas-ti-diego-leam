@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ASSISTENTE TI I",
-    "empresa": "Energisa TECH",
-    "url": "https://energisatech.gupy.io/job/eyJqb2JJZCI6MTI5ODYyMzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T11:54:57.943Z",
-    "modalidade": "Presencial",
-    "localizacao": "Cataguases / Minas Gerais",
-    "identificada_em": "2026-12-04T12:00:40.149054+00:00",
-    "id": "0f3744218e880a0f359c7ee0"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Administrador de Sistemas de Data Center - Vaga Exclusiva para Pessoas com Deficiência",
-    "empresa": "BYD Brasil",
-    "url": "https://bydbrasil.gupy.io/job/eyJqb2JJZCI6MTI5ODYxOTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T11:54:12.839Z",
-    "modalidade": "Presencial",
-    "localizacao": "Camaçari / Bahia",
-    "identificada_em": "2026-12-04T12:00:40.188217+00:00",
-    "id": "0e26d737f6269c8b15b0405b"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estagiário - NTO",
     "empresa": "Vagas Grupo Sabin",
     "url": "https://gruposabin.gupy.io/job/eyJqb2JJZCI6MTI5MzQ1MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11823,5 +11801,49 @@
     "localizacao": "Simões Filho / Bahia",
     "identificada_em": "2026-12-18T11:45:25.634957+00:00",
     "id": "f76c8b2c095699eb9df3e918"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista em Desenvolvimento de Aplicações e Assistência Técnica - Indústria do Plástico",
+    "empresa": "Piramidal",
+    "url": "https://novapiramidal.gupy.io/job/eyJqb2JJZCI6MTMwNTIxNzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T11:55:04.769Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-18T12:00:38.839500+00:00",
+    "id": "f31f0c6d9749856f3b372f0f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Sustentação de Sistemas Sênior",
+    "empresa": "Rumo Logística",
+    "url": "https://rumolog.gupy.io/job/eyJqb2JJZCI6MTMwNDI1ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T11:53:06.766Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Indaiatuba / São Paulo",
+    "identificada_em": "2026-12-18T12:00:40.102035+00:00",
+    "id": "744e986dc8b5869d44d1f6ec"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PROFESSOR AUXILIAR I - PENSAMENTO COMPUTACIONAL/ METODOS AGEIS COM SCRUM - WYDEN IMBIRIBEIRA - RECIFE",
+    "empresa": "Wyden",
+    "url": "https://wyden.gupy.io/job/eyJqb2JJZCI6MTMwNDc5MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T11:58:29.304Z",
+    "modalidade": "Presencial",
+    "localizacao": "Recife / Pernambuco",
+    "identificada_em": "2026-12-18T12:00:38.553743+00:00",
+    "id": "95e90fde2fbbc3d9108cd076"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Expedição",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwMjgyMjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T11:49:07.253Z",
+    "modalidade": "Presencial",
+    "localizacao": "Simões Filho / Bahia",
+    "identificada_em": "2026-12-18T12:00:41.783793+00:00",
+    "id": "b4ff6b883575f64abeadd479"
   }
 ]
