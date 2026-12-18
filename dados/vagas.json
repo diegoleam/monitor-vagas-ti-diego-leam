@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Banco de Dados Pleno (DBA Cloud & Infraestrutura)",
-    "empresa": "Positivo Tecnologia",
-    "url": "https://positivotecnologia.gupy.io/job/eyJqb2JJZCI6MTI5ODk1OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T17:37:16.048Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-12-04T17:45:34.225541+00:00",
-    "id": "4e7bf368aa40345d364dc630"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "AUXILIAR SERVICOS GERAIS - VSE",
-    "empresa": "Bernoulli Educação",
-    "url": "https://bernoullieducacao.gupy.io/job/eyJqb2JJZCI6MTI4NDMzNjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T17:44:11.762Z",
-    "modalidade": "Presencial",
-    "localizacao": "Nova Lima / Minas Gerais",
-    "identificada_em": "2026-12-04T17:45:20.461123+00:00",
-    "id": "f48e58897d5d795f79df2473"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Help Desk Analyst N1",
     "empresa": "Stefanini Latam",
     "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5ODM1OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11812,5 +11790,38 @@
     "localizacao": "Manaus / Amazonas",
     "identificada_em": "2026-12-18T17:30:29.483456+00:00",
     "id": "f3d5609b8e740e2697b95908"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "FullStack Developer Especialista en Integración y Microservicios",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwNTQ2NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T17:41:22.484Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Santiago",
+    "identificada_em": "2026-12-18T17:45:26.434694+00:00",
+    "id": "1fcf8c2222284715b82c87d2"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Gerente de Arquitetura e Plataforma de TI",
+    "empresa": "Grupo Panvel",
+    "url": "https://corporativopanvel.gupy.io/job/eyJqb2JJZCI6MTMwNTQ1ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T17:42:37.200Z",
+    "modalidade": "Presencial",
+    "localizacao": "Eldorado do Sul / Rio Grande do Sul",
+    "identificada_em": "2026-12-18T17:45:26.273179+00:00",
+    "id": "2b3c9a416f84f48478a56829"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "22849-Especialista de Segurança da Informação",
+    "empresa": "Hitss Brasil",
+    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5OTQ4MDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T17:38:13.872Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-18T17:45:27.757043+00:00",
+    "id": "8d95f017e8bcb1ac5e87c282"
   }
 ]
