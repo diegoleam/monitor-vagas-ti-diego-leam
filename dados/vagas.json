@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista Suporte Pleno",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5ODkyMzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T17:15:54.343Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-04T17:30:34.573560+00:00",
-    "id": "c05f674950f39ffb6fd76793"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Banco de Dados Pleno (DBA Cloud & Infraestrutura)",
     "empresa": "Positivo Tecnologia",
     "url": "https://positivotecnologia.gupy.io/job/eyJqb2JJZCI6MTI5ODk1OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11801,5 +11790,27 @@
     "localizacao": "Aripuanã / Mato Grosso",
     "identificada_em": "2026-12-18T17:15:35.177049+00:00",
     "id": "8b28079f8a516b82c70aa0d1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desarrollador FullStack",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwNTE0MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T17:24:48.970Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-18T17:30:32.230434+00:00",
+    "id": "fe462dfb869d485f5404d820"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "MURANO | SUPERVISOR(A) DE RECEPÇÃO TÉCNICA",
+    "empresa": "Grupo Simões",
+    "url": "https://gruposimoes.gupy.io/job/eyJqb2JJZCI6MTMwNTM1OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T17:29:55.281Z",
+    "modalidade": "Presencial",
+    "localizacao": "Manaus / Amazonas",
+    "identificada_em": "2026-12-18T17:30:29.483456+00:00",
+    "id": "f3d5609b8e740e2697b95908"
   }
 ]
