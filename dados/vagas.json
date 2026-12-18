@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista Desenvolvedor Salesforce Sales Cloud Pleno",
-    "empresa": "Just Solutions",
-    "url": "https://justsolutions.gupy.io/job/eyJqb2JJZCI6MTI3MjAyNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T15:56:55.653Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-04T16:00:46.973177+00:00",
-    "id": "f37186e093e67a4d8ecf67e2"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "PROFESSOR AUXILIAR I - ENGENHARIA DA COMPUTAÇÃO - WYDEN ADRIANÓPOLIS",
-    "empresa": "Wyden",
-    "url": "https://wyden.gupy.io/job/eyJqb2JJZCI6MTI5NzU4NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T15:51:00.115Z",
-    "modalidade": "Presencial",
-    "localizacao": "Manaus / Amazonas",
-    "identificada_em": "2026-12-04T16:00:38.448585+00:00",
-    "id": "e95bad488a16ce0e744d469d"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor de Sistemas Fullstack | Java e React | Time de Cadastro | CSC",
     "empresa": "Cresol Oficial",
     "url": "https://cresolcarreiras.gupy.io/job/eyJqb2JJZCI6MTI5Njg0NDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -119,17 +97,6 @@
     "localizacao": "Curitiba / Paraná",
     "identificada_em": "2026-12-04T17:45:34.225541+00:00",
     "id": "4e7bf368aa40345d364dc630"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estágio em Sales Analytics (Corporate)",
-    "empresa": "Pluxee Brasil",
-    "url": "https://pluxee-br.gupy.io/job/eyJqb2JJZCI6MTI5ODg3NjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T15:54:18.847Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-04T17:45:30.461512+00:00",
-    "id": "7ec02edada165b9715d8ff30"
   },
   {
     "portal": "Gupy",
@@ -11834,5 +11801,38 @@
     "localizacao": "Ceilândia / Distrito Federal",
     "identificada_em": "2026-12-18T15:45:25.951412+00:00",
     "id": "801610c032e921cea2c15714"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Sistemas Sênior (Projetos de TI e Integrações)",
+    "empresa": "Assaí Atacadista - O atacadista com 50 anos de tradição! #VemserAssaí",
+    "url": "https://assai.gupy.io/job/eyJqb2JJZCI6MTMwMTY2MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T15:48:49.806Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-18T16:00:58.284802+00:00",
+    "id": "2f4690ea8927fd8dd167270b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Analista de Dados Pleno",
+    "empresa": "Akross",
+    "url": "https://akross.gupy.io/job/eyJqb2JJZCI6MTMwNTM5MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T15:46:23.071Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-18T16:01:10.306817+00:00",
+    "id": "b46bf146349bb237cf24304c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "MEDIADOR PEDAGOGICO PRESENCIAL I - ANALISE E DESENVOLVIMENTO DE SISTEMAS - POLO CEILÂNDIA - BRASILIA - DF",
+    "empresa": "Estácio",
+    "url": "https://vempraestacio.gupy.io/job/eyJqb2JJZCI6MTMwMzk1NDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T15:56:08.996Z",
+    "modalidade": "Presencial",
+    "localizacao": "Ceilândia / Distrito Federal",
+    "identificada_em": "2026-12-18T16:00:55.401104+00:00",
+    "id": "f27d67ed7136fa5cce0e9ddd"
   }
 ]
