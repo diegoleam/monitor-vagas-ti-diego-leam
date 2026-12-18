@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ANALISTA SRE SENIOR",
-    "empresa": "Brasilprev",
-    "url": "https://brasilprev.gupy.io/job/eyJqb2JJZCI6MTI5ODAzNjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T19:11:03.254Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-04T19:15:23.507775+00:00",
-    "id": "eec00d27444fe6d36ea6e488"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Desenvolvedor FullStack Sênior - .NET/Angular",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5OTA1MzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T19:07:40.841Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-12-04T19:15:31.738340+00:00",
-    "id": "d560023e9737e858b5d5614a"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estagiário em Gestão de Projetos - PMO",
-    "empresa": "HT Micron",
-    "url": "https://htmicron.gupy.io/job/eyJqb2JJZCI6MTI5NjgzOTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T19:14:26.518Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Leopoldo / Rio Grande do Sul",
-    "identificada_em": "2026-12-04T19:15:21.744732+00:00",
-    "id": "b030911eb35107dadbed1940"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "BETIM – PROGRAMA DE ESTÁGIO 2027.1 [ENGENHARIA E TECNOLOGIA DA INFORMAÇÃO]",
-    "empresa": "WEG - Estágio",
-    "url": "https://wegestagio.gupy.io/job/eyJqb2JJZCI6MTI5OTA1OTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T19:02:08.506Z",
-    "modalidade": "Presencial",
-    "localizacao": "Betim / Minas Gerais",
-    "identificada_em": "2026-12-04T19:15:38.560953+00:00",
-    "id": "5aea7881ead0ed01663f64ce"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor Full Stack Pleno | Fortaleza (CE)",
     "empresa": "Mobit Tecnologia",
     "url": "https://mobit.gupy.io/job/eyJqb2JJZCI6MTI5NzM1OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11768,5 +11724,16 @@
     "localizacao": "Tubarão / Santa Catarina",
     "identificada_em": "2026-12-18T19:00:43.048971+00:00",
     "id": "9189708dcb640a7f6d2563ee"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "SENAI | Programa Trainee – Instrutor(a) de Educação Profissional Técnica – Tecnologia da Informação | Vila Velha/ES",
+    "empresa": "FINDES",
+    "url": "https://findes.gupy.io/job/eyJqb2JJZCI6MTI5NzI3MzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T19:06:07.658Z",
+    "modalidade": "Presencial",
+    "localizacao": "Vila Velha / Espírito Santo",
+    "identificada_em": "2026-12-18T19:15:59.356001+00:00",
+    "id": "3378eaffd9dc0785e6eb5611"
   }
 ]
