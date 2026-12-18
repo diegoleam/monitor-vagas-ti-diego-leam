@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Cobol Developer",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5ODc5OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T20:59:56.051Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Bogotá, D.c.",
-    "identificada_em": "2026-12-04T21:00:33.395836+00:00",
-    "id": "830d8a65d3c314dcb3528dcf"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista DevOps Júnior",
     "empresa": "Stefanini Group",
     "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5OTE2NDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11779,5 +11768,16 @@
     "localizacao": "Guamaré / Rio Grande do Norte",
     "identificada_em": "2026-12-18T20:30:38.005886+00:00",
     "id": "5b23d25aa8bf9aed66e162de"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Dados Sênior",
+    "empresa": "Itaú Unibanco",
+    "url": "https://vemproitau.gupy.io/job/eyJqb2JJZCI6MTMwMTA4OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T20:51:58.317Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-18T21:01:08.796216+00:00",
+    "id": "5a616234cf1e377a56c62c77"
   }
 ]
