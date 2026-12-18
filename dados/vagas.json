@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Engenheiro de Dados Especialista (FinOps | AWS/GCP)",
-    "empresa": "Leega Consultoria",
-    "url": "https://leega.gupy.io/job/eyJqb2JJZCI6MTI5ODg1NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T18:13:07.503Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-04T18:15:49.603021+00:00",
-    "id": "f3c7cd36e43102bbdd77ece6"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE SUPORTE TÉCNICO PLENO",
-    "empresa": "Quality Digital",
-    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5NjgxNzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T18:14:19.966Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-04T18:15:40.625246+00:00",
-    "id": "553a23584eeee4cf80700db9"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "PROFESSOR AUXILIAR I -  CIÊNCIAS DA COMPUTAÇÃO - WYDEN IMBIRIBEIRA - RECIFE",
-    "empresa": "Wyden",
-    "url": "https://wyden.gupy.io/job/eyJqb2JJZCI6MTI5ODIyNjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T18:13:02.454Z",
-    "modalidade": "Presencial",
-    "localizacao": "Recife / Pernambuco",
-    "identificada_em": "2026-12-04T18:15:36.682258+00:00",
-    "id": "6fa4649273e54a3cede489bb"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE SUPORTE TÉCNICO JÚNIOR",
-    "empresa": "Quality Digital",
-    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5ODA3MTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T18:03:42.789Z",
-    "modalidade": "Presencial",
-    "localizacao": "Guarulhos / São Paulo",
-    "identificada_em": "2026-12-04T18:15:40.675295+00:00",
-    "id": "83960350f43cd834586a7677"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente de Ciência e Tecnologia - Instituto Hercílio Randon",
     "empresa": "Instituto Hercílio Randon",
     "url": "https://ihr.gupy.io/job/eyJqb2JJZCI6MTI5ODY1NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11823,5 +11779,38 @@
     "localizacao": "Cuiabá / Mato Grosso",
     "identificada_em": "2026-12-18T18:00:55.060413+00:00",
     "id": "0024f6b23c0dcd730bd8c169"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "DevOps Engineer AWS",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwNTExMDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T18:07:58.572Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-18T18:15:32.305688+00:00",
+    "id": "4656a6f4ac633ca23d3225c2"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Engenheiro de Dados GCP - PL/SR",
+    "empresa": "Leega Consultoria",
+    "url": "https://leega.gupy.io/job/eyJqb2JJZCI6MTMwMTQ1MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T18:07:36.900Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-18T18:15:45.398722+00:00",
+    "id": "332d9ed6b11ee29408332c77"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "SHIZEN | ENTREGADOR(A) TÉCNICO(A)",
+    "empresa": "Grupo Simões",
+    "url": "https://gruposimoes.gupy.io/job/eyJqb2JJZCI6MTMwNTQ5NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T18:11:04.528Z",
+    "modalidade": "Presencial",
+    "localizacao": "Manaus / Amazonas",
+    "identificada_em": "2026-12-18T18:15:30.699895+00:00",
+    "id": "37af0e67dff6d279a2d0b503"
   }
 ]
