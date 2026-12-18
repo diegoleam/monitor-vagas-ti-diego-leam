@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Programador de PCP Jr  - Diadema",
-    "empresa": "Elgin",
-    "url": "https://sejaelgin.gupy.io/job/eyJqb2JJZCI6MTI5ODIyNDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T15:14:41.977Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-04T15:15:38.160869+00:00",
-    "id": "ec86821f8cee4c4928541597"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Infraestrutura I",
-    "empresa": "Montreal | Tecnologia e Inovação",
-    "url": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTI5ODc3NDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T15:05:06.651Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-04T15:15:34.263749+00:00",
-    "id": "7720ed3fa53327617f7dedf1"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "TÉCNICO DE SUPORTE JÚNIOR",
     "empresa": "Quality Digital",
     "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5Njk0MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11867,5 +11845,49 @@
     "localizacao": "Fortaleza / Ceará",
     "identificada_em": "2026-12-18T15:00:44.247918+00:00",
     "id": "f74d4f25cf7d8f55579c9f8b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Serviços Gerais - Auxiliar Operacional I",
+    "empresa": "SESI - GO",
+    "url": "https://sesigo.gupy.io/job/eyJqb2JJZCI6MTMwMzM5NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T15:11:57.384Z",
+    "modalidade": "Presencial",
+    "localizacao": "Goiânia / Goiás",
+    "identificada_em": "2026-12-18T15:15:30.450172+00:00",
+    "id": "6f20d0573c81587b2136388c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SUPORTE PLENO",
+    "empresa": "Hospital Municipal de Barueri Dr.Francisco Moran - SPDM Afiliadas",
+    "url": "https://hmbfm.gupy.io/job/eyJqb2JJZCI6MTMwNTM3NTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T15:10:33.398Z",
+    "modalidade": "Presencial",
+    "localizacao": "Barueri / São Paulo",
+    "identificada_em": "2026-12-18T15:15:34.627997+00:00",
+    "id": "6899fcc2c25ebf85dc992a48"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "SHIZEN | AUXILIAR DE PDI",
+    "empresa": "Grupo Simões",
+    "url": "https://gruposimoes.gupy.io/job/eyJqb2JJZCI6MTMwNTM3MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T15:10:18.384Z",
+    "modalidade": "Presencial",
+    "localizacao": "Manaus / Amazonas",
+    "identificada_em": "2026-12-18T15:15:30.648959+00:00",
+    "id": "ec7d33023c2424dfb96aa055"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Suporte I",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwNTA5MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T15:00:57.753Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-18T15:15:34.639463+00:00",
+    "id": "ef749fefbc14d7e5e999e38a"
   }
 ]
