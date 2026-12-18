@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Técnico(a) de Asseguração da Qualidade I - Macaíba/RN",
-    "empresa": "Solar Coca-Cola",
-    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5ODI4NzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T11:11:16.364Z",
-    "modalidade": "Presencial",
-    "localizacao": "Macaíba / Rio Grande do Norte",
-    "identificada_em": "2026-12-04T11:15:22.245758+00:00",
-    "id": "e0b64e49edea9257892e9bd3"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Agente Educacional - Assistente Operacional I (SEDUC)",
-    "empresa": "SENAI - GO",
-    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTI5NzQ2MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T11:08:59.991Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio Verde / Goiás",
-    "identificada_em": "2026-12-04T11:15:22.386573+00:00",
-    "id": "ae7583a0f36c6b2574624eb1"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Tecnico Mecânico I - Unidade I",
     "empresa": "INNOVA - TRABALHE CONOSCO",
     "url": "https://innova.gupy.io/job/eyJqb2JJZCI6MTI5MzY4ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11856,5 +11834,16 @@
     "localizacao": "Não informada",
     "identificada_em": "2026-12-18T11:00:46.514872+00:00",
     "id": "460d3877e3477adcbba5cabf"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ENGENHEIRO(A) DE DESENVOLVIMENTO DE PRODUTO - ATS",
+    "empresa": "Mercedes-Benz Caminhões & Ônibus",
+    "url": "https://mercedes-benzcaminhoeseonibus.gupy.io/job/eyJqb2JJZCI6MTMwNTA0MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T11:09:01.910Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Bernardo do Campo / São Paulo",
+    "identificada_em": "2026-12-18T11:15:30.084238+00:00",
+    "id": "291f669817b803f7d1ba5adb"
   }
 ]
