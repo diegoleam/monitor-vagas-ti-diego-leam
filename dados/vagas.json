@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Especialista II – Desenvolvedor de Projetos de Inovação e Negócios",
-    "empresa": "Sistema Indústria - CNI SESI SENAI IEL - Departamento Nacional",
-    "url": "https://sistemaindustria.gupy.io/job/eyJqb2JJZCI6MTI5ODc2OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T14:38:41.258Z",
-    "modalidade": "Presencial",
-    "localizacao": "Barueri / São Paulo",
-    "identificada_em": "2026-12-04T14:45:31.384286+00:00",
-    "id": "cdc1335730d336d3b08be183"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Suporte de TI Pl I - Diadema",
     "empresa": "Elgin",
     "url": "https://sejaelgin.gupy.io/job/eyJqb2JJZCI6MTI5ODYyMjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11867,5 +11856,38 @@
     "localizacao": "Assis / São Paulo",
     "identificada_em": "2026-12-18T14:30:48.151840+00:00",
     "id": "e7e5e109b7d09f33cf5f9aaa"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "CAS | Analista de Redes JR - Foco em Conectividade e Segurança de Redes",
+    "empresa": "Sicredi",
+    "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwMzA0ODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T14:36:55.186Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-18T14:45:38.429215+00:00",
+    "id": "396280739faa76a76a942230"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Procesos operacionales TI",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwNDk2MTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T14:44:31.824Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Santiago",
+    "identificada_em": "2026-12-18T14:45:24.374929+00:00",
+    "id": "290dbbefce8e7bf61fb2ce0c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Dados Jr.",
+    "empresa": "Grupo Marista",
+    "url": "https://pucpr.gupy.io/job/eyJqb2JJZCI6MTMwNTMzMTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T14:31:49.710Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Curitiba / Paraná",
+    "identificada_em": "2026-12-18T14:45:39.957770+00:00",
+    "id": "7f0d847086d085f1ac5e9958"
   }
 ]
