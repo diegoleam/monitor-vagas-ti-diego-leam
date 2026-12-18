@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Assistente de Ciência e Tecnologia - Instituto Hercílio Randon",
-    "empresa": "Instituto Hercílio Randon",
-    "url": "https://ihr.gupy.io/job/eyJqb2JJZCI6MTI5ODY1NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T18:26:03.088Z",
-    "modalidade": "Presencial",
-    "localizacao": "Farroupilha / Rio Grande do Sul",
-    "identificada_em": "2026-12-04T18:30:28.332742+00:00",
-    "id": "a810c70a68ff924a41b874e4"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "PROFESSOR AUXILIAR I -  ENGENHARIA ELÉTRICA- WYDEN IMBIRIBEIRA - RECIFE",
-    "empresa": "Wyden",
-    "url": "https://wyden.gupy.io/job/eyJqb2JJZCI6MTI5ODIyNzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T18:24:54.118Z",
-    "modalidade": "Presencial",
-    "localizacao": "Recife / Pernambuco",
-    "identificada_em": "2026-12-04T18:30:29.807162+00:00",
-    "id": "fc7e452eab3026db1677f53c"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio Políticas de Crédito (C&A Pay)",
     "empresa": "C&A Brasil",
     "url": "https://cea.gupy.io/job/eyJqb2JJZCI6MTI5ODk2NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11812,5 +11790,27 @@
     "localizacao": "Manaus / Amazonas",
     "identificada_em": "2026-12-18T18:15:30.699895+00:00",
     "id": "37af0e67dff6d279a2d0b503"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Coordenadora de Suporte de TI (Afirmativa para mulheres)",
+    "empresa": "Conecte seu talento a projetos que impulsionam a pesquisa, a educação e a inovação no Brasil e no mundo. Vem para a RNP!",
+    "url": "https://rnp.gupy.io/job/eyJqb2JJZCI6MTMwNTQ5NjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T18:17:31.539Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-18T18:30:37.938262+00:00",
+    "id": "aa67f7d13ac51fa1e8e6a345"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Infraestrutura - Maceió",
+    "empresa": "Carajás Home Center",
+    "url": "https://carajas.gupy.io/job/eyJqb2JJZCI6MTMwNTQ4NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T18:21:43.151Z",
+    "modalidade": "Presencial",
+    "localizacao": "Maceió / Alagoas",
+    "identificada_em": "2026-12-18T18:30:45.320067+00:00",
+    "id": "639cd351c1e7c7dcd956e9df"
   }
 ]
