@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estagiário(a) de TI - São Paulo",
-    "empresa": "Programa de Estágio AHEAD - Tauil & Chequer Advogados associado a Mayer Brown",
-    "url": "https://tauilechequerahead.gupy.io/job/eyJqb2JJZCI6MTI5ODkyNjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T17:11:30.266Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-04T17:15:31.220278+00:00",
-    "id": "007bf4516c48309e760f5526"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista Suporte Pleno",
     "empresa": "Stefanini Group",
     "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5ODkyMzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11790,5 +11779,27 @@
     "localizacao": "São Bento do Sul / Santa Catarina",
     "identificada_em": "2026-12-18T16:45:39.030776+00:00",
     "id": "0ba850b10da895aa64bda12b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de TI - Atuação RNEST - Ipojuca PE",
+    "empresa": "Andrade Gutierrez",
+    "url": "https://andradegutierrez.gupy.io/job/eyJqb2JJZCI6MTMwNTM3NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T17:11:19.499Z",
+    "modalidade": "Presencial",
+    "localizacao": "Cabo de Santo Agostinho / Pernambuco",
+    "identificada_em": "2026-12-18T17:15:29.837315+00:00",
+    "id": "474eed5b7d839fb8d0616944"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) Especializado(a) de PCM – Manutenção de Planta",
+    "empresa": "#vempranexa Brasil",
+    "url": "https://vempranexa.gupy.io/job/eyJqb2JJZCI6MTMwNTQyNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T17:05:55.855Z",
+    "modalidade": "Presencial",
+    "localizacao": "Aripuanã / Mato Grosso",
+    "identificada_em": "2026-12-18T17:15:35.177049+00:00",
+    "id": "8b28079f8a516b82c70aa0d1"
   }
 ]
