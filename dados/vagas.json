@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Chile - Técnico Soporte Terreno Nivel 1 MLP",
-    "empresa": "Logicalis Chile",
-    "url": "https://vacanteslogicalischile.gupy.io/job/eyJqb2JJZCI6MTI5NzE5MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T13:22:28.486Z",
-    "modalidade": "Presencial",
-    "localizacao": "Salamanca",
-    "identificada_em": "2026-12-04T13:30:31.301758+00:00",
-    "id": "bed55320ed0d7d118bbd5344"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "TÉCNICO DE SUPORTE JÚNIOR",
     "empresa": "Quality Digital",
     "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5NjkzODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11856,5 +11845,49 @@
     "localizacao": "Huechuraba",
     "identificada_em": "2026-12-18T13:15:55.163868+00:00",
     "id": "176b2f9fd67c4a6f59484f26"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Segurança da Informação - GRC e Gestão de Acessos",
+    "empresa": "MedSênior",
+    "url": "https://medsenior.gupy.io/job/eyJqb2JJZCI6MTMwNTI3OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T13:25:20.673Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Vitória / Espírito Santo",
+    "identificada_em": "2026-12-18T13:30:31.585278+00:00",
+    "id": "56f3f450f9af0d9169e7c8e8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Agente de Recepção (Suporte Médico)",
+    "empresa": "Vagas Grupo Sabin",
+    "url": "https://gruposabin.gupy.io/job/eyJqb2JJZCI6MTI5OTI4MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T13:28:25.711Z",
+    "modalidade": "Presencial",
+    "localizacao": "Uberlândia / Minas Gerais",
+    "identificada_em": "2026-12-18T13:30:35.550236+00:00",
+    "id": "60b694f325ebc969c4506613"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio - Ciência de Dados",
+    "empresa": "Sistema Indústria - CNI SESI SENAI IEL - Departamento Nacional",
+    "url": "https://sistemaindustria.gupy.io/job/eyJqb2JJZCI6MTMwNTI3ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T13:27:19.621Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-18T13:30:45.855250+00:00",
+    "id": "5a0cbe9edc8a72a725323787"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ASSISTENTE DE REDE DE OFICINAS - BELO HORIZONTE",
+    "empresa": "Movida Aluguel de Carros",
+    "url": "https://movida.gupy.io/job/eyJqb2JJZCI6MTMwMDE3NDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T13:20:03.663Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-18T13:30:44.472143+00:00",
+    "id": "94a0a197c746e16f4edbc7aa"
   }
 ]
