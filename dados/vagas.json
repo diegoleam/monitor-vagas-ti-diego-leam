@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Tecnico Mecânico I - Unidade I",
-    "empresa": "INNOVA - TRABALHE CONOSCO",
-    "url": "https://innova.gupy.io/job/eyJqb2JJZCI6MTI5MzY4ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T11:25:01.014Z",
-    "modalidade": "Presencial",
-    "localizacao": "Manaus / Amazonas",
-    "identificada_em": "2026-12-04T11:30:31.901855+00:00",
-    "id": "8f839a332eca08fb72259a3a"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Especialista em Desenvolvimento de Sistemas  .NET",
     "empresa": "CAIXA Vida e Previdência",
     "url": "https://caixavidaeprevidencia.gupy.io/job/eyJqb2JJZCI6MTI4MjUxNDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11845,5 +11834,16 @@
     "localizacao": "São Bernardo do Campo / São Paulo",
     "identificada_em": "2026-12-18T11:15:30.084238+00:00",
     "id": "291f669817b803f7d1ba5adb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Sênior de Infraestrutura e Cloud",
+    "empresa": "Rumo Logística",
+    "url": "https://rumolog.gupy.io/job/eyJqb2JJZCI6MTMwNDI1NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T11:16:09.320Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Indaiatuba / São Paulo",
+    "identificada_em": "2026-12-18T11:30:45.019976+00:00",
+    "id": "a9387236e614e0b8110cd127"
   }
 ]
