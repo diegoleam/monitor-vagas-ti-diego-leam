@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "TÉCNICO DE SUPORTE JÚNIOR",
-    "empresa": "Quality Digital",
-    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5NjkzODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T13:52:26.965Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-12-04T14:00:40.933703+00:00",
-    "id": "fbe3d22fb8cf5af051620519"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Dados Sênior - AMD GSC (Automotive Global Support Centre)",
-    "empresa": "ipsosbrasil",
-    "url": "https://ipsosbrasil.gupy.io/job/eyJqb2JJZCI6MTI5ODczNTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T13:51:08.274Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-04T14:00:50.271520+00:00",
-    "id": "2e5d39046a9e249632f5e9af"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar Técnico(a) de Ativação - Curitibanos",
-    "empresa": "Unifique Telecomunicações",
-    "url": "https://vemserunifique.gupy.io/job/eyJqb2JJZCI6MTI5NjM2MTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T13:54:57.844Z",
-    "modalidade": "Presencial",
-    "localizacao": "Curitibanos / Santa Catarina",
-    "identificada_em": "2026-12-04T14:00:38.355498+00:00",
-    "id": "a735b741cc8fdbd19423934b"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Infraestrutura de T.I. Pleno | Holding",
     "empresa": "Grupo Iter",
     "url": "https://grupoiter.gupy.io/job/eyJqb2JJZCI6MTI5ODc1NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11900,5 +11867,27 @@
     "localizacao": "Não informada",
     "identificada_em": "2026-12-18T13:45:28.704036+00:00",
     "id": "605403deb13050be0cc7ac9b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Azure Databricks Data Engineer | Mid (Remote)",
+    "empresa": "Air Company",
+    "url": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwNTAyODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T13:54:51.042Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-18T14:00:38.228673+00:00",
+    "id": "2a6f2f18d0fe9212313a5c0c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "MEDIADOR PEDAGOGICO PRESENCIAL I - ANALISE E DESENVOLVIMENTO DE SISTEMAS - POLO CENTRO - MANAUS - AM",
+    "empresa": "Estácio",
+    "url": "https://vempraestacio.gupy.io/job/eyJqb2JJZCI6MTMwMzk2MTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T13:51:47.954Z",
+    "modalidade": "Presencial",
+    "localizacao": "Manaus / Amazonas",
+    "identificada_em": "2026-12-18T14:00:39.663919+00:00",
+    "id": "ff193a79c3c5da47f7bb309c"
   }
 ]
