@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Agente Educacional - Assistente Operacional I",
-    "empresa": "SESI - GO",
-    "url": "https://sesigo.gupy.io/job/eyJqb2JJZCI6MTI5NjA2NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T19:00:09.080Z",
-    "modalidade": "Presencial",
-    "localizacao": "Goiânia / Goiás",
-    "identificada_em": "2026-12-04T19:00:36.912363+00:00",
-    "id": "f0b151bc70e8da4ade1c5e73"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Desenvolvimento",
-    "empresa": "Serilon",
-    "url": "https://serilon.gupy.io/job/eyJqb2JJZCI6MTI5OTA0ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T18:59:03.710Z",
-    "modalidade": "Presencial",
-    "localizacao": "Londrina / Paraná",
-    "identificada_em": "2026-12-04T19:00:37.331324+00:00",
-    "id": "feac90f6846c17884aa3121f"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "AUXILIAR DE MANUTENCÃO - UPA VALÉRIA",
-    "empresa": "S3 Gestão em Saúde",
-    "url": "https://s3saude.gupy.io/job/eyJqb2JJZCI6MTI5NjM1NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T18:57:48.189Z",
-    "modalidade": "Presencial",
-    "localizacao": "Salvador / Bahia",
-    "identificada_em": "2026-12-04T19:00:44.611381+00:00",
-    "id": "37731246caee49bb420246a1"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "BLUMENAU - PROGRAMA DE ESTÁGIO 2027.1 [ENGENHARIA e TI]",
-    "empresa": "WEG - Estágio",
-    "url": "https://wegestagio.gupy.io/job/eyJqb2JJZCI6MTI5OTAzNjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T18:53:12.090Z",
-    "modalidade": "Presencial",
-    "localizacao": "Blumenau / Santa Catarina",
-    "identificada_em": "2026-12-04T19:00:57.835206+00:00",
-    "id": "a854a34cf240ecf861d8fbd0"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ANALISTA SRE SENIOR",
     "empresa": "Brasilprev",
     "url": "https://brasilprev.gupy.io/job/eyJqb2JJZCI6MTI5ODAzNjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11779,5 +11735,38 @@
     "localizacao": "Maceió / Alagoas",
     "identificada_em": "2026-12-18T18:30:45.320067+00:00",
     "id": "639cd351c1e7c7dcd956e9df"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Coordenadora de Suporte de TI",
+    "empresa": "Conecte seu talento a projetos que impulsionam a pesquisa, a educação e a inovação no Brasil e no mundo. Vem para a RNP!",
+    "url": "https://rnp.gupy.io/job/eyJqb2JJZCI6MTMwNTUzMTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T18:52:37.728Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-18T19:00:43.031612+00:00",
+    "id": "18bf3a969d5a40e9fa4f0acd"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente Societário",
+    "empresa": "Grupo ARO",
+    "url": "https://grupoarobr.gupy.io/job/eyJqb2JJZCI6MTMwNTU0MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T18:59:04.944Z",
+    "modalidade": "Presencial",
+    "localizacao": "Americana / São Paulo",
+    "identificada_em": "2026-12-18T19:00:39.015698+00:00",
+    "id": "6c872d175eea78d4985e1f21"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte Pleno |Tubarão/SC",
+    "empresa": "Vialaser Depilação",
+    "url": "https://vialaserdepilacao.gupy.io/job/eyJqb2JJZCI6MTMwNTEzNzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T18:46:12.918Z",
+    "modalidade": "Presencial",
+    "localizacao": "Tubarão / Santa Catarina",
+    "identificada_em": "2026-12-18T19:00:43.048971+00:00",
+    "id": "9189708dcb640a7f6d2563ee"
   }
 ]
