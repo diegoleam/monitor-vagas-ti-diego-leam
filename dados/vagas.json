@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Vendedor Técnico de Lubrificantes | RODOIL",
-    "empresa": "RodOil Distribuidora de Combustíveis S.A.",
-    "url": "https://rodoil.gupy.io/job/eyJqb2JJZCI6MTI5OTA1NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T20:14:14.485Z",
-    "modalidade": "Presencial",
-    "localizacao": "Caxias do Sul / Rio Grande do Sul",
-    "identificada_em": "2026-12-04T20:15:20.471897+00:00",
-    "id": "cf6f4773de0c2a9a1fad9b4d"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE REDES JR",
-    "empresa": "ADMINISTRADOR DE REDES",
-    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5OTExMjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T20:02:42.637Z",
-    "modalidade": "Presencial",
-    "localizacao": "Santa Cruz do Sul / Rio Grande do Sul",
-    "identificada_em": "2026-12-04T20:15:33.723457+00:00",
-    "id": "3e1a35973fc4a5afdf3c91c2"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "SENAI | Programa Trainee – Instrutor(a) de Educação Profissional Técnica – Tecnologia da Informação | Vitória/ES (SENAI Porto)",
-    "empresa": "FINDES",
-    "url": "https://findes.gupy.io/job/eyJqb2JJZCI6MTI5NzIxMjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T20:02:11.007Z",
-    "modalidade": "Presencial",
-    "localizacao": "Vitória / Espírito Santo",
-    "identificada_em": "2026-12-04T20:15:36.268330+00:00",
-    "id": "153aea119fd29d9dcfde2d08"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "TÉCNICO DE SUPORTE - HOSPITAL MUNICIPAL PEDRO II",
     "empresa": "SPDM/PAIS RIO DE JANEIRO",
     "url": "https://spdmpaisrj.gupy.io/job/eyJqb2JJZCI6MTI5OTE0MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11757,5 +11724,49 @@
     "localizacao": "Goiânia / Goiás",
     "identificada_em": "2026-12-18T19:45:36.939875+00:00",
     "id": "29d324eebea743253c01d973"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Desenvolvedora Backend Sênior (.NET Core | Microserviços) (Home Office) - [Projeto Internacional - Espanhol Avançado]",
+    "empresa": "Somos BHS 💚",
+    "url": "https://bhs.gupy.io/job/eyJqb2JJZCI6MTMwNTYwNjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T19:57:45.837Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-18T20:15:38.612264+00:00",
+    "id": "d6de60d9b82e3dc28842fd0d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor(a) Web / WordPress Pleno (Web Designer Técnico)",
+    "empresa": "ITARGET TECNOLOGIA",
+    "url": "https://vaga-ja.com/vagas/itarget-tecnologia/desenvolvedora-web-wordpress-pleno-web-designer-tecnico?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T00:00:00.000Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Fortaleza / Ceará",
+    "identificada_em": "2026-12-18T20:15:38.624522+00:00",
+    "id": "b11e8e76f939f6514e8d500a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Assistencia Técnica",
+    "empresa": "Implacil De Bortoli",
+    "url": "https://implacil.gupy.io/job/eyJqb2JJZCI6MTMwNTYyMzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T20:14:20.069Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-18T20:15:29.165410+00:00",
+    "id": "2fd9466ee22cd3beee5f5c7f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Suprimentos - Temporário - Tiros/MG",
+    "empresa": "Tirolez",
+    "url": "https://tirolez.gupy.io/job/eyJqb2JJZCI6MTMwMDM0NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T20:11:44.413Z",
+    "modalidade": "Presencial",
+    "localizacao": "Tiros / Minas Gerais",
+    "identificada_em": "2026-12-18T20:15:30.631702+00:00",
+    "id": "396191d86ced918fce48e417"
   }
 ]
