@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "TÉCNICO DE SUPORTE (TI) P/103- TIC",
-    "empresa": "Wyntech",
-    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTI5ODM0MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T12:48:15.394Z",
-    "modalidade": "Presencial",
-    "localizacao": "Brasília / Distrito Federal",
-    "identificada_em": "2026-12-04T13:00:42.332527+00:00",
-    "id": "2ff8bcf786b3738db9b9b756"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "DESENVOLVEDOR III | React e Java",
     "empresa": "Quod",
     "url": "https://vempraquod.gupy.io/job/eyJqb2JJZCI6MTI4NzEzODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11834,5 +11823,71 @@
     "localizacao": "Simões Filho / Bahia",
     "identificada_em": "2026-12-18T12:45:19.917151+00:00",
     "id": "ec059411574e5cd5e278cb68"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Expedição",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwMjgyODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T12:59:34.266Z",
+    "modalidade": "Presencial",
+    "localizacao": "Simões Filho / Bahia",
+    "identificada_em": "2026-12-18T13:00:33.122231+00:00",
+    "id": "2f62b9d7424736a7bd340fdf"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Expedição",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwMjgyNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T12:54:31.607Z",
+    "modalidade": "Presencial",
+    "localizacao": "Simões Filho / Bahia",
+    "identificada_em": "2026-12-18T13:00:35.899247+00:00",
+    "id": "a584067bbed57ebd36cc6e4c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico em Manutenção Industrial Sênior - Santa Bárbara d'Oeste/SP",
+    "empresa": "Denso-SA",
+    "url": "https://denso-sa.gupy.io/job/eyJqb2JJZCI6MTMwNDA2NjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T12:52:54.256Z",
+    "modalidade": "Presencial",
+    "localizacao": "Santa Bárbara D'oeste / São Paulo",
+    "identificada_em": "2026-12-18T13:00:40.542386+00:00",
+    "id": "8bb895daf4760d16b7a76928"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Expedição",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwMjgyNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T12:52:39.021Z",
+    "modalidade": "Presencial",
+    "localizacao": "Simões Filho / Bahia",
+    "identificada_em": "2026-12-18T13:00:36.107932+00:00",
+    "id": "b1f4137261dd070fe9120357"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor Fullstack React + Node JS Pleno (4859)",
+    "empresa": "Keep Simple",
+    "url": "https://keepsimple.gupy.io/job/eyJqb2JJZCI6MTMwNTAyODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T12:51:30.531Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Caetano do Sul / São Paulo",
+    "identificada_em": "2026-12-18T13:00:43.106275+00:00",
+    "id": "bf0d44e94f40b3f1e2fadf5a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio em Desenvolvimento de Software (4861)",
+    "empresa": "Keep Simple",
+    "url": "https://keepsimple.gupy.io/job/eyJqb2JJZCI6MTMwNTA3MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T12:45:57.482Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Caetano do Sul / São Paulo",
+    "identificada_em": "2026-12-18T13:00:44.305779+00:00",
+    "id": "fb6880a74f48b44e2e531b12"
   }
 ]
