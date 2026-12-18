@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Dados Pleno",
-    "empresa": "Quod",
-    "url": "https://vempraquod.gupy.io/job/eyJqb2JJZCI6MTI4NjUwMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T14:18:15.043Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-04T14:30:47.991262+00:00",
-    "id": "b89dc4dae002aff03508fc93"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "INSTALADOR E REPARADOR FTTH - MONTES CLAROS MG",
-    "empresa": "TELEMONT",
-    "url": "https://telemont.gupy.io/job/eyJqb2JJZCI6MTI3NzI2NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T14:26:30.056Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-12-04T14:30:33.094968+00:00",
-    "id": "52c29130a1d1239653290300"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Fibra Óptica - Exclusiva para mulheres",
-    "empresa": "Vem Pra Vivo!",
-    "url": "https://areastecnicasvivo.gupy.io/job/eyJqb2JJZCI6MTI5NTU3ODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T14:25:48.073Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-04T14:30:34.462638+00:00",
-    "id": "1d2f99c9019ccb6843ef103a"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Especialista II – Desenvolvedor de Projetos de Inovação e Negócios",
     "empresa": "Sistema Indústria - CNI SESI SENAI IEL - Departamento Nacional",
     "url": "https://sistemaindustria.gupy.io/job/eyJqb2JJZCI6MTI5ODc2OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11856,5 +11823,49 @@
     "localizacao": "Taboão da Serra / São Paulo",
     "identificada_em": "2026-12-18T14:15:28.195969+00:00",
     "id": "68d0fee03833b273af582fcc"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário - TI",
+    "empresa": "Elgin",
+    "url": "https://sejaelgin.gupy.io/job/eyJqb2JJZCI6MTMwNDkyODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T14:29:59.636Z",
+    "modalidade": "Presencial",
+    "localizacao": "Mogi das Cruzes / São Paulo",
+    "identificada_em": "2026-12-18T14:30:31.390921+00:00",
+    "id": "fae363ede72ce0f8772a2e85"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Atendimento - OP",
+    "empresa": "Lesta Atendimento",
+    "url": "https://vagaslesta.gupy.io/job/eyJqb2JJZCI6MTMwNTMzNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T14:28:39.514Z",
+    "modalidade": "Presencial",
+    "localizacao": "Ouro Preto / Minas Gerais",
+    "identificada_em": "2026-12-18T14:30:32.706180+00:00",
+    "id": "62c7a0602e3a99c7ad7b1e6e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ESTÁGIO - Obra Aura - Serraria",
+    "empresa": "CBA Corp",
+    "url": "https://cbaempreendimentos.gupy.io/job/eyJqb2JJZCI6MTMwNDI5NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T14:25:38.136Z",
+    "modalidade": "Presencial",
+    "localizacao": "São José / Santa Catarina",
+    "identificada_em": "2026-12-18T14:30:42.276430+00:00",
+    "id": "531da8d77b072ce01b5721ba"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Programador de Manutenção II",
+    "empresa": "Página de Carreira Confidencial",
+    "url": "https://recrutamentoeselecaoconfidencial.gupy.io/job/eyJqb2JJZCI6MTMwNTI5MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T14:20:08.140Z",
+    "modalidade": "Presencial",
+    "localizacao": "Assis / São Paulo",
+    "identificada_em": "2026-12-18T14:30:48.151840+00:00",
+    "id": "e7e5e109b7d09f33cf5f9aaa"
   }
 ]
