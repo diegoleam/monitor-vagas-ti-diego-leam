@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "TÉCNICO DE SUPORTE JÚNIOR",
-    "empresa": "Quality Digital",
-    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5Njk0MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T15:21:37.256Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-12-04T15:30:35.151889+00:00",
-    "id": "05043c33ee846bec4dd088d7"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "DevOps Analyst II - Plataforma Cloud",
-    "empresa": "Grupo Boticário",
-    "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTI5NjkxOTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T15:18:47.634Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-12-04T15:30:32.680291+00:00",
-    "id": "cb73d83c8f912f504bc9d485"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TECNICO DE INFORMATICA [PARA PESSOA COM E SEM DEFICIENCIA]",
-    "empresa": "Fundação José Silveira",
-    "url": "https://fundacaojosesilveira.gupy.io/job/eyJqb2JJZCI6MTI5NTM0NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-04T15:26:49.783Z",
-    "modalidade": "Presencial",
-    "localizacao": "Salvador / Bahia",
-    "identificada_em": "2026-12-04T15:30:38.178717+00:00",
-    "id": "d486988f5cbc5e016270bfe0"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Suporte Public Cloud Pleno",
     "empresa": "Claranet Technology S.A.",
     "url": "https://claranet.gupy.io/job/eyJqb2JJZCI6MTI5NTUxNzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11889,5 +11856,16 @@
     "localizacao": "Belo Horizonte / Minas Gerais",
     "identificada_em": "2026-12-18T15:15:34.639463+00:00",
     "id": "ef749fefbc14d7e5e999e38a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Produtor - Programação RPC Curitiba",
+    "empresa": "Grupo RPC",
+    "url": "https://gruporpc.gupy.io/job/eyJqb2JJZCI6MTMwNTM4MzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-18T15:28:41.281Z",
+    "modalidade": "Presencial",
+    "localizacao": "Curitiba / Paraná",
+    "identificada_em": "2026-12-18T15:30:49.170144+00:00",
+    "id": "1419b728f048671438c6e3e3"
   }
 ]
