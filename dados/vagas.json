@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Auxiliar de Expedição - VÁRZEA GRANDE",
-    "empresa": "Banco de Talentos Solar Coca-Cola",
-    "url": "https://bancodetalentossolarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5NzQwMjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T22:05:02.703Z",
-    "modalidade": "Presencial",
-    "localizacao": "Várzea Grande / Mato Grosso",
-    "identificada_em": "2026-12-07T22:15:22.159300+00:00",
-    "id": "fb7815320ed8043edcefa245"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente de Ativação e Suporte | Canoinhas SC",
     "empresa": "evo",
     "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMDA1NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11262,5 +11251,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-21T21:45:39.902891+00:00",
     "id": "bca507a6f0788684218c89b3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Especialista de TI (Tecnologia da Informação)",
+    "empresa": "Confidencial",
+    "url": "https://empresaconfidencial2026.gupy.io/job/eyJqb2JJZCI6MTMwNjM5MTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T22:13:18.057Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-21T22:15:45.171427+00:00",
+    "id": "8c2ff113368399e3de47ec6c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "22802-Analista Seguranca da Informacao JR",
+    "empresa": "Hitss Brasil",
+    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NzMzMzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T22:06:02.827Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-21T22:15:45.276182+00:00",
+    "id": "aeb5bff841863f19046bb048"
   }
 ]
