@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista Desenvolvedor DevOps/SRE SR",
-    "empresa": "Grupo SysMap",
-    "url": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI5OTQzMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T15:48:51.635Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-07T16:00:56.086954+00:00",
-    "id": "53b074fd7d8151e79a6e8a7b"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estágio em Data Analytics & FP&A- Genial Solar",
-    "empresa": "Genial Investimentos",
-    "url": "https://genial.gupy.io/job/eyJqb2JJZCI6MTI5OTY0NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T16:00:24.360Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-07T16:00:57.266425+00:00",
-    "id": "380d9e69bc6ce7b869ef570f"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente de Atendimento - Joinville/SC",
-    "empresa": "Sicredi",
-    "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI5OTY0NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T16:00:18.120Z",
-    "modalidade": "Presencial",
-    "localizacao": "Joinville / Santa Catarina",
-    "identificada_em": "2026-12-07T16:00:46.306560+00:00",
-    "id": "90ecefbe9ac5bd703d286884"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE SUPORTE TÉCNICO JÚNIOR",
-    "empresa": "Quality Digital",
-    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5MzYxNTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T16:00:13.217Z",
-    "modalidade": "Presencial",
-    "localizacao": "Manaus / Amazonas",
-    "identificada_em": "2026-12-07T16:00:51.693798+00:00",
-    "id": "b06eda97a6853e5a840ce595"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "TÉCNICO MANUT.ELÉTRICA II",
     "empresa": "Tupy",
     "url": "https://tupy.gupy.io/job/eyJqb2JJZCI6MTI5NjE5NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11372,5 +11328,16 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-21T15:30:47.213750+00:00",
     "id": "87965440bfab9b9b291cc0b9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Riscos e Controles Internos Pleno | Cibersegurança e Tecnologia",
+    "empresa": "Núclea",
+    "url": "https://nuclea.gupy.io/job/eyJqb2JJZCI6MTMwNjA4ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T15:52:17.037Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-21T16:00:35.522111+00:00",
+    "id": "bb4026eeedfe0e392bd88de9"
   }
 ]
