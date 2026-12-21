@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Pessoa Desenvolvedora Fullstack Java/Kotlin e React - Especialista I",
-    "empresa": "Grupo Boticário",
-    "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTI5Njk5OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T16:33:51.717Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-07T16:45:32.419270+00:00",
-    "id": "7b13e080fcd3e38b422e2461"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "JOVEM APRENDIZ",
-    "empresa": "Rodobens",
-    "url": "https://rodobenscarreiras.gupy.io/job/eyJqb2JJZCI6MTI5OTQ4MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T16:44:53.177Z",
-    "modalidade": "Presencial",
-    "localizacao": "Cuiabá / Mato Grosso",
-    "identificada_em": "2026-12-07T16:45:22.711146+00:00",
-    "id": "964d6b8385aad390b0a935ed"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista Suporte Junior",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5OTY3NDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T16:43:21.667Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-12-07T16:45:28.100651+00:00",
-    "id": "8c6341bf4c24899d7a3dc40c"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista Suporte Junior",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5OTQwMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T16:39:03.778Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-12-07T16:45:28.114829+00:00",
-    "id": "e818c2fa5bd602a9fbe3dfd2"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "PROFESSOR I  A - DESENVOLVIMENTO DE SOFTWARE - VIA CORPVS  - ESTÁCIO AO VIVO",
     "empresa": "Estácio",
     "url": "https://vempraestacio.gupy.io/job/eyJqb2JJZCI6MTI5ODc2OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11317,5 +11273,16 @@
     "localizacao": "Três Lagoas / Mato Grosso do Sul",
     "identificada_em": "2026-12-21T16:30:40.832095+00:00",
     "id": "76fbceb2e37997c32888cec1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Docente Ciência da Computação | Matemática Discreta",
+    "empresa": "Unifeob",
+    "url": "https://unifeob.gupy.io/job/eyJqb2JJZCI6MTMwNTk0MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T16:44:07.147Z",
+    "modalidade": "Presencial",
+    "localizacao": "São João da Boa Vista / São Paulo",
+    "identificada_em": "2026-12-21T16:45:34.091609+00:00",
+    "id": "276408a9cb872041b5983c1a"
   }
 ]
