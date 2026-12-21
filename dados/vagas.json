@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura Microsoft Sr (Azure)",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5OTQ1MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T14:40:44.652Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Fortaleza / Ceará",
-    "identificada_em": "2026-12-07T14:45:39.580818+00:00",
-    "id": "ab6d5aa54da23c4882326136"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Instrutor(a) de Informática - Instrutor(a) de Educação Profissional III - Desenvolvimento de Sistemas (SEDUC)",
-    "empresa": "SENAI - GO",
-    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTI5NzQ0MTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T14:44:45.565Z",
-    "modalidade": "Presencial",
-    "localizacao": "Goiânia / Goiás",
-    "identificada_em": "2026-12-07T14:45:30.989031+00:00",
-    "id": "7b51b4efc79b7bc2cb8652b9"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Instrutor(a) de Informática - Instrutor(a) de Educação Profissional III (SEDUC) (15h)",
-    "empresa": "SENAI - GO",
-    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTI5NzQ3NDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T14:34:00.650Z",
-    "modalidade": "Presencial",
-    "localizacao": "Goianésia / Goiás",
-    "identificada_em": "2026-12-07T14:45:30.989800+00:00",
-    "id": "1322dc3c757d8673e623be85"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "CAS | Coordenação de Engenharia de Software - Foco em Agro",
     "empresa": "Sicredi",
     "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI3MDQzODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11350,5 +11317,38 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-21T14:30:39.182817+00:00",
     "id": "f220a6f98eb48ada12836f4d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Coordenador Segurança da Informação",
+    "empresa": "Vivo Vita",
+    "url": "https://vivovita.gupy.io/job/eyJqb2JJZCI6MTMwNjAzMzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T14:44:50.130Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-21T14:45:39.181943+00:00",
+    "id": "dc26e517172b38085a408d28"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Banco de Talentos - 13060270 - Desenvolvedor Backend com IA (Claude Code)",
+    "empresa": "MTP Métodos e Tecnologia – Brasil",
+    "url": "https://mtpbrasil.gupy.io/job/eyJqb2JJZCI6MTMwNjAyNzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T14:36:58.911Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-21T14:45:48.005438+00:00",
+    "id": "ff64c0233240ab87f0b333c5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "MEDIADOR PEDAGOGICO PRESENCIAL - CIENCIA DA COMPUTAÇÃO - POLO CENTRO - GOVERNADOR VALADARES - MG",
+    "empresa": "Estácio",
+    "url": "https://vempraestacio.gupy.io/job/eyJqb2JJZCI6MTMwMzk3OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T14:42:31.823Z",
+    "modalidade": "Presencial",
+    "localizacao": "Governador Valadares / Minas Gerais",
+    "identificada_em": "2026-12-21T14:45:39.259725+00:00",
+    "id": "92bca03973b306fc53b9d11e"
   }
 ]
