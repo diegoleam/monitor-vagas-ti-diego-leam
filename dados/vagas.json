@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista SOC (Security Operations Center) Pleno",
-    "empresa": "Asaas",
-    "url": "https://asaas.gupy.io/job/eyJqb2JJZCI6MTI5NzI5NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T21:00:09.575Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-07T21:00:34.194257+00:00",
-    "id": "80cba41a7137253adad25ddc"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente de Desenvolvimento de software",
-    "empresa": "Gertec Brasil",
-    "url": "https://gertec.gupy.io/job/eyJqb2JJZCI6MTI5OTUxODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T20:59:47.296Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Diadema / São Paulo",
-    "identificada_em": "2026-12-07T21:00:34.213335+00:00",
-    "id": "fea567ca8109eabd0ddb3183"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TÉCNICO DE SUPORTE (N1)",
-    "empresa": "Globalweb",
-    "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI5OTgwNzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T20:51:14.756Z",
-    "modalidade": "Presencial",
-    "localizacao": "Brasília / Distrito Federal",
-    "identificada_em": "2026-12-07T21:00:39.394143+00:00",
-    "id": "80d720d48f50990f750c12b8"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Técnico(a) de Segurança do Trabalho I - Ji Paraná/Ro",
     "empresa": "Solar Coca-Cola",
     "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwMDAxMDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11306,5 +11273,38 @@
     "localizacao": "Manaus / Amazonas",
     "identificada_em": "2026-12-21T20:30:37.979111+00:00",
     "id": "59bf4416cebc57b78e627561"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Suporte - Pleno (Luís Eduardo Magalhães - BA)",
+    "empresa": "Lanlink Informática",
+    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTMwMzUyMDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T20:54:35.078Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Luís Eduardo Magalhães / Bahia",
+    "identificada_em": "2026-12-21T21:00:46.573352+00:00",
+    "id": "2529a86a7c12381f6b453406"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Suporte - Monitoramento (12x36)",
+    "empresa": "Teltec Solutions",
+    "url": "https://teltecsolutions.gupy.io/job/eyJqb2JJZCI6MTMwNTg3MDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T20:47:41.591Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Florianópolis / Santa Catarina",
+    "identificada_em": "2026-12-21T21:00:46.653263+00:00",
+    "id": "b1e9097e667d2079f585ad62"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista Ciência de Dados",
+    "empresa": "Carreiras Ypê",
+    "url": "https://carreirasype.gupy.io/job/eyJqb2JJZCI6MTMwNjM2MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T20:46:39.887Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-21T21:00:57.210988+00:00",
+    "id": "c85729c89f20f8f449cb3d2a"
   }
 ]
