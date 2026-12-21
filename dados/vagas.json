@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Dados Pleno | Caieiras/SP",
-    "empresa": "Softys Falcon",
-    "url": "https://softysfalcon.gupy.io/job/eyJqb2JJZCI6MTI5OTM4ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T10:55:13.451Z",
-    "modalidade": "Presencial",
-    "localizacao": "Caieiras / São Paulo",
-    "identificada_em": "2026-12-07T11:00:48.054719+00:00",
-    "id": "f5e5e9ba09f060d99c10f9a7"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista Desenvolvedor Pleno | SO",
-    "empresa": "INOVA SAÚDE",
-    "url": "https://talentosinovasaude.gupy.io/job/eyJqb2JJZCI6MTI5OTM4ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T10:48:48.721Z",
-    "modalidade": "Presencial",
-    "localizacao": "Sorocaba / São Paulo",
-    "identificada_em": "2026-12-07T11:00:42.822521+00:00",
-    "id": "f1dd52a22e1b20b07d81f0b2"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Atendimento e Serviço de TI CSC I",
     "empresa": "Encantech - Lojas Renner S.A.",
     "url": "https://encantech.gupy.io/job/eyJqb2JJZCI6MTI5OTM5MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11779,5 +11757,16 @@
     "localizacao": "Londrina / Paraná",
     "identificada_em": "2026-12-19T18:00:42.900517+00:00",
     "id": "ac4cc1cf6f54183ff9f84046"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "[Obras e Infraestrutura] Técnico de Infraestrutura e Fibra Óptica",
+    "empresa": "Valenet Carreiras",
+    "url": "https://valenetcarreiras.gupy.io/job/eyJqb2JJZCI6MTMwMTY5MTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T10:53:19.678Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-21T11:00:49.529858+00:00",
+    "id": "84d7e9113e692d09b4960f21"
   }
 ]
