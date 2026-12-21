@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Líder de Equipe de Desenvolvimento | Autoglass",
-    "empresa": "Grupo Autoglass Tech",
-    "url": "https://autoglasstech.gupy.io/job/eyJqb2JJZCI6MTI5NjU0MTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T17:13:54.874Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Vila Velha / Espírito Santo",
-    "identificada_em": "2026-12-07T17:15:26.246869+00:00",
-    "id": "e3680b61ccba908aaea942e3"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "22880-Engenheiro de Dados Multicloud",
     "empresa": "Hitss Brasil",
     "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NzMzMzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11284,5 +11273,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-21T17:00:53.669901+00:00",
     "id": "9aaaf4bd5191aff1278f0dd1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Engenheiro(a) de Software Full Stack Pleno (People Analytics)",
+    "empresa": "Asaas",
+    "url": "https://asaas.gupy.io/job/eyJqb2JJZCI6MTMwMDQwMzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T17:07:54.538Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-21T17:15:29.593987+00:00",
+    "id": "d95247d05ec3efd5d531134f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "12976839 - Técnico de Suporte N2 Sênior",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5NzY4MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T17:01:36.535Z",
+    "modalidade": "Presencial",
+    "localizacao": "Curitiba / Paraná",
+    "identificada_em": "2026-12-21T17:15:32.018087+00:00",
+    "id": "0c22095bd65a4707c951220c"
   }
 ]
