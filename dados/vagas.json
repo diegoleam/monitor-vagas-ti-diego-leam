@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Pessoa Desenvolvedora BackEnd C# Especialista I (Tech Demanda e Operações)",
-    "empresa": "Grupo Boticário",
-    "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTI5ODkyOTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T20:27:15.873Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-07T20:30:38.422558+00:00",
-    "id": "f16a848d84fb91d84d250d11"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TECNICO SUPORTE I",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5OTgwOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T20:17:43.038Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-07T20:30:34.103054+00:00",
-    "id": "583950036cfd2f3dbe34f540"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor Backend Sênior - NodeJS/Java/Python",
     "empresa": "Deliver IT",
     "url": "https://deliverit.gupy.io/job/eyJqb2JJZCI6MTI5OTk4MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11317,5 +11295,38 @@
     "localizacao": "Chapecó / Santa Catarina",
     "identificada_em": "2026-12-21T20:15:29.084279+00:00",
     "id": "7b3dacf68eb26d4426978cd5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Processos",
+    "empresa": "Zilia Technologies",
+    "url": "https://ziliatech.gupy.io/job/eyJqb2JJZCI6MTMwNjMxMTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T20:27:28.253Z",
+    "modalidade": "Presencial",
+    "localizacao": "Manaus / Amazonas",
+    "identificada_em": "2026-12-21T20:30:30.623697+00:00",
+    "id": "11e8f7b1c3ad94becb25df54"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) de Informática II | NOC",
+    "empresa": "Grupo RBS",
+    "url": "https://gruporbs.gupy.io/job/eyJqb2JJZCI6MTMwNDgwMzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T20:25:27.548Z",
+    "modalidade": "Presencial",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-12-21T20:30:39.527211+00:00",
+    "id": "2cbeb3222352583d35a87f66"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Manutenção SMT",
+    "empresa": "Zilia Technologies",
+    "url": "https://ziliatech.gupy.io/job/eyJqb2JJZCI6MTMwNjI4OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T20:23:52.666Z",
+    "modalidade": "Presencial",
+    "localizacao": "Manaus / Amazonas",
+    "identificada_em": "2026-12-21T20:30:37.979111+00:00",
+    "id": "59bf4416cebc57b78e627561"
   }
 ]
