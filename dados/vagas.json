@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Técnica/Técnico Manutenção Mecânica II",
-    "empresa": "Cimento Nacional",
-    "url": "https://cimentonacional.gupy.io/job/eyJqb2JJZCI6MTMwMDA2NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T22:57:56.313Z",
-    "modalidade": "Presencial",
-    "localizacao": "Sete Lagoas / Minas Gerais",
-    "identificada_em": "2026-12-07T23:00:37.837838+00:00",
-    "id": "e4aa5a09e6ad793dbe6214cf"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Help Desk Analyst JR - Semillero",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMDA0OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T22:56:08.632Z",
-    "modalidade": "Presencial",
-    "localizacao": "San Borja",
-    "identificada_em": "2026-12-07T23:00:30.156180+00:00",
-    "id": "97b5105bd5472f9fffdaadbd"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente de Operações e Faturamento",
     "empresa": "Cimento Apodi",
     "url": "https://cimentoapodi.gupy.io/job/eyJqb2JJZCI6MTI5NzIwNDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11262,5 +11240,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-21T22:15:45.276182+00:00",
     "id": "aeb5bff841863f19046bb048"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desarrollador Power BI",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwNDc2OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T22:56:33.621Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Lima",
+    "identificada_em": "2026-12-21T23:00:36.197895+00:00",
+    "id": "3c650bb75f6883795efd947e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Ensacadeira",
+    "empresa": "Cimento Nacional",
+    "url": "https://cimentonacional.gupy.io/job/eyJqb2JJZCI6MTMwNjM5MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T22:54:54.312Z",
+    "modalidade": "Presencial",
+    "localizacao": "Sete Lagoas / Minas Gerais",
+    "identificada_em": "2026-12-21T23:00:36.455924+00:00",
+    "id": "d9b0d8182c49fec81124d6b1"
   }
 ]
