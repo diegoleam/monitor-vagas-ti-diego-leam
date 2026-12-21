@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estagiário de TI (Infraestrutura)",
-    "empresa": "FuelTech",
-    "url": "https://fueltech.gupy.io/job/eyJqb2JJZCI6MTI5Nzk2MTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T14:29:45.642Z",
-    "modalidade": "Presencial",
-    "localizacao": "Porto Alegre / Rio Grande do Sul",
-    "identificada_em": "2026-12-07T14:30:44.225843+00:00",
-    "id": "c5541eaf1313cc43ce0b3ceb"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Coordenação de Engenharia de Software",
-    "empresa": "V.tal | o futuro passa por aqui",
-    "url": "https://vtal.gupy.io/job/eyJqb2JJZCI6MTI5NDg1OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T14:27:38.781Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-07T14:30:32.700645+00:00",
-    "id": "a3705edbf85a9814b50b2f7f"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA SUPORTE WP JR",
-    "empresa": "Simpress",
-    "url": "https://simpress.gupy.io/job/eyJqb2JJZCI6MTI5NTIyMTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T14:19:05.096Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-07T14:30:36.534936+00:00",
-    "id": "c4c41457cfddb294608ba0dd"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Infraestrutura Microsoft Sr (Azure)",
     "empresa": "Stefanini Group",
     "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5OTQ1MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11350,5 +11317,38 @@
     "localizacao": "Fortaleza / Ceará",
     "identificada_em": "2026-12-21T14:15:37.879869+00:00",
     "id": "423fd988ac894164c661b4aa"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Gerente de Consultoria - Tecnologia, Cloud, Operações & Manufatura",
+    "empresa": "BIP Brasil",
+    "url": "https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTMwNjAyNTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T14:27:49.746Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-21T14:30:33.858151+00:00",
+    "id": "3dd9f6f47addeaad75e33e3c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico De Ativação E Suporte em Campo (FIELD) | GARIBALDI/RS 🚀💙",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTI5ODIzMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T14:29:25.996Z",
+    "modalidade": "Presencial",
+    "localizacao": "Garibaldi / Rio Grande do Sul",
+    "identificada_em": "2026-12-21T14:30:39.173010+00:00",
+    "id": "7c090d3892d5e1e8a5995834"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE SUPORTE JÚNIOR",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTMwMjk5MTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T14:24:06.022Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-21T14:30:39.182817+00:00",
+    "id": "f220a6f98eb48ada12836f4d"
   }
 ]
