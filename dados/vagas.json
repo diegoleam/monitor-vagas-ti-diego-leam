@@ -1,72 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Pessoa Desenvolvedora Pleno",
-    "empresa": "Let's Ampfy?",
-    "url": "https://ampfy.gupy.io/job/eyJqb2JJZCI6MTI5OTg3MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T19:32:50.813Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-07T19:33:57.052160+00:00",
-    "id": "f8974e2a0a7fc78d5b58e4c4"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "DESENVOLVEDOR BACK-END",
-    "empresa": "Leve Saúde",
-    "url": "https://levesaude.gupy.io/job/eyJqb2JJZCI6MTI5Njg1NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T19:45:12.631Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-07T19:45:39.273559+00:00",
-    "id": "3d976506a4bee54cb476afb3"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Tecnico(a) OSP II - Brasília/DF",
-    "empresa": "Vem Pra Vivo!",
-    "url": "https://areastecnicasvivo.gupy.io/job/eyJqb2JJZCI6MTI5OTExNzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T19:44:40.737Z",
-    "modalidade": "Presencial",
-    "localizacao": "Brasília / Distrito Federal",
-    "identificada_em": "2026-12-07T19:45:30.001411+00:00",
-    "id": "ec8b726e1c0606e0764e2782"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TÉCNICO DE INFORMÁTICA PL",
-    "empresa": "Globalweb",
-    "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI5OTcxMTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T19:41:17.402Z",
-    "modalidade": "Presencial",
-    "localizacao": "Goiânia / Goiás",
-    "identificada_em": "2026-12-07T19:45:38.097583+00:00",
-    "id": "73afff1d5f010097b9c3210b"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Expedição - Porto Velho/Ro",
-    "empresa": "Solar Coca-Cola",
-    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5OTgyNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T19:40:35.641Z",
-    "modalidade": "Presencial",
-    "localizacao": "Porto Velho / Rondônia",
-    "identificada_em": "2026-12-07T19:45:32.910499+00:00",
-    "id": "2df6d6bc764741927ee0c02f"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Desenvolvedor WEB PL",
-    "empresa": "Close-up International",
-    "url": "https://close-up-international.gupy.io/job/eyJqb2JJZCI6MTI5OTg2OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T19:45:19.086Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-07T20:00:41.010274+00:00",
-    "id": "e75f80f4f7da30dbf25b8762"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Vaga Pleno: Analista de Redes Pleno",
     "empresa": "Go Ahead",
     "url": "https://goahead.gupy.io/job/eyJqb2JJZCI6MTI5NjkwNTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11328,5 +11262,38 @@
     "localizacao": "São Bernardo do Campo / São Paulo",
     "identificada_em": "2026-12-21T19:30:46.785297+00:00",
     "id": "b409af64d138a321c5948383"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista DevOps Pleno",
+    "empresa": "Vetta Tecnologia",
+    "url": "https://vetta.gupy.io/job/eyJqb2JJZCI6MTMwNjE2NzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T19:41:58.336Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-21T19:45:30.620057+00:00",
+    "id": "a3e6640a3e55d25179e2a8b7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor Java Júnior - Trainee (Exclusiva PcD)",
+    "empresa": "Montreal | Tecnologia e Inovação",
+    "url": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTMwNTQ1NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T19:39:04.661Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-21T19:45:38.966751+00:00",
+    "id": "a0eeed0e5666da9524a4d2f7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio em Engenharia Elétrica",
+    "empresa": "Midea Carrier",
+    "url": "https://mideacarrier.gupy.io/job/eyJqb2JJZCI6MTMwNjIzODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T19:41:17.804Z",
+    "modalidade": "Presencial",
+    "localizacao": "Canoas / Rio Grande do Sul",
+    "identificada_em": "2026-12-21T19:45:40.170666+00:00",
+    "id": "8a3181ccd4d9e82256a4c2e4"
   }
 ]
