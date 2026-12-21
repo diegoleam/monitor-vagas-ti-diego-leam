@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor(a) Protheus Pleno · ADVPL/TLPP",
-    "empresa": "CNA Idiomas",
-    "url": "https://cnaidiomas.gupy.io/job/eyJqb2JJZCI6MTI5OTg0NzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T20:05:17.313Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-07T20:15:34.476168+00:00",
-    "id": "e4e766ef372a558ebbb2ae7f"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TECNICO SUPORTE I",
-    "empresa": "ADMINISTRADOR DE REDES",
-    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5NTgyNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T20:09:15.484Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-07T20:15:29.975460+00:00",
-    "id": "bd589ae0c87098513bab1f0b"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estágio de Engenharia de Dados - Business Solutions",
-    "empresa": "Franq",
-    "url": "https://franq.gupy.io/job/eyJqb2JJZCI6MTI5OTkzNzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T20:06:37.522Z",
-    "modalidade": "Presencial",
-    "localizacao": "Florianópolis / Santa Catarina",
-    "identificada_em": "2026-12-07T20:15:40.089450+00:00",
-    "id": "49552c84b7b8362265266b37"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa Desenvolvedora BackEnd C# Especialista I (Tech Demanda e Operações)",
     "empresa": "Grupo Boticário",
     "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTI5ODkyOTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11295,5 +11262,60 @@
     "localizacao": "Ananindeua / Pará",
     "identificada_em": "2026-12-21T20:00:55.464893+00:00",
     "id": "e9fbf53b6db0fa756a28189e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor(a) Full Stack Pleno (PHP/ReactJS)",
+    "empresa": "Carreiras SoftExpert",
+    "url": "https://softexpert.gupy.io/job/eyJqb2JJZCI6MTMwNjMyMDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T20:05:08.146Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-21T20:15:35.669045+00:00",
+    "id": "3cf453fa4ede7d767359d52e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Developer",
+    "empresa": "Topaz Brasil",
+    "url": "https://topazbrasil.gupy.io/job/eyJqb2JJZCI6MTMwMzY1MTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T20:14:18.650Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Tupã / São Paulo",
+    "identificada_em": "2026-12-21T20:15:26.164114+00:00",
+    "id": "3758476ebb3c59998b5b3db0"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Suporte - Pleno",
+    "empresa": "Lanlink Informática",
+    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTMwMzYyOTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T20:13:26.938Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Sinop / Mato Grosso",
+    "identificada_em": "2026-12-21T20:15:31.652827+00:00",
+    "id": "accd166164c005bc37057e48"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Suporte - Pleno (São Paulo)",
+    "empresa": "Lanlink Informática",
+    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTMwMzY3OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T20:04:08.938Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-21T20:15:31.666180+00:00",
+    "id": "0c2a150ce5b1cb4cff395180"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Coordenador Operacional - Equipe Técnica | ALT Chapecó SC",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwNjMzMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T20:10:59.566Z",
+    "modalidade": "Presencial",
+    "localizacao": "Chapecó / Santa Catarina",
+    "identificada_em": "2026-12-21T20:15:29.084279+00:00",
+    "id": "7b3dacf68eb26d4426978cd5"
   }
 ]
