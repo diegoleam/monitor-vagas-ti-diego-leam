@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Técnico(a) de Segurança do Trabalho I - Ji Paraná/Ro",
-    "empresa": "Solar Coca-Cola",
-    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwMDAxMDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T21:08:32.217Z",
-    "modalidade": "Presencial",
-    "localizacao": "Ji-paraná / Rondônia",
-    "identificada_em": "2026-12-07T21:15:28.427045+00:00",
-    "id": "207535b205a4bf0a020f938a"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Engenheira de Software Backend Pleno (Java e AWS)",
     "empresa": "Itaú Unibanco",
     "url": "https://vemproitau.gupy.io/job/eyJqb2JJZCI6MTI5MjIxMzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11306,5 +11295,16 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-21T21:00:57.210988+00:00",
     "id": "c85729c89f20f8f449cb3d2a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Instrutor(a) - Tecnologia da Informação | Carandaí",
+    "empresa": "Senac Minas",
+    "url": "https://trabalheconoscosenacmg.gupy.io/job/eyJqb2JJZCI6MTMwNjM2NDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T21:11:25.161Z",
+    "modalidade": "Presencial",
+    "localizacao": "Carandaí / Minas Gerais",
+    "identificada_em": "2026-12-21T21:15:30.248941+00:00",
+    "id": "0ff0c9023c1f4aace532447b"
   }
 ]
