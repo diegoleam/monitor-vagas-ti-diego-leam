@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Engenheiro de Dados Sênior",
-    "empresa": "Gauge",
-    "url": "https://gaugecarreiras.gupy.io/job/eyJqb2JJZCI6MTI5OTgyMzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T19:22:19.414Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-07T19:34:02.962315+00:00",
-    "id": "4da0c521503b3f027b0cd6b4"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa Desenvolvedora Pleno",
     "empresa": "Let's Ampfy?",
     "url": "https://ampfy.gupy.io/job/eyJqb2JJZCI6MTI5OTg3MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -20,17 +9,6 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-07T19:33:57.052160+00:00",
     "id": "f8974e2a0a7fc78d5b58e4c4"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "AUXILIAR OPERACIONAL",
-    "empresa": "Orizon Valorização de Resíduos",
-    "url": "https://orizon.gupy.io/job/eyJqb2JJZCI6MTI5NzIxNjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T19:29:53.110Z",
-    "modalidade": "Presencial",
-    "localizacao": "Nova Iguaçu / Rio de Janeiro",
-    "identificada_em": "2026-12-07T19:33:50.654432+00:00",
-    "id": "6cfaea4a9a22540dc2a082f8"
   },
   {
     "portal": "Gupy",
@@ -11339,5 +11317,16 @@
     "localizacao": "Betim / Minas Gerais",
     "identificada_em": "2026-12-21T19:15:48.068967+00:00",
     "id": "5c250149af0b3cfebdd57d17"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECH LEAD DADOS",
+    "empresa": "#VemserEcoRodovias🍃",
+    "url": "https://ecorodovias.gupy.io/job/eyJqb2JJZCI6MTMwMjM1MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T19:30:05.619Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Bernardo do Campo / São Paulo",
+    "identificada_em": "2026-12-21T19:30:46.785297+00:00",
+    "id": "b409af64d138a321c5948383"
   }
 ]
