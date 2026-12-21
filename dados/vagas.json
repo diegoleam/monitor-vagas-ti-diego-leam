@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ANALISTA DE IMPLANTACAO PL- MOGI DAS CRUZES",
-    "empresa": "Movida Aluguel de Carros",
-    "url": "https://movida.gupy.io/job/eyJqb2JJZCI6MTI5NzEzMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T17:57:52.631Z",
-    "modalidade": "Presencial",
-    "localizacao": "Mogi das Cruzes / São Paulo",
-    "identificada_em": "2026-12-07T18:00:33.387133+00:00",
-    "id": "bb9a4b80f8993941647040aa"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "PROFESSOR A - REDES DE COMPUTADORES - LONDRINA/PR",
-    "empresa": "Cogna Educação",
-    "url": "https://cogna.gupy.io/job/eyJqb2JJZCI6MTI5NTE3MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T17:55:06.061Z",
-    "modalidade": "Presencial",
-    "localizacao": "Londrina / Paraná",
-    "identificada_em": "2026-12-07T18:00:45.821954+00:00",
-    "id": "c9490e149d053cb4f2254673"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio em TI - Rio de Janeiro (Híbrido)",
     "empresa": "Saúde PASA",
     "url": "https://saudepasa.gupy.io/job/eyJqb2JJZCI6MTI5OTY0NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11306,5 +11284,38 @@
     "localizacao": "Não informada",
     "identificada_em": "2026-12-21T17:45:38.216166+00:00",
     "id": "2a031afa0e54757ae9d7525a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "13061821 - Banco de Talentos - Desenvolvedor Backend Jr.",
+    "empresa": "MTP Métodos e Tecnologia – Brasil",
+    "url": "https://mtpbrasil.gupy.io/job/eyJqb2JJZCI6MTMwNjE4MjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T17:52:35.906Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-21T18:00:40.962565+00:00",
+    "id": "ab3a81b3852333c9f86e1ce8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Fábrica Carpina - Programador de Engenharia da Manutenção (PCM)",
+    "empresa": "Alpargatas",
+    "url": "https://alpargatas.gupy.io/job/eyJqb2JJZCI6MTI5NTA5MDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T17:58:53.121Z",
+    "modalidade": "Presencial",
+    "localizacao": "Carpina / Pernambuco",
+    "identificada_em": "2026-12-21T18:00:47.669937+00:00",
+    "id": "0e549e11fbfce11a8d249555"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Help Desk Analyst L1",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwNjEwODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T17:55:25.629Z",
+    "modalidade": "Presencial",
+    "localizacao": "Bogotá, D.c.",
+    "identificada_em": "2026-12-21T18:00:34.725750+00:00",
+    "id": "cdf680b51cc24921c40aa590"
   }
 ]
