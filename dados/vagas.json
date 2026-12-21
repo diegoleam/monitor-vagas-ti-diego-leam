@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Auxiliar Técnico de Testes de Software - Afirmativa para Pessoas com Deficiência (PcD)",
-    "empresa": "Instituto de Pesquisas ELDORADO",
-    "url": "https://institutoeldorado.gupy.io/job/eyJqb2JJZCI6MTI5NDEzODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T15:14:26.337Z",
-    "modalidade": "Presencial",
-    "localizacao": "Brasília / Distrito Federal",
-    "identificada_em": "2026-12-07T15:15:33.130732+00:00",
-    "id": "95e4f6d50765ea5b044d4e40"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Instrutor(a) de Informática - Instrutor(a) de Educação Profissional III (SEDUC)  (40h)",
-    "empresa": "SENAI - GO",
-    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTI5NzQ3ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T15:12:56.556Z",
-    "modalidade": "Presencial",
-    "localizacao": "Goianésia / Goiás",
-    "identificada_em": "2026-12-07T15:15:37.100139+00:00",
-    "id": "da5284f3ec47009b6734b854"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ANALISTA DE SUPORTE TÉCNICO JÚNIOR",
     "empresa": "Quality Digital",
     "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5NjQ5NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -119,17 +97,6 @@
     "localizacao": "Itirapina / São Paulo",
     "identificada_em": "2026-12-07T16:15:28.019692+00:00",
     "id": "afecd92b7ee8ddcdc4a12fd1"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "20596-Analista Desenvolvedor SR",
-    "empresa": "Hitss Brasil",
-    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTA4ODI3MTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T15:05:39.394Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-12-07T16:30:35.394376+00:00",
-    "id": "957cf41dcfbb8fb286b2067f"
   },
   {
     "portal": "Gupy",
@@ -11361,5 +11328,49 @@
     "localizacao": "Paulínia / São Paulo",
     "identificada_em": "2026-12-21T15:00:45.270816+00:00",
     "id": "fd604dae4d8f0a92388f045d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Banco de Talentos - 13060593 - Desenvolvedor Backend Pleno",
+    "empresa": "MTP Métodos e Tecnologia – Brasil",
+    "url": "https://mtpbrasil.gupy.io/job/eyJqb2JJZCI6MTMwNjA1OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T15:07:10.949Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-21T15:15:33.935472+00:00",
+    "id": "8715487f62d64c8aef6804d1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Banco de Talentos - 13060568 - Desenvolvedor Backend Pleno",
+    "empresa": "MTP Métodos e Tecnologia – Brasil",
+    "url": "https://mtpbrasil.gupy.io/job/eyJqb2JJZCI6MTMwNjA1NjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T15:02:55.721Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-21T15:15:33.938811+00:00",
+    "id": "ac50bbad409ba3d29ea957e1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "MEDIADOR PEDAGOGICO PRESENCIAL - ANALISE E DESENVOLVIMENTO DE SISTEMAS - POLO CENTRO - ITABORAÍ - RJ",
+    "empresa": "Estácio",
+    "url": "https://vempraestacio.gupy.io/job/eyJqb2JJZCI6MTMwMzk4MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T15:11:28.940Z",
+    "modalidade": "Presencial",
+    "localizacao": "Itaboraí / Rio de Janeiro",
+    "identificada_em": "2026-12-21T15:15:26.097338+00:00",
+    "id": "994b12d9d5239c65d2c57763"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Supervisor de Sistemas - GMO",
+    "empresa": "recrutamentoGMO",
+    "url": "https://gmofacilities.gupy.io/job/eyJqb2JJZCI6MTMwNTg2ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T15:08:23.404Z",
+    "modalidade": "Presencial",
+    "localizacao": "Itajaí / Santa Catarina",
+    "identificada_em": "2026-12-21T15:15:26.377085+00:00",
+    "id": "07e185e2c3cc2b92f32244fb"
   }
 ]
