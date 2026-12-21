@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Suporte Pl",
-    "empresa": "Inbrands",
-    "url": "https://inbrands.gupy.io/job/eyJqb2JJZCI6MTI5NjA5MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T21:43:14.674Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-07T21:45:31.487604+00:00",
-    "id": "11c5fe25ec99723a2888dfa1"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Expedição - VÁRZEA GRANDE",
-    "empresa": "Banco de Talentos Solar Coca-Cola",
-    "url": "https://bancodetalentossolarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5NzQwMjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T21:39:29.561Z",
-    "modalidade": "Presencial",
-    "localizacao": "Várzea Grande / Mato Grosso",
-    "identificada_em": "2026-12-07T21:45:26.393337+00:00",
-    "id": "07342e38f9cadb3c12b4c878"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Auxiliar de Expedição - VÁRZEA GRANDE",
     "empresa": "Banco de Talentos Solar Coca-Cola",
     "url": "https://bancodetalentossolarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5NzQwMjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11262,5 +11240,27 @@
     "localizacao": "Carandaí / Minas Gerais",
     "identificada_em": "2026-12-21T21:15:30.248941+00:00",
     "id": "0ff0c9023c1f4aace532447b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor Fullstack - Júnior",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNTkyNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T21:37:54.599Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-21T21:45:39.899996+00:00",
+    "id": "a091f6760aadae943a5941a0"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor .NET - Pleno",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNjE3ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T21:32:25.617Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-21T21:45:39.902891+00:00",
+    "id": "bca507a6f0788684218c89b3"
   }
 ]
