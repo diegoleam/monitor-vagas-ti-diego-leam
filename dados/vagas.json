@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Atendimento e Serviço de TI CSC I",
-    "empresa": "Encantech - Lojas Renner S.A.",
-    "url": "https://encantech.gupy.io/job/eyJqb2JJZCI6MTI5OTM5MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T11:09:17.195Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-07T11:15:28.179379+00:00",
-    "id": "9b96af3933736bfbaad75f7e"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Auxiliar de Expedição",
     "empresa": "Solar Coca-Cola",
     "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5NTgxOTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11768,5 +11757,16 @@
     "localizacao": "Belo Horizonte / Minas Gerais",
     "identificada_em": "2026-12-21T11:00:49.529858+00:00",
     "id": "84d7e9113e692d09b4960f21"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Edificações Hospitalar Júnior | SP",
+    "empresa": "INOVA SAÚDE",
+    "url": "https://talentosinovasaude.gupy.io/job/eyJqb2JJZCI6MTMwNTg2MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T11:07:51.278Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-21T11:15:24.382551+00:00",
+    "id": "d042a3e7408794a4cd831d68"
   }
 ]
