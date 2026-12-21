@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "TÉCNICO MANUT.ELÉTRICA II",
-    "empresa": "Tupy",
-    "url": "https://tupy.gupy.io/job/eyJqb2JJZCI6MTI5NjE5NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T16:02:56.256Z",
-    "modalidade": "Presencial",
-    "localizacao": "Joinville / Santa Catarina",
-    "identificada_em": "2026-12-07T16:15:25.714501+00:00",
-    "id": "3ebed67bbb66cb493349f832"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE SUPORTE TÉCNICO JÚNIOR",
-    "empresa": "Quality Digital",
-    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5NjQ5OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T16:02:30.479Z",
-    "modalidade": "Presencial",
-    "localizacao": "Itirapina / São Paulo",
-    "identificada_em": "2026-12-07T16:15:28.019692+00:00",
-    "id": "afecd92b7ee8ddcdc4a12fd1"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente de Planejamento Logístico",
     "empresa": "Brisanet",
     "url": "https://brisanet.gupy.io/job/eyJqb2JJZCI6MTI5NjUzMjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11339,5 +11317,16 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-21T16:00:35.522111+00:00",
     "id": "bb4026eeedfe0e392bd88de9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "BANCO DE RESERVA SENAI | Instrutor(a) de Educação Profissional Técnica – Cultura e Formação Geral",
+    "empresa": "FINDES",
+    "url": "https://findes.gupy.io/job/eyJqb2JJZCI6MTMwNjA2MTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T16:00:31.730Z",
+    "modalidade": "Presencial",
+    "localizacao": "Vitória / Espírito Santo",
+    "identificada_em": "2026-12-21T16:15:26.606775+00:00",
+    "id": "cb35cc1afe7be9431089c126"
   }
 ]
