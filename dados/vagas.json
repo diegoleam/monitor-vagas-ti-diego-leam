@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "DESENVOLVEDOR PL - Segurança e Grafos",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5ODAzOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T12:30:15.713Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-07T12:30:34.700115+00:00",
-    "id": "67f0c21db10d94489d0eca95"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Oficial de Manutenção - Assistente Operacional II (Eletricista)",
-    "empresa": "SESI - GO",
-    "url": "https://sesigo.gupy.io/job/eyJqb2JJZCI6MTI5NzMzNjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T12:27:13.812Z",
-    "modalidade": "Presencial",
-    "localizacao": "Goiânia / Goiás",
-    "identificada_em": "2026-12-07T12:30:31.951900+00:00",
-    "id": "d1f551044d2aeb3dbcc1717d"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Jovem Aprendiz",
-    "empresa": "Vagas Grupo Sabin",
-    "url": "https://gruposabin.gupy.io/job/eyJqb2JJZCI6MTI4ODk1NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T12:21:18.547Z",
-    "modalidade": "Presencial",
-    "localizacao": "Uberaba / Minas Gerais",
-    "identificada_em": "2026-12-07T12:30:28.024924+00:00",
-    "id": "5b71a844796c64e0900207d3"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TÉCNICO(A) MANUTENÇÃO ELÉTRICA III",
-    "empresa": "vemsercbmm",
-    "url": "https://vemsercbmm.gupy.io/job/eyJqb2JJZCI6MTI5NTI1MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T12:17:54.342Z",
-    "modalidade": "Presencial",
-    "localizacao": "Araxá / Minas Gerais",
-    "identificada_em": "2026-12-07T12:30:32.012706+00:00",
-    "id": "76c2ddfd929dafb27c32a246"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "DESENVOLVEDOR SR - Back-end, Plataforma e Guardrails",
     "empresa": "Stefanini Group",
     "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5ODAzOTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11625,5 +11581,38 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-21T11:30:29.188613+00:00",
     "id": "e0b6350887a49a273a62646e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "SUPERVISOR TÉCNICO PL",
+    "empresa": "Globalweb",
+    "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI5ODI5ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T12:25:30.874Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-21T12:30:32.971747+00:00",
+    "id": "38a5b2770ed39010c2d8c99f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário de TI",
+    "empresa": "Confidencial",
+    "url": "https://confidencialvagasba.gupy.io/job/eyJqb2JJZCI6MTMwNTg5ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T12:24:12.907Z",
+    "modalidade": "Presencial",
+    "localizacao": "Salvador / Bahia",
+    "identificada_em": "2026-12-21T12:30:33.025404+00:00",
+    "id": "07249276a8883a9a9319eac8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte Pleno",
+    "empresa": "Mamtech Tecnologia",
+    "url": "https://mamtech.gupy.io/job/eyJqb2JJZCI6MTMwNTg5ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T12:20:10.006Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-21T12:30:36.761543+00:00",
+    "id": "436eae6c52b7b2764d85ab80"
   }
 ]
