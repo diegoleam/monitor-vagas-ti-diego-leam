@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "CAS | Coordenação de Engenharia de Software - Foco em Agro",
-    "empresa": "Sicredi",
-    "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI3MDQzODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T14:54:07.905Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Porto Alegre / Rio Grande do Sul",
-    "identificada_em": "2026-12-07T15:00:42.159247+00:00",
-    "id": "6471781c9735ca39d1136734"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico Telecom Sr - Governador Valadares/MG",
-    "empresa": "Vem Pra Vivo",
-    "url": "https://vivo.gupy.io/job/eyJqb2JJZCI6MTI4MTEyMjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T14:58:37.854Z",
-    "modalidade": "Presencial",
-    "localizacao": "Governador Valadares / Minas Gerais",
-    "identificada_em": "2026-12-07T15:00:39.179462+00:00",
-    "id": "8398e140cad0533296dd0074"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Auxiliar Técnico de Testes de Software - Afirmativa para Pessoas com Deficiência (PcD)",
     "empresa": "Instituto de Pesquisas ELDORADO",
     "url": "https://institutoeldorado.gupy.io/job/eyJqb2JJZCI6MTI5NDEzODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11350,5 +11328,38 @@
     "localizacao": "Governador Valadares / Minas Gerais",
     "identificada_em": "2026-12-21T14:45:39.259725+00:00",
     "id": "92bca03973b306fc53b9d11e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Banco de Talentos - 13060506 - Desenvolvedor Backend Pleno",
+    "empresa": "MTP Métodos e Tecnologia – Brasil",
+    "url": "https://mtpbrasil.gupy.io/job/eyJqb2JJZCI6MTMwNjA1MDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T14:57:09.626Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-21T15:00:52.227167+00:00",
+    "id": "7254bb4f70672eb917f0c89f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Coordenador de Sistemas",
+    "empresa": "Genial Investimentos",
+    "url": "https://genial.gupy.io/job/eyJqb2JJZCI6MTMwNjAyNzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T14:54:43.074Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-21T15:00:45.379651+00:00",
+    "id": "235e2ea917b1b400fd645817"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) de Produção I | Elétrica e Automação Industrial | Paulínia/SP",
+    "empresa": "PLASTIPAK",
+    "url": "https://plastipak.gupy.io/job/eyJqb2JJZCI6MTI3NzQyOTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T14:55:15.416Z",
+    "modalidade": "Presencial",
+    "localizacao": "Paulínia / São Paulo",
+    "identificada_em": "2026-12-21T15:00:45.270816+00:00",
+    "id": "fd604dae4d8f0a92388f045d"
   }
 ]
