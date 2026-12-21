@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estágio em TI - Rio de Janeiro (Híbrido)",
-    "empresa": "Saúde PASA",
-    "url": "https://saudepasa.gupy.io/job/eyJqb2JJZCI6MTI5OTY0NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T18:10:29.798Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-07T18:15:36.956282+00:00",
-    "id": "ce7fdb3522f827d10a6d6679"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Entrega",
-    "empresa": "Solar Coca-Cola",
-    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI2MDAxNTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T18:14:54.448Z",
-    "modalidade": "Presencial",
-    "localizacao": "Santana / Amapá",
-    "identificada_em": "2026-12-07T18:15:25.685293+00:00",
-    "id": "cbb98c6d86341a91ef478084"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Sistemas | Cresol Confederação",
     "empresa": "Cresol Oficial",
     "url": "https://cresolcarreiras.gupy.io/job/eyJqb2JJZCI6MTI5OTY3NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11317,5 +11295,27 @@
     "localizacao": "Bogotá, D.c.",
     "identificada_em": "2026-12-21T18:00:34.725750+00:00",
     "id": "cdf680b51cc24921c40aa590"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "13062036 - Banco de Talentos - Desenvolvedor Backend Jr.",
+    "empresa": "MTP Métodos e Tecnologia – Brasil",
+    "url": "https://mtpbrasil.gupy.io/job/eyJqb2JJZCI6MTMwNjIwMzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T18:09:55.638Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-21T18:15:38.979243+00:00",
+    "id": "f6f6dc16ed416363c2b9e0e7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "13061983 - Banco de Talentos - Desenvolvedor Backend Jr.",
+    "empresa": "MTP Métodos e Tecnologia – Brasil",
+    "url": "https://mtpbrasil.gupy.io/job/eyJqb2JJZCI6MTMwNjE5ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T18:04:12.241Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-21T18:15:38.982760+00:00",
+    "id": "cb4e3ab70b4a4546b008ecc6"
   }
 ]
