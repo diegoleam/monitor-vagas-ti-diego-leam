@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Assistente de Planejamento Logístico",
-    "empresa": "Brisanet",
-    "url": "https://brisanet.gupy.io/job/eyJqb2JJZCI6MTI5NjUzMjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T16:27:02.893Z",
-    "modalidade": "Presencial",
-    "localizacao": "Pereiro / Ceará",
-    "identificada_em": "2026-12-07T16:30:25.902995+00:00",
-    "id": "6142f43f71d9ff489f9de579"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente de Atendimento - Joinville/SC",
-    "empresa": "Sicredi",
-    "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI5OTY1OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T16:25:52.767Z",
-    "modalidade": "Presencial",
-    "localizacao": "Joinville / Santa Catarina",
-    "identificada_em": "2026-12-07T16:30:27.336703+00:00",
-    "id": "50be76cbd7dfabff1ca8abad"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente de Planejamento Logístico",
-    "empresa": "Brisanet",
-    "url": "https://brisanet.gupy.io/job/eyJqb2JJZCI6MTI5NjU0NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-07T16:25:51.456Z",
-    "modalidade": "Presencial",
-    "localizacao": "Pereiro / Ceará",
-    "identificada_em": "2026-12-07T16:30:27.373140+00:00",
-    "id": "440e9f8df434de12ead2ed3b"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa Desenvolvedora Fullstack Java/Kotlin e React - Especialista I",
     "empresa": "Grupo Boticário",
     "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTI5Njk5OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11328,5 +11295,27 @@
     "localizacao": "Vitória / Espírito Santo",
     "identificada_em": "2026-12-21T16:15:26.606775+00:00",
     "id": "cb35cc1afe7be9431089c126"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Banco de Talentos 13061084 - Engenheiro de Dados - Governança e Qualidade de Dados",
+    "empresa": "MTP Métodos e Tecnologia – Brasil",
+    "url": "https://mtpbrasil.gupy.io/job/eyJqb2JJZCI6MTMwNjEwODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T16:30:01.553Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-21T16:30:50.369522+00:00",
+    "id": "f8e0fcc2033a8b1a773bab5e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO(A) PLANEJAMENTO MANUTENCAO I",
+    "empresa": "Suzano",
+    "url": "https://suzano.gupy.io/job/eyJqb2JJZCI6MTMwNjA4OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-21T16:18:51.044Z",
+    "modalidade": "Presencial",
+    "localizacao": "Três Lagoas / Mato Grosso do Sul",
+    "identificada_em": "2026-12-21T16:30:40.832095+00:00",
+    "id": "76fbceb2e37997c32888cec1"
   }
 ]
