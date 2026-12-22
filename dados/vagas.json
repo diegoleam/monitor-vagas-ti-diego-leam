@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estágio - Desenvolvedor Front End - Dez/26",
-    "empresa": "Class Solutions",
-    "url": "https://class-solutions.gupy.io/job/eyJqb2JJZCI6MTMwMDM5OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T15:08:13.029Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-08T15:15:36.266248+00:00",
-    "id": "3a0d6f8ec337efa3c8291555"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Fibra Óptica - Brasília/DF",
-    "empresa": "Vem Pra Vivo!",
-    "url": "https://areastecnicasvivo.gupy.io/job/eyJqb2JJZCI6MTI5NzQxNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T15:07:28.720Z",
-    "modalidade": "Presencial",
-    "localizacao": "Brasília / Distrito Federal",
-    "identificada_em": "2026-12-08T15:15:26.203177+00:00",
-    "id": "409f5d0bce726774a095c71a"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor SAP Full Stack / Integrações Sênior",
     "empresa": "Almaviva Solutions",
     "url": "https://almavivasolutions.gupy.io/job/eyJqb2JJZCI6MTI5OTc5NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11075,5 +11053,38 @@
     "localizacao": "Ponta Grossa / Paraná",
     "identificada_em": "2026-12-22T15:01:10.243988+00:00",
     "id": "49b93994d3046effcc78aec6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor Salesforce Senior",
+    "empresa": "Gauge",
+    "url": "https://gaugecarreiras.gupy.io/job/eyJqb2JJZCI6MTMwNjYyMDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T15:10:00.606Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-22T15:15:51.361636+00:00",
+    "id": "27c3e5f110c346b6cbce8ae4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista Suporte Atendimento I - Unidade São Caetano do Sul (Home Office - 90 primeiros dias presencial para adaptação do produto)",
+    "empresa": "Atento Brasil",
+    "url": "https://atento.gupy.io/job/eyJqb2JJZCI6MTMwNjU4MjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T15:02:37.229Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Caetano do Sul / São Paulo",
+    "identificada_em": "2026-12-22T15:15:47.547600+00:00",
+    "id": "8586b758973cd2e2f4c66723"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA SUPORTE PL",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5OTk4MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T15:14:35.665Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-22T15:15:47.495747+00:00",
+    "id": "e80593cdc8630b81eca11613"
   }
 ]
