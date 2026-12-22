@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Assistente de Infraestrutura | Gestão de Mudanças de TI",
-    "empresa": "CAPEMISA Seguradora e CAPEMISA Capitalização",
-    "url": "https://capemisa.gupy.io/job/eyJqb2JJZCI6MTI5MTcxNTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T15:36:43.546Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-08T15:45:35.858839+00:00",
-    "id": "fafe8c55d5ce290b54a1d203"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista Desenvolvedor Pleno",
     "empresa": "Montreal | Tecnologia e Inovação",
     "url": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTMwMDQ2OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11053,5 +11042,71 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-22T15:15:47.495747+00:00",
     "id": "e80593cdc8630b81eca11613"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA SEGURANÇA DA INFORMAÇÃO PL/SR",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMjE4NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T15:44:21.839Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-22T15:45:41.097214+00:00",
+    "id": "03ac94d5703fd20dd9a26056"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "AZZAS F&L | Estágio em Ciência de Dados | Labs",
+    "empresa": "AZZAS 2154 FASHION & LIFESTYLE",
+    "url": "https://azzasfashion.gupy.io/job/eyJqb2JJZCI6MTI4Mzc5NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T15:40:01.152Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-22T15:45:54.566248+00:00",
+    "id": "521b1d525cb41a2f18fa2354"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Infraestrutura Jr",
+    "empresa": "Shift",
+    "url": "https://shift.gupy.io/job/eyJqb2JJZCI6MTMwNTk1MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T15:44:26.260Z",
+    "modalidade": "Presencial",
+    "localizacao": "São José do Rio Preto / São Paulo",
+    "identificada_em": "2026-12-22T15:45:51.853359+00:00",
+    "id": "05827c8d9b04516f32c04c74"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "MEDIADOR PEDAGOGICO PRESENCIAL - ANALISE E DESENVOLVIMENTO DE SISTEMAS - POLO SETOR BUENO - GOIÂNIA - GO",
+    "empresa": "Estácio",
+    "url": "https://vempraestacio.gupy.io/job/eyJqb2JJZCI6MTMwNDY3OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T15:35:35.295Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-22T15:45:43.522113+00:00",
+    "id": "ef39fea7e924b4650aae7632"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Tecnico (a) Em Radiologia - Tatuape",
+    "empresa": "FIDI",
+    "url": "https://fidi.gupy.io/job/eyJqb2JJZCI6MTMwNjI2MTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T15:34:35.179Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-22T15:45:43.579966+00:00",
+    "id": "a8e15adff2442950b7f4a5f1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "MEDIADOR PEDAGOGICO PRESENCIAL I - ANALISE E DESENVOLVIMENTO DE SISTEMAS - POLO PENHA - SÃO PAULO - SP",
+    "empresa": "Estácio",
+    "url": "https://vempraestacio.gupy.io/job/eyJqb2JJZCI6MTMwNDAwMzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T15:32:40.445Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-22T15:45:43.642444+00:00",
+    "id": "5230ac411cf49974cc5c38ce"
   }
 ]
