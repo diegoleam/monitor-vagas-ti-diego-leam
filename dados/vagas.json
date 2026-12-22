@@ -1,61 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Técnico de Infraestrutura de Redes | Canoinhas SC",
-    "empresa": "evo",
-    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMDI1ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T12:27:40.596Z",
-    "modalidade": "Presencial",
-    "localizacao": "Canoinhas / Santa Catarina",
-    "identificada_em": "2026-12-08T12:30:53.509166+00:00",
-    "id": "8e495e3486e23988451a413e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Ativação e Suporte | Pinhais PR",
-    "empresa": "evo",
-    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMDI1NDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T12:24:29.093Z",
-    "modalidade": "Presencial",
-    "localizacao": "Pinhais / Paraná",
-    "identificada_em": "2026-12-08T12:30:45.245286+00:00",
-    "id": "2088f4f372fba06657dd13df"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Limpeza - Porto Nacional/TO",
-    "empresa": "Brasil Terrenos",
-    "url": "https://vemprabrasilterrenos.gupy.io/job/eyJqb2JJZCI6MTI5Njg3MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T12:24:17.717Z",
-    "modalidade": "Presencial",
-    "localizacao": "Porto Nacional / Tocantins",
-    "identificada_em": "2026-12-08T12:30:42.698137+00:00",
-    "id": "860461d66be6421a349a31ae"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "LIDER TECNICO SUPORTE I",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5ODM2MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T12:20:34.726Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-08T12:30:45.251767+00:00",
-    "id": "87ccaebe4bf48d7df5ea57cd"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Ativação e Suporte | Itaiópolis SC",
-    "empresa": "evo",
-    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMDI1MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T12:16:11.441Z",
-    "modalidade": "Presencial",
-    "localizacao": "Itaiópolis / Santa Catarina",
-    "identificada_em": "2026-12-08T12:30:45.294838+00:00",
-    "id": "1a8be4d6af7d4d82ffa279ed"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Técnico de Infraestrutura de Redes | Tubarão SC",
     "empresa": "evo",
     "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMDI3NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11207,5 +11152,16 @@
     "localizacao": "Casimiro de Abreu / Rio de Janeiro",
     "identificada_em": "2026-12-22T12:15:26.959837+00:00",
     "id": "f2b3d11d9d7d92d325f55056"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE RADIOLOGIA - HGPCS",
+    "empresa": "Instituto Social Mais Saúde",
+    "url": "https://institutomaissaude.gupy.io/job/eyJqb2JJZCI6MTMwNjQ1NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T12:23:52.802Z",
+    "modalidade": "Presencial",
+    "localizacao": "Altamira / Pará",
+    "identificada_em": "2026-12-22T12:30:35.110214+00:00",
+    "id": "2581706f675529d69e61b997"
   }
 ]
