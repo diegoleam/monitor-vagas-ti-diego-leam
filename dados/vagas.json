@@ -11108,5 +11108,38 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-22T15:45:43.642444+00:00",
     "id": "5230ac411cf49974cc5c38ce"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Suporte I",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwNjY2ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T15:59:10.147Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-22T16:00:42.506033+00:00",
+    "id": "aadafc2ea31a93e71f3335a8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "INSTRUTOR(A) DE PROGRAMAÇÃO E ROBÓTICA - SANTA CRUZ",
+    "empresa": "CNA Idiomas",
+    "url": "https://cnaidiomas.gupy.io/job/eyJqb2JJZCI6MTMwNjY2NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T15:56:35.507Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-22T16:00:53.761176+00:00",
+    "id": "49a755153cdd6c65e22dc745"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio em TI",
+    "empresa": "CNA Idiomas",
+    "url": "https://cnaidiomas.gupy.io/job/eyJqb2JJZCI6MTMwNjY2MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T15:48:40.806Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-22T16:00:48.141515+00:00",
+    "id": "da034b0537d51609cb0865b5"
   }
 ]
