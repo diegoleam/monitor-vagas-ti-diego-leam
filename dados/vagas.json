@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Assistente de Processos e Qualidade | Sede Regional Sicredi Campos Gerais e Grande Curitiba PR/SP | Ponta Grossa - PR",
-    "empresa": "Sicredi",
-    "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwMDcwMTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T20:29:21.666Z",
-    "modalidade": "Presencial",
-    "localizacao": "Ponta Grossa / Paraná",
-    "identificada_em": "2026-12-08T20:30:34.315915+00:00",
-    "id": "e4d7aa219ffc2f075f91cf31"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TECNICO SUPORTE I ( Rio de Janeiro)",
-    "empresa": "ADMINISTRADOR DE REDES",
-    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5OTk5NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T20:19:01.514Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-08T20:30:39.246612+00:00",
-    "id": "d2217f7efe51058944848d23"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor (a)",
     "empresa": "Mendelics",
     "url": "https://mendelics.gupy.io/job/eyJqb2JJZCI6MTMwMDcyNDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11141,5 +11119,60 @@
     "localizacao": "Manaus / Amazonas",
     "identificada_em": "2026-12-22T20:15:33.750326+00:00",
     "id": "eed4cb0806e8c69d7cc630ce"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Superintendente de IA e Desenvolvimento de Sistemas",
+    "empresa": "Vagas Banco Sofisa",
+    "url": "https://bancosofisa.gupy.io/job/eyJqb2JJZCI6MTMwNjExOTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T20:29:21.091Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-22T20:30:33.885713+00:00",
+    "id": "443fd9cd37d8f291e2736af3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário de TI",
+    "empresa": "Vertem",
+    "url": "https://queroservertem.gupy.io/job/eyJqb2JJZCI6MTMwNjk1ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T20:28:33.352Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Barueri / São Paulo",
+    "identificada_em": "2026-12-22T20:30:33.942357+00:00",
+    "id": "1ff6adf54392460d3c3e54ff"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Cientista de Dados",
+    "empresa": "Hitss Brasil",
+    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTMwNjk0OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T20:27:31.477Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-22T20:30:48.370406+00:00",
+    "id": "c54723d6ef95d2e1af75d080"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Operações Jr (Segmento de E-Commerce) - Contagem MG - Vaga também para PcD",
+    "empresa": "Expresso Nepomuceno",
+    "url": "https://en.gupy.io/job/eyJqb2JJZCI6MTMwNTkwNzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T20:26:00.779Z",
+    "modalidade": "Presencial",
+    "localizacao": "Contagem / Minas Gerais",
+    "identificada_em": "2026-12-22T20:30:35.155630+00:00",
+    "id": "b26f89816371399407325f1a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de TI - Vaga Presencial",
+    "empresa": "Sicoob SP",
+    "url": "https://sicoobsp.gupy.io/job/eyJqb2JJZCI6MTMwNjYwNTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T20:22:57.265Z",
+    "modalidade": "Presencial",
+    "localizacao": "Ribeirão Preto / São Paulo",
+    "identificada_em": "2026-12-22T20:30:36.434301+00:00",
+    "id": "509318bb1d22f264d99ee661"
   }
 ]
