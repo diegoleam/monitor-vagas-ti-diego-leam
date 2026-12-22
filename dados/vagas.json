@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Dados Pleno",
-    "empresa": "Compass UOL",
-    "url": "https://compass.gupy.io/job/eyJqb2JJZCI6MTI5ODk2NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T17:26:26.929Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-08T17:30:40.789250+00:00",
-    "id": "df8cbdbbe29dcae835a126d5"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "22538-Analista de Redes PL",
-    "empresa": "Hitss Brasil",
-    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NDgyNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T17:27:35.270Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-08T17:30:39.340241+00:00",
-    "id": "aae45e4d1aecaf6b893b9515"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "PROFESSOR AUXILIAR I - INTRODUCAO A SEGURANÇA DA INFORMAÇÃO - ESTÁCIO VITÓRIA",
-    "empresa": "Estácio",
-    "url": "https://vempraestacio.gupy.io/job/eyJqb2JJZCI6MTI5OTMzODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T17:23:58.517Z",
-    "modalidade": "Presencial",
-    "localizacao": "Vitória / Espírito Santo",
-    "identificada_em": "2026-12-08T17:30:28.953678+00:00",
-    "id": "4b12f3029fc4566f572f6145"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "12995559 -ESPECIALISTA DE DESENVOLVIMENTO",
     "empresa": "Quality Digital",
     "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5OTU1NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11075,5 +11042,16 @@
     "localizacao": "Piracicaba / São Paulo",
     "identificada_em": "2026-12-22T17:15:30.664640+00:00",
     "id": "5bf1e9bae76ad8da982d751c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Jovem Aprendiz - Planejamento",
+    "empresa": "Ambev",
+    "url": "https://ambev.gupy.io/job/eyJqb2JJZCI6MTMwNjc3NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T17:25:59.727Z",
+    "modalidade": "Presencial",
+    "localizacao": "Petrópolis / Rio de Janeiro",
+    "identificada_em": "2026-12-22T17:30:37.139516+00:00",
+    "id": "c85680606523dc41d5dfc057"
   }
 ]
