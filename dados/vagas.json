@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Arquiteto de Soluções - Absorvibilidade e Engenharia de Software",
-    "empresa": "Montreal | Tecnologia e Inovação",
-    "url": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTMwMDU1NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T17:59:00.221Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-08T18:00:35.402666+00:00",
-    "id": "db9f8114d1c330d169ca6ce7"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico Júnior",
-    "empresa": "Centro Universitário FEI",
-    "url": "https://centrouniversitariofei.gupy.io/job/eyJqb2JJZCI6MTMwMDM0MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T17:53:29.947Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-08T18:00:38.253360+00:00",
-    "id": "1dabafe5f67fd977806580df"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Engenheiro de Dados SR - Líder Técnico",
-    "empresa": "ADMINISTRADOR DE REDES",
-    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTMwMDUyMTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T18:00:46.711Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-08T18:15:40.637332+00:00",
-    "id": "20e4cd66e302789d30c113b2"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ANALISTA DE SUPORTE JR (Rondonópolis)",
     "empresa": "Engemon IT",
     "url": "https://engemonit.gupy.io/job/eyJqb2JJZCI6MTMwMDU2MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11009,5 +10976,38 @@
     "localizacao": "Petrópolis / Rio de Janeiro",
     "identificada_em": "2026-12-22T17:30:37.139516+00:00",
     "id": "c85680606523dc41d5dfc057"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Entrega - Várzea Grande MT",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwNjY4MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T17:57:00.264Z",
+    "modalidade": "Presencial",
+    "localizacao": "Várzea Grande / Mato Grosso",
+    "identificada_em": "2026-12-22T18:00:38.370852+00:00",
+    "id": "f5ac881cbdd5971eeba36161"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente De Infraestrutura De Redes Telecom Canoas RS 🚀💙",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwNjgwMjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T17:54:01.072Z",
+    "modalidade": "Presencial",
+    "localizacao": "Canoas / Rio Grande do Sul",
+    "identificada_em": "2026-12-22T18:00:50.800761+00:00",
+    "id": "56e5bb5f33384c0d59fb5005"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Tecnico De Infraestrutura E Suporte- Telecom-  Canoas RS - 🚀💙",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwNjc5NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T17:46:10.050Z",
+    "modalidade": "Presencial",
+    "localizacao": "Canoas / Rio Grande do Sul",
+    "identificada_em": "2026-12-22T18:00:49.261631+00:00",
+    "id": "01df2766c8b7651872cad806"
   }
 ]
