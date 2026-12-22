@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Tecnico(a) OSP II - Campinas",
-    "empresa": "Vem Pra Vivo!",
-    "url": "https://areastecnicasvivo.gupy.io/job/eyJqb2JJZCI6MTI5ODAxMDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T20:12:36.303Z",
-    "modalidade": "Presencial",
-    "localizacao": "Campinas / São Paulo",
-    "identificada_em": "2026-12-08T20:15:25.406422+00:00",
-    "id": "56474356cf58a6fd3368ab62"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente de Processos e Qualidade | Sede Regional Sicredi Campos Gerais e Grande Curitiba PR/SP | Ponta Grossa - PR",
     "empresa": "Sicredi",
     "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwMDcwMTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11108,5 +11097,49 @@
     "localizacao": "Porto Alegre / Rio Grande do Sul",
     "identificada_em": "2026-12-22T20:00:35.085727+00:00",
     "id": "fd73d9ed5871796c25a5a341"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Líder Técnico de Suporte",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwNjIyOTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T20:12:57.743Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-22T20:15:33.696061+00:00",
+    "id": "eeadf591382b2f9fe389ca9f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário em Desenvolvimento de Sistemas",
+    "empresa": "Itix",
+    "url": "https://sejaitix.gupy.io/job/eyJqb2JJZCI6MTMwNjkzMDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T20:09:53.576Z",
+    "modalidade": "Presencial",
+    "localizacao": "Vitória / Espírito Santo",
+    "identificada_em": "2026-12-22T20:15:29.781592+00:00",
+    "id": "c01345cc83c73e2e3b7ddc16"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Laboratório de Informática",
+    "empresa": "Pontifícia Universidade Católica do Rio Grande do Sul - PUCRS",
+    "url": "https://pucrs.gupy.io/job/eyJqb2JJZCI6MTMwNjkxNzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T20:03:36.850Z",
+    "modalidade": "Presencial",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-12-22T20:15:32.454639+00:00",
+    "id": "f93f5b0f95359432c155ca82"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SUPORTE TÉCNICO JÚNIOR",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTMwMDc2MTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T20:03:24.278Z",
+    "modalidade": "Presencial",
+    "localizacao": "Manaus / Amazonas",
+    "identificada_em": "2026-12-22T20:15:33.750326+00:00",
+    "id": "eed4cb0806e8c69d7cc630ce"
   }
 ]
