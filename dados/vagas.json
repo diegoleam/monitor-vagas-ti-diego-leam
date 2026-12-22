@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Técnico de Infraestrutura de Redes | Tubarão SC",
-    "empresa": "evo",
-    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMDI3NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T12:44:37.309Z",
-    "modalidade": "Presencial",
-    "localizacao": "Tubarão / Santa Catarina",
-    "identificada_em": "2026-12-08T12:45:41.563520+00:00",
-    "id": "a41b4a2250dc21b6bdd0a072"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Infraestrutura de Redes | Chapecó SC",
-    "empresa": "evo",
-    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMDI3MTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T12:41:24.790Z",
-    "modalidade": "Presencial",
-    "localizacao": "Chapecó / Santa Catarina",
-    "identificada_em": "2026-12-08T12:45:41.564053+00:00",
-    "id": "47e7874e2a4566cdf1523861"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Infraestrutura de Redes | São Miguel do Oeste SC",
-    "empresa": "evo",
-    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMDI2MTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T12:36:03.837Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Miguel do Oeste / Santa Catarina",
-    "identificada_em": "2026-12-08T12:45:41.564601+00:00",
-    "id": "df7824d62ff48d4bac4f8228"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "CAS | Cientista de Dados - Foco em Soluções de Crédito e Negócios",
     "empresa": "Sicredi",
     "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI5MDYxOTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11163,5 +11130,49 @@
     "localizacao": "Altamira / Pará",
     "identificada_em": "2026-12-22T12:30:35.110214+00:00",
     "id": "2581706f675529d69e61b997"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Serviços Gerais",
+    "empresa": "Colégio Católica Machado de Assis",
+    "url": "https://colegiocatolicamachadodeassis.gupy.io/job/eyJqb2JJZCI6MTMwMTIwODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T12:44:43.848Z",
+    "modalidade": "Presencial",
+    "localizacao": "Joinville / Santa Catarina",
+    "identificada_em": "2026-12-22T12:45:24.299287+00:00",
+    "id": "a3f8bf7c8ee73b53cf390ca7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Soporte Técnico en Informática",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwNjQ5NzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T12:40:20.230Z",
+    "modalidade": "Presencial",
+    "localizacao": "Huechuraba",
+    "identificada_em": "2026-12-22T12:45:32.578206+00:00",
+    "id": "81fe3aeade4e6cc66ca1fc79"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnica/Técnico de Manutenção Elétrica I – Assistência",
+    "empresa": "Votorantim Cimentos",
+    "url": "https://votorantimcimentos.gupy.io/job/eyJqb2JJZCI6MTMwNDU4MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T12:38:04.070Z",
+    "modalidade": "Presencial",
+    "localizacao": "Votorantim / São Paulo",
+    "identificada_em": "2026-12-22T12:45:31.177303+00:00",
+    "id": "d62427bec5e1cc90e4da126c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Suporte Acadêmico e Tecnológico - SBO",
+    "empresa": "FHO | Fundação Hermínio Ometto",
+    "url": "https://fho.gupy.io/job/eyJqb2JJZCI6MTMwNjQ4NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T12:33:35.471Z",
+    "modalidade": "Presencial",
+    "localizacao": "Santa Bárbara D'oeste / São Paulo",
+    "identificada_em": "2026-12-22T12:45:29.687149+00:00",
+    "id": "2dd26011ae301bf6b42bacfa"
   }
 ]
