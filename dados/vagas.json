@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "PROGRAMADOR MANUTENÇÃO INDUSTRIAL",
-    "empresa": "Inpasa Brasil",
-    "url": "https://inpasabrasil.gupy.io/job/eyJqb2JJZCI6MTMwMDM5NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T14:42:26.213Z",
-    "modalidade": "Presencial",
-    "localizacao": "Balsas / Maranhão",
-    "identificada_em": "2026-12-08T14:45:45.134063+00:00",
-    "id": "96ada5171b47ff8c144af9aa"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Redes Sênior",
-    "empresa": "Go Ahead",
-    "url": "https://goahead.gupy.io/job/eyJqb2JJZCI6MTI5NjkwNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T14:39:43.757Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-08T14:45:42.399235+00:00",
-    "id": "d080d98d3c5afb5f203ad48e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Suporte JR - 12x36 (Das 19h as 7h)",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMDM3NDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T14:34:20.124Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-08T14:45:33.557683+00:00",
-    "id": "1fb5757540643672e2b7b58b"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "TÉCNICO DE SEGURANÇA DO TRABALHO - MABH E CER Centro (CÓPIA)",
     "empresa": "SPDM/PAIS RIO DE JANEIRO",
     "url": "https://spdmpaisrj.gupy.io/job/eyJqb2JJZCI6MTMwMDQyMzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11075,5 +11042,38 @@
     "localizacao": "Goiânia / Goiás",
     "identificada_em": "2026-12-22T14:30:37.967819+00:00",
     "id": "bb15e26b528fac3a04a770b7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Suporte - Pleno (Rio Verde/GO)",
+    "empresa": "Lanlink Informática",
+    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTMwMzY5NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T14:38:15.783Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio Verde / Goiás",
+    "identificada_em": "2026-12-22T14:45:29.675346+00:00",
+    "id": "22c8ea1816cbce6ac7ec20c6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Suporte - Pleno (Sidrolândia/MT)",
+    "empresa": "Lanlink Informática",
+    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTMwMzY2MjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T14:32:40.966Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Sidrolândia / Mato Grosso do Sul",
+    "identificada_em": "2026-12-22T14:45:29.682937+00:00",
+    "id": "e6e2f29074811fc2629a778d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Sistemas - PJ",
+    "empresa": "Serhum Consultoria em RH",
+    "url": "https://serhum.gupy.io/job/eyJqb2JJZCI6MTMwNjU3MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T14:38:46.544Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Luís / Maranhão",
+    "identificada_em": "2026-12-22T14:45:27.340855+00:00",
+    "id": "cd5518af9007955cdc9dc3c9"
   }
 ]
