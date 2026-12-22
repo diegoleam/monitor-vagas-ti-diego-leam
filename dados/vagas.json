@@ -11262,5 +11262,49 @@
     "localizacao": "Vitória / Espírito Santo",
     "identificada_em": "2026-12-22T05:00:37.082453+00:00",
     "id": "40583e843a497cd723eb609f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "FullStack Developer",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwNjQxNjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T06:34:57.279Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-22T06:45:25.726385+00:00",
+    "id": "fe7d3a0a160f771cf72765f1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "FullStack Developer",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwNjM4MTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T06:33:46.488Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-22T06:45:25.729604+00:00",
+    "id": "be676da5de6b5d0bf9b9957b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Help Desk Analyst N1",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwNTUzMzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T06:39:27.791Z",
+    "modalidade": "Presencial",
+    "localizacao": "Barranquilla",
+    "identificada_em": "2026-12-22T06:45:25.722398+00:00",
+    "id": "dd2ead1508ddc0c3792a004a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Help Desk Analyst L1",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwNTUzMDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T06:37:36.479Z",
+    "modalidade": "Presencial",
+    "localizacao": "Medellín",
+    "identificada_em": "2026-12-22T06:45:25.723095+00:00",
+    "id": "f7409724e1349bed8bca616f"
   }
 ]
