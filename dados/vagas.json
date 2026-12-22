@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "CAS | Cientista de Dados - Foco em Soluções de Crédito e Negócios",
-    "empresa": "Sicredi",
-    "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI5MDYxOTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T12:56:33.527Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Porto Alegre / Rio Grande do Sul",
-    "identificada_em": "2026-12-08T13:00:55.094845+00:00",
-    "id": "51de4d9247aa0b075c3d0e6e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Pintura - Teixeira de Freitas (BA)",
-    "empresa": "Grupo Itadil",
-    "url": "https://grupoitadil.gupy.io/job/eyJqb2JJZCI6MTMwMDI4OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T12:59:36.978Z",
-    "modalidade": "Presencial",
-    "localizacao": "Teixeira de Freitas / Bahia",
-    "identificada_em": "2026-12-08T13:00:40.649498+00:00",
-    "id": "5c93ab71363a3b670b32320f"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Produção- 1º T (Início em 2027)",
-    "empresa": "HYVA DO BRASIL",
-    "url": "https://hyvadobrasil.gupy.io/job/eyJqb2JJZCI6MTI5NzkwNjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T12:55:40.711Z",
-    "modalidade": "Presencial",
-    "localizacao": "Caxias do Sul / Rio Grande do Sul",
-    "identificada_em": "2026-12-08T13:00:42.073197+00:00",
-    "id": "a8157d069660995d0a117bc9"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Suporte NOC N2 | Infraestrutura | Noturno",
     "empresa": "Trade Technology",
     "url": "https://tradetechnology.gupy.io/job/eyJqb2JJZCI6MTMwMDMwMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11174,5 +11141,49 @@
     "localizacao": "Santa Bárbara D'oeste / São Paulo",
     "identificada_em": "2026-12-22T12:45:29.687149+00:00",
     "id": "2dd26011ae301bf6b42bacfa"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Data Engineer, Senior [full remote from EU or BR]",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNjQ4ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T12:58:56.699Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-22T13:00:50.783247+00:00",
+    "id": "5bd4fb6f5d293c298daef6bd"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Suporte Pleno - Nova Mutum/MT",
+    "empresa": "Lanlink Informática",
+    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTMwMzY0NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T12:53:15.331Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Nova Mutum / Mato Grosso",
+    "identificada_em": "2026-12-22T13:00:55.837490+00:00",
+    "id": "e96b0bef6e917e92838e4366"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Suporte 2N - Cuibá/MT",
+    "empresa": "Lanlink Informática",
+    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTMwNTYyMzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T12:59:49.636Z",
+    "modalidade": "Presencial",
+    "localizacao": "Cuiabá / Mato Grosso",
+    "identificada_em": "2026-12-22T13:00:55.829233+00:00",
+    "id": "84a9526a75cad8da8bcedefb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Comprador Pleno TI",
+    "empresa": "Sabesp",
+    "url": "https://vemprasabesp.gupy.io/job/eyJqb2JJZCI6MTI4NzkxNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T12:54:56.007Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-22T13:00:52.189018+00:00",
+    "id": "5a459609cb621e75cd830863"
   }
 ]
