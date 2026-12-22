@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Serviços TI - Experiência do Usuário",
-    "empresa": "Rumo Logística",
-    "url": "https://rumolog.gupy.io/job/eyJqb2JJZCI6MTMwMDc3MTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T22:34:51.826Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Indaiatuba / São Paulo",
-    "identificada_em": "2026-12-08T22:45:20.796209+00:00",
-    "id": "f4e2c12f41b46ca15f29ff43"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ASSISTENTE DE GESTÃO DE ATIVOS",
     "empresa": "Data Engenharia",
     "url": "https://dataengenharia.gupy.io/job/eyJqb2JJZCI6MTMwMDgyNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11130,5 +11119,38 @@
     "localizacao": "Guarulhos / São Paulo",
     "identificada_em": "2026-12-22T22:30:29.097274+00:00",
     "id": "e7e0e3b130e0d67215b4cfca"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "MEDIADOR PEDAGOGICO PRESENCIAL - CIÊNCIA DA COMPUTAÇÃO - POLO VILA EMA - SÃO JOSÉ DOS CAMPOS - SP",
+    "empresa": "Estácio",
+    "url": "https://vempraestacio.gupy.io/job/eyJqb2JJZCI6MTMwMzk0NzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T22:42:43.178Z",
+    "modalidade": "Presencial",
+    "localizacao": "São José dos Campos / São Paulo",
+    "identificada_em": "2026-12-22T22:45:24.077154+00:00",
+    "id": "bbd1c5466825d33a1f6a3d1b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Coordenador(a) de Operações de TI",
+    "empresa": "Pif Paf Alimentos Administrativo",
+    "url": "https://pifpafalimentosadministrativo.gupy.io/job/eyJqb2JJZCI6MTMwNjYwODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T22:42:10.693Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-22T22:45:24.077787+00:00",
+    "id": "8e45d934db82c6d9d25854cb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "MEDIADOR PEDAGOGICO PRESENCIAL I - ANALISE E DESENVOLVIMENTO DE SISTEMAS - POLO CENTRO - UBERLÂNDIA - MG",
+    "empresa": "Estácio",
+    "url": "https://vempraestacio.gupy.io/job/eyJqb2JJZCI6MTMwNDY3MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T22:35:00.656Z",
+    "modalidade": "Presencial",
+    "localizacao": "Uberlândia / Minas Gerais",
+    "identificada_em": "2026-12-22T22:45:24.163539+00:00",
+    "id": "0702158546da290c5a549aa5"
   }
 ]
