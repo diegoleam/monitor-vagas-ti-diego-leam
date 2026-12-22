@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ANALISTA DE SUPORTE JR (Santos/SP)",
-    "empresa": "Engemon IT",
-    "url": "https://engemonit.gupy.io/job/eyJqb2JJZCI6MTMwMDY1MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T19:39:11.422Z",
-    "modalidade": "Presencial",
-    "localizacao": "Santos / São Paulo",
-    "identificada_em": "2026-12-08T19:45:30.167011+00:00",
-    "id": "d86147c0d761f4378ae0257e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente de Compras",
-    "empresa": "Dress to",
-    "url": "https://dressto.gupy.io/job/eyJqb2JJZCI6MTMwMDY0MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T19:35:22.541Z",
-    "modalidade": "Presencial",
-    "localizacao": "Niterói / Rio de Janeiro",
-    "identificada_em": "2026-12-08T19:45:27.496283+00:00",
-    "id": "a1bcdbeff1f3bf74a09d19c7"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura Pleno",
-    "empresa": "Parques",
-    "url": "https://cacaushow-parques.gupy.io/job/eyJqb2JJZCI6MTMwMDY0NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T19:35:18.357Z",
-    "modalidade": "Presencial",
-    "localizacao": "Itu / São Paulo",
-    "identificada_em": "2026-12-08T19:45:36.565676+00:00",
-    "id": "a34a35aaaf92b0005a5b921d"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Riscos de TI (Bilingue Espanhol)",
     "empresa": "ADMINISTRADOR DE REDES",
     "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTMwMDY2MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11097,5 +11064,60 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-22T19:30:33.986165+00:00",
     "id": "570db3397dd9864aae339889"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Dados II",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwNjgyNzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T19:36:40.335Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Fortaleza / Ceará",
+    "identificada_em": "2026-12-22T19:45:45.355658+00:00",
+    "id": "ab8bb397597dc088d6bf9329"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA SUPORTE JR",
+    "empresa": "ADMINISTRADOR DE REDES",
+    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTMwNjgyMzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T19:39:30.949Z",
+    "modalidade": "Presencial",
+    "localizacao": "Curitiba / Paraná",
+    "identificada_em": "2026-12-22T19:45:34.868360+00:00",
+    "id": "9a909302230f18a84b04e453"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Coordenador Técnico de Infraestrutura de TI / Gestor de Programa",
+    "empresa": "Grupo SERENG",
+    "url": "https://gruposereng.gupy.io/job/eyJqb2JJZCI6MTMwNjkwOTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T19:38:07.827Z",
+    "modalidade": "Presencial",
+    "localizacao": "Vitória / Espírito Santo",
+    "identificada_em": "2026-12-22T19:45:46.782537+00:00",
+    "id": "8a984fade439a272077d865a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) de Operação e Manutenção I",
+    "empresa": "AXIA Energia",
+    "url": "https://axiaenergia.gupy.io/job/eyJqb2JJZCI6MTMwNjA0MzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T19:32:54.484Z",
+    "modalidade": "Presencial",
+    "localizacao": "Serra / Espírito Santo",
+    "identificada_em": "2026-12-22T19:45:36.301609+00:00",
+    "id": "237fcc5ab9c8f7607faa138f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Telecomunicações Sênior e Projetos de Infraestrutura Industrial",
+    "empresa": "Grupo SERENG",
+    "url": "https://gruposereng.gupy.io/job/eyJqb2JJZCI6MTMwNjg5OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T19:32:26.367Z",
+    "modalidade": "Presencial",
+    "localizacao": "Vitória / Espírito Santo",
+    "identificada_em": "2026-12-22T19:45:42.351263+00:00",
+    "id": "ebcefc3aa73c952f9df35f7a"
   }
 ]
