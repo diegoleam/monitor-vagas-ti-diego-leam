@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ANALISTA DE SUPORTE JR (Rondonópolis)",
-    "empresa": "Engemon IT",
-    "url": "https://engemonit.gupy.io/job/eyJqb2JJZCI6MTMwMDU2MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T18:09:47.492Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rondonópolis / Mato Grosso",
-    "identificada_em": "2026-12-08T18:15:30.811165+00:00",
-    "id": "b8cc5202c707c46b0a3ac766"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Laboratorista - Técnico(a) II (SEDUC)",
     "empresa": "SENAI - GO",
     "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTI5NzY5MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11009,5 +10998,27 @@
     "localizacao": "Canoas / Rio Grande do Sul",
     "identificada_em": "2026-12-22T18:00:49.261631+00:00",
     "id": "01df2766c8b7651872cad806"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Entrega",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwNjY4MTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T18:07:46.447Z",
+    "modalidade": "Presencial",
+    "localizacao": "Várzea Grande / Mato Grosso",
+    "identificada_em": "2026-12-22T18:15:49.766027+00:00",
+    "id": "df0d6bf08811e10fea82a15a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Entrega",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwNjY4MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T18:06:37.068Z",
+    "modalidade": "Presencial",
+    "localizacao": "Várzea Grande / Mato Grosso",
+    "identificada_em": "2026-12-22T18:15:49.888453+00:00",
+    "id": "70daa3c7b07dbe4f1521f268"
   }
 ]
