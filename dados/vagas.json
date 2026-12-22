@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "PROFESSOR ADJUNTO I - ENGENHARIA DE DADOS - IBMEC BRASILIA",
-    "empresa": "Ibmec",
-    "url": "https://ibmec.gupy.io/job/eyJqb2JJZCI6MTI5NzYwNTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T13:57:54.843Z",
-    "modalidade": "Presencial",
-    "localizacao": "Brasília / Distrito Federal",
-    "identificada_em": "2026-12-08T14:00:55.875703+00:00",
-    "id": "98653b60ab5397ca9be6128f"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TÉCNICO DE SUPORTE JR - RHA4824",
-    "empresa": "Spread Tecnologia",
-    "url": "https://spread.gupy.io/job/eyJqb2JJZCI6MTMwMDIzNDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T13:55:45.688Z",
-    "modalidade": "Presencial",
-    "localizacao": "Jundiaí / São Paulo",
-    "identificada_em": "2026-12-08T14:00:45.951013+00:00",
-    "id": "d0cfc2394a4d39b6746de144"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "20257-Especialista Seguranca da Informacao",
-    "empresa": "Hitss Brasil",
-    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NjA2MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T13:55:44.631Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-08T14:00:41.938885+00:00",
-    "id": "b0a35e60c443c9e7ca109c0a"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Engenheiro de Dados",
-    "empresa": "+A Educação",
-    "url": "https://maisaedu.gupy.io/job/eyJqb2JJZCI6MTMwMDMzMjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T14:00:50.729Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-08T14:15:39.476314+00:00",
-    "id": "6908bf8c6543e91f738ebf15"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor (a)  Front-End Pleno",
     "empresa": "Technomar Engenharia",
     "url": "https://technomar.gupy.io/job/eyJqb2JJZCI6MTMwMDM4MDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11097,5 +11053,27 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-22T13:45:39.055768+00:00",
     "id": "d4d2b7de22899044fdb83604"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Suporte Pleno - Dourados/MS",
+    "empresa": "Lanlink Informática",
+    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTMwMzY0ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T13:55:22.077Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Dourados / Mato Grosso do Sul",
+    "identificada_em": "2026-12-22T14:00:59.181953+00:00",
+    "id": "3e6692552bfc591d10cd8c34"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "MEDIADOR PEDAGOGICO PRESENCIAL I - CIENCIA DA COMPUTAÇÃO - POLO PLANALTO - NATAL - RN",
+    "empresa": "Estácio",
+    "url": "https://vempraestacio.gupy.io/job/eyJqb2JJZCI6MTMwNDAwODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T13:58:09.347Z",
+    "modalidade": "Presencial",
+    "localizacao": "Natal / Rio Grande do Norte",
+    "identificada_em": "2026-12-22T14:00:53.995653+00:00",
+    "id": "b4708f6dee2c0455ccf64b24"
   }
 ]
