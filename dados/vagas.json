@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Power BI Analista de Dados | Senior (Remoto)",
-    "empresa": "Air Company",
-    "url": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMDU5OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T18:59:23.004Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-08T19:00:51.342403+00:00",
-    "id": "041de02880ec7f9c8a89fabd"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE SUPORTE JR (São Luís/MA)",
-    "empresa": "Engemon IT",
-    "url": "https://engemonit.gupy.io/job/eyJqb2JJZCI6MTMwMDYxNDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T18:56:38.957Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Luís / Maranhão",
-    "identificada_em": "2026-12-08T19:00:41.248651+00:00",
-    "id": "7b4e207f507c6525341a21a9"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE SUPORTE JR (Barcarena/PA)",
-    "empresa": "Engemon IT",
-    "url": "https://engemonit.gupy.io/job/eyJqb2JJZCI6MTMwMDYwMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T18:47:22.262Z",
-    "modalidade": "Presencial",
-    "localizacao": "Barcarena / Pará",
-    "identificada_em": "2026-12-08T19:00:41.252357+00:00",
-    "id": "0d2fa9b957034fab5df63a76"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ANALISTA DE SUPORTE JR (Ipojuca/PE)",
     "empresa": "Engemon IT",
     "url": "https://engemonit.gupy.io/job/eyJqb2JJZCI6MTMwMDYyMTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10998,5 +10965,49 @@
     "localizacao": "Não informada",
     "identificada_em": "2026-12-22T18:45:36.930681+00:00",
     "id": "77d9cbbe68172f874e879b98"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "COORDENADOR DE GOVERNANCA DE TI - STAFF",
+    "empresa": "Evolução profissional a gente faz em casa",
+    "url": "https://poi.gupy.io/job/eyJqb2JJZCI6MTMwNjIwMzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T18:56:29.609Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-22T19:01:00.199922+00:00",
+    "id": "ea8efc8b4f65537b24df3aea"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Product Security Engineer, Senior",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNjc4MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T18:56:00.289Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Leiria",
+    "identificada_em": "2026-12-22T19:01:00.204947+00:00",
+    "id": "f7f6eec1605e89bf9fb21e33"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Banco de Talentos | Técnico de Suporte de Informática (Belém)",
+    "empresa": "Ibyte | Get",
+    "url": "https://ibyte.gupy.io/job/eyJqb2JJZCI6MTMwNjg2MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T18:54:07.868Z",
+    "modalidade": "Presencial",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-22T19:01:05.386462+00:00",
+    "id": "cf09568c034cf198334555e6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Programador de Fábrica(PCP)",
+    "empresa": "Planit Gerenciamento de Projetos",
+    "url": "https://planit.gupy.io/job/eyJqb2JJZCI6MTMwNjgzNjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T18:49:07.765Z",
+    "modalidade": "Presencial",
+    "localizacao": "Jundiaí / São Paulo",
+    "identificada_em": "2026-12-22T19:01:12.943171+00:00",
+    "id": "f9a6e08cddcdfa3ee7bf7de1"
   }
 ]
