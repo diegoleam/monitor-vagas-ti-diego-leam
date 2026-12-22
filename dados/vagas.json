@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor (a)",
-    "empresa": "Mendelics",
-    "url": "https://mendelics.gupy.io/job/eyJqb2JJZCI6MTMwMDcyNDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T20:59:30.297Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-08T21:00:41.327280+00:00",
-    "id": "608920ed45f05fc2eee8043d"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "115 - Estagiário(a) de Ensino Médio - Auxiliar de Preços",
-    "empresa": "Vagas Tatico Goiânia",
-    "url": "https://vagastaticogoiania.gupy.io/job/eyJqb2JJZCI6MTMwMDcyMzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T21:00:05.236Z",
-    "modalidade": "Presencial",
-    "localizacao": "Goiânia / Goiás",
-    "identificada_em": "2026-12-08T21:00:31.531063+00:00",
-    "id": "6d9a537b3f956409a5fa7b05"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Exames Complementares  | Central Sul",
-    "empresa": "Rede D'Or",
-    "url": "https://rededor.gupy.io/job/eyJqb2JJZCI6MTMwMDcyMTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T20:52:08.191Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-08T21:00:34.654497+00:00",
-    "id": "202a6142ccacd10c514e00c1"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista Suporte ao Colaborador Júnior",
-    "empresa": "Unicred",
-    "url": "https://unicredbr.gupy.io/job/eyJqb2JJZCI6MTI5ODE0NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T20:46:16.862Z",
-    "modalidade": "Presencial",
-    "localizacao": "Porto Alegre / Rio Grande do Sul",
-    "identificada_em": "2026-12-08T21:00:37.316501+00:00",
-    "id": "bd254c8e02a5d122eca7cdeb"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor Backend I - Barueri/SP",
     "empresa": "CARDWAY",
     "url": "https://cardway.gupy.io/job/eyJqb2JJZCI6MTI5NzYyNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11185,5 +11141,71 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-22T20:45:30.504653+00:00",
     "id": "f6824bcb4231e19b24c6ddce"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor(a) Full Stack Sênior (Híbrido - SP)",
+    "empresa": "PENSEAVANTI",
+    "url": "https://avanti.gupy.io/job/eyJqb2JJZCI6MTMwNjY4ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T20:52:11.700Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-22T21:00:44.687684+00:00",
+    "id": "718cad08b12dd5ba6b39adde"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista de Desenvolvimento de Mercado (Biológicos) | Sinop (MT)",
+    "empresa": "Grupo Santa Clara",
+    "url": "https://santaclaragrupo.gupy.io/job/eyJqb2JJZCI6MTMwNjYzNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T20:55:30.551Z",
+    "modalidade": "Presencial",
+    "localizacao": "Sinop / Mato Grosso",
+    "identificada_em": "2026-12-22T21:00:34.785460+00:00",
+    "id": "5ff2a7feab527f0f778b3825"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista de Desenvolvimento de Mercado (Biológicos) | Rio Verde (GO)",
+    "empresa": "Grupo Santa Clara",
+    "url": "https://santaclaragrupo.gupy.io/job/eyJqb2JJZCI6MTMwNjk1NjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T20:54:27.917Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio Verde / Goiás",
+    "identificada_em": "2026-12-22T21:00:34.886475+00:00",
+    "id": "b64b58ee567db044ea2a41e4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista de Desenvolvimento de Mercado (Biológicos) | Palmas (TO)",
+    "empresa": "Grupo Santa Clara",
+    "url": "https://santaclaragrupo.gupy.io/job/eyJqb2JJZCI6MTMwNjY0MDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T20:53:28.554Z",
+    "modalidade": "Presencial",
+    "localizacao": "Palmas / Tocantins",
+    "identificada_em": "2026-12-22T21:00:36.130198+00:00",
+    "id": "638e55a20d525a2f5a989856"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista de Desenvolvimento de Mercado (Biológicos) | Londrina (PR)",
+    "empresa": "Grupo Santa Clara",
+    "url": "https://santaclaragrupo.gupy.io/job/eyJqb2JJZCI6MTMwNTkxMTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T20:52:32.760Z",
+    "modalidade": "Presencial",
+    "localizacao": "Londrina / Paraná",
+    "identificada_em": "2026-12-22T21:00:36.367267+00:00",
+    "id": "255c5f63fef4fb99c9fd254c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista de Desenvolvimento de Mercado (Biológicos) | Dourados (MS)",
+    "empresa": "Grupo Santa Clara",
+    "url": "https://santaclaragrupo.gupy.io/job/eyJqb2JJZCI6MTMwNjY0MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T20:51:14.963Z",
+    "modalidade": "Presencial",
+    "localizacao": "Dourados / Mato Grosso do Sul",
+    "identificada_em": "2026-12-22T21:00:36.474309+00:00",
+    "id": "7eefae6eeefa73176c81738f"
   }
 ]
