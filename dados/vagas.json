@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "TÉCNICO DE SEGURANÇA DO TRABALHO - MABH E CER Centro (CÓPIA)",
-    "empresa": "SPDM/PAIS RIO DE JANEIRO",
-    "url": "https://spdmpaisrj.gupy.io/job/eyJqb2JJZCI6MTMwMDQyMzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T14:59:23.828Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-08T15:00:38.015500+00:00",
-    "id": "ddae107bc1f17e4e6be78317"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Campo | Ribeirão Preto - SP",
-    "empresa": "PagBank",
-    "url": "https://pagseguro.gupy.io/job/eyJqb2JJZCI6MTMwMDQxNTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T14:53:46.089Z",
-    "modalidade": "Presencial",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-08T15:00:41.076793+00:00",
-    "id": "703b3a64b7f136a2af527f0d"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio - Desenvolvedor Front End - Dez/26",
     "empresa": "Class Solutions",
     "url": "https://class-solutions.gupy.io/job/eyJqb2JJZCI6MTMwMDM5OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11075,5 +11053,27 @@
     "localizacao": "São Luís / Maranhão",
     "identificada_em": "2026-12-22T14:45:27.340855+00:00",
     "id": "cd5518af9007955cdc9dc3c9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE TI | GOIÂNIA - GO",
+    "empresa": "Allrede Telecom",
+    "url": "https://allrede.gupy.io/job/eyJqb2JJZCI6MTMwMTgxOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T14:54:25.783Z",
+    "modalidade": "Presencial",
+    "localizacao": "Goiânia / Goiás",
+    "identificada_em": "2026-12-22T15:00:57.631981+00:00",
+    "id": "c9e2cc33ac76a5ac6dad6f41"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Dados PL",
+    "empresa": "MAKITA DO BRASIL",
+    "url": "https://makita.gupy.io/job/eyJqb2JJZCI6MTMwNjI3NjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T14:50:45.787Z",
+    "modalidade": "Presencial",
+    "localizacao": "Ponta Grossa / Paraná",
+    "identificada_em": "2026-12-22T15:01:10.243988+00:00",
+    "id": "49b93994d3046effcc78aec6"
   }
 ]
