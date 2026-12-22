@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Suporte Pleno",
-    "empresa": "Parques",
-    "url": "https://cacaushow-parques.gupy.io/job/eyJqb2JJZCI6MTMwMDYzNjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T19:24:59.155Z",
-    "modalidade": "Presencial",
-    "localizacao": "Itu / São Paulo",
-    "identificada_em": "2026-12-08T19:30:32.344044+00:00",
-    "id": "266f7f00e8b2b12d37d89db5"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TÉCNICO EM MANUTENÇÃO MECÂNICA",
-    "empresa": "Data Engenharia",
-    "url": "https://dataengenharia.gupy.io/job/eyJqb2JJZCI6MTMwMDYzNjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T19:24:27.499Z",
-    "modalidade": "Presencial",
-    "localizacao": "Sarzedo / Minas Gerais",
-    "identificada_em": "2026-12-08T19:30:33.692014+00:00",
-    "id": "bd6289bc14bbd13369c9b64e"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ANALISTA DE SUPORTE JR (Santos/SP)",
     "empresa": "Engemon IT",
     "url": "https://engemonit.gupy.io/job/eyJqb2JJZCI6MTMwMDY1MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -53,17 +31,6 @@
     "localizacao": "Itu / São Paulo",
     "identificada_em": "2026-12-08T19:45:36.565676+00:00",
     "id": "a34a35aaaf92b0005a5b921d"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Redes Pleno",
-    "empresa": "Parques",
-    "url": "https://cacaushow-parques.gupy.io/job/eyJqb2JJZCI6MTMwMDY0MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T19:30:33.863Z",
-    "modalidade": "Presencial",
-    "localizacao": "Itu / São Paulo",
-    "identificada_em": "2026-12-08T19:45:37.903638+00:00",
-    "id": "673d8065b0e5ecc92ee29452"
   },
   {
     "portal": "Gupy",
@@ -11086,5 +11053,49 @@
     "localizacao": "Uberaba / Minas Gerais",
     "identificada_em": "2026-12-22T19:15:43.051033+00:00",
     "id": "0b6ae5f58706c1097dcd436c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Coordenadora de Desenvolvimento de Software | Dados e Cloud (Remoto) - 4642",
+    "empresa": "Starian",
+    "url": "https://starian.gupy.io/job/eyJqb2JJZCI6MTMwMTQ2NDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T19:26:12.987Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-22T19:30:43.783009+00:00",
+    "id": "307e4d5e74c71019a98606ac"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista Suporte Atendimento I - Unidade São José dos Campos (Home Office - 90 primeiros dias presencial para adaptação do produto)",
+    "empresa": "Atento Brasil",
+    "url": "https://atento.gupy.io/job/eyJqb2JJZCI6MTMwNjg5MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T19:28:31.574Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São José dos Campos / São Paulo",
+    "identificada_em": "2026-12-22T19:30:33.973849+00:00",
+    "id": "a1df8e83fbf124a032c0fac2"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "MEDIADOR PEDAGOGICO PRESENCIAL I - ANALISE E DESENVOLVIMENTO DE SISTEMAS - POLO PONTE DE IMARUIM - PALHOÇA - SC",
+    "empresa": "Estácio",
+    "url": "https://vempraestacio.gupy.io/job/eyJqb2JJZCI6MTMwNDY1MTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T19:29:24.179Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-22T19:30:28.699421+00:00",
+    "id": "bc7f9e8c387549630fcf0e29"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte Sr.",
+    "empresa": "Grupo MAG",
+    "url": "https://grupomag.gupy.io/job/eyJqb2JJZCI6MTI5NzQ2MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T19:16:25.211Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-22T19:30:33.986165+00:00",
+    "id": "570db3397dd9864aae339889"
   }
 ]
