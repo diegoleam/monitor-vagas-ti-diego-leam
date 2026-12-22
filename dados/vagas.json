@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor Backend I - Barueri/SP",
-    "empresa": "CARDWAY",
-    "url": "https://cardway.gupy.io/job/eyJqb2JJZCI6MTI5NzYyNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-08T21:03:44.845Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Barueri / São Paulo",
-    "identificada_em": "2026-12-08T21:15:29.766995+00:00",
-    "id": "941ed6159f290b50368cbf55"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Auxiliar de Expedição - Rio Branco/AC",
     "empresa": "Solar Coca-Cola",
     "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5OTgyMzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11207,5 +11196,16 @@
     "localizacao": "Dourados / Mato Grosso do Sul",
     "identificada_em": "2026-12-22T21:00:36.474309+00:00",
     "id": "7eefae6eeefa73176c81738f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "MEDIADOR PEDAGOGICO PRESENCIAL I - ANALISE E DESENVOLVIMENTO DE SISTEMAS - POLO CENTRO - RONDONÓPOLIS - MT",
+    "empresa": "Estácio",
+    "url": "https://vempraestacio.gupy.io/job/eyJqb2JJZCI6MTMwMzk1NTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-22T21:04:28.779Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rondonópolis / Mato Grosso",
+    "identificada_em": "2026-12-22T21:15:29.479899+00:00",
+    "id": "30c9b97030a09b196bcf5df1"
   }
 ]
