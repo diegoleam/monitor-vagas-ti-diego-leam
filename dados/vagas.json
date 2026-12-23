@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Auxiliar de Produção - Alagoinhas/Ba",
-    "empresa": "Industria São Miguel",
-    "url": "https://ism.gupy.io/job/eyJqb2JJZCI6MTI4NDIzODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T12:14:40.433Z",
-    "modalidade": "Presencial",
-    "localizacao": "Alagoinhas / Bahia",
-    "identificada_em": "2026-12-09T12:15:27.086942+00:00",
-    "id": "052fc1b6e1fe86357acdbcd5"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Especialista em Projetos de TI",
-    "empresa": "BANCO INDUSTRIAL DO BRASIL",
-    "url": "https://bib.gupy.io/job/eyJqb2JJZCI6MTMwMDQ2ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T12:13:32.639Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-09T12:15:27.161298+00:00",
-    "id": "de2dc7c2149659ea941d3613"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Automação de Processos SR (RPA - UIPATH)",
-    "empresa": "CSN - Companhia Siderúrgica Nacional",
-    "url": "https://csn.gupy.io/job/eyJqb2JJZCI6MTI5ODYyNTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T12:13:27.274Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-09T12:15:27.161970+00:00",
-    "id": "ebc07458c7e2144cba901f1e"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista Sistemas II (SAP MM)",
     "empresa": "Unimed Porto Alegre",
     "url": "https://unimedpoa.gupy.io/job/eyJqb2JJZCI6MTMwMDg2MzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11229,5 +11196,104 @@
     "localizacao": "Colinas do Sul / Goiás",
     "identificada_em": "2026-12-23T12:00:41.945545+00:00",
     "id": "571ad3fe9c7c960ea083a54a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Engenheiro de Dados",
+    "empresa": "Alltech do Brasil",
+    "url": "https://alltechdobrasil.gupy.io/job/eyJqb2JJZCI6MTMwNzA5NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T12:14:28.591Z",
+    "modalidade": "Presencial",
+    "localizacao": "Campinas / São Paulo",
+    "identificada_em": "2026-12-23T12:15:43.141707+00:00",
+    "id": "609ebb1ea07cab6a52f277bd"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Engenheiro de Dados Sênior",
+    "empresa": "BANCO INDUSTRIAL DO BRASIL",
+    "url": "https://bib.gupy.io/job/eyJqb2JJZCI6MTMwMzQyMDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T12:13:11.106Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-23T12:15:43.147887+00:00",
+    "id": "ce4516a1a5a40ccc18965ae8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Entrega - Macaíba/RN",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwNzAxNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T12:11:41.329Z",
+    "modalidade": "Presencial",
+    "localizacao": "Macaíba / Rio Grande do Norte",
+    "identificada_em": "2026-12-23T12:15:27.277435+00:00",
+    "id": "91a2a72bcbdd116eb2ced881"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Expedição",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwNjY4MTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T12:11:36.056Z",
+    "modalidade": "Presencial",
+    "localizacao": "Simões Filho / Bahia",
+    "identificada_em": "2026-12-23T12:15:28.518143+00:00",
+    "id": "65dbc5bae6a06a02bfc38085"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Expedição",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwNTExMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T12:11:35.234Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Luís / Maranhão",
+    "identificada_em": "2026-12-23T12:15:28.563160+00:00",
+    "id": "e776ff47d1ff4d42e25a552b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Assistente Administrativa - Hospital São Marcelino Champagnat",
+    "empresa": "Hospital São Marcelino Champagnat",
+    "url": "https://hospitalsaomarcelinochampagnat.gupy.io/job/eyJqb2JJZCI6MTMwMzE4MzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T12:10:40.244Z",
+    "modalidade": "Presencial",
+    "localizacao": "Curitiba / Paraná",
+    "identificada_em": "2026-12-23T12:15:28.645057+00:00",
+    "id": "0e90034c7676d4c4aceb7b2f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Instrutor(a) de Informática - Instrutor(a) de Educação Profissional III (SEDUC)  (15h)",
+    "empresa": "SENAI - GO",
+    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTMwNDg4OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T12:09:21.675Z",
+    "modalidade": "Presencial",
+    "localizacao": "Uruaçu / Goiás",
+    "identificada_em": "2026-12-23T12:15:31.496696+00:00",
+    "id": "bc0cb03d554017209c6a2105"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Expedição",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwNjY3OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T12:06:10.949Z",
+    "modalidade": "Presencial",
+    "localizacao": "Simões Filho / Bahia",
+    "identificada_em": "2026-12-23T12:15:30.144106+00:00",
+    "id": "2b5d0caafdeb2045f1ed2e0d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Instrutor(a) de Informática - Instrutor(a) de Educação Profissional III (SEDUC)  (15h)",
+    "empresa": "SENAI - GO",
+    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTMwNTg3NjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T12:01:15.893Z",
+    "modalidade": "Presencial",
+    "localizacao": "Crixás / Goiás",
+    "identificada_em": "2026-12-23T12:15:31.497403+00:00",
+    "id": "67c8919ab68dcec79334cf47"
   }
 ]
