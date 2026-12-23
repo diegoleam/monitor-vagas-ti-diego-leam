@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estagiário(a) - Central de Operações",
-    "empresa": "CIEE - Centro de Integração Empresa-Escola",
-    "url": "https://ciee.gupy.io/job/eyJqb2JJZCI6MTMwMDM2MDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T19:06:15.422Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-09T19:15:26.278426+00:00",
-    "id": "9d51a3c1bacf79aa0ab3b946"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Administrador de Banco de Dados I - Foco em Oracle - 15:00 às 23:45",
-    "empresa": "Central Ailos",
-    "url": "https://centralailos.gupy.io/job/eyJqb2JJZCI6MTMwMDM2MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T19:01:08.650Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Blumenau / Santa Catarina",
-    "identificada_em": "2026-12-09T19:15:38.211870+00:00",
-    "id": "8bc727630a4c986fbb2dc25e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE INFRAESTRUTURA PL",
-    "empresa": "@novarotadooeste",
-    "url": "https://rotadooeste.gupy.io/job/eyJqb2JJZCI6MTI5OTE1MjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T19:04:57.096Z",
-    "modalidade": "Presencial",
-    "localizacao": "Cuiabá / Mato Grosso",
-    "identificada_em": "2026-12-09T19:15:35.459920+00:00",
-    "id": "6e4ad73dea35f591da8991e3"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Dados II",
     "empresa": "Grupo RBS",
     "url": "https://gruporbs.gupy.io/job/eyJqb2JJZCI6MTI5NzkxOTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11108,5 +11075,38 @@
     "localizacao": "Salvador / Bahia",
     "identificada_em": "2026-12-23T18:45:28.535094+00:00",
     "id": "558f6b86fb80cf888fc6d3ce"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE QUALIDADE DE SOFTWARE (QA) SÊNIOR",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTMwNzA1MzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T19:14:44.112Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-23T19:15:27.912180+00:00",
+    "id": "b0aba7db535077fd13fe60fd"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário em Segurança da Informação",
+    "empresa": "Sabium Sistemas",
+    "url": "https://sabiumcarreiras.gupy.io/job/eyJqb2JJZCI6MTMwNzM3NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T19:13:41.869Z",
+    "modalidade": "Presencial",
+    "localizacao": "Maringá / Paraná",
+    "identificada_em": "2026-12-23T19:15:27.939727+00:00",
+    "id": "56e11f8233edaeb668a2dbfc"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Sistemas Pleno | TRACK&FIELD | Osasco",
+    "empresa": "🚀 A seleção já está rolando na Track&Field! Vem com a gente?",
+    "url": "https://tfcarreira.gupy.io/job/eyJqb2JJZCI6MTMwNzM0MTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T19:07:22.521Z",
+    "modalidade": "Presencial",
+    "localizacao": "Osasco / São Paulo",
+    "identificada_em": "2026-12-23T19:15:29.379812+00:00",
+    "id": "74f3deaa94cfe1e50fa30a93"
   }
 ]
