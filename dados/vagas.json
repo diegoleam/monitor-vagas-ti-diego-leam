@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estagiário(a) Tecnologia da Informação (Infraestrutura)",
-    "empresa": "TATU MARCHESAN",
-    "url": "https://marchesan.gupy.io/job/eyJqb2JJZCI6MTMwMDQ4MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T16:26:17.154Z",
-    "modalidade": "Presencial",
-    "localizacao": "Matão / São Paulo",
-    "identificada_em": "2026-12-09T16:30:44.245863+00:00",
-    "id": "b5b190afe01cdc3b87c136a4"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Técnico(a) Eletrotécnico Operacional Jr (Barueri/SP)",
     "empresa": "https://www.linkedin.com/company/avantiatecnologiaeseguranca/mycompany/",
     "url": "https://avantia.gupy.io/job/eyJqb2JJZCI6MTMwMDA3NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11130,5 +11119,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-23T16:00:39.836795+00:00",
     "id": "463cc69dc30c9e51f4315bdc"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário(a) de Operações",
+    "empresa": "Raiz Educação",
+    "url": "https://raizeducacao.gupy.io/job/eyJqb2JJZCI6MTMwNzIyODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T16:23:18.356Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-23T16:30:30.428420+00:00",
+    "id": "238bf4364b422a545a3527fa"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Itaú Uruguay | Cybersecurity Engineering & Remediation Specialist",
+    "empresa": "International Experience ✈",
+    "url": "https://internationalexperienceitau.gupy.io/job/eyJqb2JJZCI6MTMwNzI2MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T16:18:31.401Z",
+    "modalidade": "Presencial",
+    "localizacao": "Montevideo",
+    "identificada_em": "2026-12-23T16:30:30.594530+00:00",
+    "id": "96c7d19f78c5a651732f3f87"
   }
 ]
