@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "PESSOA DESENVOLVEDORA BACKEND NODEJS ESPECIALISTA I VENDA DIRETA ·",
-    "empresa": "Grupo Boticário",
-    "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTI5NjA2MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T17:15:15.393Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-09T17:15:32.574798+00:00",
-    "id": "7152fbaf19067e2b9bf124d8"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "PROGRAMADOR(A) DE CARGAS JR",
-    "empresa": "Transportes Della Volpe",
-    "url": "https://dellavolpe.gupy.io/job/eyJqb2JJZCI6MTMwMTA5MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T17:01:05.009Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-09T17:15:39.677456+00:00",
-    "id": "9929061b72e341c091cc02ee"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "AUXILIAR ADM APRENDIZ",
     "empresa": "Enaex Brasil",
     "url": "https://enaexbrasil.gupy.io/job/eyJqb2JJZCI6MTMwMTExODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11086,5 +11064,27 @@
     "localizacao": "Montevideo",
     "identificada_em": "2026-12-23T16:30:30.594530+00:00",
     "id": "96c7d19f78c5a651732f3f87"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte Field Service Junior",
+    "empresa": "https://www.linkedin.com/company/tellescom/",
+    "url": "https://grupo-tlc.gupy.io/job/eyJqb2JJZCI6MTMwNzI4NTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T17:08:47.969Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-23T17:15:31.454935+00:00",
+    "id": "970728ecd9a32164bf57b305"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de NOC Jr",
+    "empresa": "Claranet Technology S.A.",
+    "url": "https://claranet.gupy.io/job/eyJqb2JJZCI6MTMwNTUwODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T17:14:58.538Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Barueri / São Paulo",
+    "identificada_em": "2026-12-23T17:15:25.921833+00:00",
+    "id": "57c705d04f0ad9c9d5c9fc01"
   }
 ]
