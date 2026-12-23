@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "AUXILIAR ADM APRENDIZ",
-    "empresa": "Enaex Brasil",
-    "url": "https://enaexbrasil.gupy.io/job/eyJqb2JJZCI6MTMwMTExODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T17:29:54.277Z",
-    "modalidade": "Presencial",
-    "localizacao": "Sabará / Minas Gerais",
-    "identificada_em": "2026-12-09T17:30:38.535423+00:00",
-    "id": "961072150304a5af2e9ef2da"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "DESENVOLVEDOR REACT NATIVE SR - RHA4841",
     "empresa": "Spread Tecnologia",
     "url": "https://spread.gupy.io/job/eyJqb2JJZCI6MTMwMDk3MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11086,5 +11075,49 @@
     "localizacao": "Barueri / São Paulo",
     "identificada_em": "2026-12-23T17:15:25.921833+00:00",
     "id": "57c705d04f0ad9c9d5c9fc01"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Desenvolvedora Especialista III - Gerência de Alavancas",
+    "empresa": "Grupo Boticário",
+    "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTMwMzYwMTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T16:08:17.406Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-23T17:30:39.493211+00:00",
+    "id": "a05c31260e86893bec23a863"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar Documentação Clinica - Unidade de Terapia Intensiva Adulto",
+    "empresa": "BP - A Beneficência Portuguesa de São Paulo",
+    "url": "https://vemserbp.gupy.io/job/eyJqb2JJZCI6MTMwMzY5OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T17:26:02.094Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-23T17:30:31.658296+00:00",
+    "id": "85a2c393f72d3e827fe2b60b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Instrutor(a) de Informática - Instrutor(a) de Educação Profissional III (SEDUC) (25h)",
+    "empresa": "SENAI - GO",
+    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTMwMTgzMTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T17:23:31.550Z",
+    "modalidade": "Presencial",
+    "localizacao": "Minaçu / Goiás",
+    "identificada_em": "2026-12-23T17:30:34.355557+00:00",
+    "id": "e088e32ba30c3a852cefc53e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE MICROINFORMÁTICA JR",
+    "empresa": "Engemon IT",
+    "url": "https://engemonit.gupy.io/job/eyJqb2JJZCI6MTMwNzI5OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T17:22:55.477Z",
+    "modalidade": "Presencial",
+    "localizacao": "Barueri / São Paulo",
+    "identificada_em": "2026-12-23T17:30:33.045265+00:00",
+    "id": "c11e9311ad14c268b97fc1e1"
   }
 ]
