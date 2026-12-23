@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ESTÁGIO PRODUÇÃO TV",
-    "empresa": "Rede Gazeta",
-    "url": "https://redegazeta.gupy.io/job/eyJqb2JJZCI6MTMwMTMzMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T21:04:47.438Z",
-    "modalidade": "Presencial",
-    "localizacao": "Vitória / Espírito Santo",
-    "identificada_em": "2026-12-09T21:15:34.429047+00:00",
-    "id": "2b8ec214247e76775d516174"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Líder Técnico SR",
     "empresa": "Grupo SysMap",
     "url": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTMwMTE0OTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11152,5 +11141,16 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-23T21:00:34.599996+00:00",
     "id": "83a60a40d09d8efa694672c7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Informática | Fazenda Piracema",
+    "empresa": "SLC Agrícola",
+    "url": "https://slcagricola.gupy.io/job/eyJqb2JJZCI6MTMwNzI4OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T21:08:22.073Z",
+    "modalidade": "Presencial",
+    "localizacao": "Nova Mutum / Mato Grosso",
+    "identificada_em": "2026-12-23T21:15:46.301330+00:00",
+    "id": "df079cf59e889417b204e721"
   }
 ]
