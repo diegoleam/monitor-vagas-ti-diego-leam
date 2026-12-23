@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "DESENVOLVEDOR REACT NATIVE SR - RHA4841",
-    "empresa": "Spread Tecnologia",
-    "url": "https://spread.gupy.io/job/eyJqb2JJZCI6MTMwMDk3MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T17:56:06.978Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-09T18:00:54.251496+00:00",
-    "id": "f89ba703b4bcf73637c7a572"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Engenharia de Software Fullstack Jr | Exclusiva PCD",
-    "empresa": "Itaú Unibanco",
-    "url": "https://vemproitau.gupy.io/job/eyJqb2JJZCI6MTI5NDE0MjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T17:51:56.207Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-09T18:00:47.746857+00:00",
-    "id": "19291523d1e8aa54d56aaeb9"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Entrega",
-    "empresa": "Solar Coca-Cola",
-    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI4MzA2OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T17:52:48.967Z",
-    "modalidade": "Presencial",
-    "localizacao": "Aracaju / Sergipe",
-    "identificada_em": "2026-12-09T18:00:47.745671+00:00",
-    "id": "73a633e5ea7d35b527686dea"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ASSISTENTE DE SUPORTE TÉCNICO",
-    "empresa": "Central de Regulação de Ofertas de Serviços de Saúde - SPDM Afiliadas",
-    "url": "https://cross.gupy.io/job/eyJqb2JJZCI6MTMwMTEyNjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T17:49:01.475Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-09T18:00:50.120524+00:00",
-    "id": "08e542052403ae23bfd89376"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Infraestrutura de IA SR",
     "empresa": "VEM SER #GENTEALGAR",
     "url": "https://algar.gupy.io/job/eyJqb2JJZCI6MTMwMTEzMzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11141,5 +11097,16 @@
     "localizacao": "São Sebastião do Passé / Bahia",
     "identificada_em": "2026-12-23T17:45:29.010389+00:00",
     "id": "aa6d8fbcf6f8da87cd0df6f3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Programador Full Stack PL (Python + React)",
+    "empresa": "Vagas 3S Checkout",
+    "url": "https://e-deploy.gupy.io/job/eyJqb2JJZCI6MTMwNzMxNzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T17:55:53.005Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-23T18:00:54.120514+00:00",
+    "id": "399030d8799200e21f7a9ca8"
   }
 ]
