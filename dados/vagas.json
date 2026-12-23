@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Pessoa Estagiária em Engenharia | Projeto Siemens",
-    "empresa": "Programa de Estágio da PUCPR",
-    "url": "https://estagiopucpr.gupy.io/job/eyJqb2JJZCI6MTMwMTI1OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T19:42:14.288Z",
-    "modalidade": "Presencial",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-12-09T19:45:35.144471+00:00",
-    "id": "4a7114abe2659fbe43e39e31"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Programador de Produção",
-    "empresa": "ILPEA",
-    "url": "https://ilpea.gupy.io/job/eyJqb2JJZCI6MTMwMTI1NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T19:36:29.518Z",
-    "modalidade": "Presencial",
-    "localizacao": "Joinville / Santa Catarina",
-    "identificada_em": "2026-12-09T19:45:40.626276+00:00",
-    "id": "8e75e6ab43dbf154ca916057"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Cientista de Dados Pleno | Prevenção à Fraude",
     "empresa": "Itaú Unibanco",
     "url": "https://vemproitau.gupy.io/job/eyJqb2JJZCI6MTMwMDU5NzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11097,5 +11075,82 @@
     "localizacao": "Rio Verde / Goiás",
     "identificada_em": "2026-12-23T19:30:31.292644+00:00",
     "id": "4331424dc70c88dcb352442f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Senior Software Engineer",
+    "empresa": "Hand Talk",
+    "url": "https://handtalk.gupy.io/job/eyJqb2JJZCI6MTMwNzM4NTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T19:43:34.859Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-23T19:45:47.808167+00:00",
+    "id": "27287afa8c920608a1546627"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE SUPORTE JÚNIOR",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTMwMzU4NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T19:37:20.495Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-23T19:45:52.895866+00:00",
+    "id": "2af024605da55a7960fafabd"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico Telecom PL - São Paulo",
+    "empresa": "Vem Pra Vivo",
+    "url": "https://vivo.gupy.io/job/eyJqb2JJZCI6MTMwNzQwMTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T19:42:08.196Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-23T19:45:47.917774+00:00",
+    "id": "5d7c9e0ffa465ff7250b50eb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SEGURANÇA DA INFORMAÇÃO PLENO",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTMwNzE1MTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T19:38:17.856Z",
+    "modalidade": "Presencial",
+    "localizacao": "Sumaré / São Paulo",
+    "identificada_em": "2026-12-23T19:45:50.374683+00:00",
+    "id": "a5df14a768abcdd717a3eaad"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Manobra",
+    "empresa": "Rumo Logística",
+    "url": "https://rumolog.gupy.io/job/eyJqb2JJZCI6MTMwNjE5NzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T19:38:03.155Z",
+    "modalidade": "Presencial",
+    "localizacao": "Iturama / Minas Gerais",
+    "identificada_em": "2026-12-23T19:45:50.424506+00:00",
+    "id": "9efc2394570feed4634dd4f0"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Asseguração da Qualidade - (Manaus - Am)",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwNzQwODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T19:37:26.932Z",
+    "modalidade": "Presencial",
+    "localizacao": "Manaus / Amazonas",
+    "identificada_em": "2026-12-23T19:45:50.489345+00:00",
+    "id": "636d1a188451185858f34a8d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE SUPORTE JR -  VAGA EXCLUSIVA PCD",
+    "empresa": "Positivo Tecnologia",
+    "url": "https://positivotecnologia.gupy.io/job/eyJqb2JJZCI6MTMwNzM5OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T19:30:20.742Z",
+    "modalidade": "Presencial",
+    "localizacao": "Curitiba / Paraná",
+    "identificada_em": "2026-12-23T19:45:52.898122+00:00",
+    "id": "32f96b38fc61cc7836e917e8"
   }
 ]
