@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Head de Segurança da Informação",
-    "empresa": "GIRO.TECH - Tecnologia para originação e distribuição de crédito.",
-    "url": "https://girotech.gupy.io/job/eyJqb2JJZCI6MTMwMDk5MzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T15:08:07.550Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-09T15:15:26.064399+00:00",
-    "id": "b40020ec4106cd7a4de11db3"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TECNICO(A) OPERACOES FLORESTAIS III",
-    "empresa": "Confidencial",
-    "url": "https://vaganaopublicada.gupy.io/job/eyJqb2JJZCI6MTI5MjYxMTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T15:13:58.787Z",
-    "modalidade": "Presencial",
-    "localizacao": "Ribas do Rio Pardo / Mato Grosso do Sul",
-    "identificada_em": "2026-12-09T15:15:24.389788+00:00",
-    "id": "f92564b152bc4457c230d8b9"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "GERENTE DE TI [SUPORTE TÉCNICO] PRESENCIAL - BAURU",
-    "empresa": "Confidencial",
-    "url": "https://rhvagaconfidencial.gupy.io/job/eyJqb2JJZCI6MTMwMTAxNjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T15:07:11.970Z",
-    "modalidade": "Presencial",
-    "localizacao": "Bauru / São Paulo",
-    "identificada_em": "2026-12-09T15:15:29.965255+00:00",
-    "id": "930cbcae17c4e633fe297adf"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ESTAGIÁRIO(A) NÍVEL SUPERIOR - ENGENHARIA ELÉTRICA",
     "empresa": "Energisa Estágio",
     "url": "https://estagioenergisa.gupy.io/job/eyJqb2JJZCI6MTMwMTAzODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11185,5 +11152,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-23T15:00:58.045752+00:00",
     "id": "1aa2fbf8d713f6304539dc7e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "MEDIADOR PEDAGOGICO PRESENCIAL I - ANALISE E DESENVOLVIMENTO DE SISTEMAS - POLO CORÉIA – JUAZEIRO – BA",
+    "empresa": "Estácio",
+    "url": "https://vempraestacio.gupy.io/job/eyJqb2JJZCI6MTMwMzk5MzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T15:08:41.016Z",
+    "modalidade": "Presencial",
+    "localizacao": "Juazeiro / Bahia",
+    "identificada_em": "2026-12-23T15:15:32.623476+00:00",
+    "id": "29da137c741f42a7a0a851c9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE INFRAESTRUTURA - LAGOA DA PRATA/MG",
+    "empresa": "Alvoar Lácteos",
+    "url": "https://alvoarlacteos.gupy.io/job/eyJqb2JJZCI6MTMwNzIwOTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T15:03:53.923Z",
+    "modalidade": "Presencial",
+    "localizacao": "Lagoa da Prata / Minas Gerais",
+    "identificada_em": "2026-12-23T15:15:43.670710+00:00",
+    "id": "4838cd0940088e405861582b"
   }
 ]
