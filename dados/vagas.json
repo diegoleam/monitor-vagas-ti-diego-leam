@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ANALISTA DE DADOS E CRM PLENO - BELO HORIZONTE/MG",
-    "empresa": "Localiza&Co",
-    "url": "https://localiza.gupy.io/job/eyJqb2JJZCI6MTI4NDc1OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T13:11:43.789Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-12-09T13:15:42.796103+00:00",
-    "id": "4fe26210dd9d3d19a715357a"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico Mantenedor II - Uberlândia",
-    "empresa": "Uberlândia Refrescos",
-    "url": "https://uberlandiarefrescos.gupy.io/job/eyJqb2JJZCI6MTI5ODc5NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T13:09:22.903Z",
-    "modalidade": "Presencial",
-    "localizacao": "Uberlândia / Minas Gerais",
-    "identificada_em": "2026-12-09T13:15:28.386694+00:00",
-    "id": "512aa8edc043f499fef02281"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista Suporte - Fazenda Rio Grande/PR",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5OTU5NjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T13:08:05.181Z",
-    "modalidade": "Presencial",
-    "localizacao": "Fazenda Rio Grande / Paraná",
-    "identificada_em": "2026-12-09T13:15:32.665112+00:00",
-    "id": "1ccba064a6865c172e4bd67a"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE SUPORTE (Santos/SP)",
-    "empresa": "Engemon IT",
-    "url": "https://engemonit.gupy.io/job/eyJqb2JJZCI6MTMwMDkwNjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T13:06:31.502Z",
-    "modalidade": "Presencial",
-    "localizacao": "Santos / São Paulo",
-    "identificada_em": "2026-12-09T13:15:32.732973+00:00",
-    "id": "165b7019b7d3eee2a531cd14"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ANALISTA DE INFRAESTRUTURA DE TI",
     "empresa": "Grupo Positivo",
     "url": "https://positivo.gupy.io/job/eyJqb2JJZCI6MTI5NTU1NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11295,5 +11251,60 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-23T13:00:51.177542+00:00",
     "id": "fee60c6aed104f1c6ea1c09e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio em Setor de Desenvolvimento, Dados e Portfólio de TI",
+    "empresa": "Oportunidades Petros",
+    "url": "https://petros.gupy.io/job/eyJqb2JJZCI6MTMwNzE0OTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T13:15:34.622Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-23T13:16:01.423255+00:00",
+    "id": "0eb909579cdae74bd7c7bd86"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ESTAGIÁRIO (A) DE SUPORTE DE TI - CENTRAL DE SERVIÇOS",
+    "empresa": "3corações",
+    "url": "https://3coracoes.gupy.io/job/eyJqb2JJZCI6MTMwNDM3NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T13:14:55.133Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Eusébio / Ceará",
+    "identificada_em": "2026-12-23T13:15:51.897532+00:00",
+    "id": "e9bd613a3eef34f38a4701d0"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Comprador Tecnico",
+    "empresa": "Unimed Porto Alegre",
+    "url": "https://unimedpoa.gupy.io/job/eyJqb2JJZCI6MTMwNzEyODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T13:08:03.122Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-12-23T13:15:49.526787+00:00",
+    "id": "f973a7630e7083122547b1d4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Manutenção Júnior",
+    "empresa": "SELPE GENTE & GESTÃO",
+    "url": "https://selpe.gupy.io/job/eyJqb2JJZCI6MTMwNzE0NjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T13:11:58.423Z",
+    "modalidade": "Presencial",
+    "localizacao": "Sorocaba / São Paulo",
+    "identificada_em": "2026-12-23T13:15:53.250385+00:00",
+    "id": "e81ec38ebe58e362fb8bdc9d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ASSISTENTE DE SUPORTE DE T.I - CLÍNICAS",
+    "empresa": "Leve Saúde",
+    "url": "https://levesaude.gupy.io/job/eyJqb2JJZCI6MTMwMjkyOTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T13:05:27.547Z",
+    "modalidade": "Presencial",
+    "localizacao": "Curitiba / Paraná",
+    "identificada_em": "2026-12-23T13:15:51.897927+00:00",
+    "id": "1b1f2f69a30c70fe3b974e3b"
   }
 ]
