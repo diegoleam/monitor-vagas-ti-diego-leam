@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura de Sistemas Sr - O&M",
-    "empresa": "OMNIA",
-    "url": "https://omnia.gupy.io/job/eyJqb2JJZCI6MTMwMDk5NzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T15:52:01.571Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-09T16:00:46.395581+00:00",
-    "id": "0a67472e694c271a89a3a787"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Redes Sênior - O&M",
-    "empresa": "OMNIA",
-    "url": "https://omnia.gupy.io/job/eyJqb2JJZCI6MTMwMTAxMjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T15:48:29.775Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-09T16:00:47.667901+00:00",
-    "id": "2cb67d05061e9622c49bc85a"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente de Projetos - Live SP no Distrito Anhembi",
     "empresa": "GL events Brasil",
     "url": "https://gleventsbrasilcarreiras.gupy.io/job/eyJqb2JJZCI6MTI5MDM5MzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11152,5 +11130,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-23T15:45:29.783435+00:00",
     "id": "aa34aefc2dc8526c1758f8f1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Coordenador NOC - Data Center",
+    "empresa": "OMNIA",
+    "url": "https://omnia.gupy.io/job/eyJqb2JJZCI6MTMwNDkwOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T16:00:03.864Z",
+    "modalidade": "Presencial",
+    "localizacao": "Caucaia / Ceará",
+    "identificada_em": "2026-12-23T16:00:38.149311+00:00",
+    "id": "5e8edc5c26bfe6d8e5012d5c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Tecnico(a) OSP III -Vila Mariana/SP",
+    "empresa": "Vem Pra Vivo!",
+    "url": "https://areastecnicasvivo.gupy.io/job/eyJqb2JJZCI6MTMwNzI1MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T15:48:39.342Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-23T16:00:39.836795+00:00",
+    "id": "463cc69dc30c9e51f4315bdc"
   }
 ]
