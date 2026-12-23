@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Engenheiro de Software Pl. (React.js /Node.js)",
-    "empresa": "UOL",
-    "url": "https://uol.gupy.io/job/eyJqb2JJZCI6MTI5NzY5ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T20:40:03.712Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-09T20:45:26.705458+00:00",
-    "id": "0cec39190b518ec8746d302e"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "TÉCNICO DE SISTEMAS AUDIOVISUAIS (CACHOEIRO DE ITAPEMIRIM/ES)",
     "empresa": "Rede Gazeta",
     "url": "https://redegazeta.gupy.io/job/eyJqb2JJZCI6MTMwMTMyNjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11141,5 +11130,38 @@
     "localizacao": "Saquarema / Rio de Janeiro",
     "identificada_em": "2026-12-23T20:30:43.693285+00:00",
     "id": "a48737bdfa487f1c0839387d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "13070413 - PESSOA DESENVOLVEDORA SÊNIOR (BACK-END)",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTMwNzA0MTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T20:32:18.968Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-23T20:45:33.378427+00:00",
+    "id": "e63097f0d32da6249275327a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Gerente De Relacionamento Corporativo- Comercial B2B  TI/Telecom -Porto Alegre RS (CÓPIA)",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwNzQ1MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T20:40:10.454Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-12-23T20:45:24.400526+00:00",
+    "id": "3c260bf39d9e10f8b4325596"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Dados & Analytics Sênior",
+    "empresa": "Itaú Unibanco",
+    "url": "https://vemproitau.gupy.io/job/eyJqb2JJZCI6MTMwMzA4NjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T20:38:45.898Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-23T20:45:38.657716+00:00",
+    "id": "80741601b4aeaa7f5b34c60d"
   }
 ]
