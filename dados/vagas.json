@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Engenheiro de Dados Jr.",
-    "empresa": "PagBank",
-    "url": "https://pagseguro.gupy.io/job/eyJqb2JJZCI6MTI5NTYzNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T14:18:45.840Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-09T14:30:44.109284+00:00",
-    "id": "22e829fad31f019fb9504f88"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ESPECIALISTA EM SISTEMAS E INOVAÇÃO",
-    "empresa": "ALS LIFE SCIENCES",
-    "url": "https://alslifesciences.gupy.io/job/eyJqb2JJZCI6MTMwMDk4ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T14:30:09.555Z",
-    "modalidade": "Presencial",
-    "localizacao": "Charqueada / São Paulo",
-    "identificada_em": "2026-12-09T14:30:28.434987+00:00",
-    "id": "1cad5503aa9906c1adb41d36"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "INSTALADOR E REPARADOR REDE EXTERNA II (BARRA DO GARÇA - MT)",
-    "empresa": "TELEMONT",
-    "url": "https://telemont.gupy.io/job/eyJqb2JJZCI6MTI5OTEyMDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T14:27:38.174Z",
-    "modalidade": "Presencial",
-    "localizacao": "Barra do Garças / Mato Grosso",
-    "identificada_em": "2026-12-09T14:30:42.375691+00:00",
-    "id": "fd22a3167f50c8d0601677b9"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estágio em Sistemas de Informação de RH - Workday",
-    "empresa": "Nidec Global Appliance (Brasil)",
-    "url": "https://nidecga-br.gupy.io/job/eyJqb2JJZCI6MTMwMDk2ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T14:26:42.905Z",
-    "modalidade": "Presencial",
-    "localizacao": "Joinville / Santa Catarina",
-    "identificada_em": "2026-12-09T14:30:39.478192+00:00",
-    "id": "50f0b2d6ccabf8ad2b6e5c83"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Consultor de Infraestrutura de TI",
     "empresa": "Libbs Farmacêutica",
     "url": "https://vempralibbs.gupy.io/job/eyJqb2JJZCI6MTMwMDcxMjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11273,5 +11229,60 @@
     "localizacao": "Montevideo",
     "identificada_em": "2026-12-23T14:15:28.080362+00:00",
     "id": "9903c8389d92d6e12ea59d18"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "13072067 - Desenvolvedor CRM Dynamics Senior",
+    "empresa": "MTP Métodos e Tecnologia – Brasil",
+    "url": "https://mtpbrasil.gupy.io/job/eyJqb2JJZCI6MTMwNzIwNjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T14:23:33.880Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-23T14:30:59.017417+00:00",
+    "id": "a71336bb28060673aea86ab8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "13071676 - Desenvolvedor CRM Dynamics Senior",
+    "empresa": "MTP Métodos e Tecnologia – Brasil",
+    "url": "https://mtpbrasil.gupy.io/job/eyJqb2JJZCI6MTMwNzE2NzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T14:19:46.148Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-23T14:30:59.020012+00:00",
+    "id": "220641bcdea67904de07affb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) de Segurança do Trabalho I",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwNjE3NjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T14:30:00.948Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Luís / Maranhão",
+    "identificada_em": "2026-12-23T14:30:50.041091+00:00",
+    "id": "2e61683d3330ede64339e3d5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "MEDIADOR PEDAGOGICO PRESENCIAL I - ANALISE E DESENVOLVIMENTO DE SISTEMAS - POLO JEREISSATI II - MARACANAÚ - CE",
+    "empresa": "Estácio",
+    "url": "https://vempraestacio.gupy.io/job/eyJqb2JJZCI6MTMwNDY0MTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T14:28:21.311Z",
+    "modalidade": "Presencial",
+    "localizacao": "Maracanaú / Ceará",
+    "identificada_em": "2026-12-23T14:30:50.145868+00:00",
+    "id": "dc92dd704dd6e37f9060e7e6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Manutenção / ZONA LESTE SP / 591153",
+    "empresa": "GPA",
+    "url": "https://gpa.gupy.io/job/eyJqb2JJZCI6MTMwNzIwMjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T14:17:49.161Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-23T14:30:56.493606+00:00",
+    "id": "a494296608e56c181cd41ca0"
   }
 ]
