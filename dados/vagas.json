@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "🟢Analista de Segurança da Informação — MSS/Segurança de Redes, SASE e Perímetro - REMOTO",
-    "empresa": "KRYPTUS",
-    "url": "https://kryptus.gupy.io/job/eyJqb2JJZCI6MTMwMTIzMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T20:02:02.810Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-09T20:15:51.034738+00:00",
-    "id": "28d545417a4d895ee353e0ee"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estagiário",
-    "empresa": "Vagas Grupo Sabin",
-    "url": "https://gruposabin.gupy.io/job/eyJqb2JJZCI6MTI5ODM1MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T20:05:03.253Z",
-    "modalidade": "Presencial",
-    "localizacao": "Palmas / Tocantins",
-    "identificada_em": "2026-12-09T20:15:40.522864+00:00",
-    "id": "d6bfece9a358d41aab364ba6"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente de Planejamento e Programação de Mnautenção | Lorena-SP",
-    "empresa": "Vagas Valgroup",
-    "url": "https://valgroup.gupy.io/job/eyJqb2JJZCI6MTMwMTI4MzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T20:02:06.528Z",
-    "modalidade": "Presencial",
-    "localizacao": "Lorena / São Paulo",
-    "identificada_em": "2026-12-09T20:15:53.816899+00:00",
-    "id": "b59b62762eb40d594ca1f00f"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Engenheiro de Software Pl. (React.js /Node.js)",
     "empresa": "UOL",
     "url": "https://uol.gupy.io/job/eyJqb2JJZCI6MTI5NzY5ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11141,5 +11108,27 @@
     "localizacao": "Campinas / São Paulo",
     "identificada_em": "2026-12-23T20:00:34.950047+00:00",
     "id": "ec9807d64a796ff1a6092463"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Cientista de Dados I (Tech Consumer) - Vaga afirmativa para pessoas com deficiência",
+    "empresa": "Grupo Boticário",
+    "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTMwNzQwODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T20:07:46.732Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-23T20:15:55.522495+00:00",
+    "id": "840c6b00d60c9b0809e402d5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Coordenador de Atendimento Suporte Técnico N1- Varejo  Santa Maria/ Araruama RJ  💙🚀 (CÓPIA)",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwNzQzODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T20:13:26.301Z",
+    "modalidade": "Presencial",
+    "localizacao": "Santa Maria / Rio Grande do Sul",
+    "identificada_em": "2026-12-23T20:15:46.355550+00:00",
+    "id": "3a3ca0134505dbc20d25845f"
   }
 ]
