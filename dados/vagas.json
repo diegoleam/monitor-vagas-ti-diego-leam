@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Business Intelligence Júnior - Realize",
-    "empresa": "Lojas Renner S.A.",
-    "url": "https://realize.gupy.io/job/eyJqb2JJZCI6MTMwMDgzNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T11:16:34.329Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Porto Alegre / Rio Grande do Sul",
-    "identificada_em": "2026-12-09T11:30:28.907419+00:00",
-    "id": "9c9fad63b97e937a8c553b51"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Auxiliar de Produção - Alagoinhas/Ba",
     "empresa": "Industria São Miguel",
     "url": "https://ism.gupy.io/job/eyJqb2JJZCI6MTI4NDIzODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11152,5 +11141,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-23T11:15:42.976914+00:00",
     "id": "b1b20708cb9d7b0dc77dd221"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista Negocios TI",
+    "empresa": "BP - A Beneficência Portuguesa de São Paulo",
+    "url": "https://vemserbp.gupy.io/job/eyJqb2JJZCI6MTI5ODk0NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T11:15:49.508Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-23T11:30:31.737656+00:00",
+    "id": "5cf17ebe035014be401227f7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Sistemas Pleno",
+    "empresa": "MEGAG ALIMENTOS",
+    "url": "https://megag.gupy.io/job/eyJqb2JJZCI6MTMwNzA2NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T11:22:30.646Z",
+    "modalidade": "Presencial",
+    "localizacao": "Vargem Grande Paulista / São Paulo",
+    "identificada_em": "2026-12-23T11:30:29.061797+00:00",
+    "id": "bd58df2f30e1238c5ff875e6"
   }
 ]
