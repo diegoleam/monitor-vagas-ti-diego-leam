@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura de IA SR",
-    "empresa": "VEM SER #GENTEALGAR",
-    "url": "https://algar.gupy.io/job/eyJqb2JJZCI6MTMwMTEzMzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T18:08:16.582Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-09T18:15:38.226637+00:00",
-    "id": "7199a5a708091b5af9087c93"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "DESENVOLVEDOR REACT NATIVE SR - RHA4842",
-    "empresa": "Spread Tecnologia",
-    "url": "https://spread.gupy.io/job/eyJqb2JJZCI6MTMwMDk2OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T18:06:44.347Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-09T18:15:35.534191+00:00",
-    "id": "6cb380a36b6fb2773a6aa26f"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "PROGRAMADOR(A) JR",
-    "empresa": "Grupo Positivo",
-    "url": "https://positivo.gupy.io/job/eyJqb2JJZCI6MTI5NDUxNDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T18:05:24.566Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-12-09T18:15:42.495996+00:00",
-    "id": "8f527162a068ebc3a76bfa2a"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Segurança da Informação Sênior",
     "empresa": "Finnet",
     "url": "https://finnet.gupy.io/job/eyJqb2JJZCI6MTMwMDkyOTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11108,5 +11075,27 @@
     "localizacao": "Não informada",
     "identificada_em": "2026-12-23T18:00:54.120514+00:00",
     "id": "399030d8799200e21f7a9ca8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) de Operação Jr",
+    "empresa": "Rumo Logística",
+    "url": "https://rumolog.gupy.io/job/eyJqb2JJZCI6MTMwNzI5ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T18:11:14.242Z",
+    "modalidade": "Presencial",
+    "localizacao": "Araraquara / São Paulo",
+    "identificada_em": "2026-12-23T18:15:25.657995+00:00",
+    "id": "8579c174529ddc99093979ae"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente Operações de Financiamento",
+    "empresa": "Brisanet",
+    "url": "https://brisanet.gupy.io/job/eyJqb2JJZCI6MTMwNTQyNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T18:05:11.422Z",
+    "modalidade": "Presencial",
+    "localizacao": "Pereiro / Ceará",
+    "identificada_em": "2026-12-23T18:15:28.439740+00:00",
+    "id": "0032e00d2b979d91946fc61d"
   }
 ]
