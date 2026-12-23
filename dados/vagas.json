@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Consultor de Infraestrutura de TI",
-    "empresa": "Libbs Farmacêutica",
-    "url": "https://vempralibbs.gupy.io/job/eyJqb2JJZCI6MTMwMDcxMjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T14:44:14.221Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-09T14:45:34.065246+00:00",
-    "id": "87e19c883851a1e4daf396bd"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente de TI - Infraestrutura e conectividade - MT",
-    "empresa": "Grupo Salta Educação",
-    "url": "https://gruposaltaedu.gupy.io/job/eyJqb2JJZCI6MTMwMDAwOTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T14:44:27.615Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rondonópolis / Mato Grosso",
-    "identificada_em": "2026-12-09T14:45:34.064761+00:00",
-    "id": "17eff76f48506474a599a243"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Consultor de Infraestrutura de TI (Exclusiva para pessoa com deficiência)",
     "empresa": "Libbs Farmacêutica",
     "url": "https://vempralibbs.gupy.io/job/eyJqb2JJZCI6MTMwMTAyMjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11284,5 +11262,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-23T14:30:56.493606+00:00",
     "id": "a494296608e56c181cd41ca0"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "13072155 - Lider Técnico CRM Dynamics",
+    "empresa": "MTP Métodos e Tecnologia – Brasil",
+    "url": "https://mtpbrasil.gupy.io/job/eyJqb2JJZCI6MTMwNzIxNTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T14:41:19.650Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-23T14:45:28.395725+00:00",
+    "id": "6ad4573c506903e1e51ad0e1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "MEDIADOR PEDAGOGICO PRESENCIAL I - ANALISE E DESENVOLVIMENTO DE SISTEMAS - POLO GARAVELO - APARECIDA DE GOIÂNIA - GO",
+    "empresa": "Estácio",
+    "url": "https://vempraestacio.gupy.io/job/eyJqb2JJZCI6MTMwMzkxMzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T14:37:19.466Z",
+    "modalidade": "Presencial",
+    "localizacao": "Aparecida de Goiânia / Goiás",
+    "identificada_em": "2026-12-23T14:45:31.237768+00:00",
+    "id": "ff46dc2eba0e358b8e89c385"
   }
 ]
