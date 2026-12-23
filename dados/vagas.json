@@ -11163,5 +11163,38 @@
     "localizacao": "Vargem Grande Paulista / São Paulo",
     "identificada_em": "2026-12-23T11:30:29.061797+00:00",
     "id": "bd58df2f30e1238c5ff875e6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Dados Sênior",
+    "empresa": "Assaí Atacadista - O atacadista com 50 anos de tradição! #VemserAssaí",
+    "url": "https://assai.gupy.io/job/eyJqb2JJZCI6MTMwNDg0OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T11:32:07.775Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-23T11:45:42.318901+00:00",
+    "id": "0b50fe83e7db16f87820048f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ASSISTENTE OPERACIONAL I",
+    "empresa": "MRO",
+    "url": "https://mroativa.gupy.io/job/eyJqb2JJZCI6MTMwNzA3NDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T11:36:18.589Z",
+    "modalidade": "Presencial",
+    "localizacao": "Curitiba / Paraná",
+    "identificada_em": "2026-12-23T11:45:28.682995+00:00",
+    "id": "cc85e5aaea6a7a4974ecbff3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Instrutor(a) de Informática - Instrutor(a) de Educação Profissional III (SEDUC)  (40h)",
+    "empresa": "SENAI - GO",
+    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTMwNTg4MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T11:32:35.531Z",
+    "modalidade": "Presencial",
+    "localizacao": "Barro Alto / Goiás",
+    "identificada_em": "2026-12-23T11:45:31.245662+00:00",
+    "id": "fba8967c8441a8bd0df5bd24"
   }
 ]
