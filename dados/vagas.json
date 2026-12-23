@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Dados II",
-    "empresa": "Grupo RBS",
-    "url": "https://gruporbs.gupy.io/job/eyJqb2JJZCI6MTI5NzkxOTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T19:26:21.596Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-09T19:30:41.222909+00:00",
-    "id": "ca3edbb6e0836ed2350eaefc"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TÉCNICO INSTALADOR PLENO EM ITUPEVA SP",
-    "empresa": "Teltex Tecnologia",
-    "url": "https://teltex.gupy.io/job/eyJqb2JJZCI6MTMwMDkxOTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T19:27:57.050Z",
-    "modalidade": "Presencial",
-    "localizacao": "Itupeva / São Paulo",
-    "identificada_em": "2026-12-09T19:30:26.966331+00:00",
-    "id": "3577ae34bfe001098f9f7d0d"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Expedição - VÁRZEA GRANDE",
-    "empresa": "Banco de Talentos Solar Coca-Cola",
-    "url": "https://bancodetalentossolarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5NzU1MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T19:25:26.701Z",
-    "modalidade": "Presencial",
-    "localizacao": "Várzea Grande / Mato Grosso",
-    "identificada_em": "2026-12-09T19:30:28.370669+00:00",
-    "id": "efa3efb1dc28bd98e2fb9153"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa Estagiária em Engenharia | Projeto Siemens",
     "empresa": "Programa de Estágio da PUCPR",
     "url": "https://estagiopucpr.gupy.io/job/eyJqb2JJZCI6MTMwMTI1OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11108,5 +11075,27 @@
     "localizacao": "Osasco / São Paulo",
     "identificada_em": "2026-12-23T19:15:29.379812+00:00",
     "id": "74f3deaa94cfe1e50fa30a93"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Infraestrutura e Suporte Telecom (FIELD) | GRAVATAÍ/RS 🚀💙 (CÓPIA)",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwNzQwMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T19:26:28.142Z",
+    "modalidade": "Presencial",
+    "localizacao": "Gravataí / Rio Grande do Sul",
+    "identificada_em": "2026-12-23T19:30:40.536713+00:00",
+    "id": "c92b2629dd29385255bb2972"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Manobra",
+    "empresa": "Rumo Logística",
+    "url": "https://rumolog.gupy.io/job/eyJqb2JJZCI6MTMwNjE5NzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T19:23:01.728Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio Verde / Goiás",
+    "identificada_em": "2026-12-23T19:30:31.292644+00:00",
+    "id": "4331424dc70c88dcb352442f"
   }
 ]
