@@ -11196,5 +11196,38 @@
     "localizacao": "Barro Alto / Goiás",
     "identificada_em": "2026-12-23T11:45:31.245662+00:00",
     "id": "fba8967c8441a8bd0df5bd24"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Expedição",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwNjY3OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T11:56:41.827Z",
+    "modalidade": "Presencial",
+    "localizacao": "Simões Filho / Bahia",
+    "identificada_em": "2026-12-23T12:00:37.500170+00:00",
+    "id": "988c3f83fe135863c79a18d0"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Instrutor(a) - Tecnologia da Informação | Pouso Alegre",
+    "empresa": "Senac Minas",
+    "url": "https://trabalheconoscosenacmg.gupy.io/job/eyJqb2JJZCI6MTMwNzA4MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T11:54:43.947Z",
+    "modalidade": "Presencial",
+    "localizacao": "Pouso Alegre / Minas Gerais",
+    "identificada_em": "2026-12-23T12:00:39.028784+00:00",
+    "id": "e29a40aca93cf1f7265d9204"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Instrutor(a) de Informática - Instrutor(a) de Educação Profissional III (SEDUC)  (15h)",
+    "empresa": "SENAI - GO",
+    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTMwNTg3NTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T11:51:07.743Z",
+    "modalidade": "Presencial",
+    "localizacao": "Colinas do Sul / Goiás",
+    "identificada_em": "2026-12-23T12:00:41.945545+00:00",
+    "id": "571ad3fe9c7c960ea083a54a"
   }
 ]
