@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "TÉCNICO DE SISTEMAS AUDIOVISUAIS (CACHOEIRO DE ITAPEMIRIM/ES)",
-    "empresa": "Rede Gazeta",
-    "url": "https://redegazeta.gupy.io/job/eyJqb2JJZCI6MTMwMTMyNjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T20:56:00.187Z",
-    "modalidade": "Presencial",
-    "localizacao": "Vitória / Espírito Santo",
-    "identificada_em": "2026-12-09T21:00:31.728989+00:00",
-    "id": "191d529da177a8844fe80189"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estagio de Desenvolvimento de Sistemas.",
-    "empresa": "Assessoria Financeira",
-    "url": "https://assessoriafinanceira.gupy.io/job/eyJqb2JJZCI6MTMwMTMyMTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-09T20:53:38.048Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-09T21:00:40.513388+00:00",
-    "id": "b7b7f5d089684f13fd7d38f9"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ESTÁGIO PRODUÇÃO TV",
     "empresa": "Rede Gazeta",
     "url": "https://redegazeta.gupy.io/job/eyJqb2JJZCI6MTMwMTMzMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11163,5 +11141,16 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-23T20:45:38.657716+00:00",
     "id": "80741601b4aeaa7f5b34c60d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Turma - Anos Iniciais - Colégio Notre Dame Recreio (Seleção Interna e Externa)",
+    "empresa": "Rede de Educação Notre Dame",
+    "url": "https://redenotredameeducacao.gupy.io/job/eyJqb2JJZCI6MTMwMzUzNTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-23T20:47:52.233Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-23T21:00:34.599996+00:00",
+    "id": "83a60a40d09d8efa694672c7"
   }
 ]
