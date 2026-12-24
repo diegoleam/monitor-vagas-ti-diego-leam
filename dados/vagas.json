@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Tech Lead de Dados & IA",
-    "empresa": "Dedalus Prime",
-    "url": "https://dedalus.gupy.io/job/eyJqb2JJZCI6MTMwMTM3NTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-10T13:57:09.603Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-10T14:00:49.991748+00:00",
-    "id": "000f6679c59a053a10fd454c"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Desenvolvedor DevOps",
-    "empresa": "Graal Engenharia",
-    "url": "https://graalengenharia.gupy.io/job/eyJqb2JJZCI6MTMwMTUzMDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-10T13:55:18.845Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-10T14:00:44.554515+00:00",
-    "id": "828d7c39519954ffa60df482"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estágio em TI | Hospital São Carlos",
-    "empresa": "Rede D'Or",
-    "url": "https://rededor.gupy.io/job/eyJqb2JJZCI6MTMwMTQ5NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-10T13:50:17.927Z",
-    "modalidade": "Presencial",
-    "localizacao": "Fortaleza / Ceará",
-    "identificada_em": "2026-12-10T14:00:45.720711+00:00",
-    "id": "88b49f0745cfb4e30d6bc383"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "DESENVOLVEDOR PL - PJ",
     "empresa": "Grupo Vamos",
     "url": "https://vamos.gupy.io/job/eyJqb2JJZCI6MTMwMTQwNjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10888,5 +10855,27 @@
     "localizacao": "São Gonçalo do Rio Abaixo / Minas Gerais",
     "identificada_em": "2026-12-24T13:30:38.525097+00:00",
     "id": "68db1d391577c0ad74262e3d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Power Platform Developer",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwNjc0ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-24T13:58:06.769Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Bogotá, D.c.",
+    "identificada_em": "2026-12-24T14:00:35.882190+00:00",
+    "id": "408ea2ee20b8c7299079ffa0"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Produtos | Produtos",
+    "empresa": "Brisanet",
+    "url": "https://brisanet.gupy.io/job/eyJqb2JJZCI6MTMwNTU4NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-24T13:48:33.623Z",
+    "modalidade": "Presencial",
+    "localizacao": "Pereiro / Ceará",
+    "identificada_em": "2026-12-24T14:00:37.411232+00:00",
+    "id": "c30ff9f83c20c3322d2b23ae"
   }
 ]
