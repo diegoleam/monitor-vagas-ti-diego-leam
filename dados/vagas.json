@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor Python, Automação e Agentes de IA",
-    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMTUwOTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-10T17:44:58.127Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-12-10T17:45:35.264688+00:00",
-    "id": "e00940505dccefc266a63d5b"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico(a) em Segurança do Trabalho",
-    "empresa": "Grupo BOM JESUS IELUSC",
-    "url": "https://bomjesusielusc.gupy.io/job/eyJqb2JJZCI6MTMwMTYzMTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-10T17:39:12.019Z",
-    "modalidade": "Presencial",
-    "localizacao": "Joinville / Santa Catarina",
-    "identificada_em": "2026-12-10T17:45:28.951790+00:00",
-    "id": "83081f945ae03a2a127acd4b"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor Fullstack .NET - Pleno",
     "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
     "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMDg3OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10679,5 +10657,16 @@
     "localizacao": "Não informada",
     "identificada_em": "2026-12-24T17:15:36.135521+00:00",
     "id": "1c8f4fcc9ee6edd18a74b559"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Jovem Aprendiz (Suporte)",
+    "empresa": "Carreiras SoftExpert",
+    "url": "https://softexpert.gupy.io/job/eyJqb2JJZCI6MTMwNDgzNDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-24T17:42:42.479Z",
+    "modalidade": "Presencial",
+    "localizacao": "Joinville / Santa Catarina",
+    "identificada_em": "2026-12-24T17:45:31.305256+00:00",
+    "id": "a19136e3c0c0b95df0bf9843"
   }
 ]
