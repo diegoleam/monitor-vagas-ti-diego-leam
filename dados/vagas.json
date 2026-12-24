@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Dados Sr (Rio de Janeiro/RJ)",
-    "empresa": "Conecte seu talento a projetos que impulsionam a pesquisa, a educação e a inovação no Brasil e no mundo. Vem para a RNP!",
-    "url": "https://rnp.gupy.io/job/eyJqb2JJZCI6MTMwMTQyODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-10T11:41:04.986Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-10T11:45:38.416141+00:00",
-    "id": "5176612a5627b9efa8046467"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Dados Sr (Brasília/DF)",
-    "empresa": "Conecte seu talento a projetos que impulsionam a pesquisa, a educação e a inovação no Brasil e no mundo. Vem para a RNP!",
-    "url": "https://rnp.gupy.io/job/eyJqb2JJZCI6MTMwMTQxODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-10T11:36:22.478Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Brasília / Distrito Federal",
-    "identificada_em": "2026-12-10T11:45:38.420708+00:00",
-    "id": "c167145926b02596523a1453"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "PROGRAMADOR JR",
     "empresa": "JSL",
     "url": "https://jsl.gupy.io/job/eyJqb2JJZCI6MTI5MjUzMDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11108,5 +11086,16 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-23T23:00:38.523769+00:00",
     "id": "9d666019010612be4d4817af"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ENGENHARIA TI SR - PREVENÇÃO A FRAUDES",
+    "empresa": "Itaú Unibanco",
+    "url": "https://vemproitau.gupy.io/job/eyJqb2JJZCI6MTMwNzQwMDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-24T11:39:51.923Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-24T11:45:26.000321+00:00",
+    "id": "313ffaae319ba50f8d7b4fab"
   }
 ]
