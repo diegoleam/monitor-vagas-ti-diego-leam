@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Técnico de Suporte de 2º nível - Temporário (Porto Seguro/BA)",
-    "empresa": "Lanlink Informática",
-    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTI5ODk0OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-10T13:15:51.479Z",
-    "modalidade": "Presencial",
-    "localizacao": "Porto Seguro / Bahia",
-    "identificada_em": "2026-12-10T13:30:31.998861+00:00",
-    "id": "d2e310cb723f77352f3e1964"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio em Qualidade (QA) - Vaga afirmativa para pessoas negras",
     "empresa": "WayCarbon",
     "url": "https://waycarbon.gupy.io/job/eyJqb2JJZCI6MTI5MjQxNzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10921,5 +10910,16 @@
     "localizacao": "Porto Alegre / Rio Grande do Sul",
     "identificada_em": "2026-12-24T13:15:27.964655+00:00",
     "id": "f0800719410828e364cdda8a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) de Manutenção de Automação",
+    "empresa": "TSA Tecnologia de Sistemas de Automação SA",
+    "url": "https://tsaengenharia.gupy.io/job/eyJqb2JJZCI6MTMwNTQzMTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-24T13:30:28.056Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Gonçalo do Rio Abaixo / Minas Gerais",
+    "identificada_em": "2026-12-24T13:30:38.525097+00:00",
+    "id": "68db1d391577c0ad74262e3d"
   }
 ]
