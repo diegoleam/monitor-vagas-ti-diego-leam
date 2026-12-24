@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Desenvolvimento de sistemas de alta tensão ( Automotivo)",
-    "empresa": "Volkswagen Group Services South America",
-    "url": "https://vwgs-sam.gupy.io/job/eyJqb2JJZCI6MTMwMTY4MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-10T16:55:35.693Z",
-    "modalidade": "Presencial",
-    "localizacao": "Resende / Rio de Janeiro",
-    "identificada_em": "2026-12-10T17:00:34.379462+00:00",
-    "id": "68fe240a3e4fd399ef73dc6d"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "DESENVOLVEDOR DADOS BI E TRANSFORMAÇÃO DIGITAL SR - RHA4831",
     "empresa": "Spread Tecnologia",
     "url": "https://spread.gupy.io/job/eyJqb2JJZCI6MTMwMTUyMDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10734,5 +10723,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-24T15:15:31.995304+00:00",
     "id": "29a68062977321e9f4c21e1c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PESSOA DESENVOLVEDORA SÊNIOR (FULL-STACK)",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTMwNzAyNDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-24T16:47:27.339Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-24T17:00:42.197950+00:00",
+    "id": "8af73b6cf2ed3562f386d97b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor(a) Mobile Pleno | Android e iOS",
+    "empresa": "Grupo RBS",
+    "url": "https://gruporbs.gupy.io/job/eyJqb2JJZCI6MTMwMDUyMTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-24T16:45:28.343Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-24T17:00:42.201272+00:00",
+    "id": "aa0827ee4cd7b92fa80b82f5"
   }
 ]
