@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "DESENVOLVEDOR FULLSTACK SR - JAVA/REACT",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMTA2NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-10T20:05:40.077Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-10T20:15:37.975384+00:00",
-    "id": "a4ff8287ecc2c236ff7ef67c"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Engenheiro de Dados | Cresol CSC (Presencial)",
-    "empresa": "Cresol Oficial",
-    "url": "https://cresolcarreiras.gupy.io/job/eyJqb2JJZCI6MTMwMTcwMjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-10T20:13:18.240Z",
-    "modalidade": "Presencial",
-    "localizacao": "Francisco Beltrão / Paraná",
-    "identificada_em": "2026-12-10T20:15:43.397691+00:00",
-    "id": "0ab9e4ecfa33455b5fd014e7"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente Técnico de Qualidade",
-    "empresa": "ILPEA",
-    "url": "https://ilpea.gupy.io/job/eyJqb2JJZCI6MTMwMTcwOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-10T20:13:12.465Z",
-    "modalidade": "Presencial",
-    "localizacao": "Joinville / Santa Catarina",
-    "identificada_em": "2026-12-10T20:15:28.598781+00:00",
-    "id": "86b0be96f0a11c6dd44a3a06"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE SUPORTE TÉCNICO PLENO",
-    "empresa": "Quality Digital",
-    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5NzQ4MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-10T20:09:47.384Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-10T20:15:34.069106+00:00",
-    "id": "42eb59aa96548cccb9094e38"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Testes (Sistemas 4) | Cresol CSC (remoto)",
     "empresa": "Cresol Oficial",
     "url": "https://cresolcarreiras.gupy.io/job/eyJqb2JJZCI6MTMwMTI0NzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
