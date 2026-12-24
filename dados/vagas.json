@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Especialista de Sistemas — Sustentação | TRACK&FIELD | São Paulo",
-    "empresa": "🚀 A seleção já está rolando na Track&Field! Vem com a gente?",
-    "url": "https://tfcarreira.gupy.io/job/eyJqb2JJZCI6MTMwMTc1OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-10T18:56:14.690Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-10T19:00:38.472234+00:00",
-    "id": "fcfc89301564e012d5152324"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Senior Software Engineer | Developer Experience & AI",
-    "empresa": "PWS Cloud",
-    "url": "https://pwscloud.gupy.io/job/eyJqb2JJZCI6MTI5NTg4OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-10T18:55:05.484Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-10T19:00:40.076850+00:00",
-    "id": "f357510eb7a59e22493adbdc"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Técnico Eletromecânico de Serviços Júnior e Pleno",
     "empresa": "ARN | Assessoria em Recursos Humanos & Negócios",
     "url": "https://arn.gupy.io/job/eyJqb2JJZCI6MTMwMTgwMjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10525,5 +10503,16 @@
     "localizacao": "Joinville / Santa Catarina",
     "identificada_em": "2026-12-24T17:45:31.305256+00:00",
     "id": "a19136e3c0c0b95df0bf9843"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Entrega",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwNzM5MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-24T18:57:09.507Z",
+    "modalidade": "Presencial",
+    "localizacao": "Feira de Santana / Bahia",
+    "identificada_em": "2026-12-24T19:00:33.324436+00:00",
+    "id": "1a34be4c68346c6e3c36ee69"
   }
 ]
