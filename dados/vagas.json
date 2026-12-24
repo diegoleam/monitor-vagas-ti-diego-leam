@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "PROGRAMADOR JR",
-    "empresa": "JSL",
-    "url": "https://jsl.gupy.io/job/eyJqb2JJZCI6MTI5MjUzMDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-10T11:59:23.778Z",
-    "modalidade": "Presencial",
-    "localizacao": "Cubatão / São Paulo",
-    "identificada_em": "2026-12-10T12:00:47.796052+00:00",
-    "id": "4d5e1e9494523df4ce86b14c"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Suporte NOC - 12x36",
     "empresa": "Vagas Estratégicas",
     "url": "https://hunting.gupy.io/job/eyJqb2JJZCI6MTMwMTA0MTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11097,5 +11086,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-24T11:45:26.000321+00:00",
     "id": "313ffaae319ba50f8d7b4fab"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte Pleno - Rio de Janeiro",
+    "empresa": "Mamtech Tecnologia",
+    "url": "https://mamtech.gupy.io/job/eyJqb2JJZCI6MTMwNzUwNjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-24T11:58:30.423Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-24T12:00:39.779195+00:00",
+    "id": "01393030c03f2bc6b5884e81"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO I -  Zona Norte/ RJ",
+    "empresa": "Confidencial",
+    "url": "https://confidencial55329.gupy.io/job/eyJqb2JJZCI6MTMwNDQyOTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-24T11:52:08.225Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-24T12:00:34.665139+00:00",
+    "id": "999fe44ab614ffa289f0f344"
   }
 ]
