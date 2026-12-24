@@ -1,61 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Power BI Data Analyst | Sr (Remoto)",
-    "empresa": "Air Company",
-    "url": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTAyNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-10T13:11:36.291Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-10T13:15:23.469525+00:00",
-    "id": "7d9aa655dd6eae6835f68fbd"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Desenvolvedor(a) PLSQL Sênior",
-    "empresa": "Vetta Tecnologia",
-    "url": "https://vetta.gupy.io/job/eyJqb2JJZCI6MTMwMTMyODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-10T13:08:49.731Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-10T13:15:31.821969+00:00",
-    "id": "1a11f23aac314f05e24b1f3b"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Head de Tecnologia | Gerente Executivo de TI",
-    "empresa": "Moveon Consulting - Servicos de Consultoria Ltda",
-    "url": "https://moveon.gupy.io/job/eyJqb2JJZCI6MTMwMTQ5MjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-10T13:12:44.433Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-10T13:15:23.358774+00:00",
-    "id": "23776915ef202dc0d179ae8e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Pessoa Estagiária em Last Mile",
-    "empresa": "Pague Menos | Vagas na Matriz Administrativa em Fortaleza - CE",
-    "url": "https://admpmenos.gupy.io/job/eyJqb2JJZCI6MTMwMTQ3OTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-10T13:12:17.844Z",
-    "modalidade": "Presencial",
-    "localizacao": "Fortaleza / Ceará",
-    "identificada_em": "2026-12-10T13:15:33.134041+00:00",
-    "id": "870dd3fd92ba091491245a89"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico(a) de Segurança do Trabalho - Cremer Têxtil | Blumenau/SC",
-    "empresa": "Viveo",
-    "url": "https://viveo.gupy.io/job/eyJqb2JJZCI6MTMwMTQ4MzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-10T13:08:32.501Z",
-    "modalidade": "Presencial",
-    "localizacao": "Blumenau / Santa Catarina",
-    "identificada_em": "2026-12-10T13:15:24.910799+00:00",
-    "id": "bfdfb9e821bb521b212d59d2"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Técnico de Suporte de 2º nível - Temporário (Porto Seguro/BA)",
     "empresa": "Lanlink Informática",
     "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTI5ODk0OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -10954,5 +10899,27 @@
     "localizacao": "Campinas / São Paulo",
     "identificada_em": "2026-12-24T12:15:29.921048+00:00",
     "id": "af5f071bf3de2d712b15de5f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Lead Mobile Developer [react native] Freelancer",
+    "empresa": "Dentsu World Services Brazil",
+    "url": "https://dwsbrazil.gupy.io/job/eyJqb2JJZCI6MTMwNzUxNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-24T13:00:39.210Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-24T13:15:30.966730+00:00",
+    "id": "601fbd1814d95062d53ab420"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista de TI | Arquitetura de Soluções com foco em IA e SDD",
+    "empresa": "SLC Agrícola",
+    "url": "https://slcagricola.gupy.io/job/eyJqb2JJZCI6MTI5OTQzMjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-24T13:12:29.512Z",
+    "modalidade": "Presencial",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-12-24T13:15:27.964655+00:00",
+    "id": "f0800719410828e364cdda8a"
   }
 ]
