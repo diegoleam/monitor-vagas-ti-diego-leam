@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Suporte NOC - 12x36",
-    "empresa": "Vagas Estratégicas",
-    "url": "https://hunting.gupy.io/job/eyJqb2JJZCI6MTMwMTA0MTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-10T12:03:07.350Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-10T12:15:27.196188+00:00",
-    "id": "1400b7566913334d9f360a80"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar Técnico Jr (Barueri/SP)",
-    "empresa": "https://www.linkedin.com/company/avantiatecnologiaeseguranca/mycompany/",
-    "url": "https://avantia.gupy.io/job/eyJqb2JJZCI6MTMwMDg2ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-10T12:12:58.640Z",
-    "modalidade": "Presencial",
-    "localizacao": "Barueri / São Paulo",
-    "identificada_em": "2026-12-10T12:15:23.307558+00:00",
-    "id": "cd6c494e4fef768de7a766db"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa Coordenadora de Desenvolvimento de Software (Remoto) - 7890",
     "empresa": "Starian",
     "url": "https://starian.gupy.io/job/eyJqb2JJZCI6MTI5Mzc4OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -11108,5 +11086,16 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-24T12:00:34.665139+00:00",
     "id": "999fe44ab614ffa289f0f344"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário",
+    "empresa": "Vagas Grupo Sabin",
+    "url": "https://gruposabin.gupy.io/job/eyJqb2JJZCI6MTMwNTI5OTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-24T12:03:34.163Z",
+    "modalidade": "Presencial",
+    "localizacao": "Campinas / São Paulo",
+    "identificada_em": "2026-12-24T12:15:29.921048+00:00",
+    "id": "af5f071bf3de2d712b15de5f"
   }
 ]
