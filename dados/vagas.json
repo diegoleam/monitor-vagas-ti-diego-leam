@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista Desenvolvedor .Net Sênior",
-    "empresa": "Montreal | Tecnologia e Inovação",
-    "url": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTMwMTYxNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-10T15:07:46.620Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-10T15:15:44.291760+00:00",
-    "id": "a4ddf883ac2290d309aafe6e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista Desenvolvedor .Net Pleno",
-    "empresa": "Montreal | Tecnologia e Inovação",
-    "url": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTMwMTYxMzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-10T15:04:33.176Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-10T15:15:44.294091+00:00",
-    "id": "3e26bb4bbe591a2af85dbfe5"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista SOC",
     "empresa": "Stefanini Latam",
     "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMDAyMTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -42,17 +20,6 @@
     "localizacao": "Resende / Rio de Janeiro",
     "identificada_em": "2026-12-10T15:30:28.535851+00:00",
     "id": "974c5ea0abaecf23426a7d89"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico Suporte JR | TI | Corporativo Rio de Janeiro",
-    "empresa": "Rede D'Or | Tecnologia",
-    "url": "https://tecnologiarededor.gupy.io/job/eyJqb2JJZCI6MTMwMTYxMzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-10T15:15:40.273Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-10T15:30:34.261971+00:00",
-    "id": "af6668a4eb0024725d4e9539"
   },
   {
     "portal": "Gupy",
@@ -10899,5 +10866,16 @@
     "localizacao": "Olímpia / São Paulo",
     "identificada_em": "2026-12-24T15:00:48.591626+00:00",
     "id": "61a9690b7f967fe58f6c9671"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA SUPORTE BILINGUE PL",
+    "empresa": "Stefanini Group",
+    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwNzQ5NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-24T15:02:29.230Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-24T15:15:31.995304+00:00",
+    "id": "29a68062977321e9f4c21e1c"
   }
 ]
