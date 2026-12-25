@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Supervisor Validação (Sistemas Computadorizados)",
-    "empresa": "Eurofarma",
-    "url": "https://eurofarma.gupy.io/job/eyJqb2JJZCI6MTMwMjQxNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-11T20:30:00.146Z",
-    "modalidade": "Presencial",
-    "localizacao": "Itapevi / São Paulo",
-    "identificada_em": "2026-12-11T20:30:25.361731+00:00",
-    "id": "ca4ea9d2dbbcce7105110c54"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de TI",
-    "empresa": "Empresa de Logística",
-    "url": "https://logistica.gupy.io/job/eyJqb2JJZCI6MTMwMTM1NjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-11T20:26:35.937Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-11T20:30:26.767180+00:00",
-    "id": "9c54f98a940b3995b0b9a27d"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Manutenção de Geradores III | Duque de Caxias | RJ",
-    "empresa": "Tecnogera Geradores",
-    "url": "https://tecnogera.gupy.io/job/eyJqb2JJZCI6MTI5Njc0MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-11T20:24:35.285Z",
-    "modalidade": "Presencial",
-    "localizacao": "Duque de Caxias / Rio de Janeiro",
-    "identificada_em": "2026-12-11T20:30:32.154895+00:00",
-    "id": "814f6ae5e9916129e3fd3081"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Técnico(a) Serviço Cliente",
     "empresa": "Vem Pra Vivo!",
     "url": "https://areastecnicasvivo.gupy.io/job/eyJqb2JJZCI6MTMwMTkxNzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
