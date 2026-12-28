@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "COORDENADOR SQUAD DESENVOLVIMENTO CONTEUDO",
-    "empresa": "Bernoulli Educação",
-    "url": "https://bernoullieducacao.gupy.io/job/eyJqb2JJZCI6MTMwMzAwODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T19:25:59.218Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-12-14T19:30:26.413760+00:00",
-    "id": "6ab2a85aca1301cf67ace46f"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE SUPORTE TÉCNICO PL I",
-    "empresa": "IT Universe",
-    "url": "https://ituniverse.gupy.io/job/eyJqb2JJZCI6MTMwMjA4OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T19:27:13.896Z",
-    "modalidade": "Presencial",
-    "localizacao": "Primavera do Leste / Mato Grosso",
-    "identificada_em": "2026-12-14T19:30:30.228972+00:00",
-    "id": "4fed8a1e68e5c2d253ce9db1"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente de PCM (Planejamento e Controle da Manutenção)",
     "empresa": "Plena Alimentos",
     "url": "https://plena.gupy.io/job/eyJqb2JJZCI6MTMwMzAzNjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9326,5 +9304,38 @@
     "localizacao": "Novo Hamburgo / Rio Grande do Sul",
     "identificada_em": "2026-12-28T19:15:31.694335+00:00",
     "id": "47c86af81f200af07fc419c3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário",
+    "empresa": "Vagas Grupo Sabin",
+    "url": "https://gruposabin.gupy.io/job/eyJqb2JJZCI6MTMwNDQxNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T19:30:33.867Z",
+    "modalidade": "Presencial",
+    "localizacao": "Ribeirão Preto / São Paulo",
+    "identificada_em": "2026-12-28T19:30:51.683542+00:00",
+    "id": "2c67ec610f227dfa4b9e7d9c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Docente de Nível Superior  Especialista - Tecnologia da Informação (CADASTRO RESERVA)",
+    "empresa": "SENAI - GO",
+    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTMwNjk4MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T19:28:08.184Z",
+    "modalidade": "Presencial",
+    "localizacao": "Anápolis / Goiás",
+    "identificada_em": "2026-12-28T19:30:51.777818+00:00",
+    "id": "77c830260136bd6421bf74b3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ESTÁGIO PRONTO SOCORRO - GESTÃO DA QUALIDADE/GESTÃO HOSPITALAR - MATER DEI BETIM/CONTAGEM",
+    "empresa": "Hospital Mater Dei S/a",
+    "url": "https://materdei.gupy.io/job/eyJqb2JJZCI6MTMwNzk2OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T19:17:09.502Z",
+    "modalidade": "Presencial",
+    "localizacao": "Betim / Minas Gerais",
+    "identificada_em": "2026-12-28T19:31:02.263125+00:00",
+    "id": "bcf64468d7e5159fc6d4ee8d"
   }
 ]
