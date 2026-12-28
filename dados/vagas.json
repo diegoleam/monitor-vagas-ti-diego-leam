@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estágio TI - Desenvolvimento",
-    "empresa": "Cebrace",
-    "url": "https://cebrace.gupy.io/job/eyJqb2JJZCI6MTI2ODk0ODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T17:35:51.913Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Jacareí / São Paulo",
-    "identificada_em": "2026-12-14T17:45:31.307747+00:00",
-    "id": "aa46b92fd8672890e832bd7c"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Técnico(a) de Segurança do Trabalho I (Santarém - PA)",
     "empresa": "Solar Coca-Cola",
     "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwMjgyODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9326,5 +9315,38 @@
     "localizacao": "Itapetininga / São Paulo",
     "identificada_em": "2026-12-28T17:30:33.397443+00:00",
     "id": "07e675c88c1306c88c7bf5f6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Consultor em Engenharia de Software e Inteligência Artificial Agêntica",
+    "empresa": "Vem Pra Vivo",
+    "url": "https://vivo.gupy.io/job/eyJqb2JJZCI6MTMwNzg4NDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T17:40:21.565Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-28T17:45:31.721974+00:00",
+    "id": "4b463436280d88ee0f973561"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiária/Estagiário de Processos Comerciais",
+    "empresa": "Votorantim Cimentos - Jovens Talentos",
+    "url": "https://votorantimcimentostalentos.gupy.io/job/eyJqb2JJZCI6MTMwNzg4MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T17:39:36.586Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-28T17:45:39.400389+00:00",
+    "id": "3762f3d5d3ace38cbec4f761"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "HRPT - TÉCNICO DE RADIOLOGIA",
+    "empresa": "Instituto Social Mais Saúde",
+    "url": "https://institutomaissaude.gupy.io/job/eyJqb2JJZCI6MTMwNzU3NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T17:42:40.367Z",
+    "modalidade": "Presencial",
+    "localizacao": "Itaituba / Pará",
+    "identificada_em": "2026-12-28T17:45:30.323989+00:00",
+    "id": "fe6440abb05ff6232f0c8f65"
   }
 ]
