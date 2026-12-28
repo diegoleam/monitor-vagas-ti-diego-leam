@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Assistente Suporte TI - Pessoa com Deficiência",
-    "empresa": "Vivo Vita",
-    "url": "https://vivovita.gupy.io/job/eyJqb2JJZCI6MTMwMjY4NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T13:42:52.224Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-14T13:45:36.235126+00:00",
-    "id": "16c6b3cce5bc5d66646bdf94"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estagiária/Estagiário Inteligência de Mercado",
-    "empresa": "Votorantim Cimentos - Jovens Talentos",
-    "url": "https://votorantimcimentostalentos.gupy.io/job/eyJqb2JJZCI6MTMwMjY2MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T13:35:11.630Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-14T13:45:41.235998+00:00",
-    "id": "b340de46c3f62a6f1b44c782"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TECNICO DE RIGGING",
-    "empresa": "Makro Engenharia",
-    "url": "https://makroengenharia.gupy.io/job/eyJqb2JJZCI6MTMwMjY4NjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T13:44:42.859Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Luís / Maranhão",
-    "identificada_em": "2026-12-14T13:45:31.035458+00:00",
-    "id": "d1713428f57f99bec8d91a4d"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Produtor - Programação RPC Curitiba",
-    "empresa": "GRPCOM",
-    "url": "https://grpcom.gupy.io/job/eyJqb2JJZCI6MTMwMjYzMjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T13:31:51.463Z",
-    "modalidade": "Presencial",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-12-14T13:45:47.124389+00:00",
-    "id": "61b450e52dcdf8be1996d056"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio Nível Superior- Gerência da Qualidade",
     "empresa": "Santa Casa BH",
     "url": "https://santacasabh.gupy.io/job/eyJqb2JJZCI6MTI5NzE2MjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9194,5 +9150,49 @@
     "localizacao": "Não informada",
     "identificada_em": "2026-12-28T13:15:50.994542+00:00",
     "id": "209a2634c3e77fcc5e2af54e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico Redes - Pessoa com deficiência",
+    "empresa": "Vivo Vita",
+    "url": "https://vivovita.gupy.io/job/eyJqb2JJZCI6MTMwNzcyNzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T13:42:23.440Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-28T13:45:47.045758+00:00",
+    "id": "2889ed8313aaae72d3643449"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Analista de Dados e Modelagem Sênior | NIP - MidCorp",
+    "empresa": "Globo",
+    "url": "https://globo.gupy.io/job/eyJqb2JJZCI6MTMwNzcyODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T13:41:28.743Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-28T13:45:48.680912+00:00",
+    "id": "0b30a5599312fbe055cf72fc"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de de Segurança Pentest II",
+    "empresa": "Gertec Brasil",
+    "url": "https://gertec.gupy.io/job/eyJqb2JJZCI6MTMwNzY1ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T13:41:11.931Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Diadema / São Paulo",
+    "identificada_em": "2026-12-28T13:45:33.701187+00:00",
+    "id": "d0118919480d44ba349878e8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DESENVOLVEDOR SR",
+    "empresa": "Globalweb",
+    "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI4NDY3NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T13:38:45.900Z",
+    "modalidade": "Presencial",
+    "localizacao": "Goiânia / Goiás",
+    "identificada_em": "2026-12-28T13:45:42.389216+00:00",
+    "id": "e8a08cb1bfde0130070f88f1"
   }
 ]
