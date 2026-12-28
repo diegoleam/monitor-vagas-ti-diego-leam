@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Técnico Telecom I - Brasília (DF)",
-    "empresa": "Atento Brasil",
-    "url": "https://atento.gupy.io/job/eyJqb2JJZCI6MTMwMjg1NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T16:57:11.771Z",
-    "modalidade": "Presencial",
-    "localizacao": "Brasília / Distrito Federal",
-    "identificada_em": "2026-12-14T17:00:34.101097+00:00",
-    "id": "4920efe7ba4c8af1b9720379"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Sistemas",
-    "empresa": "Usina Pagrisa",
-    "url": "https://pagrisa.gupy.io/job/eyJqb2JJZCI6MTMwMjg0OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T16:55:56.107Z",
-    "modalidade": "Presencial",
-    "localizacao": "Ulianópolis / Pará",
-    "identificada_em": "2026-12-14T17:00:34.204951+00:00",
-    "id": "aa30c4fb3beb30f3306bfd5e"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Recife - Gerente de TI",
     "empresa": "dnata Brasil | Confira nossas vagas!",
     "url": "https://dnatabrasil.gupy.io/job/eyJqb2JJZCI6MTMwMjg2NzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9315,5 +9293,27 @@
     "localizacao": "Santa Maria / Rio Grande do Sul",
     "identificada_em": "2026-12-28T16:30:33.361888+00:00",
     "id": "6359ec247170476d6075a426"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Automação (HOSPITAL UNIMED PRAIA)",
+    "empresa": "Unimed Maceió",
+    "url": "https://unimedmaceio.gupy.io/job/eyJqb2JJZCI6MTMwMjUxMTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T16:59:14.799Z",
+    "modalidade": "Presencial",
+    "localizacao": "Maceió / Alagoas",
+    "identificada_em": "2026-12-28T17:00:35.671457+00:00",
+    "id": "db60088e52919cdbfb75b607"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE INFORMÁTICA - CENTRO CARIOCA DO OLHO",
+    "empresa": "SPDM/PAIS RIO DE JANEIRO",
+    "url": "https://spdmpaisrj.gupy.io/job/eyJqb2JJZCI6MTMwNzg1MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T16:52:16.354Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-28T17:00:43.842852+00:00",
+    "id": "b1d73d0c9a50b078c180e3ac"
   }
 ]
