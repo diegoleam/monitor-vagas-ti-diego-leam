@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor CRM Dynamics Especialista",
-    "empresa": "MTP Métodos e Tecnologia – Brasil",
-    "url": "https://mtpbrasil.gupy.io/job/eyJqb2JJZCI6MTMwMzA0NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T20:21:56.372Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-14T20:30:34.182353+00:00",
-    "id": "b17e8e977524131030838732"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Programação",
-    "empresa": "Cargolift",
-    "url": "https://cargolift.gupy.io/job/eyJqb2JJZCI6MTMwMzA4MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T20:27:09.586Z",
-    "modalidade": "Presencial",
-    "localizacao": "Vinhedo / São Paulo",
-    "identificada_em": "2026-12-14T20:30:40.720596+00:00",
-    "id": "c0f489535962dd3f9d180438"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor PL",
     "empresa": "Nexdom Healthtech",
     "url": "https://vempranexdom.gupy.io/job/eyJqb2JJZCI6MTI5OTA4MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9315,5 +9293,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-28T20:15:29.697781+00:00",
     "id": "051cdbc1c6654305097f81be"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Ativação e Suporte | Itapoá SC",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwNzk2MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T20:22:44.667Z",
+    "modalidade": "Presencial",
+    "localizacao": "Itapoá / Santa Catarina",
+    "identificada_em": "2026-12-28T20:30:36.276852+00:00",
+    "id": "d3b392d038c07ff22141519f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE SUPORTE JÚNIOR",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTMwMDQ5MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T20:21:28.826Z",
+    "modalidade": "Presencial",
+    "localizacao": "São José dos Campos / São Paulo",
+    "identificada_em": "2026-12-28T20:30:36.284396+00:00",
+    "id": "6ab816d54ba272547782b77d"
   }
 ]
