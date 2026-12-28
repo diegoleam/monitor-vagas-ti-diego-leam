@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Logística - Programação",
-    "empresa": "betunel-oficial",
-    "url": "https://betunel.gupy.io/job/eyJqb2JJZCI6MTMwMjkyMTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T19:01:47.672Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-14T19:15:48.669767+00:00",
-    "id": "df558baa38d468fa059cb29a"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente de manipulação I",
-    "empresa": "Viveo",
-    "url": "https://viveo.gupy.io/job/eyJqb2JJZCI6MTMwMzAwMjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T19:12:36.320Z",
-    "modalidade": "Presencial",
-    "localizacao": "Porto Alegre / Rio Grande do Sul",
-    "identificada_em": "2026-12-14T19:15:32.982829+00:00",
-    "id": "8d0fc04d143479979722f7c9"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "COORDENADOR SQUAD DESENVOLVIMENTO CONTEUDO",
     "empresa": "Bernoulli Educação",
     "url": "https://bernoullieducacao.gupy.io/job/eyJqb2JJZCI6MTMwMzAwODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9337,5 +9315,16 @@
     "localizacao": "Montenegro / Rio Grande do Sul",
     "identificada_em": "2026-12-28T18:45:42.536339+00:00",
     "id": "58e877fb97ed82e1c5e429a6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SUPORTE TÉCNICO N1",
+    "empresa": "DC Group",
+    "url": "https://dcgroup.gupy.io/job/eyJqb2JJZCI6MTMwNzk1MDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T19:00:35.046Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Novo Hamburgo / Rio Grande do Sul",
+    "identificada_em": "2026-12-28T19:15:31.694335+00:00",
+    "id": "47c86af81f200af07fc419c3"
   }
 ]
