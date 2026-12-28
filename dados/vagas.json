@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Pessoa Técnica de Planejamento II",
-    "empresa": "Timenow",
-    "url": "https://time-now.gupy.io/job/eyJqb2JJZCI6MTMwMjEzODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T12:24:00.142Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Vitória / Espírito Santo",
-    "identificada_em": "2026-12-14T12:30:35.637751+00:00",
-    "id": "45431041f2dbdcefa91965a4"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analistas de Mesa de Ayuda (Help Desk)",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMjM2ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T12:25:31.306Z",
-    "modalidade": "Presencial",
-    "localizacao": "Ciudad de Buenos Aires",
-    "identificada_em": "2026-12-14T12:30:34.238820+00:00",
-    "id": "f282c369a42dcb5e23ddbddc"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estagiário | T.I| UBL SP",
-    "empresa": "Castrolanda Cooperativa Agroindustrial",
-    "url": "https://castrolanda.gupy.io/job/eyJqb2JJZCI6MTMwMjYxMDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T12:24:36.088Z",
-    "modalidade": "Presencial",
-    "localizacao": "Itapetininga / São Paulo",
-    "identificada_em": "2026-12-14T12:30:35.555860+00:00",
-    "id": "a4565ce0d5284a439aad173d"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "IT SUPPORT LEAD / WAR ROOM LEAD",
     "empresa": "Stefanini Latam",
     "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMjM0OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9205,5 +9172,49 @@
     "localizacao": "Brasília / Distrito Federal",
     "identificada_em": "2026-12-28T12:15:27.823030+00:00",
     "id": "ab87567d4f936cf2818f2461"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Engenheiro(a) de Software Full Stack Pleno [Seleção Contínua]",
+    "empresa": "Asaas",
+    "url": "https://asaas.gupy.io/job/eyJqb2JJZCI6MTMwNzY2MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T12:25:02.485Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-28T12:30:31.474802+00:00",
+    "id": "160b34138eaed80c7230b89f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico de Rede",
+    "empresa": "Carreiras AGE Fibra",
+    "url": "https://agefibra.gupy.io/job/eyJqb2JJZCI6MTMwMjg3MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T12:25:14.364Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-28T12:30:44.063756+00:00",
+    "id": "1289a28fc140485be39fb913"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ESPECIALISTA DE TI",
+    "empresa": "CS INFRA",
+    "url": "https://csinfra.gupy.io/job/eyJqb2JJZCI6MTMwMjQ4NDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T12:24:11.740Z",
+    "modalidade": "Presencial",
+    "localizacao": "Candeias / Bahia",
+    "identificada_em": "2026-12-28T12:30:31.606011+00:00",
+    "id": "420fb72eecb63d510f99e174"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO SUPORTE I",
+    "empresa": "ADMINISTRADOR DE REDES",
+    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTMwNzY1NzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T12:16:16.836Z",
+    "modalidade": "Presencial",
+    "localizacao": "Campinas / São Paulo",
+    "identificada_em": "2026-12-28T12:30:35.340465+00:00",
+    "id": "0e497d253433be362a7b7c13"
   }
 ]
