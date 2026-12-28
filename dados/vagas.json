@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor(a) Fullstack Sênior | MiniApps",
-    "empresa": "PhizChat",
-    "url": "https://phiz.gupy.io/job/eyJqb2JJZCI6MTI5NzY2NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T21:01:05.929Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-14T21:15:39.016112+00:00",
-    "id": "960c93619fafeac4ec9358f3"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Data Engineer (Databricks) | Mid/SR (Remote)",
     "empresa": "Air Company",
     "url": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMjc0MjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9238,5 +9227,27 @@
     "localizacao": "Araruama / Rio de Janeiro",
     "identificada_em": "2026-12-28T21:00:55.954906+00:00",
     "id": "ab776df19ed8c1773d3dcf6c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte de Banco de Dados Mainframe - Sênior",
+    "empresa": "Montreal | Tecnologia e Inovação",
+    "url": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTMwODA2NDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T21:01:12.318Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-28T21:15:53.215063+00:00",
+    "id": "3cdf96f290cc3d70d89ef7ee"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Engenharia de Software Sênior - JORNADAS TRANSACIONAIS DE DAILY BANKING",
+    "empresa": "Itaú Unibanco",
+    "url": "https://vemproitau.gupy.io/job/eyJqb2JJZCI6MTMwNzU2ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T21:10:10.676Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-28T21:15:38.592423+00:00",
+    "id": "6fed079d664a360600bf7aad"
   }
 ]
