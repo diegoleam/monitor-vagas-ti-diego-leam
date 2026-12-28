@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Assistente de Suporte Técnico | Grupo Telles",
-    "empresa": "Grupo Telles",
-    "url": "https://vemsergrupotelles.gupy.io/job/eyJqb2JJZCI6MTMwMjcxMzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T14:29:18.489Z",
-    "modalidade": "Presencial",
-    "localizacao": "Fortaleza / Ceará",
-    "identificada_em": "2026-12-14T14:30:29.188754+00:00",
-    "id": "cb0696630bb8f8d082f3794d"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Sistemas - SAP MM / FI ou SD  (Anápolis,GO)",
-    "empresa": "Araguaia",
-    "url": "https://araguaia.gupy.io/job/eyJqb2JJZCI6MTI4NTg1ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T14:25:50.348Z",
-    "modalidade": "Presencial",
-    "localizacao": "Anápolis / Goiás",
-    "identificada_em": "2026-12-14T14:30:25.280220+00:00",
-    "id": "ffaca0b293d8c2b153118f2c"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa Analista de Dados Pl (Setor Público) - (Presencial em São Paulo/SP) - 4653",
     "empresa": "Softplan",
     "url": "https://softplan.gupy.io/job/eyJqb2JJZCI6MTMwMTQ2NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9183,5 +9161,38 @@
     "localizacao": "Recife / Pernambuco",
     "identificada_em": "2026-12-28T14:15:25.095934+00:00",
     "id": "69fc8ef5ed135d6bdb06ad67"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Tech Lead",
+    "empresa": "Ultragaz",
+    "url": "https://vagasultragaz.gupy.io/job/eyJqb2JJZCI6MTI5NzEwNTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T14:29:53.305Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-28T14:30:29.904064+00:00",
+    "id": "246281a3c8bd68655a0c7426"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE DADOS TRIBUTARIO PL",
+    "empresa": "3corações",
+    "url": "https://3coracoes.gupy.io/job/eyJqb2JJZCI6MTMwNzQ0NzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T14:28:55.526Z",
+    "modalidade": "Presencial",
+    "localizacao": "Eusébio / Ceará",
+    "identificada_em": "2026-12-28T14:30:45.089141+00:00",
+    "id": "1ce9bb34ddc8277e0b5ad406"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Operações de Eventos",
+    "empresa": "Moveon Consulting - Servicos de Consultoria Ltda",
+    "url": "https://moveon.gupy.io/job/eyJqb2JJZCI6MTMwNzc2NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T14:25:34.810Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-28T14:30:31.417334+00:00",
+    "id": "aca8d4e4e22263bcf0363245"
   }
 ]
