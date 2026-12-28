@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Data Engineer (Databricks) | Mid/SR (Remote)",
-    "empresa": "Air Company",
-    "url": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMjc0MjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T21:19:03.241Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-14T21:30:30.743054+00:00",
-    "id": "c337e8d183c82a1425fe123a"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Gerente de Contas Comercial | Mercado Governo (B2G) – Telecom & TI- Porto Alegre RS 🏛️🚀💙",
-    "empresa": "evo",
-    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTI0OTg0MDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T21:27:36.077Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Porto Alegre / Rio Grande do Sul",
-    "identificada_em": "2026-12-14T21:30:29.060311+00:00",
-    "id": "c4dad302a155bce91b9b0fa1"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Tecnico(a) OSP II / RECIFE-PE",
     "empresa": "Vem Pra Vivo!",
     "url": "https://areastecnicasvivo.gupy.io/job/eyJqb2JJZCI6MTMwMzEzMzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9249,5 +9227,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-28T21:15:38.592423+00:00",
     "id": "6fed079d664a360600bf7aad"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "J&F | Analista de Infraestrutura Sênior  100% Presencial – Jaguaré, São Paulo/SP",
+    "empresa": "J&F Investimentos",
+    "url": "https://j-f.gupy.io/job/eyJqb2JJZCI6MTMwODA5NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T21:27:00.254Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-28T21:30:43.389993+00:00",
+    "id": "02ea6fac1c9c2b4b7ed9bec8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "J&F | Analista de Redes Sênior – 100% Presencial – Jaguaré, São Paulo/SP",
+    "empresa": "J&F Investimentos",
+    "url": "https://j-f.gupy.io/job/eyJqb2JJZCI6MTMwODA4NTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T21:18:50.578Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-28T21:30:44.841158+00:00",
+    "id": "a13192fda7a25627760eb7ec"
   }
 ]
