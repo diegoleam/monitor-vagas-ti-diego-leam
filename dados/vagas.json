@@ -1,61 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Técnico Telecom Corporativo Pleno",
-    "empresa": "Vem Pra Vivo",
-    "url": "https://vivo.gupy.io/job/eyJqb2JJZCI6MTMwMjQ2MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T13:14:41.866Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-14T13:15:19.529233+00:00",
-    "id": "58f28a18ff91601bb96d349f"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ESTAGIÁRIO(A) DEVOPS (INFRAESTRUTURA DE TI)",
-    "empresa": "3corações",
-    "url": "https://3coracoes.gupy.io/job/eyJqb2JJZCI6MTI5OTUxMTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T13:12:35.715Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Eusébio / Ceará",
-    "identificada_em": "2026-12-14T13:15:30.817636+00:00",
-    "id": "bbfaad089d8b30802f86a808"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estagio em Comércio Exterior",
-    "empresa": "Olam Agri Brasil",
-    "url": "https://ogacarreiras.gupy.io/job/eyJqb2JJZCI6MTMwMjY0NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T13:12:10.063Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-14T13:15:29.561031+00:00",
-    "id": "6edceb95781042516d599359"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Desenvolvedor(a) de Software Sênior | Mobile (React Native)",
-    "empresa": "Grupo Panvel",
-    "url": "https://corporativopanvel.gupy.io/job/eyJqb2JJZCI6MTMwMjY0NTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T13:05:32.392Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Eldorado do Sul / Rio Grande do Sul",
-    "identificada_em": "2026-12-14T13:15:28.471932+00:00",
-    "id": "f668f95c4142a3c1f75988f9"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura PL",
-    "empresa": "Grupo SysMap",
-    "url": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTMwMjM0NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T13:01:32.046Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-14T13:15:30.820756+00:00",
-    "id": "acb48d5f9989429a4bcf3ef2"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio TI - Gestão de Projetos",
     "empresa": "Cebrace",
     "url": "https://cebrace.gupy.io/job/eyJqb2JJZCI6MTI2ODk1NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9194,5 +9139,71 @@
     "localizacao": "Ribeirão Preto / São Paulo",
     "identificada_em": "2026-12-28T13:00:57.766037+00:00",
     "id": "2c25230e7fec56cc7454f7e3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "SUPORTE | PESSOA ANALISTA DE REDES III",
+    "empresa": "Nexa Vagas",
+    "url": "https://nexatecnologia.gupy.io/job/eyJqb2JJZCI6MTMwNjU3NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T13:14:42.453Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-28T13:15:46.439276+00:00",
+    "id": "4a8111f88c938460ac545f8a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Sênior de Segurança da Informação - Blue Team",
+    "empresa": "BANCO INDUSTRIAL DO BRASIL",
+    "url": "https://bib.gupy.io/job/eyJqb2JJZCI6MTMwNzcwNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T13:11:23.247Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-28T13:15:34.258887+00:00",
+    "id": "2ee4d2db161d4b80fcfdee3a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente IA Aplicada | TI",
+    "empresa": "Sisprime do Brasil",
+    "url": "https://sisprimedobrasil.gupy.io/job/eyJqb2JJZCI6MTMwNzY5NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T13:09:21.657Z",
+    "modalidade": "Presencial",
+    "localizacao": "Londrina / Paraná",
+    "identificada_em": "2026-12-28T13:15:35.728690+00:00",
+    "id": "7619e7aa5ace0903a6d87b1a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Controle Automotivo - UP Cascata I",
+    "empresa": "Scheffer oficial",
+    "url": "https://scheffer.gupy.io/job/eyJqb2JJZCI6MTMwNzY5ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T13:09:00.382Z",
+    "modalidade": "Presencial",
+    "localizacao": "Ipiranga do Norte / Mato Grosso",
+    "identificada_em": "2026-12-28T13:15:35.812124+00:00",
+    "id": "36e1f78d262236ad0e1eedb7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Encarregado de InfraEstrutura | São Luís (MA)",
+    "empresa": "Mobit Tecnologia",
+    "url": "https://mobit.gupy.io/job/eyJqb2JJZCI6MTMwNzY5NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T13:04:49.974Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Luís / Maranhão",
+    "identificada_em": "2026-12-28T13:15:45.053675+00:00",
+    "id": "2e3c13ad841b4cf67ed78b71"
+  },
+  {
+    "portal": "2via",
+    "titulo": "Vaga home office na Maxtrack: Analista de Suporte JR (Validação) CLT em escala 5×2",
+    "empresa": "Não informada",
+    "url": "https://2viabr.com.br/2026/12/28/vaga-home-office-para-analista-de-suporte-jr-maxtrack",
+    "publicada_em": "2026-12-28T13:12:31+00:00",
+    "modalidade": "Não informada",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-28T13:15:50.994542+00:00",
+    "id": "209a2634c3e77fcc5e2af54e"
   }
 ]
