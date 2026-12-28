@@ -1,61 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Backend Developer",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMjY2NzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T14:09:58.706Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-14T14:15:24.123421+00:00",
-    "id": "fc6f925dfd5d21d711908208"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista Suporte Junior (Dynatrace) - Pessoa com Deficiência",
-    "empresa": "Vivo Vita",
-    "url": "https://vivovita.gupy.io/job/eyJqb2JJZCI6MTMwMjcyNzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T14:14:35.375Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-14T14:15:26.360205+00:00",
-    "id": "6ec8fc399d9f278fca854f21"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Developer Flex Cube",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMjQ0NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T14:14:03.920Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Santiago",
-    "identificada_em": "2026-12-14T14:15:21.232093+00:00",
-    "id": "31f52d02e6b8fd680cf9ddb2"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Cientista de Dados Senior | Hibrido- BH",
-    "empresa": "Novas oportunidades na Onfly!",
-    "url": "https://onfly.gupy.io/job/eyJqb2JJZCI6MTMwMTQ3NjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T14:03:44.595Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-12-14T14:15:35.747079+00:00",
-    "id": "31998ba2836fea5d378051f2"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TÉCNICO(A) INSTRUMENTISTA III",
-    "empresa": "ERO",
-    "url": "https://vempraerobrasil.gupy.io/job/eyJqb2JJZCI6MTI5NjA3NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T14:13:11.420Z",
-    "modalidade": "Presencial",
-    "localizacao": "Jaguarari / Bahia",
-    "identificada_em": "2026-12-14T14:15:21.425722+00:00",
-    "id": "1b4922d6d5279f4f31eb5d2a"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente de Suporte Técnico | Grupo Telles",
     "empresa": "Grupo Telles",
     "url": "https://vemsergrupotelles.gupy.io/job/eyJqb2JJZCI6MTMwMjcxMzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9172,5 +9117,71 @@
     "localizacao": "Diadema / São Paulo",
     "identificada_em": "2026-12-28T14:00:35.459126+00:00",
     "id": "254b67c36a29dac404aa3fb4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Help Desk Analyst N1.5",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwNzc1NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T14:12:40.168Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Bogotá, D.c.",
+    "identificada_em": "2026-12-28T14:15:26.521106+00:00",
+    "id": "3fd60113aed7ccc7324527bd"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente Suporte TI - Pessoa com deficiência",
+    "empresa": "Vivo Vita",
+    "url": "https://vivovita.gupy.io/job/eyJqb2JJZCI6MTMwNzc0MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T14:12:21.016Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-28T14:15:30.234226+00:00",
+    "id": "17dd5dd8d8f55687d6f12016"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Engenheiro de Software",
+    "empresa": "Aliare",
+    "url": "https://aliare.gupy.io/job/eyJqb2JJZCI6MTMwMzIyNDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T14:11:25.099Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Goiânia / Goiás",
+    "identificada_em": "2026-12-28T14:15:27.779661+00:00",
+    "id": "198b500cc0b3d75bbb38e45e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Help Desk Analyst N1.5",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwNzU4NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T14:11:21.141Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Bogotá, D.c.",
+    "identificada_em": "2026-12-28T14:15:27.780041+00:00",
+    "id": "2ac83fec19f7aeade21e2c54"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Ouvidoria | Hospital Aeroporto",
+    "empresa": "Rede D'Or",
+    "url": "https://rededor.gupy.io/job/eyJqb2JJZCI6MTMwNzc0NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T14:14:50.217Z",
+    "modalidade": "Presencial",
+    "localizacao": "Lauro de Freitas / Bahia",
+    "identificada_em": "2026-12-28T14:15:24.989858+00:00",
+    "id": "c44fc8d0f44b6d01ac52bd24"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Tecnico(a) Telecom AL Jr - Recife/PE",
+    "empresa": "Vem Pra Vivo!",
+    "url": "https://areastecnicasvivo.gupy.io/job/eyJqb2JJZCI6MTMwNzU3NzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T14:14:23.576Z",
+    "modalidade": "Presencial",
+    "localizacao": "Recife / Pernambuco",
+    "identificada_em": "2026-12-28T14:15:25.095934+00:00",
+    "id": "69fc8ef5ed135d6bdb06ad67"
   }
 ]
