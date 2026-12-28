@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Data Engineer, Expert",
-    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMjU4NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T15:43:16.493Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Maia",
-    "identificada_em": "2026-12-14T15:45:23.199411+00:00",
-    "id": "cde94690d310bb7d9e55c607"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa Técnica de Planejamento - Banco de Talentos 2027",
     "empresa": "Conorte",
     "url": "https://conorte.gupy.io/job/eyJqb2JJZCI6MTMwMjgxNzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9282,5 +9271,16 @@
     "localizacao": "Guarulhos / São Paulo",
     "identificada_em": "2026-12-28T15:30:33.423921+00:00",
     "id": "f25c0fe620784cb2814787c4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Gerente de Projetos de TI | D&T Support Functions",
+    "empresa": "3CON | IT & Digital",
+    "url": "https://trescon.gupy.io/job/eyJqb2JJZCI6MTMwNjk3OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T15:37:42.775Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-28T15:45:29.161809+00:00",
+    "id": "2e901c6b9d338a9c7cecbbe5"
   }
 ]
