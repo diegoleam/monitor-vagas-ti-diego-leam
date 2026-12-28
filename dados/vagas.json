@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Assistente de PCM (Planejamento e Controle da Manutenção)",
-    "empresa": "Plena Alimentos",
-    "url": "https://plena.gupy.io/job/eyJqb2JJZCI6MTMwMzAzNjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T19:42:53.561Z",
-    "modalidade": "Presencial",
-    "localizacao": "Contagem / Minas Gerais",
-    "identificada_em": "2026-12-14T19:45:28.479211+00:00",
-    "id": "5491f25ae080f9d83d1da449"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa desenvolvedora Especialista I (Kotlin/Node.js + React) - OMNI",
     "empresa": "Grupo Boticário",
     "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTMwMzA1NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9337,5 +9326,27 @@
     "localizacao": "Betim / Minas Gerais",
     "identificada_em": "2026-12-28T19:31:02.263125+00:00",
     "id": "bcf64468d7e5159fc6d4ee8d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio em Consultoria Técnica",
+    "empresa": "Grupo TecnoSpeed",
+    "url": "https://grupotecnospeed.gupy.io/job/eyJqb2JJZCI6MTMwNzY5OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T19:41:53.154Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-28T19:45:41.840928+00:00",
+    "id": "403af9e8fcabbda53bb9c7ae"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário",
+    "empresa": "Vagas Grupo Sabin",
+    "url": "https://gruposabin.gupy.io/job/eyJqb2JJZCI6MTMwNDQzNDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T19:42:42.258Z",
+    "modalidade": "Presencial",
+    "localizacao": "Ribeirão Preto / São Paulo",
+    "identificada_em": "2026-12-28T19:45:31.649294+00:00",
+    "id": "59e71c6ed6dce6d9745c7838"
   }
 ]
