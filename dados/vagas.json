@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor Backend Pleno - NodeJS/Java/Python",
-    "empresa": "Deliver IT",
-    "url": "https://deliverit.gupy.io/job/eyJqb2JJZCI6MTMwMjk2NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T18:40:17.825Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-14T18:45:32.742963+00:00",
-    "id": "13f193871bab73f1d01228b9"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE SUPORTE TÉCNICO PLENO",
-    "empresa": "Quality Digital",
-    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI4MzI2ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T18:37:11.867Z",
-    "modalidade": "Presencial",
-    "localizacao": "Uberaba / Minas Gerais",
-    "identificada_em": "2026-12-14T18:45:28.548897+00:00",
-    "id": "0c8653b29f0c64c180cfab37"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Tech Lead Sênior - Engenharia de Software",
     "empresa": "Clicksign",
     "url": "https://clicksign.gupy.io/job/eyJqb2JJZCI6MTMwMjk4NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9425,5 +9403,27 @@
     "localizacao": "Lucas do Rio Verde / Mato Grosso",
     "identificada_em": "2026-12-28T18:30:34.544892+00:00",
     "id": "336e080ae4415a73b306318b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SISTEMAS",
+    "empresa": "CS INFRA",
+    "url": "https://csinfra.gupy.io/job/eyJqb2JJZCI6MTI1NDc0NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T18:40:09.838Z",
+    "modalidade": "Presencial",
+    "localizacao": "Candeias / Bahia",
+    "identificada_em": "2026-12-28T18:45:26.602679+00:00",
+    "id": "c41336c263a69a1600d2a75b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Programa de Estágio VibraOn 2027 | Poa/Montenegro",
+    "empresa": "Programa de Estágio VibraOn",
+    "url": "https://vibraestagio.gupy.io/job/eyJqb2JJZCI6MTMwNzkxMDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T18:38:50.388Z",
+    "modalidade": "Presencial",
+    "localizacao": "Montenegro / Rio Grande do Sul",
+    "identificada_em": "2026-12-28T18:45:42.536339+00:00",
+    "id": "58e877fb97ed82e1c5e429a6"
   }
 ]
