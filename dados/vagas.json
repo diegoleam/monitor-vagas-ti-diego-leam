@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Técnico Segurança do Trabalho - Escada",
-    "empresa": "Grupo Tigre",
-    "url": "https://tigre.gupy.io/job/eyJqb2JJZCI6MTMwMjU2NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T10:58:00.005Z",
-    "modalidade": "Presencial",
-    "localizacao": "Escada / Pernambuco",
-    "identificada_em": "2026-12-14T11:00:31.099048+00:00",
-    "id": "875357d0b9b0ddafd12d75de"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa Assistente de TI",
     "empresa": "Timenow",
     "url": "https://time-now.gupy.io/job/eyJqb2JJZCI6MTMwMjIxMzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9172,5 +9161,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-27T23:30:36.261242+00:00",
     "id": "abbe86165a30a98bc9a87163"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "DevOps e TI - Sênior",
+    "empresa": "Helppi",
+    "url": "https://helppi.gupy.io/job/eyJqb2JJZCI6MTMwMzY4NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T10:51:58.164Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-28T11:00:39.953235+00:00",
+    "id": "cf4e11c2adfe01a824a269e5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Tech Lead - Gestão",
+    "empresa": "Helppi",
+    "url": "https://helppi.gupy.io/job/eyJqb2JJZCI6MTMwMzY4MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T10:48:33.942Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-28T11:00:40.039138+00:00",
+    "id": "55508256b6f34c6d0359c944"
   }
 ]
