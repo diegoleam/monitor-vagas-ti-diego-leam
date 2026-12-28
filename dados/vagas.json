@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Auxiliar de Entrega -  (Várzea Grande - MT)",
-    "empresa": "Solar Coca-Cola",
-    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5ODEyMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T18:26:45.294Z",
-    "modalidade": "Presencial",
-    "localizacao": "Várzea Grande / Mato Grosso",
-    "identificada_em": "2026-12-14T18:30:25.793453+00:00",
-    "id": "abd276e871e980947fba4122"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TÉCNICO DE SUPORTE JÚNIOR",
-    "empresa": "Quality Digital",
-    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5ODkyODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T18:21:03.879Z",
-    "modalidade": "Presencial",
-    "localizacao": "Extrema / Minas Gerais",
-    "identificada_em": "2026-12-14T18:30:29.611677+00:00",
-    "id": "cf455702a46a3497813f21f8"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor Backend Pleno - NodeJS/Java/Python",
     "empresa": "Deliver IT",
     "url": "https://deliverit.gupy.io/job/eyJqb2JJZCI6MTMwMjk2NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9381,5 +9359,71 @@
     "localizacao": "Mogi Mirim / São Paulo",
     "identificada_em": "2026-12-28T18:15:44.268317+00:00",
     "id": "424754d2a9eb1c73ff3b8d67"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ESTAGIO NIVEL SUPERIOR | ECONOMIA DA SAUDE",
+    "empresa": "Hospital Mater Dei S/a",
+    "url": "https://materdei.gupy.io/job/eyJqb2JJZCI6MTMwNzkxNjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T18:25:41.322Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-28T18:30:39.658546+00:00",
+    "id": "ec9acb25a3fd1fb2433c3b25"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa desenvolvedora Fullstack Sênior",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNzc3NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T18:23:45.023Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-28T18:30:38.440530+00:00",
+    "id": "0205f5a5b3b8f2c47b4cfbbc"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Engenheiro de Dados I - Estratégia de Dados | Grupo Autoglass",
+    "empresa": "Grupo Autoglass Tech",
+    "url": "https://autoglasstech.gupy.io/job/eyJqb2JJZCI6MTMwNjMyODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T18:19:49.402Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-28T18:30:44.001303+00:00",
+    "id": "1d832ff66b874e704956d63f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) OSP III - Vila Mariana/SP (CÓPIA)",
+    "empresa": "Vem Pra Vivo!",
+    "url": "https://areastecnicasvivo.gupy.io/job/eyJqb2JJZCI6MTMwNzkwNzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T18:25:11.042Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-28T18:30:30.713226+00:00",
+    "id": "52e190e85b4e7c9a44fc5328"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico De Ativação E Suporte em Campo  (FIELD) | LAJEADO/RS 🚀💙",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwNzkyMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T18:24:34.309Z",
+    "modalidade": "Presencial",
+    "localizacao": "Lajeado / Rio Grande do Sul",
+    "identificada_em": "2026-12-28T18:30:34.502842+00:00",
+    "id": "be5b9c3b70db1c60f98b22e3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SUPORTE TÉCNICO JR",
+    "empresa": "IT Universe",
+    "url": "https://ituniverse.gupy.io/job/eyJqb2JJZCI6MTMwNzc0OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T18:22:40.550Z",
+    "modalidade": "Presencial",
+    "localizacao": "Lucas do Rio Verde / Mato Grosso",
+    "identificada_em": "2026-12-28T18:30:34.544892+00:00",
+    "id": "336e080ae4415a73b306318b"
   }
 ]
