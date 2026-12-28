@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estágio Nível Superior- Gerência da Qualidade",
-    "empresa": "Santa Casa BH",
-    "url": "https://santacasabh.gupy.io/job/eyJqb2JJZCI6MTI5NzE2MjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T13:54:27.767Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-12-14T14:00:50.810135+00:00",
-    "id": "560b806ccd5526f937ecdb79"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente Suporte TI - Power BI",
-    "empresa": "Vivo Vita",
-    "url": "https://vivovita.gupy.io/job/eyJqb2JJZCI6MTMwMjY4OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T13:47:28.083Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-14T14:00:45.684271+00:00",
-    "id": "bae50885311544a3ae711529"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TÉCNICO(A) MANUTENÇÃO EQUIP MOVÉIS II",
-    "empresa": "vemsercbmm",
-    "url": "https://vemsercbmm.gupy.io/job/eyJqb2JJZCI6MTExNjQ0NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T13:59:00.502Z",
-    "modalidade": "Presencial",
-    "localizacao": "Araxá / Minas Gerais",
-    "identificada_em": "2026-12-14T14:00:47.098976+00:00",
-    "id": "8db2bc8c04b8752154bea274"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Suporte Pleno l SD-WAN",
-    "empresa": "Mamtech Tecnologia",
-    "url": "https://mamtech.gupy.io/job/eyJqb2JJZCI6MTMwMjY5MjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T13:48:33.127Z",
-    "modalidade": "Presencial",
-    "localizacao": "Brasília / Distrito Federal",
-    "identificada_em": "2026-12-14T14:00:45.683874+00:00",
-    "id": "8335aa7914cb8e7a82f19d00"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Backend Developer",
     "empresa": "Stefanini Latam",
     "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMjY2NzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9194,5 +9150,27 @@
     "localizacao": "Goiânia / Goiás",
     "identificada_em": "2026-12-28T13:45:42.389216+00:00",
     "id": "e8a08cb1bfde0130070f88f1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista Cientista de Dados",
+    "empresa": "Núclea",
+    "url": "https://nuclea.gupy.io/job/eyJqb2JJZCI6MTMwNTI0OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T13:57:11.223Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-28T14:00:51.158377+00:00",
+    "id": "821b255dc1435492f07cf649"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário de Segurança da Informação",
+    "empresa": "Gertec Brasil",
+    "url": "https://gertec.gupy.io/job/eyJqb2JJZCI6MTMwNzY3MTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T13:59:28.322Z",
+    "modalidade": "Presencial",
+    "localizacao": "Diadema / São Paulo",
+    "identificada_em": "2026-12-28T14:00:35.459126+00:00",
+    "id": "254b67c36a29dac404aa3fb4"
   }
 ]
