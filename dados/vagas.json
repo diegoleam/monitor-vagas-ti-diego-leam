@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura - Júnior",
-    "empresa": "Quality Digital",
-    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTMwMDQ2ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T17:22:05.835Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Gonçalo do Amarante / Ceará",
-    "identificada_em": "2026-12-14T17:30:43.865272+00:00",
-    "id": "ce0af83ecd6d373b3fa915dc"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "AUXILIAR DE MANUTENÇÃO A",
-    "empresa": "MRO",
-    "url": "https://mroativa.gupy.io/job/eyJqb2JJZCI6MTMwMjg4MjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T17:17:21.128Z",
-    "modalidade": "Presencial",
-    "localizacao": "Triunfo / Rio Grande do Sul",
-    "identificada_em": "2026-12-14T17:30:38.323221+00:00",
-    "id": "e7d0ed8390aa08a65bbd485c"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio TI - Desenvolvimento",
     "empresa": "Cebrace",
     "url": "https://cebrace.gupy.io/job/eyJqb2JJZCI6MTI2ODk0ODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9315,5 +9293,38 @@
     "localizacao": "Itabira / Minas Gerais",
     "identificada_em": "2026-12-28T17:15:46.210725+00:00",
     "id": "e92abc2b3450790ba1785063"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Produção",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwNjUzNTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T17:28:51.887Z",
+    "modalidade": "Presencial",
+    "localizacao": "Várzea Grande / Mato Grosso",
+    "identificada_em": "2026-12-28T17:30:31.592715+00:00",
+    "id": "52065e051159fa2048bc2155"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente De Infraestrutura De Redes (CÓPIA)",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwNzg4MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T17:27:54.462Z",
+    "modalidade": "Presencial",
+    "localizacao": "Cuiabá / Mato Grosso",
+    "identificada_em": "2026-12-28T17:30:45.701705+00:00",
+    "id": "4e49b25517a0aadcf38258f5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Jovem Aprendiz - Setor TI",
+    "empresa": "GDBR Toyoda Gosei",
+    "url": "https://gdbr.gupy.io/job/eyJqb2JJZCI6MTMwNzgzNTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T17:22:50.518Z",
+    "modalidade": "Presencial",
+    "localizacao": "Itapetininga / São Paulo",
+    "identificada_em": "2026-12-28T17:30:33.397443+00:00",
+    "id": "07e675c88c1306c88c7bf5f6"
   }
 ]
