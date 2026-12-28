@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "IT SUPPORT LEAD / WAR ROOM LEAD",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMjM0OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T12:43:11.366Z",
-    "modalidade": "Presencial",
-    "localizacao": "Ciudad de Buenos Aires",
-    "identificada_em": "2026-12-14T12:45:23.842905+00:00",
-    "id": "f363a5a1aa3948f66eb4bb35"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE SUPORTE TÉCNICO JÚNIOR",
-    "empresa": "Quality Digital",
-    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5ODk1NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T12:42:27.315Z",
-    "modalidade": "Presencial",
-    "localizacao": "Guarulhos / São Paulo",
-    "identificada_em": "2026-12-14T12:45:28.119128+00:00",
-    "id": "9c9bd6f56c8e4e75dc35c592"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ALMOXARIFE (TI) P/205- TIC- RECIFE",
     "empresa": "Wyntech",
     "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTMwMTA5MzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9216,5 +9194,27 @@
     "localizacao": "Campinas / São Paulo",
     "identificada_em": "2026-12-28T12:30:35.340465+00:00",
     "id": "0e497d253433be362a7b7c13"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Engenheiro(a) de Software Full Stack Sênior [Seleção Contínua]",
+    "empresa": "Asaas",
+    "url": "https://asaas.gupy.io/job/eyJqb2JJZCI6MTMwNzY3MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T12:42:09.177Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-28T12:45:25.205743+00:00",
+    "id": "643200b026c3914dda1c62e7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte Sênior A",
+    "empresa": "Mamtech Tecnologia",
+    "url": "https://mamtech.gupy.io/job/eyJqb2JJZCI6MTMwNzY3MTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T12:31:55.843Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-28T12:45:29.424776+00:00",
+    "id": "651675719e3dcd953453addf"
   }
 ]
