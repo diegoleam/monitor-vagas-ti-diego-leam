@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Soporte Técnico en Informática",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMzA1NzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T20:09:20.647Z",
-    "modalidade": "Presencial",
-    "localizacao": "Huechuraba",
-    "identificada_em": "2026-12-14T20:15:41.031411+00:00",
-    "id": "7b78769f5b1ad91266d8b09f"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TÉCNICO I Região de Jundiaí/SP",
-    "empresa": "Tecban",
-    "url": "https://tecban.gupy.io/job/eyJqb2JJZCI6MTMwMTY5MjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T20:07:57.677Z",
-    "modalidade": "Presencial",
-    "localizacao": "Sorocaba / São Paulo",
-    "identificada_em": "2026-12-14T20:15:35.753443+00:00",
-    "id": "f21abed38e4f0f4cc1674750"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor CRM Dynamics Especialista",
     "empresa": "MTP Métodos e Tecnologia – Brasil",
     "url": "https://mtpbrasil.gupy.io/job/eyJqb2JJZCI6MTMwMzA0NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9326,5 +9304,16 @@
     "localizacao": "Ribeirão Preto / São Paulo",
     "identificada_em": "2026-12-28T19:45:31.649294+00:00",
     "id": "59e71c6ed6dce6d9745c7838"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Compliance PL | Riscos de TI",
+    "empresa": "Honda",
+    "url": "https://honda.gupy.io/job/eyJqb2JJZCI6MTI0NDQ5OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T20:09:32.026Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-28T20:15:29.697781+00:00",
+    "id": "051cdbc1c6654305097f81be"
   }
 ]
