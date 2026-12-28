@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Técnico(a) de Segurança do Trabalho I (Santarém - PA)",
-    "empresa": "Solar Coca-Cola",
-    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwMjgyODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T18:12:32.639Z",
-    "modalidade": "Presencial",
-    "localizacao": "Santarém / Pará",
-    "identificada_em": "2026-12-14T18:15:22.727607+00:00",
-    "id": "e685e8c7d9944ed208f32d48"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Auxiliar de Entrega -  (Várzea Grande - MT)",
     "empresa": "Solar Coca-Cola",
     "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5ODEyMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9359,5 +9348,38 @@
     "localizacao": "Não informada",
     "identificada_em": "2026-12-28T18:00:54.160461+00:00",
     "id": "75b88a2e46db8e0f88df5e11"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista SAP Cross | Infraestrutura, Arquitetura e Ambientes",
+    "empresa": "Unidas",
+    "url": "https://unidas.gupy.io/job/eyJqb2JJZCI6MTMwNzkwNzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T18:15:04.784Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Curitiba / Paraná",
+    "identificada_em": "2026-12-28T18:15:42.921555+00:00",
+    "id": "a31ba7c6235fbe862662d272"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Devops Engineer",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwNjA4MjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T18:09:05.803Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Santiago",
+    "identificada_em": "2026-12-28T18:15:32.336989+00:00",
+    "id": "4c85adb4392416eb7cb52421"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "23184-Analista de Redes",
+    "empresa": "Hitss Brasil",
+    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTMwNTA3NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T18:13:52.290Z",
+    "modalidade": "Presencial",
+    "localizacao": "Mogi Mirim / São Paulo",
+    "identificada_em": "2026-12-28T18:15:44.268317+00:00",
+    "id": "424754d2a9eb1c73ff3b8d67"
   }
 ]
