@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Recife - Gerente de TI",
-    "empresa": "dnata Brasil | Confira nossas vagas!",
-    "url": "https://dnatabrasil.gupy.io/job/eyJqb2JJZCI6MTMwMjg2NzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T17:07:10.366Z",
-    "modalidade": "Presencial",
-    "localizacao": "Recife / Pernambuco",
-    "identificada_em": "2026-12-14T17:15:23.905889+00:00",
-    "id": "23b354c157bdfc3d8e6baab8"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Infraestrutura - Júnior",
     "empresa": "Quality Digital",
     "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTMwMDQ2ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9315,5 +9304,16 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-28T17:00:43.842852+00:00",
     "id": "b1d73d0c9a50b078c180e3ac"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "[Central de Relacionamento] Técnico de Suporte N1",
+    "empresa": "Valenet Carreiras",
+    "url": "https://valenetcarreiras.gupy.io/job/eyJqb2JJZCI6MTI4NjM2NzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T17:03:29.842Z",
+    "modalidade": "Presencial",
+    "localizacao": "Itabira / Minas Gerais",
+    "identificada_em": "2026-12-28T17:15:46.210725+00:00",
+    "id": "e92abc2b3450790ba1785063"
   }
 ]
