@@ -1,61 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ALMOXARIFE (TI) P/205- TIC- RECIFE",
-    "empresa": "Wyntech",
-    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTMwMTA5MzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T12:59:22.946Z",
-    "modalidade": "Presencial",
-    "localizacao": "Recife / Pernambuco",
-    "identificada_em": "2026-12-14T13:00:31.664557+00:00",
-    "id": "4840cdbffb462a87c5d54c21"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "0710/SP - Assistente de Negócios - Agência São Geraldo - Taubaté/SP",
-    "empresa": "Sicredi",
-    "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwMjYzMDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T12:57:50.129Z",
-    "modalidade": "Presencial",
-    "localizacao": "Céu Azul / Paraná",
-    "identificada_em": "2026-12-14T13:00:33.145861+00:00",
-    "id": "4b1ff0fd4e6827fce193c210"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Atendimento",
-    "empresa": "Lesta Atendimento",
-    "url": "https://vagaslesta.gupy.io/job/eyJqb2JJZCI6MTMwMjYzNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T12:56:23.177Z",
-    "modalidade": "Presencial",
-    "localizacao": "Ouro Preto / Minas Gerais",
-    "identificada_em": "2026-12-14T13:00:33.352287+00:00",
-    "id": "b2dfad721ff6a409f1f52377"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Suporte JR - Tocantins",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMjU3MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T12:55:04.769Z",
-    "modalidade": "Presencial",
-    "localizacao": "Porto Nacional / Tocantins",
-    "identificada_em": "2026-12-14T13:00:37.177198+00:00",
-    "id": "471c437b6bdd61e3ba4b39f6"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico(a) Controle Qualidade",
-    "empresa": "Carreiras Ypê",
-    "url": "https://carreirasype.gupy.io/job/eyJqb2JJZCI6MTMwMjYzNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T12:54:38.739Z",
-    "modalidade": "Presencial",
-    "localizacao": "Amparo / São Paulo",
-    "identificada_em": "2026-12-14T13:00:34.632741+00:00",
-    "id": "9e3087fe11881cafd2281b0b"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Técnico Telecom Corporativo Pleno",
     "empresa": "Vem Pra Vivo",
     "url": "https://vivo.gupy.io/job/eyJqb2JJZCI6MTMwMjQ2MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9216,5 +9161,38 @@
     "localizacao": "Belo Horizonte / Minas Gerais",
     "identificada_em": "2026-12-28T12:45:29.424776+00:00",
     "id": "651675719e3dcd953453addf"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE DADOS PL - SÃO PAULO",
+    "empresa": "Movida Aluguel de Carros",
+    "url": "https://movida.gupy.io/job/eyJqb2JJZCI6MTMwNTE3NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T12:57:43.203Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-28T13:01:04.614535+00:00",
+    "id": "0792987cae598e16a7ae8674"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Engenheiro de Dados Junior (Ribeirão Preto) - Grupo EBEG",
+    "empresa": "Grupo EBEG",
+    "url": "https://ebeg.gupy.io/job/eyJqb2JJZCI6MTMwNjgwMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T12:54:41.357Z",
+    "modalidade": "Presencial",
+    "localizacao": "Ribeirão Preto / São Paulo",
+    "identificada_em": "2026-12-28T13:01:04.619731+00:00",
+    "id": "9f78c93d6e75a1f34433e065"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Desenvolvedor Sênior (Ribeirão Preto) - Grupo EBEG",
+    "empresa": "Grupo EBEG",
+    "url": "https://ebeg.gupy.io/job/eyJqb2JJZCI6MTMwNjgxODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T12:49:51.851Z",
+    "modalidade": "Presencial",
+    "localizacao": "Ribeirão Preto / São Paulo",
+    "identificada_em": "2026-12-28T13:00:57.766037+00:00",
+    "id": "2c25230e7fec56cc7454f7e3"
   }
 ]
