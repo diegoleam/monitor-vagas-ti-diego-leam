@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Pessoa Analista de Dados Pl (Setor Público) - (Presencial em São Paulo/SP) - 4653",
-    "empresa": "Softplan",
-    "url": "https://softplan.gupy.io/job/eyJqb2JJZCI6MTMwMTQ2NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-14T15:03:08.776Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-14T15:15:43.461979+00:00",
-    "id": "842b02e9d2c58a697484b5d0"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Data Engineer, Expert",
     "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
     "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMjU4NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9238,5 +9227,38 @@
     "localizacao": "Simões Filho / Bahia",
     "identificada_em": "2026-12-28T15:00:39.532544+00:00",
     "id": "a1b0107348d54fc15397401a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Operações Pleno | Contratos e Licenças",
+    "empresa": "Minha Biblioteca",
+    "url": "https://minhabiblioteca.gupy.io/job/eyJqb2JJZCI6MTMwNzc5ODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T15:12:43.415Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-28T15:15:29.655042+00:00",
+    "id": "ce14a036841d13eb3311e85a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "|LOJAS RENNER| Auxiliar de Expedição - Terraço Shopping - DF",
+    "empresa": "Lojas Renner",
+    "url": "https://lojasrenner.gupy.io/job/eyJqb2JJZCI6MTMwNzgwMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T15:13:08.881Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-28T15:15:29.585275+00:00",
+    "id": "d5ae308944e93e8e50c806cc"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SOCIAL MEDIA E CONTEÚDO | EDUCAÇÃO E TECNOLOGIA – BELO HORIZONTE/MG",
+    "empresa": "Skill Consultoria Empresarial",
+    "url": "https://skillconsultoria.gupy.io/job/eyJqb2JJZCI6MTMwNzc5OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-28T15:06:44.535Z",
+    "modalidade": "Presencial",
+    "localizacao": "Uberaba / Minas Gerais",
+    "identificada_em": "2026-12-28T15:15:32.944518+00:00",
+    "id": "8d94b511246e94d2053d6d95"
   }
 ]
