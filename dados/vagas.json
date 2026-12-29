@@ -1,72 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Pessoa Desenvolvedora Fullstack Pleno - React/Node.js/Chatbots",
-    "empresa": "Akross",
-    "url": "https://akross.gupy.io/job/eyJqb2JJZCI6MTI5OTU2NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T13:07:30.168Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-15T13:15:30.681702+00:00",
-    "id": "3d4321ebeece7ca968eac474"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "23061-Analista de Suporte",
-    "empresa": "Hitss Brasil",
-    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTMwMDczODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T13:08:42.728Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-15T13:15:26.629993+00:00",
-    "id": "afcefc82f8cd091fd8b1b2a8"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "PROGRAMADOR DE CARGAS - CONTAGEM",
-    "empresa": "Transportes Della Volpe",
-    "url": "https://dellavolpe.gupy.io/job/eyJqb2JJZCI6MTMwMzI5MDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T13:12:02.415Z",
-    "modalidade": "Presencial",
-    "localizacao": "Contagem / Minas Gerais",
-    "identificada_em": "2026-12-15T13:15:37.454222+00:00",
-    "id": "338e78e03b9ce5f7e5bdb89e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Suporte TI",
-    "empresa": "Santa Marcelina Educação",
-    "url": "https://vemprafamiliamarcelina.gupy.io/job/eyJqb2JJZCI6MTExNDYyOTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T13:09:34.962Z",
-    "modalidade": "Presencial",
-    "localizacao": "Piraí do Sul / Paraná",
-    "identificada_em": "2026-12-15T13:15:26.580802+00:00",
-    "id": "ab456b09d386c9d954e02037"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE SISTEMAS JR",
-    "empresa": "Arteris Tecnologia e Inovação",
-    "url": "https://arteristecnologia.gupy.io/job/eyJqb2JJZCI6MTMwMTEwOTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T13:08:54.604Z",
-    "modalidade": "Presencial",
-    "localizacao": "Ribeirão Preto / São Paulo",
-    "identificada_em": "2026-12-15T13:15:23.832742+00:00",
-    "id": "6a3bd4bb86a6ac47d64eda1b"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "PDI HW/FW - Estágio em Desenvolvimento de Hardware/Software Embarcado (Não Remunerado)",
-    "empresa": "Inatel",
-    "url": "https://inatel.gupy.io/job/eyJqb2JJZCI6MTMwMDg0NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T13:08:33.725Z",
-    "modalidade": "Presencial",
-    "localizacao": "Santa Rita do Sapucaí / Minas Gerais",
-    "identificada_em": "2026-12-15T13:15:31.878379+00:00",
-    "id": "d63a0ce7c96cc1b444b71cfa"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio no Setor Gestão de Ativos Ilíquidos",
     "empresa": "Oportunidades Petros",
     "url": "https://petros.gupy.io/job/eyJqb2JJZCI6MTMwMzMwNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9073,5 +9007,16 @@
     "localizacao": "Itajaí / Santa Catarina",
     "identificada_em": "2026-12-29T13:00:34.015486+00:00",
     "id": "05d92fcb92c346fa8c98d3b9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Dados Pl -Power BI - Barueri",
+    "empresa": "DIASE CONSTRUCOES LTDA",
+    "url": "https://diase.gupy.io/job/eyJqb2JJZCI6MTMwODE3MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T13:14:45.260Z",
+    "modalidade": "Presencial",
+    "localizacao": "Barueri / São Paulo",
+    "identificada_em": "2026-12-29T13:15:45.793587+00:00",
+    "id": "b92fd89cca1a04c1d667ffc5"
   }
 ]
