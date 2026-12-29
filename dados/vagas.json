@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura de TI Pl",
-    "empresa": "Fundação Cásper Líbero",
-    "url": "https://fcl.gupy.io/job/eyJqb2JJZCI6MTMwMzczNjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T20:12:45.119Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-15T20:15:36.322879+00:00",
-    "id": "1b7ee2228d685ecc05383aeb"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura",
-    "empresa": "Winner RH",
-    "url": "https://winnerrh.gupy.io/job/eyJqb2JJZCI6MTMwMzczODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T20:12:42.220Z",
-    "modalidade": "Presencial",
-    "localizacao": "Guarulhos / São Paulo",
-    "identificada_em": "2026-12-15T20:15:36.327045+00:00",
-    "id": "d0d12b98365df92324198fb5"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Pessoa Técnica de Planejamento",
-    "empresa": "Qualidados",
-    "url": "https://qualidados.gupy.io/job/eyJqb2JJZCI6MTMwMzI2OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T20:11:10.321Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Francisco do Conde / Bahia",
-    "identificada_em": "2026-12-15T20:15:26.197886+00:00",
-    "id": "9abf5df3dead12232b7ef72e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Infraestrutura e Suporte Telecom (FIELD) | Coxim/MS 🚀💙",
-    "empresa": "evo",
-    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMzQxODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T20:07:55.211Z",
-    "modalidade": "Presencial",
-    "localizacao": "Coxim / Mato Grosso do Sul",
-    "identificada_em": "2026-12-15T20:15:36.392582+00:00",
-    "id": "b391d38d4f13fea04a308620"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor(a) Java/.NET (foco em SRE)",
     "empresa": "Stefanini Group",
     "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMTQ5MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -262,28 +218,6 @@
     "localizacao": "Belo Horizonte / Minas Gerais",
     "identificada_em": "2026-12-15T21:00:34.196093+00:00",
     "id": "742b2bc72c286723bc5cac47"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Suporte Junior",
-    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMzY1OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T20:13:48.024Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-12-15T21:00:34.259114+00:00",
-    "id": "c4eafb682380d47de3668ad8"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Suporte Junior",
-    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMzY2MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T20:08:59.700Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-12-15T21:00:34.272945+00:00",
-    "id": "d65ae8e1c1570ce143383af7"
   },
   {
     "portal": "Gupy",
@@ -8809,5 +8743,16 @@
     "localizacao": "Ribeirão Preto / São Paulo",
     "identificada_em": "2026-12-29T20:00:54.642796+00:00",
     "id": "b5665ef0ee258bbfea771a17"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "DevOps",
+    "empresa": "Certsys",
+    "url": "https://certsys.gupy.io/job/eyJqb2JJZCI6MTMwODUyNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T20:11:54.299Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-29T20:15:25.855052+00:00",
+    "id": "92ab367778184066dbf42756"
   }
 ]
