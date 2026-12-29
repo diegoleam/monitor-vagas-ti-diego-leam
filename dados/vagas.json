@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor(a) de TI Pleno — Sales IT",
-    "empresa": "Scania Latin America",
-    "url": "https://scania.gupy.io/job/eyJqb2JJZCI6MTMwMzYyNTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T18:44:35.452Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Bernardo do Campo / São Paulo",
-    "identificada_em": "2026-12-15T18:45:31.958953+00:00",
-    "id": "9ca619f8522e794a261f8d38"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Infraestrutura e Suporte Telecom (FIELD) | Rondonópolis MT 🚀💙",
-    "empresa": "evo",
-    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMjg2OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T18:34:29.094Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rondonópolis / Mato Grosso",
-    "identificada_em": "2026-12-15T18:45:35.056376+00:00",
-    "id": "a4e23a5bd67b530d4d628025"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa Técnica Suporte TI - AMBESP DR. NELSON TEIXEIRA - SANTOS/SP.",
     "empresa": "ISHAOC - Instituto Social Hospital Alemão Oswaldo Cruz",
     "url": "https://ishaoc.gupy.io/job/eyJqb2JJZCI6MTMwMzY0MTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8842,5 +8820,27 @@
     "localizacao": "Eusébio / Ceará",
     "identificada_em": "2026-12-29T18:30:39.045198+00:00",
     "id": "2e82e30079ffedc4ad2b1c66"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "22731-Analista Desenvolvedor",
+    "empresa": "Hitss Brasil",
+    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI3NzM5ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T18:36:13.972Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-29T18:45:52.928768+00:00",
+    "id": "6aabda4d3cfacf1da3b03814"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SUPORTE TÉCNICO JÚNIOR",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTMwNzEwMDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T18:31:23.908Z",
+    "modalidade": "Presencial",
+    "localizacao": "Manaus / Amazonas",
+    "identificada_em": "2026-12-29T18:45:48.953124+00:00",
+    "id": "68014ef672aa3e00d1a6d169"
   }
 ]
