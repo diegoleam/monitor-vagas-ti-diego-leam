@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Técnico de Suporte Júnior - Gestão Operacional de Ativação | São Paulo",
-    "empresa": "Voke",
-    "url": "https://voke.gupy.io/job/eyJqb2JJZCI6MTI4NTg0NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T16:59:41.425Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-15T17:00:46.413478+00:00",
-    "id": "33d5daa7e4d8ab8f88e30d90"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico(a) de Planejamento de Paradas de Manutenção Industrial",
-    "empresa": "Planit Gerenciamento de Projetos",
-    "url": "https://planit.gupy.io/job/eyJqb2JJZCI6MTMwMzUwMTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T16:52:48.641Z",
-    "modalidade": "Presencial",
-    "localizacao": "Paulínia / São Paulo",
-    "identificada_em": "2026-12-15T17:00:47.939840+00:00",
-    "id": "ab3a55098ad4a14ce1af238e"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Desenvolvimento Android I",
     "empresa": "Gertec Brasil",
     "url": "https://gertec.gupy.io/job/eyJqb2JJZCI6MTMwMDQ0ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8875,5 +8853,27 @@
     "localizacao": "Rio Verde / Goiás",
     "identificada_em": "2026-12-29T15:45:54.639436+00:00",
     "id": "f0a8cf7bc579db94911fc6e4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "[Field Service] Instalador Reparador de Serviços de Telecom",
+    "empresa": "Valenet Carreiras",
+    "url": "https://valenetcarreiras.gupy.io/job/eyJqb2JJZCI6MTMwMjUyNjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T16:56:25.567Z",
+    "modalidade": "Presencial",
+    "localizacao": "Itabirito / Minas Gerais",
+    "identificada_em": "2026-12-29T17:00:32.036513+00:00",
+    "id": "feebb8b4f7650ec82a5050a6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Expedição Caruaru-PE",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwODM1MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T16:46:33.013Z",
+    "modalidade": "Presencial",
+    "localizacao": "Caruaru / Pernambuco",
+    "identificada_em": "2026-12-29T17:00:34.798367+00:00",
+    "id": "c429d7cb021d0da5f4599928"
   }
 ]
