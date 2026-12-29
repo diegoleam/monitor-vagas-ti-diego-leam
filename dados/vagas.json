@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Especialista de Gestão de Demandas e Tecnologia I TI",
-    "empresa": "VempraFTD",
-    "url": "https://vempraftd.gupy.io/job/eyJqb2JJZCI6MTMwMjI4OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T11:09:49.243Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-15T11:15:21.523593+00:00",
-    "id": "69673ce0d680eed3dc4b3601"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Segurança da Informação SR - Cyber Engineering",
     "empresa": "Quem somos",
     "url": "https://abcbrasil.gupy.io/job/eyJqb2JJZCI6MTMwMjYxNjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9249,5 +9238,16 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-29T09:45:44.068581+00:00",
     "id": "b5ac005be4a3b540e47ad68c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Tecnologia da Informação",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwNjY4MjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T11:07:29.087Z",
+    "modalidade": "Presencial",
+    "localizacao": "Vitória da Conquista / Bahia",
+    "identificada_em": "2026-12-29T11:15:30.379436+00:00",
+    "id": "117517146a7450d0239ecac1"
   }
 ]
