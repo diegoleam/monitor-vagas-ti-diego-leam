@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "IA Data Scientist | Mid (Remote)",
-    "empresa": "Air Company",
-    "url": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMzAzNjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T12:40:31.704Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-15T12:45:26.080963+00:00",
-    "id": "832a08485d0afec6f900935e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TÉCNICO DE SUPORTE I",
-    "empresa": "Natto",
-    "url": "https://natto.gupy.io/job/eyJqb2JJZCI6MTMwMzI1OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T12:42:05.920Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Jardim / Pernambuco",
-    "identificada_em": "2026-12-15T12:45:28.500152+00:00",
-    "id": "59f44b045b1101b3988dee8f"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Dados",
-    "empresa": "Next Fit",
-    "url": "https://nextfit.gupy.io/job/eyJqb2JJZCI6MTMwMzIxMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T12:33:17.657Z",
-    "modalidade": "Presencial",
-    "localizacao": "Criciúma / Santa Catarina",
-    "identificada_em": "2026-12-15T12:45:37.520246+00:00",
-    "id": "f8f59446188aa17e80806ee3"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa Analista de Dados",
     "empresa": "EnergyBBDO",
     "url": "https://energybbdo.gupy.io/job/eyJqb2JJZCI6MTMwMzI4MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9183,5 +9150,16 @@
     "localizacao": "Campo Bom / Rio Grande do Sul",
     "identificada_em": "2026-12-29T12:00:43.360185+00:00",
     "id": "7ef0c8b7be7b2a3ec7de1078"
+  },
+  {
+    "portal": "2via",
+    "titulo": "Vaga home office na V360: Analista de Suporte Júnior CLT com remuneração de R$ 3.600 e PLR de até 7 salários",
+    "empresa": "Não informada",
+    "url": "https://2viabr.com.br/2026/12/29/vaga-home-office-v360-analista-de-suporte-junior",
+    "publicada_em": "2026-12-29T12:40:04+00:00",
+    "modalidade": "Não informada",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-29T12:45:48.894975+00:00",
+    "id": "78601997a8bddfaea8b566d2"
   }
 ]
