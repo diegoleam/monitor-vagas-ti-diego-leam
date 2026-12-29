@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Segurança da Informação I | Grupo Autoglass",
-    "empresa": "Grupo Autoglass Tech",
-    "url": "https://autoglasstech.gupy.io/job/eyJqb2JJZCI6MTMwMzY1NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T19:24:29.453Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Vila Velha / Espírito Santo",
-    "identificada_em": "2026-12-15T19:30:31.551604+00:00",
-    "id": "51ba60e3dfaa53c92dcebf65"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Tutor Curso Técnico de Informática - Unidade Uberlândia / MG",
-    "empresa": "Rede Batista de Educação",
-    "url": "https://redebatistadeeducacao.gupy.io/job/eyJqb2JJZCI6MTMwMzY2NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T19:21:53.126Z",
-    "modalidade": "Presencial",
-    "localizacao": "Uberlândia / Minas Gerais",
-    "identificada_em": "2026-12-15T19:30:37.220029+00:00",
-    "id": "c565128031f6e9992804346e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estágio em Suporte de TI - CTIC",
-    "empresa": "Inatel",
-    "url": "https://inatel.gupy.io/job/eyJqb2JJZCI6MTI5NjY3MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T19:16:03.086Z",
-    "modalidade": "Presencial",
-    "localizacao": "Santa Rita do Sapucaí / Minas Gerais",
-    "identificada_em": "2026-12-15T19:30:39.827022+00:00",
-    "id": "606486d460794461aa8516b5"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Técnico de Infraestrutura e Suporte Telecom (FIELD) | Araruama RJ 🚀💙",
     "empresa": "evo",
     "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMTgzMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8842,5 +8809,16 @@
     "localizacao": "Guarulhos / São Paulo",
     "identificada_em": "2026-12-29T19:15:45.996536+00:00",
     "id": "6341ea2bc549d3f117fcc9d7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SEGURANÇA DA INFORMAÇÃO SR",
+    "empresa": "Brasilprev",
+    "url": "https://brasilprev.gupy.io/job/eyJqb2JJZCI6MTMwNTUzMzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T19:29:07.785Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-29T19:30:30.001504+00:00",
+    "id": "309e5ada4ef754d56475eeef"
   }
 ]
