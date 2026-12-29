@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Técnico em Segurança do Trabalho",
-    "empresa": "Vibra Foods",
-    "url": "https://vibra.gupy.io/job/eyJqb2JJZCI6MTMwMzMyMTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T13:44:17.091Z",
-    "modalidade": "Presencial",
-    "localizacao": "Sete Lagoas / Minas Gerais",
-    "identificada_em": "2026-12-15T13:45:22.651544+00:00",
-    "id": "aaf9211e1b9a19b5a0d53fcf"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estágio - Riscos de Mercado e Crédito",
-    "empresa": "Trabalhe Conosco Fibra",
-    "url": "https://bancofibra.gupy.io/job/eyJqb2JJZCI6MTMwMzMxNjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T13:39:59.277Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-15T13:45:33.327909+00:00",
-    "id": "42d00e5c203b15ba36c65f94"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "PROFESSOR AUXILIAR | AFYA FACULDADE DE CIÊNCIAS MÉDICAS IPATINGA",
-    "empresa": "Afya",
-    "url": "https://afya.gupy.io/job/eyJqb2JJZCI6MTMwMzI3MDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T13:38:07.170Z",
-    "modalidade": "Presencial",
-    "localizacao": "Ipatinga / Minas Gerais",
-    "identificada_em": "2026-12-15T13:45:25.352872+00:00",
-    "id": "0bb9d611a18b840759b2ed53"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor(a) Java/.NET (foco em SRE)",
     "empresa": "Stefanini Group",
     "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMTQ5MDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9029,5 +8996,27 @@
     "localizacao": "Anápolis / Goiás",
     "identificada_em": "2026-12-29T13:30:41.318730+00:00",
     "id": "fc890a85a5b8ff83f477b4aa"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "[Implantação de Rede Óptica] Técnico de Infraestrutura e Fibra Óptica",
+    "empresa": "Valenet Carreiras",
+    "url": "https://valenetcarreiras.gupy.io/job/eyJqb2JJZCI6MTMwNTk1NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T13:41:55.051Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-29T13:45:37.555390+00:00",
+    "id": "f16314cbdea8e20bed5f1cd6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "AUX TECNICO AUTOMACAO",
+    "empresa": "Lynx Process",
+    "url": "https://lynx.gupy.io/job/eyJqb2JJZCI6MTMwNDk3MTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T13:41:14.765Z",
+    "modalidade": "Presencial",
+    "localizacao": "Vitória / Espírito Santo",
+    "identificada_em": "2026-12-29T13:45:25.946696+00:00",
+    "id": "9c8792f429677e996dc135ad"
   }
 ]
