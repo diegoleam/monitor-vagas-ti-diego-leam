@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Especialista Suporte Atendimento I -  Home Office - (Unidade Base: São José dos Campos)",
-    "empresa": "Atento Brasil",
-    "url": "https://atento.gupy.io/job/eyJqb2JJZCI6MTMwMzM4NDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T14:22:33.530Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-15T14:30:30.797596+00:00",
-    "id": "34076eb94dc9634586b4648c"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Pessoa Analista de Infraestrutura Pleno",
-    "empresa": "Akross",
-    "url": "https://akross.gupy.io/job/eyJqb2JJZCI6MTMwMTMxMzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T14:30:04.649Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-15T14:30:37.581455+00:00",
-    "id": "ce00d9038493599054822021"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Líder Técnico Senior",
-    "empresa": "Stefanini Latam",
-    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMzEyNDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T14:26:37.044Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-15T14:30:25.627250+00:00",
-    "id": "5627e6cf79dca9888eb5f497"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "FullStack Developer",
     "empresa": "Stefanini Latam",
     "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMzQwODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8930,5 +8897,38 @@
     "localizacao": "Campinas / São Paulo",
     "identificada_em": "2026-12-29T14:15:39.843694+00:00",
     "id": "7bfada1e549871d47b5b7dd8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PROGRAMADOR(A) DE MANUTENÇÃO",
+    "empresa": "Confidencial",
+    "url": "https://confidencialmultinacional.gupy.io/job/eyJqb2JJZCI6MTMwODI4MTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T14:21:28.944Z",
+    "modalidade": "Presencial",
+    "localizacao": "Cabo de Santo Agostinho / Pernambuco",
+    "identificada_em": "2026-12-29T14:30:44.584663+00:00",
+    "id": "dfe51db2469ef0e8f1cb9908"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio de Excelência Operacional",
+    "empresa": "Ajinomoto do Brasil",
+    "url": "https://ajinomotoabr.gupy.io/job/eyJqb2JJZCI6MTI5NzkxOTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T14:19:23.858Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-29T14:30:38.845911+00:00",
+    "id": "683bef96df860c912c828537"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE SUPORTE - CENTRAL DE SERVIÇOS",
+    "empresa": "Globalweb",
+    "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTMwNTg4OTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T14:17:02.728Z",
+    "modalidade": "Presencial",
+    "localizacao": "Goiânia / Goiás",
+    "identificada_em": "2026-12-29T14:30:33.923451+00:00",
+    "id": "908f4dc211433d03852503cf"
   }
 ]
