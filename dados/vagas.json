@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "DESENVOLVEDOR BACK END SR (Java+Python)",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5MDU3MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T15:14:21.594Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-15T15:15:35.945796+00:00",
-    "id": "4a3d1336f4de2cde36c95376"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA INFRAESTRUTURA PL",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMDk3OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T15:01:14.118Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-15T15:15:38.838251+00:00",
-    "id": "44ad7763d2a7a362f959ee4b"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa Analista de Serviços de TI Jr (Presencial em São Paulo/SP) - 1369",
     "empresa": "Softplan",
     "url": "https://softplan.gupy.io/job/eyJqb2JJZCI6MTMwMzEzNjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8886,5 +8864,16 @@
     "localizacao": "Rio Verde / Goiás",
     "identificada_em": "2026-12-29T14:45:40.799618+00:00",
     "id": "383d3bc652986f5b37f7eace"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico em Informática | Macaé (RJ)",
+    "empresa": "Positivo Tecnologia",
+    "url": "https://positivotecnologia.gupy.io/job/eyJqb2JJZCI6MTMwODMwNzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T15:03:21.012Z",
+    "modalidade": "Presencial",
+    "localizacao": "Macaé / Rio de Janeiro",
+    "identificada_em": "2026-12-29T15:15:34.612753+00:00",
+    "id": "344b4c59c451cd83cc363e5d"
   }
 ]
