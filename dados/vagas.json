@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Técnico de Infraestrutura e Suporte Telecom (FIELD) | Araruama RJ 🚀💙",
-    "empresa": "evo",
-    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMTgzMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T19:44:41.465Z",
-    "modalidade": "Presencial",
-    "localizacao": "Araruama / Rio de Janeiro",
-    "identificada_em": "2026-12-15T19:45:38.797458+00:00",
-    "id": "2d307e5cee869d3427013a15"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Coordenador de Cloud/SRE e DBA",
     "empresa": "Vem Pra Pixeon",
     "url": "https://vemprapixeon.gupy.io/job/eyJqb2JJZCI6MTI5OTk5NzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8820,5 +8809,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-29T19:30:30.001504+00:00",
     "id": "309e5ada4ef754d56475eeef"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Sistemas - Hospital Dom João Becker",
+    "empresa": "Venha ser Santa Casa",
+    "url": "https://santacasa.gupy.io/job/eyJqb2JJZCI6MTMwMzk3MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T19:40:06.820Z",
+    "modalidade": "Presencial",
+    "localizacao": "Gravataí / Rio Grande do Sul",
+    "identificada_em": "2026-12-29T19:45:28.213966+00:00",
+    "id": "8190bae46d47ed8adca2e353"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA SUPORTE JR N2 (VINHEDO - SP)",
+    "empresa": "ADMINISTRADOR DE REDES",
+    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTMwODQ1MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T19:37:17.988Z",
+    "modalidade": "Presencial",
+    "localizacao": "Vinhedo / São Paulo",
+    "identificada_em": "2026-12-29T19:45:32.331186+00:00",
+    "id": "ad4e83e33309876f606f5eb6"
   }
 ]
