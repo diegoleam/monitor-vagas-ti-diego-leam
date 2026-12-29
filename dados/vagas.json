@@ -1,72 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Assistente de Agendamento - Agendamentos com Clientes | Belo Horizonte",
-    "empresa": "Voke",
-    "url": "https://voke.gupy.io/job/eyJqb2JJZCI6MTI5NjYyNTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T18:25:14.953Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-12-15T18:30:38.317948+00:00",
-    "id": "123e5643c60f4012411f2c39"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista Governança de T.I I | Grupo Autoglass",
-    "empresa": "Grupo Autoglass Tech",
-    "url": "https://autoglasstech.gupy.io/job/eyJqb2JJZCI6MTMwMzU5ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T18:22:50.508Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Vila Velha / Espírito Santo",
-    "identificada_em": "2026-12-15T18:30:39.798944+00:00",
-    "id": "a572569eec5627c95d6e2f16"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ESPECIALISTA DE ENGENHARIA DE DADOS",
-    "empresa": "Quem somos",
-    "url": "https://abcbrasil.gupy.io/job/eyJqb2JJZCI6MTMwMDMyNTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T18:18:12.217Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-15T18:30:51.639467+00:00",
-    "id": "ce552dde794b12cc828df618"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Atendente de Serviço de Suporte 1N (Belém/PA)",
-    "empresa": "Lanlink Informática",
-    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTI5NzI4MTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T18:23:45.936Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belém / Pará",
-    "identificada_em": "2026-12-15T18:30:42.123824+00:00",
-    "id": "50e8d2a68998563bf3519a7e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Laboratório de Informática - Escola de Humanidades",
-    "empresa": "Pontifícia Universidade Católica do Rio Grande do Sul - PUCRS",
-    "url": "https://pucrs.gupy.io/job/eyJqb2JJZCI6MTMwMzM0NzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T18:22:04.071Z",
-    "modalidade": "Presencial",
-    "localizacao": "Porto Alegre / Rio Grande do Sul",
-    "identificada_em": "2026-12-15T18:30:40.961197+00:00",
-    "id": "d9b33c2496ec3fe54499c90c"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Atendente Serviço Suporte 1N (Fortaleza/CE)",
-    "empresa": "Lanlink Informática",
-    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTMwMjYyNTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T18:18:48.537Z",
-    "modalidade": "Presencial",
-    "localizacao": "Fortaleza / Ceará",
-    "identificada_em": "2026-12-15T18:30:42.167693+00:00",
-    "id": "b28a8e3069b5aea9b4240b52"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor(a) de TI Pleno — Sales IT",
     "empresa": "Scania Latin America",
     "url": "https://scania.gupy.io/job/eyJqb2JJZCI6MTMwMzYyNTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8875,5 +8809,38 @@
     "localizacao": "Rondonópolis / Mato Grosso",
     "identificada_em": "2026-12-29T18:15:47.336890+00:00",
     "id": "4b820840bf2495c55a63f132"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "BEMOL SERVIÇOS FINANCEIROS | Trainee de Cobrança",
+    "empresa": "Bemol Digital",
+    "url": "https://bemoldigital.gupy.io/job/eyJqb2JJZCI6MTMwMzExNjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T18:23:32.455Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-29T18:30:34.912571+00:00",
+    "id": "91773dae3c037303cd10ed52"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Consultor/a de Suporte e Implantação - São Paulo (Presencial)",
+    "empresa": "Target Sistemas",
+    "url": "https://targetsistemas.gupy.io/job/eyJqb2JJZCI6MTMwODQ0MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T18:27:23.766Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-29T18:30:37.547910+00:00",
+    "id": "dfde2dfdb9c5e80783bcdf14"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário de Manutenção - Eusébio",
+    "empresa": "M. Dias Branco",
+    "url": "https://mdiasbranco.gupy.io/job/eyJqb2JJZCI6MTMwNzk1MzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T18:19:09.887Z",
+    "modalidade": "Presencial",
+    "localizacao": "Eusébio / Ceará",
+    "identificada_em": "2026-12-29T18:30:39.045198+00:00",
+    "id": "2e82e30079ffedc4ad2b1c66"
   }
 ]
