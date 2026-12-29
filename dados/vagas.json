@@ -1,61 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Coordenadora de TI – Experiência do Usuário e Computação Pessoal",
-    "empresa": "Conecte seu talento a projetos que impulsionam a pesquisa, a educação e a inovação no Brasil e no mundo. Vem para a RNP!",
-    "url": "https://rnp.gupy.io/job/eyJqb2JJZCI6MTMwMzc2OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T20:57:36.867Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-15T21:00:28.319231+00:00",
-    "id": "cafedc4660f12975f68416a4"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "23180-Analista de Produção de TI (Linux)",
-    "empresa": "Hitss Brasil",
-    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTMwMTkyOTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T20:55:39.196Z",
-    "modalidade": "Presencial",
-    "localizacao": "Osasco / São Paulo",
-    "identificada_em": "2026-12-15T21:00:28.414861+00:00",
-    "id": "1dd41660185c17d958e13277"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estagiário de Engenharia",
-    "empresa": "Vagas Grupo Sabin",
-    "url": "https://gruposabin.gupy.io/job/eyJqb2JJZCI6MTIzOTk2NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T20:55:26.374Z",
-    "modalidade": "Presencial",
-    "localizacao": "Tangará da Serra / Mato Grosso",
-    "identificada_em": "2026-12-15T21:00:28.470198+00:00",
-    "id": "e32b258a65ea9c2fe253d7a8"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista Suporte PL - Corporativo",
-    "empresa": "Expresso São Miguel",
-    "url": "https://sejaesm.gupy.io/job/eyJqb2JJZCI6MTMwMzcwMzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T20:51:51.427Z",
-    "modalidade": "Presencial",
-    "localizacao": "Chapecó / Santa Catarina",
-    "identificada_em": "2026-12-15T21:00:34.116074+00:00",
-    "id": "b08776aba15bfb0cb5a65150"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Tecnico De Infraestrutura De Redes",
-    "empresa": "evo",
-    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTI5ODYxOTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T20:47:36.379Z",
-    "modalidade": "Presencial",
-    "localizacao": "Guarulhos / São Paulo",
-    "identificada_em": "2026-12-15T21:00:42.831802+00:00",
-    "id": "d23098f3054f41e21c711472"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "PESSOA DESENVOLVEDORA SÊNIOR (BACK-END)",
     "empresa": "Quality Digital",
     "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTMwMTk1MjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8633,5 +8578,27 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-29T20:45:28.926280+00:00",
     "id": "979e91f898fc891d22cc180b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "On-Site Technical Support - JR",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwODExNzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T20:52:53.811Z",
+    "modalidade": "Presencial",
+    "localizacao": "San Borja",
+    "identificada_em": "2026-12-29T21:00:40.158748+00:00",
+    "id": "d482d3d965bf9b18aad0390d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Engenharia de Dados Pleno",
+    "empresa": "Não listadas (Externa)",
+    "url": "https://re-naolist-porto.gupy.io/job/eyJqb2JJZCI6MTMwODU1ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T20:48:18.516Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-29T21:00:54.668291+00:00",
+    "id": "4f0d268ea34f3a0550d91adb"
   }
 ]
