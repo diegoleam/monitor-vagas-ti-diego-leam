@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Pessoa Técnica Suporte TI - AMBESP DR. NELSON TEIXEIRA - SANTOS/SP.",
-    "empresa": "ISHAOC - Instituto Social Hospital Alemão Oswaldo Cruz",
-    "url": "https://ishaoc.gupy.io/job/eyJqb2JJZCI6MTMwMzY0MTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T18:56:38.510Z",
-    "modalidade": "Presencial",
-    "localizacao": "Santos / São Paulo",
-    "identificada_em": "2026-12-15T19:00:36.182685+00:00",
-    "id": "b19550c1a5b397a4138a601d"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "22851-Analista de Produção de TI (Aplicações Java)",
     "empresa": "Hitss Brasil",
     "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTMwMTkyOTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8842,5 +8831,27 @@
     "localizacao": "Manaus / Amazonas",
     "identificada_em": "2026-12-29T18:45:48.953124+00:00",
     "id": "68014ef672aa3e00d1a6d169"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "115 - Estagiário(a) de Ensino Médio - Auxiliar de Preços",
+    "empresa": "Vagas Tatico Goiânia",
+    "url": "https://vagastaticogoiania.gupy.io/job/eyJqb2JJZCI6MTMwODQ4MjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T18:54:47.509Z",
+    "modalidade": "Presencial",
+    "localizacao": "Goiânia / Goiás",
+    "identificada_em": "2026-12-29T19:00:39.613769+00:00",
+    "id": "735e31f6d68bd0d9bc2c961d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio Suporte ERP - Santo Ângelo",
+    "empresa": "Aliare",
+    "url": "https://aliare.gupy.io/job/eyJqb2JJZCI6MTI5NTA1MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T18:52:20.722Z",
+    "modalidade": "Presencial",
+    "localizacao": "Santo âNgelo / Rio Grande do Sul",
+    "identificada_em": "2026-12-29T19:00:48.263224+00:00",
+    "id": "06be8279f86073c949ac999b"
   }
 ]
