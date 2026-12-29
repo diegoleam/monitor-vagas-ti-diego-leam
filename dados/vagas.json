@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Pessoa Analista de Serviços de TI Jr (Presencial em São Paulo/SP) - 1369",
-    "empresa": "Softplan",
-    "url": "https://softplan.gupy.io/job/eyJqb2JJZCI6MTMwMzEzNjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T15:31:09.674Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-15T15:45:35.362234+00:00",
-    "id": "265cbdfd61a01c6820e82304"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente de TI - Porto Alegre (Zona Norte)",
     "empresa": "Grupo IESA",
     "url": "https://grupoiesa.gupy.io/job/eyJqb2JJZCI6MTMwMzQ3MzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8886,5 +8875,49 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-29T15:30:35.046125+00:00",
     "id": "d9307b0dcdf2270e5ba94af1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Hitss | Desenvolvedor Full stack (.Net e Angular)",
+    "empresa": "Hitss Brasil",
+    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTMwODM0MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T15:42:23.904Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-29T15:45:53.445493+00:00",
+    "id": "efcd639596de10175f69cb9f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Entrega Caruaru-PE",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwODM0MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T15:43:01.099Z",
+    "modalidade": "Presencial",
+    "localizacao": "Caruaru / Pernambuco",
+    "identificada_em": "2026-12-29T15:45:44.655681+00:00",
+    "id": "4e1020e9655dea1db8bda4da"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Engenharia de Software Backend Jr  (Java/Python/AWS) | Exclusiva PCD",
+    "empresa": "Itaú Unibanco",
+    "url": "https://vemproitau.gupy.io/job/eyJqb2JJZCI6MTMwNjM4MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T15:41:01.760Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-29T15:45:44.699898+00:00",
+    "id": "0a6bd92ce0a62e7cefe1fba0"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio Suporte - ERP",
+    "empresa": "Aliare",
+    "url": "https://aliare.gupy.io/job/eyJqb2JJZCI6MTMwMTM0MzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T15:38:18.021Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio Verde / Goiás",
+    "identificada_em": "2026-12-29T15:45:54.639436+00:00",
+    "id": "f0a8cf7bc579db94911fc6e4"
   }
 ]
