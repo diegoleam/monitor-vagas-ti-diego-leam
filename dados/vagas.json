@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Dados Júnior",
-    "empresa": "Grupo Delta Energia",
-    "url": "https://deltaenergia.gupy.io/job/eyJqb2JJZCI6MTMwMzU5NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T18:14:13.096Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-15T18:15:39.460337+00:00",
-    "id": "cf8c2a78d3006ec2a6478c69"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Produção - Turno C",
-    "empresa": "Solar Coca-Cola",
-    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwMDk1MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T18:10:11.678Z",
-    "modalidade": "Presencial",
-    "localizacao": "Maracanaú / Ceará",
-    "identificada_em": "2026-12-15T18:15:25.675236+00:00",
-    "id": "9ae86039cf8f7c904d2e6ec3"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente de Agendamento - Agendamentos com Clientes | Belo Horizonte",
     "empresa": "Voke",
     "url": "https://voke.gupy.io/job/eyJqb2JJZCI6MTI5NjYyNTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8875,5 +8853,27 @@
     "localizacao": "Taboão da Serra / São Paulo",
     "identificada_em": "2026-12-29T18:00:55.626789+00:00",
     "id": "d31de0883249e9a466e3ee2d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Desenvolvedora Android",
+    "empresa": "Instituto de Pesquisas ELDORADO",
+    "url": "https://institutoeldorado.gupy.io/job/eyJqb2JJZCI6MTMwNTQ1NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T18:01:41.350Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Campinas / São Paulo",
+    "identificada_em": "2026-12-29T18:15:39.268488+00:00",
+    "id": "eaa077b630403d495ea7e5fb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PROGRAMADOR MANUTENÇÃO INDUSTRIAL",
+    "empresa": "Inpasa Brasil",
+    "url": "https://inpasabrasil.gupy.io/job/eyJqb2JJZCI6MTMwODQzOTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T18:12:03.055Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rondonópolis / Mato Grosso",
+    "identificada_em": "2026-12-29T18:15:47.336890+00:00",
+    "id": "4b820840bf2495c55a63f132"
   }
 ]
