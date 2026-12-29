@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Coordenador de Cloud/SRE e DBA",
-    "empresa": "Vem Pra Pixeon",
-    "url": "https://vemprapixeon.gupy.io/job/eyJqb2JJZCI6MTI5OTk5NzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T19:56:05.633Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Caetano do Sul / São Paulo",
-    "identificada_em": "2026-12-15T20:00:32.057164+00:00",
-    "id": "85b5329f967cab037cfd49c8"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "RODOVIA | ESPECIALISTA ATENDIMENTO TECNICO OBRA",
-    "empresa": "Motiva",
-    "url": "https://motiva.gupy.io/job/eyJqb2JJZCI6MTMwMjE2NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T19:55:53.746Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Pouso Alegre / Minas Gerais",
-    "identificada_em": "2026-12-15T20:00:33.237494+00:00",
-    "id": "69fd7056ab080be1b30a62d9"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Suporte Junior",
-    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMzY0NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T19:59:05.992Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-12-15T20:00:35.818738+00:00",
-    "id": "2840b941638168e3e58f7529"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Infraestrutura e Suporte Telecom (FIELD) | Alto Garças MT 🚀💙",
-    "empresa": "evo",
-    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMzQxNzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T19:58:36.964Z",
-    "modalidade": "Presencial",
-    "localizacao": "Alto Garças / Mato Grosso",
-    "identificada_em": "2026-12-15T20:00:43.341854+00:00",
-    "id": "fc84b7f63a47bce7b0f498c6"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Infraestrutura de TI Pl",
     "empresa": "Fundação Cásper Líbero",
     "url": "https://fcl.gupy.io/job/eyJqb2JJZCI6MTMwMzczNjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8831,5 +8787,27 @@
     "localizacao": "Vinhedo / São Paulo",
     "identificada_em": "2026-12-29T19:45:32.331186+00:00",
     "id": "ad4e83e33309876f606f5eb6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Sistemas",
+    "empresa": "Confidencial",
+    "url": "https://techanonimo.gupy.io/job/eyJqb2JJZCI6MTI3Mjk0MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T19:50:52.994Z",
+    "modalidade": "Presencial",
+    "localizacao": "Ilhéus / Bahia",
+    "identificada_em": "2026-12-29T20:00:42.743827+00:00",
+    "id": "5db606d4a6b734822fd2748e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar Técnico em Redes para Ribeirão Preto Jan/2027",
+    "empresa": "Microset Tecnologia",
+    "url": "https://vagasmicroset.gupy.io/job/eyJqb2JJZCI6MTMwODUyMzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T19:50:49.021Z",
+    "modalidade": "Presencial",
+    "localizacao": "Ribeirão Preto / São Paulo",
+    "identificada_em": "2026-12-29T20:00:54.642796+00:00",
+    "id": "b5665ef0ee258bbfea771a17"
   }
 ]
