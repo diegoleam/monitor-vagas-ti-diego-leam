@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "TÉCNICO I - Juiz de Fora/ MG",
-    "empresa": "Tecban",
-    "url": "https://tecban.gupy.io/job/eyJqb2JJZCI6MTMwMTkxNTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T11:56:53.956Z",
-    "modalidade": "Presencial",
-    "localizacao": "Juiz de Fora / Minas Gerais",
-    "identificada_em": "2026-12-15T12:00:33.543205+00:00",
-    "id": "b8917c5d5a96516216d7470e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "PROFESSOR A - ANALISE E DESENVOLVIMENTO DE SISTEMAS - SANTO ANDÉ/SP",
-    "empresa": "Cogna Educação",
-    "url": "https://cogna.gupy.io/job/eyJqb2JJZCI6MTI5NTYwNjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T11:53:06.646Z",
-    "modalidade": "Presencial",
-    "localizacao": "Santo André / São Paulo",
-    "identificada_em": "2026-12-15T12:00:34.981100+00:00",
-    "id": "1277966447ac9aa2b71cd9ec"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Manutenção (Santarém-PA)",
-    "empresa": "Solar Coca-Cola",
-    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwMDA0MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T11:48:35.274Z",
-    "modalidade": "Presencial",
-    "localizacao": "Santarém / Pará",
-    "identificada_em": "2026-12-15T12:00:40.517845+00:00",
-    "id": "ddae1a26f05a66abc944b39b"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Programadora/Programador de Serviços",
-    "empresa": "Toledo do Brasil",
-    "url": "https://toledobrasil.gupy.io/job/eyJqb2JJZCI6MTI4MzczMjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T11:46:40.547Z",
-    "modalidade": "Presencial",
-    "localizacao": "Fortaleza / Ceará",
-    "identificada_em": "2026-12-15T12:00:50.330893+00:00",
-    "id": "030fea79396e63abf6d489d5"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Ciência de Dados Júnior",
     "empresa": "Casa dos Ventos",
     "url": "https://casadosventos.gupy.io/job/eyJqb2JJZCI6MTI5OTE1OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9227,5 +9183,38 @@
     "localizacao": "Belo Horizonte / Minas Gerais",
     "identificada_em": "2026-12-29T11:45:36.898892+00:00",
     "id": "4736ee0a909ba51aaab8cadd"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista DevOps I | Grupo Autoglass",
+    "empresa": "Grupo Autoglass Tech",
+    "url": "https://autoglasstech.gupy.io/job/eyJqb2JJZCI6MTMwMzQ5MjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T11:57:29.604Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Vila Velha / Espírito Santo",
+    "identificada_em": "2026-12-29T12:00:39.092555+00:00",
+    "id": "b436c97daa2fb1ba6072dc95"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Atendimento Corporativo (CAC)   Telecom/ Suporte N1-  Santa Maria, Caçador, Araruama 🚀💙",
+    "empresa": "evo",
+    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwODE3NDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T11:53:18.404Z",
+    "modalidade": "Presencial",
+    "localizacao": "Santa Maria / Rio Grande do Sul",
+    "identificada_em": "2026-12-29T12:00:43.341798+00:00",
+    "id": "8e52f99af5ca38c917f3a259"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Operações I (Suporte Remoto) - Afirmativa para PCD",
+    "empresa": "Saque e Pague",
+    "url": "https://saqueepague.gupy.io/job/eyJqb2JJZCI6MTMwNjE4MjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T11:45:34.987Z",
+    "modalidade": "Presencial",
+    "localizacao": "Campo Bom / Rio Grande do Sul",
+    "identificada_em": "2026-12-29T12:00:43.360185+00:00",
+    "id": "7ef0c8b7be7b2a3ec7de1078"
   }
 ]
