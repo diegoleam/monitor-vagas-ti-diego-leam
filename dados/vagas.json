@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "22851-Analista de Produção de TI (Aplicações Java)",
-    "empresa": "Hitss Brasil",
-    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTMwMTkyOTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T19:14:12.749Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-15T19:15:22.863266+00:00",
-    "id": "24e6472b1e89a45c65b08e5d"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Infraestrutura e Suporte Telecom (FIELD) | Saquarema RJ 🚀💙",
-    "empresa": "evo",
-    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMTc1MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T19:13:49.973Z",
-    "modalidade": "Presencial",
-    "localizacao": "Saquarema / Rio de Janeiro",
-    "identificada_em": "2026-12-15T19:15:36.416240+00:00",
-    "id": "b88553079f83bc0f503a4637"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Segurança da Informação I | Grupo Autoglass",
     "empresa": "Grupo Autoglass Tech",
     "url": "https://autoglasstech.gupy.io/job/eyJqb2JJZCI6MTMwMzY1NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -108,17 +86,6 @@
     "localizacao": "Alto Garças / Mato Grosso",
     "identificada_em": "2026-12-15T20:00:43.341854+00:00",
     "id": "fc84b7f63a47bce7b0f498c6"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de  Suporte Pleno",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMzY0ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T19:03:45.881Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-12-15T20:00:36.153785+00:00",
-    "id": "780978e0eacceea499a91aaf"
   },
   {
     "portal": "Gupy",
@@ -8853,5 +8820,27 @@
     "localizacao": "Santo âNgelo / Rio Grande do Sul",
     "identificada_em": "2026-12-29T19:00:48.263224+00:00",
     "id": "06be8279f86073c949ac999b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Negócios - Agência Gramado dos Loureiros/RS",
+    "empresa": "Sicredi",
+    "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwODQ3OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T19:09:15.763Z",
+    "modalidade": "Presencial",
+    "localizacao": "Gramado dos Loureiros / Rio Grande do Sul",
+    "identificada_em": "2026-12-29T19:15:43.472910+00:00",
+    "id": "04238706836acf832193cbe2"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "13066501 - Técnico de Suporte e Cabeamento Pleno",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTMwNjY1MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T19:08:51.095Z",
+    "modalidade": "Presencial",
+    "localizacao": "Guarulhos / São Paulo",
+    "identificada_em": "2026-12-29T19:15:45.996536+00:00",
+    "id": "6341ea2bc549d3f117fcc9d7"
   }
 ]
