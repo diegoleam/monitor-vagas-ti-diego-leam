@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estágio no Setor Gestão de Ativos Ilíquidos",
-    "empresa": "Oportunidades Petros",
-    "url": "https://petros.gupy.io/job/eyJqb2JJZCI6MTMwMzMwNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T13:26:48.582Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-15T13:30:36.164336+00:00",
-    "id": "a814ba428ea0cb7828b3a20e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Programador de Produção Junior",
-    "empresa": "ILPEA",
-    "url": "https://ilpea.gupy.io/job/eyJqb2JJZCI6MTMwMzMwOTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T13:30:01.390Z",
-    "modalidade": "Presencial",
-    "localizacao": "Joinville / Santa Catarina",
-    "identificada_em": "2026-12-15T13:30:41.845503+00:00",
-    "id": "cd1e3314baac8549715a2430"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "CIENTISTA DE DADOS PL",
-    "empresa": "Afinz",
-    "url": "https://afinz.gupy.io/job/eyJqb2JJZCI6MTI5NjI5NzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T13:22:39.169Z",
-    "modalidade": "Presencial",
-    "localizacao": "Sorocaba / São Paulo",
-    "identificada_em": "2026-12-15T13:30:40.549916+00:00",
-    "id": "198574db37c33ccec9f45a1d"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Técnico em Segurança do Trabalho",
     "empresa": "Vibra Foods",
     "url": "https://vibra.gupy.io/job/eyJqb2JJZCI6MTMwMzMyMTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -9018,5 +8985,49 @@
     "localizacao": "Barueri / São Paulo",
     "identificada_em": "2026-12-29T13:15:45.793587+00:00",
     "id": "b92fd89cca1a04c1d667ffc5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista Segurança da Informação II - Digital",
+    "empresa": "Alper Seguros - não utilizar",
+    "url": "https://alperseguros.gupy.io/job/eyJqb2JJZCI6MTMwNjIzMjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T13:25:04.636Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-29T13:30:35.850408+00:00",
+    "id": "40add83420685dab4fcddbbe"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ESTAGIÁRIO TÉCNICO",
+    "empresa": "Granado - Desde 1870",
+    "url": "https://granado.gupy.io/job/eyJqb2JJZCI6MTMwODIzNTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T13:28:06.676Z",
+    "modalidade": "Presencial",
+    "localizacao": "Japeri / Rio de Janeiro",
+    "identificada_em": "2026-12-29T13:30:34.270159+00:00",
+    "id": "c01d6e862b880a3e5e089832"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "13071185 -TÉCNICO DE SUPORTE PLENO",
+    "empresa": "Quality Digital",
+    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTMwNzExODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T13:21:33.613Z",
+    "modalidade": "Presencial",
+    "localizacao": "Quatro Barras / Paraná",
+    "identificada_em": "2026-12-29T13:30:39.901336+00:00",
+    "id": "40fb7440ba4b08dd9d78a644"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico Manutenção Elétrica I - Produtiva - 3° Turno - 6x3",
+    "empresa": "Brainfarma",
+    "url": "https://brainfarma.gupy.io/job/eyJqb2JJZCI6MTMwMTkwMzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T13:19:22.433Z",
+    "modalidade": "Presencial",
+    "localizacao": "Anápolis / Goiás",
+    "identificada_em": "2026-12-29T13:30:41.318730+00:00",
+    "id": "fc890a85a5b8ff83f477b4aa"
   }
 ]
