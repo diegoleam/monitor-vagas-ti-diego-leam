@@ -1,83 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor(a) Java/.NET (foco em SRE)",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMTQ5MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T20:24:26.382Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-15T20:30:36.214920+00:00",
-    "id": "6750c6d275bf50feef664a12"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Pessoa Desenvolvedora Backend Java/Kotlin Especialista II (E-commerce)",
-    "empresa": "Grupo Boticário",
-    "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTMwMDUyMDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T20:21:50.851Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-15T20:30:36.215818+00:00",
-    "id": "17e92ba4e566c0254bf99389"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Coordenadora de TI – Experiência do Usuário e Computação Pessoal (Afirmativa para mulheres) (CÓPIA)",
-    "empresa": "Conecte seu talento a projetos que impulsionam a pesquisa, a educação e a inovação no Brasil e no mundo. Vem para a RNP!",
-    "url": "https://rnp.gupy.io/job/eyJqb2JJZCI6MTMwMzc1ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T20:30:00.814Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-15T20:30:26.175516+00:00",
-    "id": "798c7212f797e6f621cbfd37"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente de Tesouraria - Jundiaí/SP",
-    "empresa": "Messer Gases Brasil",
-    "url": "https://messergases.gupy.io/job/eyJqb2JJZCI6MTMwMzIyMzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T20:29:18.140Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Jundiaí / São Paulo",
-    "identificada_em": "2026-12-15T20:30:26.332219+00:00",
-    "id": "46b0ef06aa76e40c3c2c296b"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estágio no Setor de Desenvolvimento Web",
-    "empresa": "Oportunidades Petros",
-    "url": "https://petros.gupy.io/job/eyJqb2JJZCI6MTMwMzc1MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T20:22:58.985Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-15T20:30:37.607330+00:00",
-    "id": "3d7cb5d056a23e8cd216a5c4"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Coordenador de Infraestrutura e Segurança da Informação",
-    "empresa": "Vem Pra Pixeon",
-    "url": "https://vemprapixeon.gupy.io/job/eyJqb2JJZCI6MTI5OTk5MjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T20:17:47.375Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Caetano do Sul / São Paulo",
-    "identificada_em": "2026-12-15T20:30:39.070497+00:00",
-    "id": "bf29270e5285911abd0fe54b"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente De Infraestrutura De Redes (Field) | Chapada dos Guimarães MT e Região 💙🚀",
-    "empresa": "evo",
-    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwMzQxODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T20:27:45.713Z",
-    "modalidade": "Presencial",
-    "localizacao": "Chapada dos Guimarães / Mato Grosso",
-    "identificada_em": "2026-12-15T20:30:40.875096+00:00",
-    "id": "f811b52a48d06860b442399a"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Devops Júnior - Exclusivo para PcD",
     "empresa": "Vivo Diversidade",
     "url": "https://vivodiversidade.gupy.io/job/eyJqb2JJZCI6MTMwMzUyMjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -185,39 +108,6 @@
     "localizacao": "Belo Horizonte / Minas Gerais",
     "identificada_em": "2026-12-15T21:00:34.153926+00:00",
     "id": "fcbd0cfdf7aa6d8c74c875b9"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Suporte Junior",
-    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMzY1NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T20:25:37.918Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-12-15T21:00:34.168033+00:00",
-    "id": "c36e0f1b4b98deab172c4066"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Suporte Junior",
-    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMzY1NzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T20:22:47.612Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-12-15T21:00:34.182046+00:00",
-    "id": "d83de569b61f2672c1f360ed"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Suporte Junior",
-    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMzY1ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T20:17:47.768Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belo Horizonte / Minas Gerais",
-    "identificada_em": "2026-12-15T21:00:34.196093+00:00",
-    "id": "742b2bc72c286723bc5cac47"
   },
   {
     "portal": "Gupy",
@@ -8754,5 +8644,16 @@
     "localizacao": "Não informada",
     "identificada_em": "2026-12-29T20:15:25.855052+00:00",
     "id": "92ab367778184066dbf42756"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desarrollador Full Stack Senior – Java Spring Boot / React Native",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwODM2OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T20:23:16.355Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Lima",
+    "identificada_em": "2026-12-29T20:30:35.051966+00:00",
+    "id": "b95336515bf501f70882a653"
   }
 ]
