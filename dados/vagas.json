@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Desenvolvimento Android I",
-    "empresa": "Gertec Brasil",
-    "url": "https://gertec.gupy.io/job/eyJqb2JJZCI6MTMwMDQ0ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T17:06:35.640Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-15T17:15:24.176646+00:00",
-    "id": "ae00d44cd70deb9d6e7fd869"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA SUPORTE JR",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMjE3NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-15T17:04:55.893Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-15T17:15:26.784105+00:00",
-    "id": "cfdcdaedbd440a5dfa9d115f"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista Desenvolvedor de Sistemas  - Protheus",
     "empresa": "Gertec Brasil",
     "url": "https://gertec.gupy.io/job/eyJqb2JJZCI6MTMwMDQ0MDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8875,5 +8853,16 @@
     "localizacao": "Caruaru / Pernambuco",
     "identificada_em": "2026-12-29T17:00:34.798367+00:00",
     "id": "c429d7cb021d0da5f4599928"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente Técnico - Vaga exclusiva para Pessoas Com Deficiência | Vila Mariana (PcD)",
+    "empresa": "Vem Pra Vivo",
+    "url": "https://vivo.gupy.io/job/eyJqb2JJZCI6MTMwODM4OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-29T17:08:09.787Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-29T17:15:43.229285+00:00",
+    "id": "e08f5c73f3ab221604d6ca79"
   }
 ]
