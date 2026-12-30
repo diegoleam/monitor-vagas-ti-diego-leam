@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "WS | ANALISTA DE NOC III - F3",
-    "empresa": "We Service",
-    "url": "https://vagasweservice.gupy.io/job/eyJqb2JJZCI6MTMwMjU0ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T22:23:30.341Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-16T22:30:47.927934+00:00",
-    "id": "3c79d1f5b9bea59c69590293"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Almoxarifado - VÁRZEA GRANDE",
-    "empresa": "Solar Coca-Cola",
-    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwMDg5MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T22:23:14.973Z",
-    "modalidade": "Presencial",
-    "localizacao": "Várzea Grande / Mato Grosso",
-    "identificada_em": "2026-12-16T22:30:47.964818+00:00",
-    "id": "601f05706ba3f26da1226cc2"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa Gerente de Engenharia de Software",
     "empresa": "Unimed Fortaleza",
     "url": "https://unimedfortaleza.gupy.io/job/eyJqb2JJZCI6MTMwNDU2MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8347,5 +8325,16 @@
     "localizacao": "Miraflores",
     "identificada_em": "2026-12-30T22:15:44.397848+00:00",
     "id": "f50e48dcd8c018edf6ca32c2"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "23235-Especialista Segurança da Informação",
+    "empresa": "Hitss Brasil",
+    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTMwODk0NDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T22:21:59.895Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-30T22:30:25.530647+00:00",
+    "id": "947afca566cb4ed249a4c040"
   }
 ]
