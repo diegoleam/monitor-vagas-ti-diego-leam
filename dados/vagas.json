@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Operador Programador CNC - 2 Turno - Stampway",
-    "empresa": "Stampway Ferramentaria",
-    "url": "https://stampway.gupy.io/job/eyJqb2JJZCI6MTMwMTI5MTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T15:54:46.165Z",
-    "modalidade": "Presencial",
-    "localizacao": "Limeira / São Paulo",
-    "identificada_em": "2026-12-16T16:00:53.239262+00:00",
-    "id": "a3f0bb9064a406e0ab346173"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de TI",
-    "empresa": "Grupo SEB",
-    "url": "https://gruposeb.gupy.io/job/eyJqb2JJZCI6MTMwNDEzMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T15:48:11.705Z",
-    "modalidade": "Presencial",
-    "localizacao": "Salvador / Bahia",
-    "identificada_em": "2026-12-16T16:00:41.067119+00:00",
-    "id": "f51fc7eac4b10fd40f8b2f06"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Infraestrutura Cloud Sênior – AWS",
     "empresa": "Darede",
     "url": "https://darede.gupy.io/job/eyJqb2JJZCI6MTMwNDE2NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8523,5 +8501,16 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-30T15:45:42.722230+00:00",
     "id": "7a15fb6748236fc6bebfe41d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE MICROINFORMÁTICA JR",
+    "empresa": "Engemon IT",
+    "url": "https://engemonit.gupy.io/job/eyJqb2JJZCI6MTMwODgxMzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T15:52:12.637Z",
+    "modalidade": "Presencial",
+    "localizacao": "Barueri / São Paulo",
+    "identificada_em": "2026-12-30T16:00:46.154801+00:00",
+    "id": "195c0db5d2353a2700e1ad44"
   }
 ]
