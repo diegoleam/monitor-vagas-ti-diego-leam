@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ANALISTA DE SUPORTE TÉCNICO BILINGUE",
-    "empresa": "IT Universe",
-    "url": "https://ituniverse.gupy.io/job/eyJqb2JJZCI6MTMwNDAzMDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T19:35:19.342Z",
-    "modalidade": "Presencial",
-    "localizacao": "Osasco / São Paulo",
-    "identificada_em": "2026-12-16T19:45:36.964014+00:00",
-    "id": "bd3cc88e497f909bcede4fad"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista DevOps Sênior | Plataforma de Engenharia e APIs",
     "empresa": "Brasilseg",
     "url": "https://brasilseg.gupy.io/job/eyJqb2JJZCI6MTMwNDM3MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8446,5 +8435,49 @@
     "localizacao": "Nova Iguaçu / Rio de Janeiro",
     "identificada_em": "2026-12-30T19:30:29.403242+00:00",
     "id": "491dd0e1ec4145af6562d400"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Dados e IA PL",
+    "empresa": "Minha Biblioteca",
+    "url": "https://minhabiblioteca.gupy.io/job/eyJqb2JJZCI6MTMwODkzMTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T19:36:06.223Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-30T19:45:58.896776+00:00",
+    "id": "5a8115fe0dfa7ba17c8071fa"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Engenharia de Dados Sênior - Área Gerir Finanças PJ",
+    "empresa": "Itaú Unibanco",
+    "url": "https://vemproitau.gupy.io/job/eyJqb2JJZCI6MTMwMzYxMTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T19:41:30.000Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-30T19:45:58.891865+00:00",
+    "id": "d55b56113e51ac51dc133d0c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) de Manutenção Eletroeletrônica I - (Manaus - AM)",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwODkzNjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T19:34:51.823Z",
+    "modalidade": "Presencial",
+    "localizacao": "Manaus / Amazonas",
+    "identificada_em": "2026-12-30T19:45:51.070417+00:00",
+    "id": "8b349748a8587a6966f82d65"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Instrutor(a) de Informática - Instrutor(a) de Educação Profissional III - Jogos Digitais (SEDUC) (25h)",
+    "empresa": "SENAI - GO",
+    "url": "https://senaigo.gupy.io/job/eyJqb2JJZCI6MTMwNDkxMDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T19:31:07.068Z",
+    "modalidade": "Presencial",
+    "localizacao": "Goiânia / Goiás",
+    "identificada_em": "2026-12-30T19:45:48.581623+00:00",
+    "id": "ebbed573930064d0eccfe3d1"
   }
 ]
