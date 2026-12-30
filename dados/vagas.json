@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor de Software Sênior (IA aplicada ao desenvolvimento)",
-    "empresa": "Leega Consultoria",
-    "url": "https://leega.gupy.io/job/eyJqb2JJZCI6MTMwNDEyMjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T16:44:29.937Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-16T16:45:44.680128+00:00",
-    "id": "34fd6dec2176bf2978826da1"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Engenheiro de Dados Sênior (Governança e Arquitetura de Dados)",
-    "empresa": "Leega Consultoria",
-    "url": "https://leega.gupy.io/job/eyJqb2JJZCI6MTMwNDEyNjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T16:41:39.741Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-16T16:45:49.831488+00:00",
-    "id": "01cb6d81ddaed34aa09c0fb7"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ANALISTA SUPORTE JR",
     "empresa": "ADMINISTRADOR DE REDES",
     "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTMwNDE4MTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8523,5 +8501,71 @@
     "localizacao": "São Luís / Maranhão",
     "identificada_em": "2026-12-30T16:30:30.084398+00:00",
     "id": "9b9dd595165a4136e480e0ea"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DOCUMENTAÇÃO TÉCNICA SR (DMF)",
+    "empresa": "Eurofarma",
+    "url": "https://eurofarma.gupy.io/job/eyJqb2JJZCI6MTMwODgyMjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T16:38:58.123Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Itapevi / São Paulo",
+    "identificada_em": "2026-12-30T16:45:26.158771+00:00",
+    "id": "a8d7fa7ae035e2a06547a49f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Líder Técnico em eletrônica",
+    "empresa": "MICHELIN Connected Fleet",
+    "url": "https://michelinconnectedfleet.gupy.io/job/eyJqb2JJZCI6MTMwODc2NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T16:35:57.496Z",
+    "modalidade": "Presencial",
+    "localizacao": "Campinas / São Paulo",
+    "identificada_em": "2026-12-30T16:45:27.422027+00:00",
+    "id": "bbbc3d0a2a28ccd8c837a01b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor Kotlin - Especialista",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwODI3NzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T16:34:27.335Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-30T16:45:34.025313+00:00",
+    "id": "25acdb3b3ab9378b749ce8a7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor Kotlin - Especialista",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwODI3NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T16:33:17.044Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-30T16:45:34.027501+00:00",
+    "id": "34f14490987a886ae9b07bac"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "20384-Especialista Desenvolvedor",
+    "empresa": "Hitss Brasil",
+    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTMwODMyNjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T16:33:02.866Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-30T16:45:34.029592+00:00",
+    "id": "bb56ad066bd10582beb769ad"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor Kotlin - Especialista",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwODI3MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T16:31:55.020Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-30T16:45:34.031756+00:00",
+    "id": "5ba689ce0c5964cbcc72b465"
   }
 ]
