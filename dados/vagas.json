@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista DevOps Sênior | Plataforma de Engenharia e APIs",
-    "empresa": "Brasilseg",
-    "url": "https://brasilseg.gupy.io/job/eyJqb2JJZCI6MTMwNDM3MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T19:57:51.973Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-16T20:00:35.953100+00:00",
-    "id": "23af573337cb168558c1f9a8"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA SUPORTE JR",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwNDM2MzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T19:48:50.120Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-16T20:00:41.397465+00:00",
-    "id": "ad874008311018e925de3f8f"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Informática",
-    "empresa": "Senac Minas",
-    "url": "https://trabalheconoscosenacmg.gupy.io/job/eyJqb2JJZCI6MTMwNDM0ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T19:47:21.917Z",
-    "modalidade": "Presencial",
-    "localizacao": "Juiz de Fora / Minas Gerais",
-    "identificada_em": "2026-12-16T20:00:44.501333+00:00",
-    "id": "52a0d8296c5b172d2577b425"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio em People Analytics e Planejamento de RH",
     "empresa": "Quem somos",
     "url": "https://abcbrasil.gupy.io/job/eyJqb2JJZCI6MTMwMzk3MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8479,5 +8446,16 @@
     "localizacao": "Goiânia / Goiás",
     "identificada_em": "2026-12-30T19:45:48.581623+00:00",
     "id": "ebbed573930064d0eccfe3d1"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente Operacional",
+    "empresa": "Costa Brasil",
+    "url": "https://costabrasil.gupy.io/job/eyJqb2JJZCI6MTMwODk0NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T19:53:14.128Z",
+    "modalidade": "Presencial",
+    "localizacao": "Santos / São Paulo",
+    "identificada_em": "2026-12-30T20:00:34.607144+00:00",
+    "id": "a514fee58fa44ac77d9388ed"
   }
 ]
