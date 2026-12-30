@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista Suporte JR - Santa Cruz do Sul/RS",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMzkxNjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T11:43:15.984Z",
-    "modalidade": "Presencial",
-    "localizacao": "Santa Cruz do Sul / Rio Grande do Sul",
-    "identificada_em": "2026-12-16T11:45:30.708387+00:00",
-    "id": "b7240640e347e59bd8f9e02c"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente Técnico - Rio de Janeiro/RJ",
-    "empresa": "Vem Pra Vivo",
-    "url": "https://vivo.gupy.io/job/eyJqb2JJZCI6MTMwMjY2NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T11:42:27.452Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-16T11:45:25.058152+00:00",
-    "id": "c4b1b36959debdab7b0d4682"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ENGENHEIRO (A) DE DESENVOLVIMENTO DE PRODUTO - SISTEMA DE INJEÇÃO",
-    "empresa": "Mercedes-Benz Caminhões & Ônibus",
-    "url": "https://mercedes-benzcaminhoeseonibus.gupy.io/job/eyJqb2JJZCI6MTMwMzkxNzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T11:38:29.136Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Bernardo do Campo / São Paulo",
-    "identificada_em": "2026-12-16T11:45:26.542735+00:00",
-    "id": "3584b42a6fe7fbdfdafb2a47"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente Técnico - Rio de Janeiro/RJ",
     "empresa": "Vem Pra Vivo",
     "url": "https://vivo.gupy.io/job/eyJqb2JJZCI6MTMwMjY1MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8578,5 +8545,16 @@
     "localizacao": "Ribeirão Preto / São Paulo",
     "identificada_em": "2026-12-30T11:30:32.728126+00:00",
     "id": "9aeaf6adb2791e527f0b672c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA SUPORTE PL",
+    "empresa": "ADMINISTRADOR DE REDES",
+    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTMwODQ4NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T11:31:49.535Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-30T11:45:34.776899+00:00",
+    "id": "1fcf7c2882e5e9100f2b142c"
   }
 ]
