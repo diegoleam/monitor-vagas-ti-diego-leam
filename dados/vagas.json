@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "SESI/ES - Técnico Segurança do Trabalho MS - VL",
-    "empresa": "FINDES",
-    "url": "https://findes.gupy.io/job/eyJqb2JJZCI6MTMwMjYxMTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T11:20:18.262Z",
-    "modalidade": "Presencial",
-    "localizacao": "Vitória / Espírito Santo",
-    "identificada_em": "2026-12-16T11:30:33.224304+00:00",
-    "id": "6ec3767fbfdb4ffad9b30b08"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista Suporte JR - Itu/SP",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMzQ4NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T11:18:25.588Z",
-    "modalidade": "Presencial",
-    "localizacao": "Itu / São Paulo",
-    "identificada_em": "2026-12-16T11:30:37.072127+00:00",
-    "id": "d3981260ef6bf255dd622a7c"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista Suporte JR - Santa Cruz do Sul/RS",
     "empresa": "Stefanini Group",
     "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMzkxNjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8578,5 +8556,27 @@
     "localizacao": "Belo Horizonte / Minas Gerais",
     "identificada_em": "2026-12-30T11:15:37.451141+00:00",
     "id": "a08213e707136f337ef2484b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) de Manutenção Mecânica II",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5NTA1MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T11:25:35.807Z",
+    "modalidade": "Presencial",
+    "localizacao": "Vitória da Conquista / Bahia",
+    "identificada_em": "2026-12-30T11:30:38.109238+00:00",
+    "id": "3b3712d1e1f6a8673928b931"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Instalação",
+    "empresa": "Ultragaz",
+    "url": "https://vagasultragaz.gupy.io/job/eyJqb2JJZCI6MTMwMzk3MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T11:22:09.874Z",
+    "modalidade": "Presencial",
+    "localizacao": "Ribeirão Preto / São Paulo",
+    "identificada_em": "2026-12-30T11:30:32.728126+00:00",
+    "id": "9aeaf6adb2791e527f0b672c"
   }
 ]
