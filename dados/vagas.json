@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estágio em People Analytics e Planejamento de RH",
-    "empresa": "Quem somos",
-    "url": "https://abcbrasil.gupy.io/job/eyJqb2JJZCI6MTMwMzk3MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T20:10:19.399Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-16T20:15:32.843775+00:00",
-    "id": "dfe058336025e8d605e17854"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente de Service Desk",
-    "empresa": "Cortex",
-    "url": "https://cortex.gupy.io/job/eyJqb2JJZCI6MTMwMzQ3MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T20:11:59.201Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-16T20:15:23.255081+00:00",
-    "id": "3020651d935ad6b3a5e77b0b"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Especialista Relacionamento Cliente I (SAC e Suporte Técnico - Máquina de Cartão) - Unidade Sede (Zona Sul de São Paulo)",
-    "empresa": "Atento Brasil",
-    "url": "https://atento.gupy.io/job/eyJqb2JJZCI6MTMwNDM1NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T20:06:28.377Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-16T20:15:27.506595+00:00",
-    "id": "ef6d7dc02a3b40deecb11044"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "DESENVOLVEDOR FRONT-END REACT",
     "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
     "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNDI0MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
