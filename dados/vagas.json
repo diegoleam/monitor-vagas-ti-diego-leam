@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Segurança da Informação Sênior - Red Team",
-    "empresa": "Itaú Unibanco",
-    "url": "https://vemproitau.gupy.io/job/eyJqb2JJZCI6MTMwMzEzNTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T22:04:25.598Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-16T22:15:33.599408+00:00",
-    "id": "9e654d630d50048af5a70a33"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "WS | ANALISTA DE NOC III - F3",
     "empresa": "We Service",
     "url": "https://vagasweservice.gupy.io/job/eyJqb2JJZCI6MTMwMjU0ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8325,5 +8314,38 @@
     "localizacao": "San Borja",
     "identificada_em": "2026-12-30T22:00:32.647922+00:00",
     "id": "b3a7821fc1a75aa46c847cfc"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "23236-Especialista Segurança da Informação",
+    "empresa": "Hitss Brasil",
+    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTMwODk0MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T22:15:17.608Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-30T22:15:44.307411+00:00",
+    "id": "a357aad7ffef2336c9e2fc12"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "23230-Especialista Segurança da Informação SR",
+    "empresa": "Hitss Brasil",
+    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTMwODk0MzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T22:06:27.632Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-30T22:15:44.357933+00:00",
+    "id": "28866944f268a7d1debbc9df"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Help Desk Analyst L1",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwNzk1NDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T22:01:12.411Z",
+    "modalidade": "Presencial",
+    "localizacao": "Miraflores",
+    "identificada_em": "2026-12-30T22:15:44.397848+00:00",
+    "id": "f50e48dcd8c018edf6ca32c2"
   }
 ]
