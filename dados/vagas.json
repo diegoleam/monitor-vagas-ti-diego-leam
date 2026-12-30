@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Pessoa Consultora RPA Júnior",
-    "empresa": "BIP Brasil",
-    "url": "https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTMwMzgyMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T19:30:09.787Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-16T19:30:44.586443+00:00",
-    "id": "90ed604057bcb8231ff200db"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Consultor(a) Técnico(a)",
-    "empresa": "Cebrace",
-    "url": "https://cebrace.gupy.io/job/eyJqb2JJZCI6MTI5Mjg5NTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T19:28:13.723Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Jacareí / São Paulo",
-    "identificada_em": "2026-12-16T19:30:44.916057+00:00",
-    "id": "7a4ac02818ce0bc1caff777a"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Dados Júnior, Pleno ou Sênior. - Vagas Afirmativas para Pessoas com Deficiência",
-    "empresa": "Michael Page | Enterprise Solutions",
-    "url": "https://es-michaelpagebr.gupy.io/job/eyJqb2JJZCI6MTMwNDMzMzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T19:27:36.966Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-16T19:31:00.916626+00:00",
-    "id": "938a294368d4a3461349382c"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Arquiteto(a) RPA | Líder Técnico",
-    "empresa": "BIP Brasil",
-    "url": "https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTMwMzgxOTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T19:25:42.691Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-16T19:30:47.823593+00:00",
-    "id": "528cde4bb1cccb3b6eed20da"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ANALISTA DE SUPORTE TÉCNICO BILINGUE",
     "empresa": "IT Universe",
     "url": "https://ituniverse.gupy.io/job/eyJqb2JJZCI6MTMwNDAzMDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8479,5 +8435,16 @@
     "localizacao": "Santos / São Paulo",
     "identificada_em": "2026-12-30T19:15:36.838425+00:00",
     "id": "106922fc3021477ba22446bd"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ASSISTENTE OPERACIONAL I",
+    "empresa": "MRO",
+    "url": "https://mroativa.gupy.io/job/eyJqb2JJZCI6MTMwODkyODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T19:22:40.942Z",
+    "modalidade": "Presencial",
+    "localizacao": "Nova Iguaçu / Rio de Janeiro",
+    "identificada_em": "2026-12-30T19:30:29.403242+00:00",
+    "id": "491dd0e1ec4145af6562d400"
   }
 ]
