@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Software Engineer Mobile (React Native)",
-    "empresa": "SoftDesign",
-    "url": "https://softdesign.gupy.io/job/eyJqb2JJZCI6MTMwNDQyNzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T21:04:42.853Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-16T21:15:23.531127+00:00",
-    "id": "d0137a5f9d20aca41eafb0c2"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Atendimento Societário",
     "empresa": "Contajá Contabilidade Online",
     "url": "https://trabalhenacontaja.gupy.io/job/eyJqb2JJZCI6MTMwNDQ0MTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -20,17 +9,6 @@
     "localizacao": "Não informada",
     "identificada_em": "2026-12-16T21:30:27.655747+00:00",
     "id": "95fc47b85d2d506c384b2da4"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Coordenador(a) de Engenharia de Dados (Híbrido RJ, SP ou BH)",
-    "empresa": "Afya",
-    "url": "https://afya.gupy.io/job/eyJqb2JJZCI6MTMwNDQyNDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T21:06:48.423Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-16T21:30:42.706095+00:00",
-    "id": "16f8426b33251b386baf065b"
   },
   {
     "portal": "Gupy",
@@ -8358,5 +8336,16 @@
     "localizacao": "Timbó / Santa Catarina",
     "identificada_em": "2026-12-30T21:00:40.767204+00:00",
     "id": "4f4d7b3bfc8593706bacbe70"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Almoxarifado | Manutenção Industrial",
+    "empresa": "Doremus",
+    "url": "https://doremus.gupy.io/job/eyJqb2JJZCI6MTMwODk3NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T21:05:58.485Z",
+    "modalidade": "Presencial",
+    "localizacao": "Guarulhos / São Paulo",
+    "identificada_em": "2026-12-30T21:15:37.315287+00:00",
+    "id": "3de38a8df836085ac56b0877"
   }
 ]
