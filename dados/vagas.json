@@ -1,61 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Especialista Mobile Full Stack",
-    "empresa": "NIO",
-    "url": "https://nio.gupy.io/job/eyJqb2JJZCI6MTMwMjc3NTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T17:54:12.481Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Maceió / Alagoas",
-    "identificada_em": "2026-12-16T18:00:36.820612+00:00",
-    "id": "e0b5b55dee982f259ecebfd6"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "GERENTE DE ENGENHARIA TI - INFRA DE CANAIS FISICOS",
-    "empresa": "Itaú Unibanco",
-    "url": "https://vemproitau.gupy.io/job/eyJqb2JJZCI6MTI5NjcyOTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T17:54:01.933Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-16T18:00:36.845438+00:00",
-    "id": "2d34613716bc8d447fd8a24c"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ADMINISTRADOR DE SISTEMAS COMPUTACIONAIS – ESPECIALIDADE ITSM",
-    "empresa": "Globalweb",
-    "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTMwMzcwNzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T17:54:36.640Z",
-    "modalidade": "Presencial",
-    "localizacao": "Goiânia / Goiás",
-    "identificada_em": "2026-12-16T18:00:36.792126+00:00",
-    "id": "14314d1a099e6907d47273a5"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estágio - BI | Sicredi Medicred - Curitiba",
-    "empresa": "Sicredi",
-    "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwNDI0NDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T17:54:00.663Z",
-    "modalidade": "Presencial",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-12-16T18:00:46.286581+00:00",
-    "id": "f93db0e02daf0bd3fe44bb29"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ESTAGIÁRIO (A) - ENGENHARIA PRODUÇÃO",
-    "empresa": "Energisa Estágio",
-    "url": "https://estagioenergisa.gupy.io/job/eyJqb2JJZCI6MTMwNDI0MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T17:51:32.279Z",
-    "modalidade": "Presencial",
-    "localizacao": "Aracaju / Sergipe",
-    "identificada_em": "2026-12-16T18:00:38.324279+00:00",
-    "id": "b2d151690c0b3e819833b343"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa Analista de Infraestrutura Sr (Remoto) - 0764",
     "empresa": "Starian",
     "url": "https://starian.gupy.io/job/eyJqb2JJZCI6MTI5NTA3NjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8545,5 +8490,49 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-30T17:45:34.497616+00:00",
     "id": "b7e289b6971116204eb5601d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Engenheira: Backend (Java) e Arquitetura",
+    "empresa": "Viceri SEIDOR",
+    "url": "https://viceri-vagas.gupy.io/job/eyJqb2JJZCI6MTMwODY4NTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T17:57:23.915Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-30T18:00:32.654606+00:00",
+    "id": "ad69324980dd8c4cea6150bb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Pessoa Engenheira: DevOps com Node.js, Vue e Migração para GKE",
+    "empresa": "Viceri SEIDOR",
+    "url": "https://viceri-vagas.gupy.io/job/eyJqb2JJZCI6MTMwODY3NzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T17:57:06.979Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-30T18:00:33.791568+00:00",
+    "id": "1ba4807bd79fe6f414c803d3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Tech Lead SAP",
+    "empresa": "Viceri SEIDOR",
+    "url": "https://viceri-vagas.gupy.io/job/eyJqb2JJZCI6MTMwODcwNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T17:56:22.545Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-30T18:00:33.798529+00:00",
+    "id": "a46125221d5b4c2dc25dfb0d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Especialista em Segurança da Informação (Governança)",
+    "empresa": "Atlas Governance",
+    "url": "https://atlas-governance.gupy.io/job/eyJqb2JJZCI6MTMwNzQxNjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T17:55:22.716Z",
+    "modalidade": "Remoto",
+    "localizacao": "Não informada",
+    "identificada_em": "2026-12-30T18:00:33.800985+00:00",
+    "id": "29ac81e93ab18dc05d1e91f7"
   }
 ]
