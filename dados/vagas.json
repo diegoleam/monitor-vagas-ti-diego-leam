@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Assistente Técnico - Rio de Janeiro/RJ",
-    "empresa": "Vem Pra Vivo",
-    "url": "https://vivo.gupy.io/job/eyJqb2JJZCI6MTMwMjY1MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T11:49:29.574Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-16T12:00:39.047116+00:00",
-    "id": "72688e04d169c105f7dd6c00"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Jovem Aprendiz TI | CORPORATIVO",
     "empresa": "Atlantica Hospitality International",
     "url": "https://vagasahi.gupy.io/job/eyJqb2JJZCI6MTMwMzkzOTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8556,5 +8545,16 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-30T11:45:34.776899+00:00",
     "id": "1fcf7c2882e5e9100f2b142c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de TI Cloud JR",
+    "empresa": "VIASOFT",
+    "url": "https://viasoft.gupy.io/job/eyJqb2JJZCI6MTMwODQ3OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T11:53:50.663Z",
+    "modalidade": "Presencial",
+    "localizacao": "Pato Branco / Paraná",
+    "identificada_em": "2026-12-30T12:00:40.684761+00:00",
+    "id": "fa6e526df83f0ae0592bfc09"
   }
 ]
