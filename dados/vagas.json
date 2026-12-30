@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor(a) Sênior .NET",
-    "empresa": "Ouribank",
-    "url": "https://ouribank.gupy.io/job/eyJqb2JJZCI6MTMwNDQxOTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T20:55:33.938Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-16T21:00:39.753833+00:00",
-    "id": "69a33f9cf20a48dacae81f50"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estagiário - Manutenção Complementar | Diretoria Florestal",
-    "empresa": "Programa Super Talentos",
-    "url": "https://supertalentoseldorado.gupy.io/job/eyJqb2JJZCI6MTMwNDQxNTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T20:59:17.262Z",
-    "modalidade": "Presencial",
-    "localizacao": "Três Lagoas / Mato Grosso do Sul",
-    "identificada_em": "2026-12-16T21:00:36.982257+00:00",
-    "id": "a4537f532c0badd006d00b35"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Entregas - Foz do Iguaçu",
-    "empresa": "Baterias Moura",
-    "url": "https://redemoura.gupy.io/job/eyJqb2JJZCI6MTMwNDQyMTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T20:53:13.277Z",
-    "modalidade": "Presencial",
-    "localizacao": "Foz do Iguaçu / Paraná",
-    "identificada_em": "2026-12-16T21:00:31.003236+00:00",
-    "id": "f65f297ee7b647c9e082796f"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Software Engineer Mobile (React Native)",
     "empresa": "SoftDesign",
     "url": "https://softdesign.gupy.io/job/eyJqb2JJZCI6MTMwNDQyNzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -64,17 +31,6 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-16T21:30:42.706095+00:00",
     "id": "16f8426b33251b386baf065b"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Gerente de Engenharia de Dados (Hibrido RJ, SP ou BH)",
-    "empresa": "Afya",
-    "url": "https://afya.gupy.io/job/eyJqb2JJZCI6MTMwNDM5NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T20:48:10.989Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-16T21:30:42.706726+00:00",
-    "id": "8a042e186b8493e56647380f"
   },
   {
     "portal": "Gupy",
@@ -8391,5 +8347,16 @@
     "localizacao": "São Leopoldo / Rio Grande do Sul",
     "identificada_em": "2026-12-30T20:45:30.316431+00:00",
     "id": "459c1043b9b0dbb4a53b96ae"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Atendente de Suporte Técnico - 04 horas | Timbó",
+    "empresa": "Unifique Telecomunicações",
+    "url": "https://vemserunifique.gupy.io/job/eyJqb2JJZCI6MTMwODk2NTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T20:53:19.728Z",
+    "modalidade": "Presencial",
+    "localizacao": "Timbó / Santa Catarina",
+    "identificada_em": "2026-12-30T21:00:40.767204+00:00",
+    "id": "4f4d7b3bfc8593706bacbe70"
   }
 ]
