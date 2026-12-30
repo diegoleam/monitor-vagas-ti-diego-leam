@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "PROFESSOR AUXILIAR I - ENGENHARIA DA COMPUTAÇÃO -  WYDEN FMF",
-    "empresa": "Wyden",
-    "url": "https://wyden.gupy.io/job/eyJqb2JJZCI6MTMwMzc3ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T00:38:34.229Z",
-    "modalidade": "Presencial",
-    "localizacao": "Manaus / Amazonas",
-    "identificada_em": "2026-12-16T00:45:20.470266+00:00",
-    "id": "8f83192f49a95185f8dbfa62"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Asistente de Gestión Administrativa TI Junior",
     "empresa": "Stefanini Latam",
     "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMzYzMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8545,5 +8534,38 @@
     "localizacao": "Vitória / Espírito Santo",
     "identificada_em": "2026-12-29T22:45:42.215244+00:00",
     "id": "3aa5db0baa157c122b4f69d4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Help Desk Analyst N1",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwODU5OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T00:44:29.546Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Bogotá",
+    "identificada_em": "2026-12-30T00:45:40.643512+00:00",
+    "id": "6e723f8171a430a035a81de5"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Help Desk Analyst N1",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwODUwNjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T00:42:59.218Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Bogotá",
+    "identificada_em": "2026-12-30T00:45:40.644137+00:00",
+    "id": "311abecfe19d66e48e6f06cd"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Help Desk Analyst N2",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwNzgyOTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T00:41:35.642Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Bogotá, D.c.",
+    "identificada_em": "2026-12-30T00:45:40.644795+00:00",
+    "id": "4b90de67d4aecb6d493c058c"
   }
 ]
