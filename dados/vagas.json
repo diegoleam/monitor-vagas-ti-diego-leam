@@ -1,83 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Atendimento Societário",
-    "empresa": "Contajá Contabilidade Online",
-    "url": "https://trabalhenacontaja.gupy.io/job/eyJqb2JJZCI6MTMwNDQ0MTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T21:29:21.941Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-16T21:30:27.655747+00:00",
-    "id": "95fc47b85d2d506c384b2da4"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente de Aprovisionamento | Delivery & Operações (Vaga exclusiva PCD) 🚀🌐",
-    "empresa": "evo",
-    "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwNDQzNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T21:28:48.566Z",
-    "modalidade": "Presencial",
-    "localizacao": "Porto Alegre / Rio Grande do Sul",
-    "identificada_em": "2026-12-16T21:30:27.736198+00:00",
-    "id": "37c55c4d078973d37fcb1418"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TÉCNICO DE RADIOLOGIA - HRBA",
-    "empresa": "Instituto Social Mais Saúde",
-    "url": "https://institutomaissaude.gupy.io/job/eyJqb2JJZCI6MTMwNDE5MDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T21:27:44.129Z",
-    "modalidade": "Presencial",
-    "localizacao": "Santarém / Pará",
-    "identificada_em": "2026-12-16T21:30:27.771991+00:00",
-    "id": "fff9fa34abd7dc93bd4ef515"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estagiário - Manutenção e Ativos | Diretoria Florestal",
-    "empresa": "Programa Super Talentos",
-    "url": "https://supertalentoseldorado.gupy.io/job/eyJqb2JJZCI6MTMwNDQzOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T21:27:31.310Z",
-    "modalidade": "Presencial",
-    "localizacao": "Três Lagoas / Mato Grosso do Sul",
-    "identificada_em": "2026-12-16T21:30:34.654512+00:00",
-    "id": "516ea05e5ede12de8a4ba87a"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Especialista Relacionamento Cliente I (SAC e Suporte Técnico - Máquina de Cartão) - Unidade Cabula",
-    "empresa": "Atento Brasil",
-    "url": "https://atento.gupy.io/job/eyJqb2JJZCI6MTMwNDM4NDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T21:18:35.912Z",
-    "modalidade": "Presencial",
-    "localizacao": "Salvador / Bahia",
-    "identificada_em": "2026-12-16T21:30:33.116214+00:00",
-    "id": "fe9242927604cb351b041156"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estagiário - Controle Florestal | Diretoria Florestal",
-    "empresa": "Programa Super Talentos",
-    "url": "https://supertalentoseldorado.gupy.io/job/eyJqb2JJZCI6MTMwNDQzNDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T21:18:34.570Z",
-    "modalidade": "Presencial",
-    "localizacao": "Três Lagoas / Mato Grosso do Sul",
-    "identificada_em": "2026-12-16T21:30:29.478502+00:00",
-    "id": "6b54d29be05bd4ee3d459b1e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista TI Pl - São Paulo",
-    "empresa": "Rede Américas Corporativo",
-    "url": "https://saudeamericascorp.gupy.io/job/eyJqb2JJZCI6MTMwNDQyNTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T21:16:18.742Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-16T21:30:30.728438+00:00",
-    "id": "9b22e3b25a5ff4649e0068ec"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Consultor(a) de BI – Power BI e Databricks",
     "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
     "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNDQxNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8347,5 +8270,16 @@
     "localizacao": "Guarulhos / São Paulo",
     "identificada_em": "2026-12-30T21:15:37.315287+00:00",
     "id": "3de38a8df836085ac56b0877"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Engenharia de Software Fullstack PL | Mobile - Canais Digitais",
+    "empresa": "Itaú Unibanco",
+    "url": "https://vemproitau.gupy.io/job/eyJqb2JJZCI6MTMwNzYyOTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T21:22:43.156Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-30T21:30:31.156200+00:00",
+    "id": "811e5d69aa11e24051e8f849"
   }
 ]
