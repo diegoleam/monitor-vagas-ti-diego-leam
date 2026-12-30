@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Administrador de Banco de Dados Pleno",
-    "empresa": "Montreal | Tecnologia e Inovação",
-    "url": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTMwMzI5OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T13:15:00.777Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Taboão da Serra / São Paulo",
-    "identificada_em": "2026-12-16T13:15:39.894227+00:00",
-    "id": "583d0c51ca3f798d8810d9fb"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Laboratório",
-    "empresa": "Santa Marcelina Educação",
-    "url": "https://vemprafamiliamarcelina.gupy.io/job/eyJqb2JJZCI6MTMwMTE4MzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T13:10:14.978Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-16T13:15:27.518264+00:00",
-    "id": "029abd10a2c041af7d40e297"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Suporte Junior (5)",
     "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
     "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMzY1NzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8534,5 +8512,27 @@
     "localizacao": "Santo André / São Paulo",
     "identificada_em": "2026-12-30T13:00:40.623716+00:00",
     "id": "af80e0bf719ba567454564a8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de PCP",
+    "empresa": "Vagas Fruki",
+    "url": "https://vagasfruki.gupy.io/job/eyJqb2JJZCI6MTMwNzk3OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T13:06:30.281Z",
+    "modalidade": "Presencial",
+    "localizacao": "Lajeado / Rio Grande do Sul",
+    "identificada_em": "2026-12-30T13:15:26.552887+00:00",
+    "id": "5898908531a40bda80763dbc"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ASSISTENTE OPERACIONAL III",
+    "empresa": "MRO",
+    "url": "https://mroativa.gupy.io/job/eyJqb2JJZCI6MTMwODY4MzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T13:04:13.850Z",
+    "modalidade": "Presencial",
+    "localizacao": "Santo André / São Paulo",
+    "identificada_em": "2026-12-30T13:15:27.810362+00:00",
+    "id": "5d62f3cfe57051c4a6516e7f"
   }
 ]
