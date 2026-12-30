@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor(a) Full Stack - PJ",
-    "empresa": "Ativa GR",
-    "url": "https://ativagr.gupy.io/job/eyJqb2JJZCI6MTMwNDEwODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T14:43:47.386Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-16T14:45:27.551147+00:00",
-    "id": "31206918d0b43c6ec828b599"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Programador de Manutenção | Simões Filho | BA",
-    "empresa": "Tecnogera Geradores",
-    "url": "https://tecnogera.gupy.io/job/eyJqb2JJZCI6MTI5NzY1MTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T14:32:50.855Z",
-    "modalidade": "Presencial",
-    "localizacao": "Simões Filho / Bahia",
-    "identificada_em": "2026-12-16T14:45:34.002451+00:00",
-    "id": "e14250ff759b7c5fac1bec08"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista Infraestrutura PL - Cabista (Presencial Taboão da Serra SP)",
     "empresa": "Stefanini Group",
     "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwNDEwNjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8501,5 +8479,49 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-30T14:30:41.625676+00:00",
     "id": "5665b6d51ebf823ef71e7e16"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Tecnologia de Redes",
+    "empresa": "Brisanet",
+    "url": "https://brisanet.gupy.io/job/eyJqb2JJZCI6MTMwNjE4MjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T14:45:17.369Z",
+    "modalidade": "Presencial",
+    "localizacao": "Pereiro / Ceará",
+    "identificada_em": "2026-12-30T14:45:44.041273+00:00",
+    "id": "da9a0a6ed43182a5fa2e62f8"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estagiário RH/ foco em T.I",
+    "empresa": "MAKITA DO BRASIL",
+    "url": "https://makita.gupy.io/job/eyJqb2JJZCI6MTMwODIwNzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T14:42:00.233Z",
+    "modalidade": "Presencial",
+    "localizacao": "Ponta Grossa / Paraná",
+    "identificada_em": "2026-12-30T14:45:30.180646+00:00",
+    "id": "d1cbb37224a1eb81239e1598"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente de Projetos",
+    "empresa": "Brisanet",
+    "url": "https://brisanet.gupy.io/job/eyJqb2JJZCI6MTMwMjA3MDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T14:39:44.308Z",
+    "modalidade": "Presencial",
+    "localizacao": "Pereiro / Ceará",
+    "identificada_em": "2026-12-30T14:45:30.499442+00:00",
+    "id": "db4547da2b4ee075ae49bbf7"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Assistente PCM - Xerém | Duque de Caxias/RJ",
+    "empresa": "Vagas Valgroup",
+    "url": "https://valgroup.gupy.io/job/eyJqb2JJZCI6MTMwODc1NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T14:36:53.929Z",
+    "modalidade": "Presencial",
+    "localizacao": "Duque de Caxias / Rio de Janeiro",
+    "identificada_em": "2026-12-30T14:45:31.916060+00:00",
+    "id": "1a3884f3ab661c37a38221a0"
   }
 ]
