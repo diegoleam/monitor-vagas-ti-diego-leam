@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estagiário(a) em Sustentabilidade e Meio Ambiente",
-    "empresa": "Pif Paf Alimentos Estágio",
-    "url": "https://pifpafalimentosestagio.gupy.io/job/eyJqb2JJZCI6MTMwNDExODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T16:26:21.657Z",
-    "modalidade": "Presencial",
-    "localizacao": "Patrocínio / Minas Gerais",
-    "identificada_em": "2026-12-16T16:30:27.244630+00:00",
-    "id": "6a88091a1b0e4974e2677126"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor de Software Sênior (IA aplicada ao desenvolvimento)",
     "empresa": "Leega Consultoria",
     "url": "https://leega.gupy.io/job/eyJqb2JJZCI6MTMwNDEyMjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8501,5 +8490,38 @@
     "localizacao": "Barueri / São Paulo",
     "identificada_em": "2026-12-30T16:00:46.154801+00:00",
     "id": "195c0db5d2353a2700e1ad44"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Service Desk - Junior",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwODM1MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T16:28:55.862Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-30T16:30:28.801763+00:00",
+    "id": "7d606a48dd63038f2bb4088a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor Kotlin - Especialista",
+    "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+    "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwODI3NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T16:30:07.784Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-30T16:30:38.018180+00:00",
+    "id": "a8ea84f9aca82031e7be581a"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TÉCNICO DE PLANEJAMENTO",
+    "empresa": "Prumo Engenharia",
+    "url": "https://prumoengenharia.gupy.io/job/eyJqb2JJZCI6MTMwODgxMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T16:15:30.964Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Luís / Maranhão",
+    "identificada_em": "2026-12-30T16:30:30.084398+00:00",
+    "id": "9b9dd595165a4136e480e0ea"
   }
 ]
