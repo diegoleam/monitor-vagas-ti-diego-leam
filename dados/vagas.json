@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor Salesforce Junior/Pleno - Vaga afirmativa para pessoas com deficiencia",
-    "empresa": "Air Company",
-    "url": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwNDE0MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T15:18:22.633Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-16T15:30:38.791409+00:00",
-    "id": "6b61e0d52a61c3356631ce59"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Operador Programador CNC - 2 Turno - Stampway",
     "empresa": "Stampway Ferramentaria",
     "url": "https://stampway.gupy.io/job/eyJqb2JJZCI6MTMwMTI5MTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8501,5 +8490,16 @@
     "localizacao": "Brasília / Distrito Federal",
     "identificada_em": "2026-12-30T15:15:43.705020+00:00",
     "id": "2cbdf13f0ad09e73431b11dd"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "DESENVOLVEDOR PHYTON PLENO",
+    "empresa": "Brasilprev",
+    "url": "https://brasilprev.gupy.io/job/eyJqb2JJZCI6MTMwNzM0MzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T12:55:04.603Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-30T15:30:47.781520+00:00",
+    "id": "a13b8904a3db0fd09f1c56ee"
   }
 ]
