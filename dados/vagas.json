@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Suporte Bilingue Sr (Inglês/Português)",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMjQ2NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T13:56:27.963Z",
-    "modalidade": "Presencial",
-    "localizacao": "Uberlândia / Minas Gerais",
-    "identificada_em": "2026-12-16T14:00:39.980956+00:00",
-    "id": "a880e124c2bfd8cd5f4d69fe"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Técnico Redes - Pessoa com deficiência",
     "empresa": "Vivo Vita",
     "url": "https://vivovita.gupy.io/job/eyJqb2JJZCI6MTMwNDA4MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8523,5 +8512,27 @@
     "localizacao": "Brasília / Distrito Federal",
     "identificada_em": "2026-12-30T13:45:33.643518+00:00",
     "id": "b24589a0494e473cc340b19c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico Telecom I - Volante Região Barra da Tijuca e Centro",
+    "empresa": "Atento Brasil",
+    "url": "https://atento.gupy.io/job/eyJqb2JJZCI6MTMwODczNDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T13:56:31.822Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-30T14:00:33.812981+00:00",
+    "id": "b499d398a60209dca9d88c43"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ANALISTA DE SISTEMAS - TECNOLOGIA DA INFORMAÇÃO",
+    "empresa": "Data Engenharia",
+    "url": "https://dataengenharia.gupy.io/job/eyJqb2JJZCI6MTMwODczMjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T13:55:44.887Z",
+    "modalidade": "Presencial",
+    "localizacao": "Sarzedo / Minas Gerais",
+    "identificada_em": "2026-12-30T14:00:33.813724+00:00",
+    "id": "1e5e59dd4581e0d38003e8c2"
   }
 ]
