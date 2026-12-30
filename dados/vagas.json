@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "(Banco de Talentos) Cientista de Dados Sênior (Foco: IA Generativa)",
-    "empresa": "Minerva Foods Tecnologia – Inovação que conecta, tecnologia que transforma.",
-    "url": "https://minervatech.gupy.io/job/eyJqb2JJZCI6MTI5NzA0NzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T17:12:01.806Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-16T17:15:36.104386+00:00",
-    "id": "f13578d87eb6280ceae3170a"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "(Banco de Talentos) Cientista de Dados Pleno (Foco em agentes de IA/LLM)",
-    "empresa": "Minerva Foods Tecnologia – Inovação que conecta, tecnologia que transforma.",
-    "url": "https://minervatech.gupy.io/job/eyJqb2JJZCI6MTI5NzAzODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T17:09:32.337Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-16T17:15:36.110850+00:00",
-    "id": "27727f53fc40be260d38a78c"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ASSISTENTE DE PROGRAMAÇÃO - ENGENHARIA MOTOR",
-    "empresa": "Data Engenharia",
-    "url": "https://dataengenharia.gupy.io/job/eyJqb2JJZCI6MTMwNDE5MjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T17:02:42.392Z",
-    "modalidade": "Presencial",
-    "localizacao": "Sarzedo / Minas Gerais",
-    "identificada_em": "2026-12-16T17:15:37.335505+00:00",
-    "id": "84b1816e51bf1c6229c4327f"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Técnico(a) Operador(a) do Centro de Operação I",
     "empresa": "AXIA Energia",
     "url": "https://axiaenergia.gupy.io/job/eyJqb2JJZCI6MTMwMjIwNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8567,5 +8534,38 @@
     "localizacao": "Salvador / Bahia",
     "identificada_em": "2026-12-30T17:00:42.190005+00:00",
     "id": "b218fa6641c200e74084d84f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Coordinador de Gobernanza y Costos de TI | Corporativo Lima",
+    "empresa": "#venparanexa Perú",
+    "url": "https://venparanexa.gupy.io/job/eyJqb2JJZCI6MTMwODgyNDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T17:10:21.672Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Santiago de Surco",
+    "identificada_em": "2026-12-30T17:15:28.295723+00:00",
+    "id": "10ccd02942d8d391c2abdfe3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte Junior - Barcarena/PA",
+    "empresa": "Lanlink Informática",
+    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTMwODA4MzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T17:11:19.942Z",
+    "modalidade": "Presencial",
+    "localizacao": "Barcarena / Pará",
+    "identificada_em": "2026-12-30T17:15:33.527053+00:00",
+    "id": "628b37359f0a23b12cc8461e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ASSISTENTE ADM DE PESSOAL",
+    "empresa": "Rodobens",
+    "url": "https://rodobenscarreiras.gupy.io/job/eyJqb2JJZCI6MTMwMzgyMjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T17:04:38.164Z",
+    "modalidade": "Presencial",
+    "localizacao": "São José do Rio Preto / São Paulo",
+    "identificada_em": "2026-12-30T17:15:30.831299+00:00",
+    "id": "ae5c77282a715476b5a3a05c"
   }
 ]
