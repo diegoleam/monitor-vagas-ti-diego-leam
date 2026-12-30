@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "TÉCNICO DE SAC - MANAUS/AM",
-    "empresa": "Trabalhe Conosco - Rodrigues Colchões",
-    "url": "https://vagasrodriguescolchoes.gupy.io/job/eyJqb2JJZCI6MTMwNDMwMjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T18:44:57.873Z",
-    "modalidade": "Presencial",
-    "localizacao": "Manaus / Amazonas",
-    "identificada_em": "2026-12-16T18:45:20.274051+00:00",
-    "id": "6e33f9f65e153cc0a0d107b0"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estágio",
-    "empresa": "Lojas Renner S.A.",
-    "url": "https://realize.gupy.io/job/eyJqb2JJZCI6MTMwNDI3NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T18:42:25.893Z",
-    "modalidade": "Presencial",
-    "localizacao": "Porto Alegre / Rio Grande do Sul",
-    "identificada_em": "2026-12-16T18:45:30.624938+00:00",
-    "id": "8329c01455b1f2a67872162c"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Assistente de PPCP - Matriz (Av. 7 de Setembro)",
-    "empresa": "Grupo Master",
-    "url": "https://grupomaster.gupy.io/job/eyJqb2JJZCI6MTMwNDI5ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T18:41:47.358Z",
-    "modalidade": "Presencial",
-    "localizacao": "Erechim / Rio Grande do Sul",
-    "identificada_em": "2026-12-16T18:45:21.740151+00:00",
-    "id": "a07830264b9464bed13ff770"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ANALISTA DE REDES PL",
-    "empresa": "Engemon IT",
-    "url": "https://engemonit.gupy.io/job/eyJqb2JJZCI6MTMwNDI4ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T18:34:07.386Z",
-    "modalidade": "Presencial",
-    "localizacao": "Barueri / São Paulo",
-    "identificada_em": "2026-12-16T18:45:33.398188+00:00",
-    "id": "141698f220ac15c67dc8fe2b"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Infraestrutura de TI Pl",
     "empresa": "Vibra Energia",
     "url": "https://vibraenergia.gupy.io/job/eyJqb2JJZCI6MTMwNDI5ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -53,17 +9,6 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-16T19:00:40.141326+00:00",
     "id": "ed68cef86d34745a65635a2f"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista Suporte Volante Pleno - DF (CÓPIA)",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwNDMwMzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T18:45:46.493Z",
-    "modalidade": "Presencial",
-    "localizacao": "Brasília / Distrito Federal",
-    "identificada_em": "2026-12-16T19:00:33.717533+00:00",
-    "id": "40474564266df275f6731dc8"
   },
   {
     "portal": "Gupy",
@@ -8490,5 +8435,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-30T18:30:38.200533+00:00",
     "id": "4e797a58b986becdfd8205a3"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Infraestrutura Sr (Gestão de Vulnerabilidades) - Unidade São Bento- SP (híbrido)",
+    "empresa": "Atento TI",
+    "url": "https://atentoti.gupy.io/job/eyJqb2JJZCI6MTMwODg3NjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T18:33:50.588Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-30T18:45:43.273348+00:00",
+    "id": "b0ee37ad4ed2f502a14cea75"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ASSISTENTE DE PLANEJAMENTO E CUSTO - HORIZONTE AZUL",
+    "empresa": "#VemSerBBL#",
+    "url": "https://bbl.gupy.io/job/eyJqb2JJZCI6MTMwODg4MjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T18:40:41.467Z",
+    "modalidade": "Presencial",
+    "localizacao": "Itapecerica da Serra / São Paulo",
+    "identificada_em": "2026-12-30T18:45:33.184661+00:00",
+    "id": "671c435a6a3a8071c5c55d08"
   }
 ]
