@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Jovem Aprendiz TI | CORPORATIVO",
-    "empresa": "Atlantica Hospitality International",
-    "url": "https://vagasahi.gupy.io/job/eyJqb2JJZCI6MTMwMzkzOTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T12:26:10.824Z",
-    "modalidade": "Presencial",
-    "localizacao": "Barueri / São Paulo",
-    "identificada_em": "2026-12-16T12:30:30.217158+00:00",
-    "id": "9d382a72ce0c20f713c6462d"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "[Field Service] Instalador Reparador de Serviços de Telecom",
     "empresa": "Valenet Carreiras",
     "url": "https://valenetcarreiras.gupy.io/job/eyJqb2JJZCI6MTMwMDc3NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8567,5 +8556,16 @@
     "localizacao": "Belo Horizonte / Minas Gerais",
     "identificada_em": "2026-12-30T12:15:29.974989+00:00",
     "id": "71a52d8b1944ebfa642adaa4"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ASSISTENTE FATURAMENTO - HDGMM",
+    "empresa": "SPDM/PAIS",
+    "url": "https://spdmpaisfor.gupy.io/job/eyJqb2JJZCI6MTMwODY2MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T12:29:10.334Z",
+    "modalidade": "Presencial",
+    "localizacao": "Fortaleza / Ceará",
+    "identificada_em": "2026-12-30T12:30:33.321227+00:00",
+    "id": "0916706bb87253cc73586b0f"
   }
 ]
