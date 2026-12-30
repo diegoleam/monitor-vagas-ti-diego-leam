@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Assistente de Gestão Vertical",
-    "empresa": "Construtora Alea",
-    "url": "https://alea.gupy.io/job/eyJqb2JJZCI6MTMwMjc0MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T10:49:12.599Z",
-    "modalidade": "Presencial",
-    "localizacao": "Bauru / São Paulo",
-    "identificada_em": "2026-12-16T11:00:38.878494+00:00",
-    "id": "4f502f0c3f13b1ffdd0d3d4d"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "SESI/ES - Técnico Segurança do Trabalho MS - VL",
     "empresa": "FINDES",
     "url": "https://findes.gupy.io/job/eyJqb2JJZCI6MTMwMjYxMTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8556,5 +8545,16 @@
     "localizacao": "Bogotá, D.c.",
     "identificada_em": "2026-12-30T00:45:40.644795+00:00",
     "id": "4b90de67d4aecb6d493c058c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Estágio Nível Superior - Protocolos Clínicos",
+    "empresa": "Santa Casa BH",
+    "url": "https://santacasabh.gupy.io/job/eyJqb2JJZCI6MTMwNjgyNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T11:00:07.026Z",
+    "modalidade": "Presencial",
+    "localizacao": "Belo Horizonte / Minas Gerais",
+    "identificada_em": "2026-12-30T11:00:47.135950+00:00",
+    "id": "fd4c9ea3e887b649ca4ba562"
   }
 ]
