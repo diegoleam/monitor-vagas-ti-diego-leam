@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Infraestrutura de TI Pl",
-    "empresa": "Vibra Energia",
-    "url": "https://vibraenergia.gupy.io/job/eyJqb2JJZCI6MTMwNDI5ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T18:54:20.063Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-16T19:00:40.141326+00:00",
-    "id": "ed68cef86d34745a65635a2f"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Programa Jovem Aprendiz - Tim Lab",
     "empresa": "TIM Brasil",
     "url": "https://vemprotime.gupy.io/job/eyJqb2JJZCI6MTMwNDAzNzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8457,5 +8446,38 @@
     "localizacao": "Itapecerica da Serra / São Paulo",
     "identificada_em": "2026-12-30T18:45:33.184661+00:00",
     "id": "671c435a6a3a8071c5c55d08"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Business Intelligence Sênior | São Paulo/SP",
+    "empresa": "Alpargatas",
+    "url": "https://alpargatas.gupy.io/job/eyJqb2JJZCI6MTMwMDk2OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T18:49:09.817Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-30T19:00:36.073134+00:00",
+    "id": "33dd3923d0bba5543336ad2d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte Noturno JR - Porto Alegre",
+    "empresa": "PagBrasil",
+    "url": "https://pagbrasil.gupy.io/job/eyJqb2JJZCI6MTMwODg2NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T18:54:08.149Z",
+    "modalidade": "Presencial",
+    "localizacao": "Porto Alegre / Rio Grande do Sul",
+    "identificada_em": "2026-12-30T19:00:38.455463+00:00",
+    "id": "31c33cf8bc29e147fbf729d9"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico Manutenção II - PCM",
+    "empresa": "#vempranexa Brasil",
+    "url": "https://vempranexa.gupy.io/job/eyJqb2JJZCI6MTMwODg1MTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T18:49:29.064Z",
+    "modalidade": "Presencial",
+    "localizacao": "Aripuanã / Mato Grosso",
+    "identificada_em": "2026-12-30T19:00:40.069725+00:00",
+    "id": "bd983e16d05a5a5f6432d89e"
   }
 ]
