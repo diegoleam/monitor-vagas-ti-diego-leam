@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Consultor de Segurança da Informação Pleno",
-    "empresa": "Redbelt Security",
-    "url": "https://redbeltsecurity.gupy.io/job/eyJqb2JJZCI6MTMwMDY3NzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T18:23:25.477Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-16T18:30:40.508006+00:00",
-    "id": "4e04fe4418a0eed6bef056f6"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TECNICO DE INFORMATICA",
-    "empresa": "Wyntech",
-    "url": "https://wyntech.gupy.io/job/eyJqb2JJZCI6MTI5OTE3NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T18:30:24.362Z",
-    "modalidade": "Presencial",
-    "localizacao": "Manaus / Amazonas",
-    "identificada_em": "2026-12-16T18:30:45.562883+00:00",
-    "id": "7f4b377731c7b09a8b20d4a3"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Entregas | João Pessoa - PB",
-    "empresa": "Baterias Moura",
-    "url": "https://redemoura.gupy.io/job/eyJqb2JJZCI6MTMwNDI3MzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T18:28:09.271Z",
-    "modalidade": "Presencial",
-    "localizacao": "João Pessoa / Paraíba",
-    "identificada_em": "2026-12-16T18:30:37.871279+00:00",
-    "id": "505226a18babac78af7b25b4"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "TÉCNICO DE SAC - MANAUS/AM",
     "empresa": "Trabalhe Conosco - Rodrigues Colchões",
     "url": "https://vagasrodriguescolchoes.gupy.io/job/eyJqb2JJZCI6MTMwNDMwMjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8512,5 +8479,16 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-30T18:15:39.432027+00:00",
     "id": "72eeab329f505043e5ee6b32"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Desenvolvedor Pleno",
+    "empresa": "Vivo Vita",
+    "url": "https://vivovita.gupy.io/job/eyJqb2JJZCI6MTMwODg5NDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T18:24:02.944Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-30T18:30:38.200533+00:00",
+    "id": "4e797a58b986becdfd8205a3"
   }
 ]
