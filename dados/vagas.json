@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Técnico(a) Operador(a) do Centro de Operação I",
-    "empresa": "AXIA Energia",
-    "url": "https://axiaenergia.gupy.io/job/eyJqb2JJZCI6MTMwMjIwNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T17:29:47.567Z",
-    "modalidade": "Presencial",
-    "localizacao": "Florianópolis / Santa Catarina",
-    "identificada_em": "2026-12-16T17:30:25.331848+00:00",
-    "id": "18afefddb8a4dd764000a883"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico(a) Operador(a) do Centro de Operação I",
-    "empresa": "AXIA Energia",
-    "url": "https://axiaenergia.gupy.io/job/eyJqb2JJZCI6MTMwMjI3ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T17:28:30.854Z",
-    "modalidade": "Presencial",
-    "localizacao": "Florianópolis / Santa Catarina",
-    "identificada_em": "2026-12-16T17:30:25.480134+00:00",
-    "id": "0491def745a247b630079c18"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "LOJAS RENNER - Auxiliar de Expedição PCD - Catarina fashion Outlet - São Roque/SP - Presencial",
-    "empresa": "Lojas Renner",
-    "url": "https://lojasrenner.gupy.io/job/eyJqb2JJZCI6MTMwNDIxNDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T17:28:25.655Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Roque / São Paulo",
-    "identificada_em": "2026-12-16T17:30:25.536045+00:00",
-    "id": "3bd3bd399c18dba167f55f5d"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio em Dados Mestres - São Paulo",
     "empresa": "Vigor Alimentos",
     "url": "https://vigoralimentos.gupy.io/job/eyJqb2JJZCI6MTMwNDIxNTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8567,5 +8534,16 @@
     "localizacao": "São José do Rio Preto / São Paulo",
     "identificada_em": "2026-12-30T17:15:30.831299+00:00",
     "id": "ae5c77282a715476b5a3a05c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Suporte júnior - Itaituba PA",
+    "empresa": "Lanlink Informática",
+    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTMwODA5MTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T17:29:56.826Z",
+    "modalidade": "Presencial",
+    "localizacao": "Itaituba / Pará",
+    "identificada_em": "2026-12-30T17:30:37.731648+00:00",
+    "id": "9b885fe7fb8310e4537c224c"
   }
 ]
