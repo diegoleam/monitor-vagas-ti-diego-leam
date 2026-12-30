@@ -1,28 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Desenvolvedor Fullstack Java Pleno",
-    "empresa": "Join | Creative Tech",
-    "url": "https://jointecnologia.gupy.io/job/eyJqb2JJZCI6MTMwNDEyNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T15:15:14.856Z",
-    "modalidade": "Remoto",
-    "localizacao": "Não informada",
-    "identificada_em": "2026-12-16T15:15:23.762078+00:00",
-    "id": "7e7a573221b6002214f91717"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "TECNICO TELECOM PL",
-    "empresa": "Stefanini Group",
-    "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMjU0NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T15:15:13.131Z",
-    "modalidade": "Presencial",
-    "localizacao": "Canoas / Rio Grande do Sul",
-    "identificada_em": "2026-12-16T15:15:23.809911+00:00",
-    "id": "0947b275461cee2eddc2a5ee"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Desenvolvedor Salesforce Junior/Pleno - Vaga afirmativa para pessoas com deficiencia",
     "empresa": "Air Company",
     "url": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwNDE0MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8501,5 +8479,27 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-30T15:00:40.270290+00:00",
     "id": "95641c69eb521c70c3232627"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de Engenharia Jr. – Assistência Técnica",
+    "empresa": "Árbore Vagas",
+    "url": "https://arborevagas.gupy.io/job/eyJqb2JJZCI6MTMwNDkxODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T15:11:05.708Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-30T15:15:26.956962+00:00",
+    "id": "b2469f4e685b03a8899f4ee6"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "22861-Engenheiro de Dados Databricks",
+    "empresa": "Hitss Brasil",
+    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTMwMzI3NTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T15:02:18.566Z",
+    "modalidade": "Presencial",
+    "localizacao": "Brasília / Distrito Federal",
+    "identificada_em": "2026-12-30T15:15:43.705020+00:00",
+    "id": "2cbdf13f0ad09e73431b11dd"
   }
 ]
