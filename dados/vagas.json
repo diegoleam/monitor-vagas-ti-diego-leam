@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "[Field Service] Instalador Reparador de Serviços de Telecom",
-    "empresa": "Valenet Carreiras",
-    "url": "https://valenetcarreiras.gupy.io/job/eyJqb2JJZCI6MTMwMDc3NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T13:00:06.609Z",
-    "modalidade": "Presencial",
-    "localizacao": "Ribeirão das Neves / Minas Gerais",
-    "identificada_em": "2026-12-16T13:00:52.637346+00:00",
-    "id": "639eabe57cb45f8d03327e03"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "AZZAS F&L | Analista de Dados e AI | Banco de Talentos",
-    "empresa": "AZZAS 2154 FASHION & LIFESTYLE",
-    "url": "https://azzasfashion.gupy.io/job/eyJqb2JJZCI6MTI5NzA3NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T12:54:33.732Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-16T13:01:08.168075+00:00",
-    "id": "446b705d84c2beb3647bb522"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Pessoa Técnica de Operação e Instalação Júnior | Missão Crítica",
-    "empresa": "Globo",
-    "url": "https://globo.gupy.io/job/eyJqb2JJZCI6MTMwMzk3MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T12:53:09.429Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-16T13:00:55.472838+00:00",
-    "id": "d43fd5e548c487f39ff5f335"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Administrador de Banco de Dados Pleno",
     "empresa": "Montreal | Tecnologia e Inovação",
     "url": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTMwMzI5OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -251,17 +218,6 @@
     "localizacao": "Simões Filho / Bahia",
     "identificada_em": "2026-12-16T14:45:34.002451+00:00",
     "id": "e14250ff759b7c5fac1bec08"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Pessoa de Suporte Técnico ao Cliente N1",
-    "empresa": "NOVUS Automation",
-    "url": "https://novusprodutoseletronicos.gupy.io/job/eyJqb2JJZCI6MTMwMzk5OTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T13:00:34.997Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Canoas / Rio Grande do Sul",
-    "identificada_em": "2026-12-16T15:00:41.546604+00:00",
-    "id": "534860d702991b4d0f884a22"
   },
   {
     "portal": "Gupy",
@@ -8567,5 +8523,16 @@
     "localizacao": "Fortaleza / Ceará",
     "identificada_em": "2026-12-30T12:30:33.321227+00:00",
     "id": "0916706bb87253cc73586b0f"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "ASSISTENTE OPERACIONAL I",
+    "empresa": "MRO",
+    "url": "https://mroativa.gupy.io/job/eyJqb2JJZCI6MTMwODY1NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T12:52:08.022Z",
+    "modalidade": "Presencial",
+    "localizacao": "Santo André / São Paulo",
+    "identificada_em": "2026-12-30T13:00:40.623716+00:00",
+    "id": "af80e0bf719ba567454564a8"
   }
 ]
