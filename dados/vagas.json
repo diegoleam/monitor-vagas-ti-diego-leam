@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estágio em Dados Mestres - São Paulo",
-    "empresa": "Vigor Alimentos",
-    "url": "https://vigoralimentos.gupy.io/job/eyJqb2JJZCI6MTMwNDIxNTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T17:36:50.214Z",
-    "modalidade": "Híbrido",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-16T17:45:40.916335+00:00",
-    "id": "db46e4eecb1f8db9ae78bc6e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "13023664 - TÉCNICO DE SUPORTE JÚNIOR",
-    "empresa": "Quality Digital",
-    "url": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTMwMjM2NjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T17:43:16.291Z",
-    "modalidade": "Presencial",
-    "localizacao": "Quatro Barras / Paraná",
-    "identificada_em": "2026-12-16T17:45:31.587186+00:00",
-    "id": "9dbe358fd5f1060b53b0c4fe"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Auxiliar de Entrega",
-    "empresa": "Solar Coca-Cola",
-    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwNDIyNjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-16T17:38:45.981Z",
-    "modalidade": "Presencial",
-    "localizacao": "Manaus / Amazonas",
-    "identificada_em": "2026-12-16T17:45:29.083029+00:00",
-    "id": "51014e049d0f6730b2d92d89"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Especialista Mobile Full Stack",
     "empresa": "NIO",
     "url": "https://nio.gupy.io/job/eyJqb2JJZCI6MTMwMjc3NTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8545,5 +8512,38 @@
     "localizacao": "Itaituba / Pará",
     "identificada_em": "2026-12-30T17:30:37.731648+00:00",
     "id": "9b885fe7fb8310e4537c224c"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Analista de suporte júnior - Temporário - Santos SP",
+    "empresa": "Lanlink Informática",
+    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTMwODA3NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T17:41:02.011Z",
+    "modalidade": "Presencial",
+    "localizacao": "Santos / São Paulo",
+    "identificada_em": "2026-12-30T17:45:34.382066+00:00",
+    "id": "d317a4948a6f01b7314f227e"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO SUPORTE I",
+    "empresa": "ADMINISTRADOR DE REDES",
+    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTMwODU1OTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T17:40:03.442Z",
+    "modalidade": "Presencial",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-30T17:45:34.439272+00:00",
+    "id": "c4742857e3f4d0e85cca1133"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "TECNICO SUPORTE I",
+    "empresa": "ADMINISTRADOR DE REDES",
+    "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTMwODU1OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-30T17:37:15.895Z",
+    "modalidade": "Presencial",
+    "localizacao": "Rio de Janeiro / Rio de Janeiro",
+    "identificada_em": "2026-12-30T17:45:34.497616+00:00",
+    "id": "b7e289b6971116204eb5601d"
   }
 ]
