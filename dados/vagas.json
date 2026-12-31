@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "ASSISTENTE DE ATENDIMENTO (PITSTOP MOVIDA) - OSASCO/SP",
-    "empresa": "Movida Aluguel de Carros",
-    "url": "https://movida.gupy.io/job/eyJqb2JJZCI6MTI5OTI1OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-17T13:24:41.558Z",
-    "modalidade": "Presencial",
-    "localizacao": "Osasco / São Paulo",
-    "identificada_em": "2026-12-17T13:30:35.227762+00:00",
-    "id": "e3a9481134c3ff2319dad006"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Assistente de Atendimento - Joinville/SC",
     "empresa": "Sicredi",
     "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwNDY4NDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8248,5 +8237,27 @@
     "localizacao": "Salvador / Bahia",
     "identificada_em": "2026-12-31T13:15:24.782498+00:00",
     "id": "fbf3bee408525459f675fe59"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) de Produção II",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwMzQ2ODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-31T13:28:59.314Z",
+    "modalidade": "Presencial",
+    "localizacao": "Simões Filho / Bahia",
+    "identificada_em": "2026-12-31T13:30:27.645636+00:00",
+    "id": "8a1634b1d268e0850df2c3eb"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Técnico(a) de Produção I",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwMzQ2ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-31T13:27:18.590Z",
+    "modalidade": "Presencial",
+    "localizacao": "Simões Filho / Bahia",
+    "identificada_em": "2026-12-31T13:30:27.761443+00:00",
+    "id": "9fbbe2ccd6c2300889b3ddf9"
   }
 ]
