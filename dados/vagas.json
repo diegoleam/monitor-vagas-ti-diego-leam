@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de TI - SAP PM e PS",
-    "empresa": "Supergasbras",
-    "url": "https://supergasbras.gupy.io/job/eyJqb2JJZCI6MTMwNDU5NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-17T12:09:29.470Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-17T12:15:22.530261+00:00",
-    "id": "45ddf6c54406f132e1ed92fb"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico Servce Desk Junior - Salvador/BA",
-    "empresa": "https://www.linkedin.com/company/avantiatecnologiaeseguranca/mycompany/",
-    "url": "https://avantia.gupy.io/job/eyJqb2JJZCI6MTMwNDU4MjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-17T12:12:02.447Z",
-    "modalidade": "Presencial",
-    "localizacao": "Salvador / Bahia",
-    "identificada_em": "2026-12-17T12:15:21.239238+00:00",
-    "id": "71be748c54b4f1eb8d31868d"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Estagiário(a) de Instrumentação | RIO DE JANEIRO/RJ",
-    "empresa": "Programa de Estágio Kempetro",
-    "url": "https://programadeestagiokemp.gupy.io/job/eyJqb2JJZCI6MTMwNDU5NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-17T12:05:57.011Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-17T12:15:23.732419+00:00",
-    "id": "3a05d665b18b8935378f65e3"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Especialista de Infraestrutura & Cloud",
     "empresa": "Imediato",
     "url": "https://imediatonexway.gupy.io/job/eyJqb2JJZCI6MTMwNDU5MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8358,5 +8325,16 @@
     "localizacao": "Rio de Janeiro / Rio de Janeiro",
     "identificada_em": "2026-12-31T03:15:35.285280+00:00",
     "id": "f10d0ab719b9c2c0dcc0d58d"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "JOVEM APRENDIZ",
+    "empresa": "Rodobens",
+    "url": "https://rodobenscarreiras.gupy.io/job/eyJqb2JJZCI6MTI5OTc4OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-31T12:08:06.108Z",
+    "modalidade": "Presencial",
+    "localizacao": "Fernandópolis / São Paulo",
+    "identificada_em": "2026-12-31T12:15:21.739628+00:00",
+    "id": "274a931be84e5c2c80333a6b"
   }
 ]
