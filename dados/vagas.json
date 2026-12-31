@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Desenvolvimento e Validação Analítica Sr - Barueri/SP",
-    "empresa": "Daiichi Sankyo Brasil Farmacêutica",
-    "url": "https://dsbr.gupy.io/job/eyJqb2JJZCI6MTMwNDYyOTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-17T12:59:05.005Z",
-    "modalidade": "Presencial",
-    "localizacao": "Barueri / São Paulo",
-    "identificada_em": "2026-12-17T13:00:32.151392+00:00",
-    "id": "0215080865d3aa55456d2411"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "PROFESSOR - SISTEMAS DE INFORMAÇÃO - LAURO DE FREITAS/BA",
-    "empresa": "Cogna Educação",
-    "url": "https://cogna.gupy.io/job/eyJqb2JJZCI6MTMwNDYyNzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-17T12:54:42.931Z",
-    "modalidade": "Presencial",
-    "localizacao": "Lauro de Freitas / Bahia",
-    "identificada_em": "2026-12-17T13:00:33.673609+00:00",
-    "id": "df7ea47d296b551049020abe"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ASSISTENTE DE ATENDIMENTO (PITSTOP MOVIDA) - BUTANTÃ/SP",
-    "empresa": "Movida Aluguel de Carros",
-    "url": "https://movida.gupy.io/job/eyJqb2JJZCI6MTI5OTI1ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-17T12:52:50.791Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-17T13:00:35.064950+00:00",
-    "id": "5af5ffd8e5c10beee5c40c57"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Técnico de Fibra Óptica - RJ",
-    "empresa": "Vem Pra Vivo!",
-    "url": "https://areastecnicasvivo.gupy.io/job/eyJqb2JJZCI6MTMwNDQ1ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-17T12:50:06.100Z",
-    "modalidade": "Presencial",
-    "localizacao": "Rio de Janeiro / Rio de Janeiro",
-    "identificada_em": "2026-12-17T13:00:35.148687+00:00",
-    "id": "a18cfad995f1e8914122b36f"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Tecnologia Sênior - Automação e Inteligência Artificial",
     "empresa": "Rumo Logística",
     "url": "https://rumolog.gupy.io/job/eyJqb2JJZCI6MTMwNDI1NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8270,5 +8226,16 @@
     "localizacao": "Salvador / Bahia",
     "identificada_em": "2026-12-31T12:45:26.188654+00:00",
     "id": "8ecbfa0d93b23305b5cd78fa"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Entrega",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwNzk4MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-31T12:56:02.044Z",
+    "modalidade": "Presencial",
+    "localizacao": "Simões Filho / Bahia",
+    "identificada_em": "2026-12-31T13:00:29.511084+00:00",
+    "id": "d9bca95ac58cb69ea9387271"
   }
 ]
