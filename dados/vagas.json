@@ -1,83 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Especialista de Infraestrutura & Cloud",
-    "empresa": "Imediato",
-    "url": "https://imediatonexway.gupy.io/job/eyJqb2JJZCI6MTMwNDU5MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-17T12:16:19.634Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Ribeirão Preto / São Paulo",
-    "identificada_em": "2026-12-17T12:30:36.973684+00:00",
-    "id": "33e9b5dc674395b861e3d95a"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ASSISTENTE DE ATENDIMENTO (PITSTOP MOVIDA) - JARDIM SÃO LUIS/SP",
-    "empresa": "Movida Aluguel de Carros",
-    "url": "https://movida.gupy.io/job/eyJqb2JJZCI6MTI5ODU3MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-17T12:29:48.988Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-17T12:30:24.972323+00:00",
-    "id": "a4d697533e68dd038712bbcb"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Rede e Segurança da Informação - Vitória ES",
-    "empresa": "Lanlink Informática",
-    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTMwNDI0NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-17T12:25:07.168Z",
-    "modalidade": "Presencial",
-    "localizacao": "Vitória / Espírito Santo",
-    "identificada_em": "2026-12-17T12:30:38.302605+00:00",
-    "id": "7b6650297a55eef7ef0ef1f5"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ASSISTENTE DE ATENDIMENTO (PITSTOP MOVIDA) - CAMPINAS/SP",
-    "empresa": "Movida Aluguel de Carros",
-    "url": "https://movida.gupy.io/job/eyJqb2JJZCI6MTI5OTI1MDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-17T12:45:08.539Z",
-    "modalidade": "Presencial",
-    "localizacao": "Campinas / São Paulo",
-    "identificada_em": "2026-12-17T12:45:21.821826+00:00",
-    "id": "d7b978274d04d18b3e9f838f"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Suporte Windows - Vitória ES",
-    "empresa": "Lanlink Informática",
-    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTMwNDIzOTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-17T12:39:01.432Z",
-    "modalidade": "Presencial",
-    "localizacao": "Vitória / Espírito Santo",
-    "identificada_em": "2026-12-17T12:45:27.578698+00:00",
-    "id": "a390177995baf797cd003e82"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ASSISTENTE DE ATENDIMENTO (PITSTOP MOVIDA) - VILA SANTA EULÁLIA/SP",
-    "empresa": "Movida Aluguel de Carros",
-    "url": "https://movida.gupy.io/job/eyJqb2JJZCI6MTI5OTI0NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-17T12:37:05.519Z",
-    "modalidade": "Presencial",
-    "localizacao": "São Paulo / São Paulo",
-    "identificada_em": "2026-12-17T12:45:25.021730+00:00",
-    "id": "15ad0994e93df4e75f937c14"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Suporte Linux - Vitoria ES",
-    "empresa": "Lanlink Informática",
-    "url": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTMwMjk0NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-17T12:33:04.748Z",
-    "modalidade": "Presencial",
-    "localizacao": "Vitória / Espírito Santo",
-    "identificada_em": "2026-12-17T12:45:27.629316+00:00",
-    "id": "279a66b887bec8412b29ee7b"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Analista de Desenvolvimento e Validação Analítica Sr - Barueri/SP",
     "empresa": "Daiichi Sankyo Brasil Farmacêutica",
     "url": "https://dsbr.gupy.io/job/eyJqb2JJZCI6MTMwNDYyOTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8336,5 +8259,16 @@
     "localizacao": "Fernandópolis / São Paulo",
     "identificada_em": "2026-12-31T12:15:21.739628+00:00",
     "id": "274a931be84e5c2c80333a6b"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Entrega",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwMjgyMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-31T12:34:22.134Z",
+    "modalidade": "Presencial",
+    "localizacao": "Salvador / Bahia",
+    "identificada_em": "2026-12-31T12:45:26.188654+00:00",
+    "id": "8ecbfa0d93b23305b5cd78fa"
   }
 ]
