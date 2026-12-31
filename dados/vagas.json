@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "BANCO TALENTOS | PESSOA ANALISTA DE REDES III",
-    "empresa": "Nexa Vagas",
-    "url": "https://nexatecnologia.gupy.io/job/eyJqb2JJZCI6MTMwNDcwMDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-17T15:05:12.502Z",
-    "modalidade": "Presencial",
-    "localizacao": "Inocência / Mato Grosso do Sul",
-    "identificada_em": "2026-12-17T15:15:40.720006+00:00",
-    "id": "962b900d7973c2a512604802"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Pessoa Consultora RPA Júnior",
     "empresa": "BIP Brasil",
     "url": "https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTMwNDc4NTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8039,5 +8028,49 @@
     "localizacao": "São Paulo / São Paulo",
     "identificada_em": "2026-12-31T13:45:25.056275+00:00",
     "id": "f3354c27711180e9da0787dd"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Help Desk Analyst L1",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwODU5NjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-31T15:14:19.148Z",
+    "modalidade": "Híbrido",
+    "localizacao": "Bogotá, D.c.",
+    "identificada_em": "2026-12-31T15:15:24.696146+00:00",
+    "id": "da3a4c31ac8a44a11e17ef58"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "On-Site Technical Support L1",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwODk1NDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-31T15:02:57.176Z",
+    "modalidade": "Presencial",
+    "localizacao": "Bogotá, D.c.",
+    "identificada_em": "2026-12-31T15:15:26.045283+00:00",
+    "id": "95bc25f6809c05d1e3c95748"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "On-Site Technical Support L1",
+    "empresa": "Stefanini Latam",
+    "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwODkzMTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-31T15:00:14.901Z",
+    "modalidade": "Presencial",
+    "localizacao": "Bogotá, D.c.",
+    "identificada_em": "2026-12-31T15:15:26.169793+00:00",
+    "id": "21a74675fcbe43e1e472bb53"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "PROFESSOR(A) DE FISIOTERAPIA - T.I.",
+    "empresa": "Confidencial",
+    "url": "https://oportunidadesigilosa.gupy.io/job/eyJqb2JJZCI6MTMwOTA2NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-31T14:58:13.452Z",
+    "modalidade": "Presencial",
+    "localizacao": "Vitória / Espírito Santo",
+    "identificada_em": "2026-12-31T15:15:27.396847+00:00",
+    "id": "68a718567080eb083a31fd0e"
   }
 ]
