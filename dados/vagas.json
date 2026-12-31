@@ -1,39 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estagiário",
-    "empresa": "Vagas Grupo Sabin",
-    "url": "https://gruposabin.gupy.io/job/eyJqb2JJZCI6MTMwMjAyMjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-17T14:24:35.251Z",
-    "modalidade": "Presencial",
-    "localizacao": "Belém / Pará",
-    "identificada_em": "2026-12-17T14:30:30.071294+00:00",
-    "id": "d2fe71d58e98da76d07072d1"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ASSISTENTE DE ATENDIMENTO (PITSTOP MOVIDA) - SHOPPING CURITIBA",
-    "empresa": "Movida Aluguel de Carros",
-    "url": "https://movida.gupy.io/job/eyJqb2JJZCI6MTI5OTI1ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-17T14:22:30.190Z",
-    "modalidade": "Presencial",
-    "localizacao": "Curitiba / Paraná",
-    "identificada_em": "2026-12-17T14:30:30.524956+00:00",
-    "id": "d2ed40524c63443e30a6bea6"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "20211-Especialista Desenvolvedor",
-    "empresa": "Hitss Brasil",
-    "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTMwMjc1MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-17T14:17:36.131Z",
-    "modalidade": "Presencial",
-    "localizacao": "Campinas / São Paulo",
-    "identificada_em": "2026-12-17T14:30:37.202122+00:00",
-    "id": "44badc9201f694fa38eae87a"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "Estágio em Testes de Software",
     "empresa": "SiDi",
     "url": "https://sidi.gupy.io/job/eyJqb2JJZCI6MTMwNDY4NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
