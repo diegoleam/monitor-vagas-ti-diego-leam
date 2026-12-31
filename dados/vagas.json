@@ -1,17 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Analista de Tecnologia Sênior - Automação e Inteligência Artificial",
-    "empresa": "Rumo Logística",
-    "url": "https://rumolog.gupy.io/job/eyJqb2JJZCI6MTMwNDI1NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-17T13:10:34.123Z",
-    "modalidade": "Híbrido",
-    "localizacao": "Indaiatuba / São Paulo",
-    "identificada_em": "2026-12-17T13:15:22.515075+00:00",
-    "id": "92aeaf93ffdb57329e365f02"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "ASSISTENTE DE ATENDIMENTO (PITSTOP MOVIDA) - OSASCO/SP",
     "empresa": "Movida Aluguel de Carros",
     "url": "https://movida.gupy.io/job/eyJqb2JJZCI6MTI5OTI1OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
@@ -8237,5 +8226,27 @@
     "localizacao": "Simões Filho / Bahia",
     "identificada_em": "2026-12-31T13:00:29.511084+00:00",
     "id": "d9bca95ac58cb69ea9387271"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Engenharia de Software Fullstack Sr | Tech Lead - Canais Assistido",
+    "empresa": "Itaú Unibanco",
+    "url": "https://vemproitau.gupy.io/job/eyJqb2JJZCI6MTMwNzYyOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-31T13:13:01.082Z",
+    "modalidade": "Híbrido",
+    "localizacao": "São Paulo / São Paulo",
+    "identificada_em": "2026-12-31T13:15:24.708958+00:00",
+    "id": "57079e0b5d70855cb6092735"
+  },
+  {
+    "portal": "Gupy",
+    "titulo": "Auxiliar de Entrega",
+    "empresa": "Solar Coca-Cola",
+    "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwNzk4MzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publicada_em": "2026-12-31T13:06:44.489Z",
+    "modalidade": "Presencial",
+    "localizacao": "Salvador / Bahia",
+    "identificada_em": "2026-12-31T13:15:24.782498+00:00",
+    "id": "fbf3bee408525459f675fe59"
   }
 ]
