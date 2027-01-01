@@ -1,50 +1,6 @@
 [
   {
     "portal": "Gupy",
-    "titulo": "Estagiário - TI",
-    "empresa": "Elgin",
-    "url": "https://sejaelgin.gupy.io/job/eyJqb2JJZCI6MTMwNDkyODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-18T14:29:59.636Z",
-    "modalidade": "Presencial",
-    "localizacao": "Mogi das Cruzes / São Paulo",
-    "identificada_em": "2026-12-18T14:30:31.390921+00:00",
-    "id": "fae363ede72ce0f8772a2e85"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Analista de Atendimento - OP",
-    "empresa": "Lesta Atendimento",
-    "url": "https://vagaslesta.gupy.io/job/eyJqb2JJZCI6MTMwNTMzNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-18T14:28:39.514Z",
-    "modalidade": "Presencial",
-    "localizacao": "Ouro Preto / Minas Gerais",
-    "identificada_em": "2026-12-18T14:30:32.706180+00:00",
-    "id": "62c7a0602e3a99c7ad7b1e6e"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "ESTÁGIO - Obra Aura - Serraria",
-    "empresa": "CBA Corp",
-    "url": "https://cbaempreendimentos.gupy.io/job/eyJqb2JJZCI6MTMwNDI5NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-18T14:25:38.136Z",
-    "modalidade": "Presencial",
-    "localizacao": "São José / Santa Catarina",
-    "identificada_em": "2026-12-18T14:30:42.276430+00:00",
-    "id": "531da8d77b072ce01b5721ba"
-  },
-  {
-    "portal": "Gupy",
-    "titulo": "Programador de Manutenção II",
-    "empresa": "Página de Carreira Confidencial",
-    "url": "https://recrutamentoeselecaoconfidencial.gupy.io/job/eyJqb2JJZCI6MTMwNTI5MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publicada_em": "2026-12-18T14:20:08.140Z",
-    "modalidade": "Presencial",
-    "localizacao": "Assis / São Paulo",
-    "identificada_em": "2026-12-18T14:30:48.151840+00:00",
-    "id": "e7e5e109b7d09f33cf5f9aaa"
-  },
-  {
-    "portal": "Gupy",
     "titulo": "CAS | Analista de Redes JR - Foco em Conectividade e Segurança de Redes",
     "empresa": "Sicredi",
     "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwMzA0ODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
